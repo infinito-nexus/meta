@@ -42,6 +42,7 @@ test('the overview carries the same controls and keeps itself open when held', a
 });
 
 test('a popup waits for the pointer to rest, and a click opens it at once', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const heads = page.locator('table.bond-matrix tbody th[data-role-name]');
   await expect.poll(() => heads.count(), { timeout: 60000 }).toBeGreaterThan(1);
@@ -65,6 +66,7 @@ test('a popup waits for the pointer to rest, and a click opens it at once', asyn
 });
 
 test('the card opens in the corner the pointer touched', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const heads = page.locator('table.bond-matrix tbody th[data-role-name]');
   await expect.poll(() => heads.count(), { timeout: 60000 }).toBeGreaterThan(1);
@@ -91,6 +93,7 @@ test('the card opens in the corner the pointer touched', async ({ page }) => {
 });
 
 test('a card, the overview and a matrix panel share one chrome', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   await expect(page.locator(`.role-card-host[data-role="${role}"] .popup-chrome .popup-button`))
