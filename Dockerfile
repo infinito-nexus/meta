@@ -1,4 +1,4 @@
-FROM node:25-alpine AS vendor
+FROM node:26-alpine AS vendor
 
 WORKDIR /build
 COPY package.json package-lock.json ./
