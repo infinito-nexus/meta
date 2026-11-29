@@ -527,34 +527,38 @@ the browser prefers that has a catalogue and falls back to English; the
 in this browser. Right-to-left languages turn the page and load Bootstrap's RTL
 stylesheet.
 
-- `src/locales/index.json` lists every language with its own name and, for
+Meta uses the translation stack of
+[Infinito.Nexus core](https://github.com/infinito-nexus/core) as the gettext
+domain `meta`:
+
+- `locale/meta.yml` is the English source, one key per text. A message that
+  depends on a count has one key per CLDR plural category, `name#zero` to
+  `name#other`.
+- `locale/<code>/LC_MESSAGES/meta.po` holds each language's translations.
+  Core's tools write these files; Avestan (`ae`), which core does not list,
+  keeps its own catalog that they leave alone.
+- `src/locales/<code>.json` is what the browser loads, built from the two by
+  `make catalogs`; an entry a catalog lacks falls back to English.
+  `src/locales/index.json` lists every language with its own name and, for
   right-to-left scripts, `"dir": "rtl"`.
-- `src/locales/en.json` is the source catalogue. Each other `<code>.json` holds
-  the same keys. `{name}` placeholders are filled at runtime; a message that
-  depends on a count is an object with one text per plural category the
-  browser's `Intl.PluralRules` knows for that language.
 - In code a text is `t('key', { placeholder })` from `src/i18n.js`; in
   `index.html` it is a `data-i18n`, `data-i18n-title` or `data-i18n-placeholder`
   attribute.
 
-To add or change a text, edit `en.json` and every other catalogue with it.
-`make translate` fills whatever the other catalogues lack, missing keys and
-missing plural forms alike, through a LibreTranslate server:
+To add or change a text, edit `locale/meta.yml`, then merge it into every
+catalog and rebuild the JSON with a core checkout:
 
 ```bash
-docker run -d -p 5000:5000 libretranslate/libretranslate
-make translate                      # LIBRETRANSLATE_URL=http://127.0.0.1:5000
+make i18n-extract CORE=../infinito-nexus-core
 ```
 
-It sends one request per language, keeps every `{placeholder}`, and leaves an
-entry out when a placeholder comes back changed. LibreTranslate has models for
-only a few dozen of the 184 languages; the command lists the ones it could not
-fill, and those still need a hand. `LIBRETRANSLATE_API_KEY` is sent along for a
-server that requires one.
+Core's `make i18n-translate root=<this checkout> domain=meta` fills the new
+entries through the shared translation gateway.
 
-`make lint` fails on a key the code asks for that `en.json` lacks, and on one
-nothing uses; `tests/playwright/i18n.spec.js` fails on a catalogue missing a
-key, a placeholder or a plural form, and renders the page in every language.
+`make lint` fails on a key the code asks for that `en.json` lacks, on one
+nothing uses, and on JSON that differs from what `make catalogs` builds;
+`tests/playwright/i18n.spec.js` fails on a catalogue missing a key, a
+placeholder or a plural form, and renders the page in every language.
 
 ## ⚙️ Run
 

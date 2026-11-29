@@ -1,0 +1,3461 @@
+# Welsh translations for infinito-nexus.
+# Copyright (C) 2026 Kevin Veen-Birkenbach
+# This file is distributed under the licence of the repository that holds it.
+# Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>, 2026.
+# https://infinito.nexus
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: infinito-nexus VERSION\n"
+"Report-Msgid-Bugs-To: contact@infinito.nexus\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Language: cy\n"
+"Language-Team: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Plural-Forms: nplurals=5; plural=(n==1 ? 1 : n==2 ? 2 : n==3 ? 3 : n==6 ? 4 : 0);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+# translated-by: unnamed
+msgctxt "meta:security.refused"
+msgid "\"no access\" means no token, a token without read permission for that alert type, or the feature is off for that repository."
+msgstr "Mae \"dim mynediad\" yn golygu dim tocyn, tocyn heb ganiatâd darllen ar gyfer y math hwnnw o rybudd, neu fod y nodwedd wedi'i diffodd ar gyfer yr ystorfa honno."
+
+# translated-by: unnamed
+msgctxt "meta:token.classic"
+msgid "A classic token works as well: create one with no scope ticked at all. An empty scope still reads public data at the authenticated rate."
+msgstr "Mae tocyn clasurol yn gweithio hefyd: crëwch un heb dicio unrhyw gwmpas o gwbl. Mae cwmpas gwag yn dal i ddarllen data cyhoeddus ar y gyfradd ddilysedig."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.capped"
+msgid "A source showing {n} findings may hold more; GitHub lists the rest."
+msgstr "Gall ffynhonnell sy'n dangos {n} canfyddiad gynnwys mwy; mae GitHub yn rhestru'r gweddill."
+
+# translated-by: unnamed
+msgctxt "meta:fork.tagsOrphaned"
+msgid "A tag carries no date, so the rest would each cost a request that the hour's remaining quota is not spent on."
+msgstr "Nid oes dyddiad gan dag, felly byddai pob un o'r gweddill yn costio cais nad yw cwota'r awr sy'n weddill yn cael ei wario arno."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#one"
+msgid "Across {n} run: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "Ar draws {n} rhediad: {failure} gwall, {warning} rhybudd, {notice} nodyn."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#few"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "Ar draws {n} rhediad: {failure} gwall, {warning} rhybudd, {notice} nodyn."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#many"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "Ar draws {n} rhediad: {failure} gwall, {warning} rhybudd, {notice} nodyn."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#other"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "Ar draws {n} o rediadau: {failure} gwall, {warning} rhybudd, {notice} nodyn."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#two"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "Ar draws {n} rediad: {failure} gwall, {warning} rhybudd, {notice} nodyn."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#zero"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "Ar draws {n} o rediadau: {failure} gwall, {warning} rhybudd, {notice} nodyn."
+
+# translated-by: unnamed
+msgctxt "meta:view.actions"
+msgid "Actions"
+msgstr "Gweithredoedd"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.label"
+msgid "Actions run"
+msgstr "Rhediad Gweithredoedd"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.addColumn"
+msgid "Add a column …"
+msgstr "Ychwanegu colofn …"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexityTitle"
+msgid "Adds the complexity columns and orders the rows heaviest first."
+msgstr "Yn ychwanegu'r colofnau cymhlethdod ac yn trefnu'r rhesi gyda'r trymaf yn gyntaf."
+
+# translated-by: unnamed
+msgctxt "meta:security.source.advisories"
+msgid "Advisories"
+msgstr "Cynghorion"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.alert"
+msgid "Alert"
+msgstr "Rhybudd"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependencies"
+msgid "Application Dependencies"
+msgstr "Dibyniaethau rhaglen"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependents"
+msgid "Application Dependents"
+msgstr "Dibynyddion rhaglen"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifact"
+msgid "Artifact {name}"
+msgstr "Arteffact {name}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifacts"
+msgid "Artifacts of run #{number}: {done} of {total}"
+msgstr "Arteffactau rhediad #{number}: {done} o {total}"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.interval"
+msgid "Ask again automatically"
+msgstr "Gofyn eto'n awtomatig"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.asked"
+msgid "Asked at {date}."
+msgstr "Gofynnwyd ar {date}."
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.everything"
+msgid "Asking GitHub for every run"
+msgstr "Yn gofyn i GitHub am bob rhediad"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.changes"
+msgid "Asking GitHub what changed"
+msgstr "Yn gofyn i GitHub beth newidiodd"
+
+# translated-by: unnamed
+msgctxt "meta:feed.asking"
+msgid "Asking GitHub …"
+msgstr "Yn gofyn i GitHub …"
+
+# translated-by: unnamed
+msgctxt "meta:updates.reading"
+msgid "Asking every registry what it has newer…"
+msgstr "Yn gofyn i bob cofrestrfa beth sydd ganddi'n fwy newydd…"
+
+# translated-by: unnamed
+msgctxt "meta:card.author"
+msgid "Author"
+msgstr "Awdur"
+
+# translated-by: unnamed
+msgctxt "meta:filter.author"
+msgid "Author"
+msgstr "Awdur"
+
+# translated-by: unnamed
+msgctxt "meta:design.languageAuto"
+msgid "Automatic (browser)"
+msgstr "Awtomatig (porwr)"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axis"
+msgid "Axis: {from} to {to}"
+msgstr "Echelin: {from} i {to}"
+
+# translated-by: unnamed
+msgctxt "meta:design.opacity"
+msgid "Background transparency"
+msgstr "Tryloywder y cefndir"
+
+# translated-by: unnamed
+msgctxt "meta:view.bond"
+msgid "Bond"
+msgstr "Rhwymyn"
+
+# translated-by: unnamed
+msgctxt "meta:bond.title"
+msgid "Bond matrix"
+msgstr "Matrics rhwymynnau"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.branch"
+msgid "Branch"
+msgstr "Cangen"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.branch"
+msgid "Branch gates"
+msgstr "Gatiau cangen"
+
+# translated-by: unnamed
+msgctxt "meta:design.branches"
+msgid "Branch lines in the fork plot"
+msgstr "Llinellau canghennau yn y graff fforciau"
+
+msgctxt "meta:tests.axis.ci"
+msgid "CI"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:view.warnings"
+msgid "CI Warnings"
+msgstr "CI Rhybuddion"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.ci"
+msgid "CI chunk order"
+msgstr "trefn talpiau CI"
+
+# translated-by: unnamed
+msgctxt "meta:tests.undeployed"
+msgid "CI discovery does not deploy this role and variant"
+msgstr "Nid yw darganfod CI yn defnyddio'r rôl a'r amrywiad hwn"
+
+msgctxt "meta:tests.ci.state.excluded"
+msgid "CI discovery leaves the role out"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#one"
+msgid "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Trefn CI wedi'i deillio yma o {n} rhes a ddarganfuwyd, yn ôl INFINITO_DISCOVERY_SORT. Mae clymau'n disgyn yn ôl i enw'r rôl: allwedd olaf y fanyleb honno yw nonce y mae core yn ei thynnu ym mhob rhediad, na all dim ei hatgynhyrchu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#few"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Trefn CI wedi'i deillio yma o {n} rhes a ddarganfuwyd, yn ôl INFINITO_DISCOVERY_SORT. Mae clymau'n disgyn yn ôl i enw'r rôl: allwedd olaf y fanyleb honno yw nonce y mae core yn ei thynnu ym mhob rhediad, na all dim ei hatgynhyrchu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#many"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Trefn CI wedi'i deillio yma o {n} rhes a ddarganfuwyd, yn ôl INFINITO_DISCOVERY_SORT. Mae clymau'n disgyn yn ôl i enw'r rôl: allwedd olaf y fanyleb honno yw nonce y mae core yn ei thynnu ym mhob rhediad, na all dim ei hatgynhyrchu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#other"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Trefn CI wedi'i deillio yma o {n} o resi a ddarganfuwyd, yn ôl INFINITO_DISCOVERY_SORT. Mae clymau'n disgyn yn ôl i enw'r rôl: allwedd olaf y fanyleb honno yw nonce y mae core yn ei thynnu ym mhob rhediad, na all dim ei hatgynhyrchu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#two"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Trefn CI wedi'i deillio yma o {n} res a ddarganfuwyd, yn ôl INFINITO_DISCOVERY_SORT. Mae clymau'n disgyn yn ôl i enw'r rôl: allwedd olaf y fanyleb honno yw nonce y mae core yn ei thynnu ym mhob rhediad, na all dim ei hatgynhyrchu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#zero"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Trefn CI wedi'i deillio yma o {n} o resi a ddarganfuwyd, yn ôl INFINITO_DISCOVERY_SORT. Mae clymau'n disgyn yn ôl i enw'r rôl: allwedd olaf y fanyleb honno yw nonce y mae core yn ei thynnu ym mhob rhediad, na all dim ei hatgynhyrchu."
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.rank"
+msgid "CI rank"
+msgstr "Safle CI"
+
+msgctxt "meta:tests.card.ci"
+msgid "CI rows"
+msgstr ""
+
+msgctxt "meta:tests.ci.pick.branch"
+msgid "CI snapshot"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#one"
+msgid "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#few"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#many"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#other"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#two"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#zero"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.progress"
+msgid "CSP: {done} of {total} roles"
+msgstr "CSP: {done} o {total} rôl"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.clear"
+msgid "Clear the filters"
+msgstr "Clirio'r hidlwyr"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.noteHelp"
+msgid "Click a heading to sort, shift-click to sort by more than one; drag it to move it, drag its edge to widen it; click a value to read all of it, click a role to pin its card."
+msgstr "Cliciwch bennawd i drefnu, shift-clic i drefnu yn ôl mwy nag un; llusgwch ef i'w symud, llusgwch ei ymyl i'w ledu; cliciwch werth i'w ddarllen i gyd, cliciwch rôl i binio ei cherdyn."
+
+# translated-by: unnamed
+msgctxt "meta:forks.lazy"
+msgid "Click a repository to show its branches beneath it on the same time axis."
+msgstr "Cliciwch ar ystorfa i ddangos ei changhennau oddi tani ar yr un echelin amser."
+
+# translated-by: unnamed
+msgctxt "meta:card.close"
+msgid "Close"
+msgstr "Cau"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.codeScanning"
+msgid "Code scanning"
+msgstr "Sganio cod"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.columnMenu"
+msgid "Column menu"
+msgstr "Dewislen y golofn"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.columnsButton"
+msgid "Columns {shown}/{all} ▾"
+msgstr "Colofnau {shown}/{all} ▾"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.comfort"
+msgid "Comfort"
+msgstr "Cyfforddus"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.commit"
+msgid "Commit"
+msgstr "Ymrwymiad"
+
+# translated-by: unnamed
+msgctxt "meta:view.commits"
+msgid "Commits"
+msgstr "Ymrwymiadau"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.compact"
+msgid "Compact"
+msgstr "Cryno"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexity"
+msgid "Complexity"
+msgstr "Cymhlethdod"
+
+msgctxt "meta:view.graph"
+msgid "Cosmos"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.failed"
+msgid "Could not read the test suites: {message}"
+msgstr "Methu darllen y cyfresi profion: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.createLink"
+msgid "Create a token"
+msgstr "Creu tocyn"
+
+# translated-by: unnamed
+msgctxt "meta:token.create"
+msgid "Create one"
+msgstr "Creu un"
+
+msgctxt "meta:filter.data"
+msgid "Data"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.date"
+msgid "Date"
+msgstr "Dyddiad"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeDay"
+msgid "Day"
+msgstr "Dydd"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.default"
+msgid "Default"
+msgstr "Rhagosodiad"
+
+msgctxt "meta:security.source.dependabot"
+msgid "Dependabot"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:filter.mode"
+msgid "Deploy mode"
+msgstr "Modd defnyddio"
+
+# translated-by: unnamed
+msgctxt "meta:panel.design"
+msgid "Design"
+msgstr "Dyluniad"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.directive"
+msgid "Directive"
+msgstr "Cyfarwyddeb"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.csvTitle"
+msgid "Download the rows and columns shown, in their order"
+msgstr "Llwytho i lawr y rhesi a'r colofnau a ddangosir, yn eu trefn"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.loadingArtifact"
+msgid "Downloading the artifact …"
+msgstr "Yn llwytho'r arteffact i lawr…"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.dragToWiden"
+msgid "Drag to widen"
+msgstr "Llusgwch i ledu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.view"
+msgid "Drawing {view}"
+msgstr "Yn lluniadu {view}"
+
+# translated-by: unnamed
+msgctxt "meta:forks.forget"
+msgid "Drop the cache and the token"
+msgstr "Clirio'r storfa dros dro a'r tocyn"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.duration"
+msgid "Duration"
+msgstr "Hyd"
+
+# translated-by: unnamed
+msgctxt "meta:edges.title"
+msgid "Edges"
+msgstr "Ymylon"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.ended"
+msgid "Ended"
+msgstr "Gorffennwyd"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.flags"
+msgid "Env flags"
+msgstr "Fflagiau env"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.event"
+msgid "Event"
+msgstr "Digwyddiad"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constantTitle"
+msgid "Every role carries the same value here"
+msgstr "Mae gan bob rôl yr un gwerth yma"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.all"
+msgid "Every run, now"
+msgstr "Pob rhediad, nawr"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.kind"
+msgid "Exception"
+msgstr "Eithriad"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.external"
+msgid "External"
+msgstr "Allanol"
+
+# translated-by: unnamed
+msgctxt "meta:panel.filter"
+msgid "Filter"
+msgstr "Hidlo"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.filterColumns"
+msgid "Filter columns …"
+msgstr "Hidlo colofnau …"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.foldInto"
+msgid "Fold into {parent}"
+msgstr "Plygu i mewn i {parent}"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeSystem"
+msgid "Follow the system"
+msgstr "Dilyn y system"
+
+# translated-by: unnamed
+msgctxt "meta:design.font"
+msgid "Font"
+msgstr "Ffont"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSize"
+msgid "Font size"
+msgstr "Maint y ffont"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.cache"
+msgid "Forget the cached GitHub answers"
+msgstr "Anghofio atebion GitHub yn y storfa dros dro"
+
+# translated-by: unnamed
+msgctxt "meta:design.tagsHelp"
+msgid "Free from the local mirror. Without it a tag carries no date, so each one outside the fetched commits costs its own request."
+msgstr "Am ddim o'r drych lleol. Hebddo nid oes dyddiad gan dag, felly mae pob un y tu allan i'r ymrwymiadau a nôlwyd yn costio ei gais ei hun."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.galaxy"
+msgid "Galaxy"
+msgstr "Galaeth"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gate"
+msgid "Gate"
+msgstr "Gât"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.step5"
+msgid "Generate, then copy the {token} value. GitHub shows it exactly once."
+msgstr "Cynhyrchwch, yna copïwch y gwerth {token}. Dim ond unwaith y mae GitHub yn ei ddangos."
+
+# translated-by: unnamed
+msgctxt "meta:view.alerts"
+msgid "GitHub Alerts"
+msgstr "GitHub Rhybuddion"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refusedOther"
+msgid "GitHub answered {status} for the commit histories, so no branch lines could be drawn. The fork network above is complete."
+msgstr "Atebodd GitHub {status} ar gyfer hanesion yr ymrwymiadau, felly ni ellid tynnu llinellau canghennau. Mae'r rhwydwaith fforciau uchod yn gyflawn."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.failed"
+msgid "GitHub answered {status}."
+msgstr "Atebodd GitHub {status}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.answered"
+msgid "GitHub answered {status}: {message}"
+msgstr "Atebodd GitHub {status}: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.intro"
+msgid "GitHub answers 60 requests an hour to an address that sends no token. A full fork tree costs around 32, so the second visit runs dry. A token lifts the ceiling to 5000 an hour."
+msgstr "Mae GitHub yn ateb 60 cais yr awr i gyfeiriad nad yw'n anfon tocyn. Mae coeden fforciau lawn yn costio tua 32, felly mae'r ail ymweliad yn rhedeg yn sych. Mae tocyn yn codi'r nenfwd i 5000 yr awr."
+
+# translated-by: unnamed
+msgctxt "meta:fork.refusedExhausted"
+msgid "GitHub is out of requests for this hour, so no branch lines could be drawn. The fork network above is complete. Add a token in the filter panel, or turn the branch lines off in the design panel to spend the budget on the network alone."
+msgstr "Mae GitHub wedi rhedeg allan o geisiadau am yr awr hon, felly ni ellid tynnu llinellau canghennau. Mae'r rhwydwaith fforciau uchod yn gyflawn. Ychwanegwch docyn yn y panel hidlo, neu diffoddwch y llinellau canghennau yn y panel dyluniad i wario'r gyllideb ar y rhwydwaith yn unig."
+
+# translated-by: unnamed
+msgctxt "meta:forks.exhausted"
+msgid "GitHub is out of requests for this hour. Add a token in the filter panel to raise the limit from 60 to 5000, or come back after the hour turns."
+msgstr "Mae GitHub wedi rhedeg allan o geisiadau am yr awr hon. Ychwanegwch docyn yn y panel hidlo i godi'r terfyn o 60 i 5000, neu dewch yn ôl pan fydd yr awr yn troi."
+
+#, python-brace-format
+msgctxt "meta:loader.task.github"
+msgid "GitHub {path}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:card.homepage"
+msgid "Homepage"
+msgstr "Hafan"
+
+# translated-by: unnamed
+msgctxt "meta:range.from"
+msgid "How far back commits are pulled"
+msgstr "Pa mor bell yn ôl y tynnir ymrwymiadau"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.image"
+msgid "Image"
+msgstr "Delwedd"
+
+msgctxt "meta:tests.card.coverage"
+msgid "In CI"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.failed"
+msgid "Initialization failed: {message}"
+msgstr "Methodd y cychwyn: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.integration"
+msgid "Integration"
+msgstr "Integreiddio"
+
+# translated-by: unnamed
+msgctxt "meta:legend.internal"
+msgid "Internal"
+msgstr "Mewnol"
+
+# translated-by: unnamed
+msgctxt "meta:graph.interval"
+msgid "Interval"
+msgstr "Cyfwng"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.stays"
+msgid "It stays in this browser under the key {key} and travels only to {host}. It is never written into the address bar, so a link you share carries the view and not the credential. The button below the field erases it again together with the cache."
+msgstr "Mae'n aros yn y porwr hwn dan yr allwedd {key} ac yn teithio i {host} yn unig. Nid yw byth yn cael ei ysgrifennu i'r bar cyfeiriad, felly mae dolen a rannwch yn cario'r olwg ac nid y manylion adnabod. Mae'r botwm o dan y maes yn ei ddileu eto ynghyd â'r storfa dros dro."
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.item"
+msgid "Item"
+msgstr "Eitem"
+
+# translated-by: unnamed
+msgctxt "meta:view.items"
+msgid "Items"
+msgstr "Eitemau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.itemsWith"
+msgid "Items · {view}"
+msgstr "Eitemau · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.jsError"
+msgid "JS error: {message}"
+msgstr "Gwall JS: {message}"
+
+msgctxt "meta:tests.language.javascript"
+msgid "JavaScript"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.job"
+msgid "Job"
+msgstr "Swydd"
+
+# translated-by: unnamed
+msgctxt "meta:design.language"
+msgid "Language"
+msgstr "Iaith"
+
+# translated-by: unnamed
+msgctxt "meta:legend.leaf"
+msgid "Leaf"
+msgstr "Deilen"
+
+# translated-by: unnamed
+msgctxt "meta:token.step4"
+msgid "Leave every permission untouched. Public repository metadata needs none of them."
+msgstr "Gadewch bob caniatâd heb ei gyffwrdd. Nid oes angen yr un ohonynt ar fetadata ystorfeydd cyhoeddus."
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.level"
+msgid "Level"
+msgstr "Lefel"
+
+# translated-by: unnamed
+msgctxt "meta:card.license"
+msgid "License"
+msgstr "Trwydded"
+
+# translated-by: unnamed
+msgctxt "meta:filter.lifecycle"
+msgid "Lifecycle"
+msgstr "Cylch bywyd"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.retry"
+msgid "Load again"
+msgstr "Llwytho eto"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.title"
+msgid "Loading"
+msgstr "Yn llwytho"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#one"
+msgid "Loading meta of {n} role ..."
+msgstr "Yn llwytho meta {n} rôl ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#few"
+msgid "Loading meta of {n} roles ..."
+msgstr "Yn llwytho meta {n} rôl ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#many"
+msgid "Loading meta of {n} roles ..."
+msgstr "Yn llwytho meta {n} rôl ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#other"
+msgid "Loading meta of {n} roles ..."
+msgstr "Yn llwytho meta {n} o rolau ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#two"
+msgid "Loading meta of {n} roles ..."
+msgstr "Yn llwytho meta {n} rôl ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#zero"
+msgid "Loading meta of {n} roles ..."
+msgstr "Yn llwytho meta {n} o rolau ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingProgress"
+msgid "Loading meta {done}/{total} ..."
+msgstr "Yn llwytho meta {done}/{total} ..."
+
+# translated-by: unnamed
+msgctxt "meta:loader.loading"
+msgid "Loading …"
+msgstr "Yn llwytho …"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.kind"
+msgid "Marker"
+msgstr "Nod"
+
+# translated-by: unnamed
+msgctxt "meta:view.matrix"
+msgid "Matrix"
+msgstr "Matrics"
+
+# translated-by: unnamed
+msgctxt "meta:design.matrixColumns"
+msgid "Matrix columns"
+msgstr "Colofnau'r matrics"
+
+# translated-by: unnamed
+msgctxt "meta:card.maximize"
+msgid "Maximize"
+msgstr "Mwyhau"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memLimit"
+msgid "Mem limit"
+msgstr "Terfyn cof"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memRes"
+msgid "Mem res."
+msgstr "Cof cadw"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.message"
+msgid "Message"
+msgstr "Neges"
+
+# translated-by: unnamed
+msgctxt "meta:card.minimize"
+msgid "Minimize"
+msgstr "Lleihau"
+
+# translated-by: unnamed
+msgctxt "meta:card.modes"
+msgid "Modes"
+msgstr "Moddau"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontMono"
+msgid "Mono"
+msgstr "Unlled"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.network"
+msgid "Network"
+msgstr "Rhwydwaith"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.newer"
+msgid "Newer"
+msgstr "Newyddach"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.latest"
+msgid "Newest"
+msgstr "Diweddaraf"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#one"
+msgid "Next refresh in {n} second"
+msgstr "Adnewyddiad nesaf ymhen {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#few"
+msgid "Next refresh in {n} seconds"
+msgstr "Adnewyddiad nesaf ymhen {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#many"
+msgid "Next refresh in {n} seconds"
+msgstr "Adnewyddiad nesaf ymhen {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#other"
+msgid "Next refresh in {n} seconds"
+msgstr "Adnewyddiad nesaf ymhen {n} o eiliadau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#two"
+msgid "Next refresh in {n} seconds"
+msgstr "Adnewyddiad nesaf ymhen {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#zero"
+msgid "Next refresh in {n} seconds"
+msgstr "Adnewyddiad nesaf ymhen {n} o eiliadau"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeNight"
+msgid "Night"
+msgstr "Nos"
+
+# translated-by: unnamed
+msgctxt "meta:tests.note.noSort"
+msgid "No INFINITO_DISCOVERY_SORT: mount the core checkout's default.env (INFINITO_ENV_FILE) to sort by the deploy order."
+msgstr "Dim INFINITO_DISCOVERY_SORT: gosodwch default.env allgofnod core (INFINITO_ENV_FILE) i drefnu yn ôl trefn y defnyddio."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refused404"
+msgid "No branch lines: {message}. A 404 here is either a branch that does not exist or a path the server proxy does not carry; the fork network above is complete either way."
+msgstr "Dim llinellau canghennau: {message}. Mae 404 yma naill ai'n gangen nad yw'n bodoli neu'n llwybr nad yw dirprwy'r gweinydd yn ei gario; mae'r rhwydwaith fforciau uchod yn gyflawn y naill ffordd neu'r llall."
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.noCases"
+msgid "No case was found in this file."
+msgstr "Ni chafwyd hyd i unrhyw achos yn y ffeil hon."
+
+# translated-by: unnamed
+msgctxt "meta:feed.noMirror"
+msgid "No local mirror, so there is no source list to read from."
+msgstr "Dim drych lleol, felly does dim rhestr ffynonellau i'w darllen."
+
+# translated-by: unnamed
+msgctxt "meta:commits.noMirror"
+msgid "No local mirror, so there is nothing to read commits from."
+msgstr "Dim drych lleol, felly does dim i ddarllen ymrwymiadau ohono."
+
+# translated-by: unnamed
+msgctxt "meta:commits.noSource"
+msgid "No source ticked. Pick a branch in the sources menu below."
+msgstr "Dim ffynhonnell wedi'i thicio. Dewiswch gangen yn newislen y ffynonellau isod."
+
+# translated-by: unnamed
+msgctxt "meta:feed.noSource"
+msgid "No source ticked. Pick a repository in the sources menu below."
+msgstr "Dim ffynhonnell wedi'i thicio. Dewiswch ystorfa yn newislen y ffynonellau isod."
+
+# translated-by: unnamed
+msgctxt "meta:warnings.noRun"
+msgid "None of the ticked branches has a workflow run."
+msgstr "Nid oes gan yr un o'r canghennau wedi'u ticio rediad llif gwaith."
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.none"
+msgid "Nothing has loaded yet."
+msgstr "Does dim wedi llwytho eto."
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.older"
+msgid "Older"
+msgstr "Hŷn"
+
+# translated-by: unnamed
+msgctxt "meta:design.branchesHelp"
+msgid "One request per repository. Turn it off to spend the hourly budget on the fork network alone."
+msgstr "Un cais i bob ystorfa. Diffoddwch hyn i wario'r gyllideb awr ar y rhwydwaith fforciau yn unig."
+
+# translated-by: unnamed
+msgctxt "meta:todos.capped"
+msgid "Only the first of them are listed."
+msgstr "Dim ond y rhai cyntaf a restrir."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.changes"
+msgid "Only what changed, now"
+msgstr "Dim ond yr hyn a newidiodd, nawr"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.open"
+msgid "Open"
+msgstr "Agor"
+
+# translated-by: unnamed
+msgctxt "meta:token.step1"
+msgid "Open Settings, Developer settings, Personal access tokens, Fine-grained tokens, then Generate new token."
+msgstr "Agorwch Settings, Developer settings, Personal access tokens, Fine-grained tokens, yna Generate new token."
+
+# translated-by: unnamed
+msgctxt "meta:tests.viewer.open"
+msgid "Open in a new tab"
+msgstr "Agor mewn tab newydd"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.openFirst"
+msgid "Open the matrix once to list its columns."
+msgstr "Agorwch y matrics unwaith i restru ei golofnau."
+
+# translated-by: unnamed
+msgctxt "meta:token.persist"
+msgid "Or persist it in .env"
+msgstr "Neu cadwch ef yn .env"
+
+# translated-by: unnamed
+msgctxt "meta:tests.order"
+msgid "Order"
+msgstr "Trefn"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.overview"
+msgid "Overview"
+msgstr "Trosolwg"
+
+# translated-by: unnamed
+msgctxt "meta:resources.pids"
+msgid "PIDs"
+msgstr "PIDau"
+
+msgctxt "meta:feed.pulls.number"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:updates.column.pull"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:view.pulls"
+msgid "PR"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.page"
+msgid "Page {page} of {pages}"
+msgstr "Tudalen {page} o {pages}"
+
+# translated-by: unnamed
+msgctxt "meta:fork.parents"
+msgid "Parents"
+msgstr "Rhieni"
+
+# translated-by: unnamed
+msgctxt "meta:token.paste"
+msgid "Paste it into the field"
+msgstr "Gludwch ef yn y maes"
+
+# translated-by: unnamed
+msgctxt "meta:legend.pending"
+msgid "Pending ⏳ (auto-expanding)"
+msgstr "Yn aros ⏳ (yn ehangu'n awtomatig)"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.performance"
+msgid "Performance"
+msgstr "Perfformiad"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.version"
+msgid "Pinned"
+msgstr "Wedi'i phinio"
+
+msgctxt "meta:tests.kind.playwright"
+msgid "Playwright"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.playwright"
+msgid "Playwright suite of this run"
+msgstr "Cyfres Playwright y rhediad hwn"
+
+# translated-by: unnamed
+msgctxt "meta:card.provides"
+msgid "Provides"
+msgstr "Yn darparu"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.title"
+msgid "Pull requests"
+msgstr "Ceisiadau tynnu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.persistHow"
+msgid "Put the token into the {env} file of the server that hosts this page, beside {port}:"
+msgstr "Rhowch y tocyn yn ffeil {env} y gweinydd sy'n cynnal y dudalen hon, wrth ymyl {port}:"
+
+msgctxt "meta:tests.language.python"
+msgid "Python"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:token.limitsLink"
+msgid "Rate limits"
+msgstr "Terfynau cyfradd"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenHelp"
+msgid "Read-only, public scope. Kept in this browser, never put in the URL."
+msgstr "Darllen yn unig, cwmpas cyhoeddus. Yn cael ei gadw yn y porwr hwn, byth yn yr URL."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.reading"
+msgid "Reading every meta/*.yml …"
+msgstr "Yn darllen pob meta/*.yml …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.reading"
+msgid "Reading every role’s meta/csp.yml…"
+msgstr "Darllen meta/csp.yml pob rôl…"
+
+# translated-by: unnamed
+msgctxt "meta:tests.reading"
+msgid "Reading every role’s test suite…"
+msgstr "Yn darllen cyfres brofion pob rôl…"
+
+# translated-by: unnamed
+msgctxt "meta:commits.reading"
+msgid "Reading the mirror …"
+msgstr "Yn darllen y drych …"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.boot"
+msgid "Reading the roles and their meta"
+msgstr "Yn darllen y rolau a'u meta"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.reading"
+msgid "Reading the suite…"
+msgstr "Yn darllen y gyfres…"
+
+# translated-by: unnamed
+msgctxt "meta:todos.reading"
+msgid "Reading what the repository still owes itself…"
+msgstr "Darllen yr hyn y mae'r ystorfa'n dal i'w ddyled iddi'i hun…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.reading"
+msgid "Reading {repo} …"
+msgstr "Yn darllen {repo} …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.reason"
+msgid "Reason"
+msgstr "Rheswm"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.ref"
+msgid "Ref"
+msgstr "Cyfeiriad"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.regression"
+msgid "Regression"
+msgstr "Atchweliad"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.title"
+msgid "Reload"
+msgstr "Ail-lwytho"
+
+# translated-by: unnamed
+msgctxt "meta:graph.reload"
+msgid "Reload Graph"
+msgstr "Ail-lwytho'r graff"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.page"
+msgid "Reload the page"
+msgstr "Ail-lwytho'r dudalen"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.remove"
+msgid "Remove this column"
+msgstr "Tynnu'r golofn hon"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.report"
+msgid "Report"
+msgstr "Adroddiad"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.repository"
+msgid "Repository"
+msgstr "Ystorfa"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.repository"
+msgid "Repository"
+msgstr "Ystorfa"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.repository"
+msgid "Repository"
+msgstr "Ystorfa"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repository"
+msgid "Repository"
+msgstr "Ystorfa"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.repository"
+msgid "Repository"
+msgstr "Ystorfa"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.repository"
+msgid "Repository"
+msgstr "Ystorfa"
+
+#, python-brace-format
+msgctxt "meta:token.step3"
+msgid "Repository access: {scope}."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:token.step2"
+msgid "Resource owner: your own account. Expiration: any date, the tree needs nothing long lived."
+msgstr "Resource owner: eich cyfrif eich hun. Expiration: unrhyw ddyddiad, nid oes angen dim hirhoedlog ar y goeden."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.ressources"
+msgid "Ressources"
+msgstr "Adnoddau"
+
+# translated-by: unnamed
+msgctxt "meta:resources.title"
+msgid "Ressources"
+msgstr "Adnoddau"
+
+# translated-by: unnamed
+msgctxt "meta:design.resources"
+msgid "Ressources in the role card"
+msgstr "Adnoddau yng ngherdyn y rôl"
+
+# translated-by: unnamed
+msgctxt "meta:card.restore"
+msgid "Restore"
+msgstr "Adfer"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.result"
+msgid "Result"
+msgstr "Canlyniad"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.role"
+msgid "Role"
+msgstr "Rôl"
+
+# translated-by: unnamed
+msgctxt "meta:filter.role"
+msgid "Role"
+msgstr "Rôl"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.role"
+msgid "Role"
+msgstr "Rôl"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-deps"
+msgid "Role Dependencies"
+msgstr "Dibyniaethau rôl"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-dependents"
+msgid "Role Dependents"
+msgstr "Dibynyddion rôl"
+
+# translated-by: unnamed
+msgctxt "meta:design.roleNames"
+msgid "Role names"
+msgstr "Enwau rolau"
+
+# translated-by: unnamed
+msgctxt "meta:view.roles"
+msgid "Roles"
+msgstr "Rolau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.rolesWith"
+msgid "Roles · {view}"
+msgstr "Rolau · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:bond.help"
+msgid "Row to column above, column to row below. A bond of 0 is the page, 1 is its opposite. Hover crosses the pair in yellow, a click locks it in violet until the next click. Read only; run the infinito bond CLI to edit."
+msgstr "Rhes i golofn uchod, colofn i res isod. Rhwymyn o 0 yw'r dudalen, 1 yw ei gwrthwyneb. Mae hofran yn croesi'r pâr mewn melyn, mae clic yn ei gloi mewn fioled tan y clic nesaf. Darllen yn unig; rhedwch CLI infinito bond i olygu."
+
+msgctxt "meta:tests.language.ruby"
+msgid "Ruby"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.run"
+msgid "Run"
+msgstr "Rhediad"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.run"
+msgid "Run"
+msgstr "Rhediad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.run"
+msgid "Run #{number}"
+msgstr "Rhediad #{number}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#few"
+msgid "Run {run} reported on {n} of them."
+msgstr "Adroddodd rhediad {run} ar {n} ohonynt."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#many"
+msgid "Run {run} reported on {n} of them."
+msgstr "Adroddodd rhediad {run} ar {n} ohonynt."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#one"
+msgid "Run {run} reported on {n} of them."
+msgstr "Adroddodd rhediad {run} ar {n} ohonynt."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#other"
+msgid "Run {run} reported on {n} of them."
+msgstr "Adroddodd rhediad {run} ar {n} ohonynt."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#two"
+msgid "Run {run} reported on {n} of them."
+msgstr "Adroddodd rhediad {run} ar {n} ohonynt."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#zero"
+msgid "Run {run} reported on {n} of them."
+msgstr "Adroddodd rhediad {run} ar {n} ohonynt."
+
+# translated-by: unnamed
+msgctxt "meta:edges.run-after"
+msgid "Run-after flow"
+msgstr "Llif run-after"
+
+msgctxt "meta:design.fontSans"
+msgid "Sans"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:status.scanning"
+msgid "Scanning roles ..."
+msgstr "Yn sganio rolau ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.scanningAt"
+msgid "Scanning roles at {date} ..."
+msgstr "Yn sganio rolau ar {date} ..."
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.search"
+msgid "Search"
+msgstr "Chwilio"
+
+# translated-by: unnamed
+msgctxt "meta:filter.searchRole"
+msgid "Search Role"
+msgstr "Chwilio rôl"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.search"
+msgid "Search the visible columns …"
+msgstr "Chwilio'r colofnau gweladwy …"
+
+# translated-by: unnamed
+msgctxt "meta:graph.seconds"
+msgid "Seconds"
+msgstr "Eiliadau"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.secretScanning"
+msgid "Secret scanning"
+msgstr "Sganio cyfrinachau"
+
+# translated-by: unnamed
+msgctxt "meta:view.security"
+msgid "Security"
+msgstr "Diogelwch"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.securityWith"
+msgid "Security · {view}"
+msgstr "Diogelwch · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:legend.selected"
+msgid "Selected"
+msgstr "Wedi'i ddewis"
+
+msgctxt "meta:design.fontSerif"
+msgid "Serif"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.service"
+msgid "Service"
+msgstr "Gwasanaeth"
+
+# translated-by: unnamed
+msgctxt "meta:card.services"
+msgid "Services"
+msgstr "Gwasanaethau"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.severity"
+msgid "Severity"
+msgstr "Difrifoldeb"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.shared"
+msgid "Shared harness"
+msgstr "Harnais a rennir"
+
+# translated-by: unnamed
+msgctxt "meta:edges.visible"
+msgid "Show connection lines"
+msgstr "Dangos llinellau cysylltu"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbolsTitle"
+msgid "Show role names as symbols"
+msgstr "Dangos enwau rolau fel symbolau"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.textTitle"
+msgid "Show role names as text"
+msgstr "Dangos enwau rolau fel testun"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.pick"
+msgid "Show this run's tests"
+msgstr "Dangos profion y rhediad hwn"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#one"
+msgid "Showing the {n} row gated {gate}."
+msgstr "Yn dangos y {n} rhes â'r gât {gate}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#few"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Yn dangos y {n} rhes â'r gât {gate}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#many"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Yn dangos y {n} rhes â'r gât {gate}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#other"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Yn dangos y {n} o resi â'r gât {gate}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#two"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Yn dangos y {n} res â'r gât {gate}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#zero"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Yn dangos y {n} o resi â'r gât {gate}."
+
+# translated-by: unnamed
+msgctxt "meta:security.column.since"
+msgid "Since"
+msgstr "Ers"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.skip"
+msgid "Skip gates"
+msgstr "Gatiau hepgor"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortAsc"
+msgid "Sort ascending"
+msgstr "Trefnu'n esgynnol"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortDesc"
+msgid "Sort descending"
+msgstr "Trefnu'n ddisgynnol"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sortBy"
+msgid "Sort rows by"
+msgstr "Trefnu rhesi yn ôl"
+
+# translated-by: unnamed
+msgctxt "meta:bottom.source"
+msgid "Source"
+msgstr "Ffynhonnell"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.source"
+msgid "Source"
+msgstr "Ffynhonnell"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.source"
+msgid "Source"
+msgstr "Ffynhonnell"
+
+# translated-by: unnamed
+msgctxt "meta:range.sources"
+msgid "Sources"
+msgstr "Ffynonellau"
+
+msgctxt "meta:tests.card.spec"
+msgid "Spec"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.start"
+msgid "Start node"
+msgstr "Nod cychwyn"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.started"
+msgid "Started"
+msgstr "Dechreuwyd"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.state"
+msgid "State"
+msgstr "Cyflwr"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.state"
+msgid "State"
+msgstr "Cyflwr"
+
+# translated-by: unnamed
+msgctxt "meta:resources.storage"
+msgid "Storage"
+msgstr "Storfa"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.subject"
+msgid "Subject"
+msgstr "Pwnc"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.summary"
+msgid "Summary"
+msgstr "Crynodeb"
+
+# translated-by: unnamed
+msgctxt "meta:card.tags"
+msgid "Tags"
+msgstr "Tagiau"
+
+# translated-by: unnamed
+msgctxt "meta:design.tags"
+msgid "Tags on the timeline"
+msgstr "Tagiau ar y llinell amser"
+
+# translated-by: unnamed
+msgctxt "meta:view.tests"
+msgid "Tests"
+msgstr "Profion"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.testsWith"
+msgid "Tests · {view}"
+msgstr "Profion · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#one"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} second"
+msgstr "Hepgorwyd yr adnewyddiad diwethaf i arbed cwota GitHub; ymgais nesaf ymhen {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#few"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Hepgorwyd yr adnewyddiad diwethaf i arbed cwota GitHub; ymgais nesaf ymhen {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#many"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Hepgorwyd yr adnewyddiad diwethaf i arbed cwota GitHub; ymgais nesaf ymhen {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#other"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Hepgorwyd yr adnewyddiad diwethaf i arbed cwota GitHub; ymgais nesaf ymhen {n} o eiliadau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#two"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Hepgorwyd yr adnewyddiad diwethaf i arbed cwota GitHub; ymgais nesaf ymhen {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#zero"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Hepgorwyd yr adnewyddiad diwethaf i arbed cwota GitHub; ymgais nesaf ymhen {n} o eiliadau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.actions.longest"
+msgid "The longest run shown took {duration} ({run})."
+msgstr "Parodd y rhediad hiraf a ddangosir {duration} ({run})."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "Ni atebodd y drych: {message}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "Ni atebodd y drych: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.unit"
+msgid "The repository’s own suites at this run"
+msgstr "Cyfresi'r ystorfa ei hun yn y rhediad hwn"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.failed"
+msgid "The runs could not be read: {message}"
+msgstr "Methu darllen y rhediadau: {message}"
+
+#, python-brace-format
+msgctxt "meta:tests.ci.drift"
+msgid "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.failed"
+msgid "The snapshot {name} could not be read: {message}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:range.to"
+msgid "The state every view reads"
+msgstr "Y cyflwr y mae pob golwg yn ei ddarllen"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.noTree"
+msgid "The tests tree is not served at {path}."
+msgstr "Nid yw coeden y profion yn cael ei gweini yn {path}."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.defaultTitle"
+msgid "The twelve default columns"
+msgstr "Y deuddeg colofn ragosodedig"
+
+# translated-by: unnamed
+msgctxt "meta:design.theme"
+msgid "Theme"
+msgstr "Thema"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenOwned"
+msgid "This instance carries its own token, so requests go through the server and the limit is 5000 an hour. Nothing to enter here."
+msgstr "Mae gan yr enghraifft hon ei thocyn ei hun, felly mae ceisiadau'n mynd drwy'r gweinydd a'r terfyn yw 5000 yr awr. Dim byd i'w roi yma."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.withheld"
+msgid "This server does not lend its token for Dependabot, code scanning and secret scanning alerts, because every visitor would see them; each count links to GitHub instead. A private instance can set {flag}."
+msgstr "Nid yw'r gweinydd hwn yn benthyg ei docyn ar gyfer rhybuddion Dependabot, sganio cod a sganio cyfrinachau, oherwydd byddai pob ymwelydd yn eu gweld; mae pob cyfrif yn cysylltu â GitHub yn lle hynny. Gall enghraifft breifat osod {flag}."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.view"
+msgid "This tab, now"
+msgstr "Y tab hwn, nawr"
+
+# translated-by: unnamed
+msgctxt "meta:view.forks"
+msgid "Timeline"
+msgstr "Llinell amser"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.timeout"
+msgid "Timeout"
+msgstr "Terfyn amser"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.subject"
+msgid "Title"
+msgstr "Teitl"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.title"
+msgid "Title"
+msgstr "Teitl"
+
+# translated-by: unnamed
+msgctxt "meta:view.todos"
+msgid "Todos"
+msgstr "I'w gwneud"
+
+# translated-by: unnamed
+msgctxt "meta:forks.token"
+msgid "Token"
+msgstr "Tocyn"
+
+# translated-by: unnamed
+msgctxt "meta:filter.typeToFilter"
+msgid "Type to filter…"
+msgstr "Teipiwch i hidlo…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldAll"
+msgid "Unfold all {n} ({rare} rare)"
+msgstr "Datblygu pob un o'r {n} ({rare} prin)"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#one"
+msgid "Unfold into {n} common column"
+msgstr "Datblygu'n {n} golofn gyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#few"
+msgid "Unfold into {n} common columns"
+msgstr "Datblygu'n {n} colofn gyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#many"
+msgid "Unfold into {n} common columns"
+msgstr "Datblygu'n {n} colofn gyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#other"
+msgid "Unfold into {n} common columns"
+msgstr "Datblygu'n {n} o golofnau cyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#two"
+msgid "Unfold into {n} common columns"
+msgstr "Datblygu'n {n} golofn gyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#zero"
+msgid "Unfold into {n} common columns"
+msgstr "Datblygu'n {n} o golofnau cyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#one"
+msgid "Unfold {id} into its {n} common key"
+msgstr "Datblygu {id} yn ei {n} allwedd gyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#few"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Datblygu {id} yn ei {n} allwedd gyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#many"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Datblygu {id} yn ei {n} allwedd gyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#other"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Datblygu {id} yn ei {n} o allweddi cyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#two"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Datblygu {id} yn ei {n} allwedd gyffredin"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#zero"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Datblygu {id} yn ei {n} o allweddi cyffredin"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.unit"
+msgid "Unit"
+msgstr "Uned"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.updated"
+msgid "Updated"
+msgstr "Diweddarwyd"
+
+# translated-by: unnamed
+msgctxt "meta:view.updates"
+msgid "Updates"
+msgstr "Diweddariadau"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.variant"
+msgid "Variant"
+msgstr "Amrywiad"
+
+# translated-by: unnamed
+msgctxt "meta:variants.off"
+msgid "Variant aware: off"
+msgstr "Ymwybodol o amrywiadau: i ffwrdd"
+
+# translated-by: unnamed
+msgctxt "meta:variants.on"
+msgid "Variant aware: on"
+msgstr "Ymwybodol o amrywiadau: ymlaen"
+
+# translated-by: unnamed
+msgctxt "meta:card.video"
+msgid "Video"
+msgstr "Fideo"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.video"
+msgid "Video"
+msgstr "Fideo"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.warnings"
+msgid "Warnings of this run"
+msgstr "Rhybuddion y rhediad hwn"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.warnings"
+msgid "Warnings: {done} of {total} jobs"
+msgstr "Rhybuddion: {done} o {total} swydd"
+
+# translated-by: unnamed
+msgctxt "meta:card.watchOnSite"
+msgid "Watch on site"
+msgstr "Gwylio ar y wefan"
+
+# translated-by: unnamed
+msgctxt "meta:card.weight"
+msgid "Weight"
+msgstr "Pwysau"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.where"
+msgid "Where"
+msgstr "Ble"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.where"
+msgid "Where"
+msgstr "Ble"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.why"
+msgid "Why"
+msgstr "Pam"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.workflow"
+msgid "Workflow"
+msgstr "Llif gwaith"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.title"
+msgid "Workflow runs"
+msgstr "Rhediadau llif gwaith"
+
+# translated-by: unnamed
+msgctxt "meta:design.zoom"
+msgid "Zoom"
+msgstr "Chwyddo"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.skipped"
+msgid "a skip gate is off here; the test runs in another variant"
+msgstr "mae gât hepgor i ffwrdd yma; mae'r prawf yn rhedeg mewn amrywiad arall"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.never"
+msgid "a skip gate is off in every variant, so this test never runs"
+msgstr "mae gât hepgor i ffwrdd ym mhob amrywiad, felly nid yw'r prawf hwn byth yn rhedeg"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.all"
+msgid "all"
+msgstr "y cyfan"
+
+# translated-by: unnamed
+msgctxt "meta:filter.all"
+msgid "all"
+msgstr "y cyfan"
+
+# translated-by: unnamed
+msgctxt "meta:range.all"
+msgid "all"
+msgstr "y cyfan"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.all"
+msgid "all"
+msgstr "y cyfan"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.all"
+msgid "all"
+msgstr "y cyfan"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.always"
+msgid "always maybe"
+msgstr "efallai bob amser"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.proxy"
+msgid "and start it with {make}. The container then writes an nginx snippet that attaches the {header} header to a {path} proxy, so the browser calls its own origin and never receives the token. This field disappears and every visitor shares the one budget of 5000 an hour."
+msgstr "a'i gychwyn gyda {make}. Yna mae'r cynhwysydd yn ysgrifennu pyt nginx sy'n atodi'r pennyn {header} i ddirprwy {path}, felly mae'r porwr yn galw ei darddiad ei hun a byth yn derbyn y tocyn. Mae'r maes hwn yn diflannu ac mae pob ymwelydd yn rhannu'r un gyllideb o 5000 yr awr."
+
+# translated-by: unnamed
+msgctxt "meta:legend.appDep"
+msgid "app dep"
+msgstr "dib. rhaglen"
+
+# translated-by: unnamed
+msgctxt "meta:tests.base"
+msgid "base"
+msgstr "sylfaen"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.behind"
+msgid "behind"
+msgstr "ar ei hôl hi"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.cases"
+msgid "cases"
+msgstr "achosion"
+
+msgctxt "meta:tests.ci.pick.base"
+msgid "compared with"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constant"
+msgid "constant"
+msgstr "cyson"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.critical"
+msgid "critical"
+msgstr "critigol"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.current"
+msgid "current"
+msgstr "cyfredol"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.error"
+msgid "error"
+msgstr "gwall"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.failure"
+msgid "error"
+msgstr "gwall"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.runs"
+msgid "every skip gate is on"
+msgstr "mae pob gât hepgor ymlaen"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#one"
+msgid "every {n} minute"
+msgstr "bob {n} munud"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#few"
+msgid "every {n} minutes"
+msgstr "bob {n} munud"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#many"
+msgid "every {n} minutes"
+msgstr "bob {n} munud"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#other"
+msgid "every {n} minutes"
+msgstr "bob {n} o funudau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#two"
+msgid "every {n} minutes"
+msgstr "bob {n} munud"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#zero"
+msgid "every {n} minutes"
+msgstr "bob {n} o funudau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#one"
+msgid "every {n} second"
+msgstr "bob {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#few"
+msgid "every {n} seconds"
+msgstr "bob {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#many"
+msgid "every {n} seconds"
+msgstr "bob {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#other"
+msgid "every {n} seconds"
+msgstr "bob {n} o eiliadau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#two"
+msgid "every {n} seconds"
+msgstr "bob {n} eiliad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#zero"
+msgid "every {n} seconds"
+msgstr "bob {n} o eiliadau"
+
+# translated-by: unnamed
+msgctxt "meta:security.state.failed"
+msgid "failed"
+msgstr "wedi methu"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.failed"
+msgid "failed"
+msgstr "wedi methu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.failed"
+msgid "failed: {message}"
+msgstr "wedi methu: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.file"
+msgid "file"
+msgstr "ffeil"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.folder"
+msgid "folder"
+msgstr "ffolder"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.high"
+msgid "high"
+msgstr "uchel"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.host"
+msgid "host"
+msgstr "gwesteiwr"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.itsParent"
+msgid "its parent"
+msgstr "ei rhiant"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.language"
+msgid "language"
+msgstr "iaith"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.low"
+msgid "low"
+msgstr "isel"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.unknown"
+msgid "maybe in this variant"
+msgstr "efallai yn yr amrywiad hwn"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.medium"
+msgid "medium"
+msgstr "canolig"
+
+# translated-by: unnamed
+msgctxt "meta:resources.toggleTitle"
+msgid "mem, storage and pids are summed over the services, cpu is the maximum. Click to break them down per service."
+msgstr "mae cof, storfa a pids yn cael eu symio dros y gwasanaethau, cpu yw'r uchafswm. Cliciwch i'w dadansoddi fesul gwasanaeth."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.off"
+msgid "never"
+msgstr "byth"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.never"
+msgid "never"
+msgstr "byth"
+
+# translated-by: unnamed
+msgctxt "meta:common.no"
+msgid "no"
+msgstr "na"
+
+msgctxt "meta:tests.ci.none"
+msgid "no CI row deploys this role at this variant"
+msgstr ""
+
+msgctxt "meta:tests.ci.state.hole"
+msgid "no CI row runs it"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.refused"
+msgid "no access"
+msgstr "dim mynediad"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.none"
+msgid "no run"
+msgstr "dim rhediad"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.always"
+msgid "no variant settles this gate, so the test is never certain"
+msgstr "nid oes amrywiad yn setlo'r gât hon, felly nid yw'r prawf byth yn sicr"
+
+# translated-by: unnamed
+msgctxt "meta:forks.leaves"
+msgid "none of them are forked again, so this is the whole network."
+msgstr "nid oes yr un ohonynt wedi'i fforcio eto, felly dyma'r rhwydwaith cyfan."
+
+msgctxt "meta:tests.ci.shape"
+msgid "not a variant_split snapshot: it lacks sweeps or rounds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.undiscovered"
+msgid "not discovered"
+msgstr "heb ei ddarganfod"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.notInArtifact"
+msgid "not in the artifact"
+msgstr "nid yn yr arteffact"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.absent"
+msgid "not in this run"
+msgstr "nid yn y rhediad hwn"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.skipped"
+msgid "not in this variant"
+msgstr "nid yn yr amrywiad hwn"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.note"
+msgid "note"
+msgstr "nodyn"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.notice"
+msgid "notice"
+msgstr "nodyn"
+
+msgctxt "meta:tests.ci.state.maybe"
+msgid "only behind a gate the deployed closure settles"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.optional"
+msgid "optional"
+msgstr "dewisol"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenPlaceholder"
+msgid "optional, raises 60/h to 5000/h"
+msgstr "dewisol, yn codi 60/h i 5000/h"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repositoryPlaceholder"
+msgid "owner/name"
+msgstr "perchennog/enw"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.passed"
+msgid "passed"
+msgstr "wedi llwyddo"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:card.providedBy"
+msgid "provided by {provider}"
+msgstr "darperir gan {provider}"
+
+msgctxt "meta:tests.ci.state.lost"
+msgid "ran in the compared snapshot, runs less here"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.rank"
+msgid "rank"
+msgstr "safle"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.hint"
+msgid "right-click for reload options"
+msgstr "de-gliciwch am opsiynau ail-lwytho"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.role"
+msgid "role"
+msgstr "rôl"
+
+# translated-by: unnamed
+msgctxt "meta:legend.roleDep"
+msgid "role dep"
+msgstr "dib. rôl"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.name"
+msgid "role name ▲"
+msgstr "enw'r rôl ▲"
+
+# translated-by: unnamed
+msgctxt "meta:fork.root"
+msgid "root"
+msgstr "gwreiddyn"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.run"
+msgid "run"
+msgstr "rhediad"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.run"
+msgid "run"
+msgstr "rhediad"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#one"
+msgid "run_after flow: {n} role, {edges} ordering edges"
+msgstr "llif run_after: {n} rôl, {edges} ymyl trefnu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#few"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "llif run_after: {n} rôl, {edges} ymyl trefnu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#many"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "llif run_after: {n} rôl, {edges} ymyl trefnu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#other"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "llif run_after: {n} o rolau, {edges} ymyl trefnu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#two"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "llif run_after: {n} rôl, {edges} ymyl trefnu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#zero"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "llif run_after: {n} o rolau, {edges} ymyl trefnu"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.running"
+msgid "running"
+msgstr "yn rhedeg"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.runs"
+msgid "runs"
+msgstr "yn rhedeg"
+
+msgctxt "meta:tests.ci.state.covered"
+msgid "runs in a CI row"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.scheme"
+msgid "scheme"
+msgstr "cynllun"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.skipped"
+msgid "skipped"
+msgstr "wedi'i hepgor"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.artifactFailed"
+msgid "the artifact could not be read: {message}"
+msgstr "methu darllen yr arteffact: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.unknown"
+msgid "this variant leaves the gate open; another one settles it"
+msgstr "mae'r amrywiad hwn yn gadael y gât ar agor; mae un arall yn ei setlo"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.server"
+msgid "through the server's token"
+msgstr "drwy docyn y gweinydd"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.none"
+msgid "unauthenticated"
+msgstr "heb ddilysu"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.unknown"
+msgid "unknown"
+msgstr "anhysbys"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.floating"
+msgid "unpinned"
+msgstr "heb ei phinio"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.unknown"
+msgid "unrated"
+msgstr "heb ei raddio"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.variant"
+msgid "variant"
+msgstr "amrywiad"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.warning"
+msgid "warning"
+msgstr "rhybudd"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.warning"
+msgid "warning"
+msgstr "rhybudd"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.wildcard"
+msgid "wildcard"
+msgstr "cerdyn gwyllt"
+
+# translated-by: unnamed
+msgctxt "meta:feed.anError"
+msgid "with an error"
+msgstr "gyda gwall"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.token"
+msgid "with your token"
+msgstr "gyda'ch tocyn"
+
+# translated-by: unnamed
+msgctxt "meta:security.state.withheld"
+msgid "withheld"
+msgstr "wedi'i atal"
+
+# translated-by: unnamed
+msgctxt "meta:common.yes"
+msgid "yes"
+msgstr "ie"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisZoomed"
+msgid "{axis}, the window of the loaded commits and tags. Fork lines older than it are clamped to the left edge."
+msgstr "{axis}, ffenestr yr ymrwymiadau a'r tagiau a lwythwyd. Mae llinellau fforc hŷn na hi wedi'u clampio i'r ymyl chwith."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisWhole"
+msgid "{axis}. Open a repository to draw its commit lanes and merges; the axis then narrows to that history."
+msgstr "{axis}. Agorwch ystorfa i dynnu ei lonydd ymrwymiadau a'i huniadau; yna mae'r echelin yn culhau i'r hanes hwnnw."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#one"
+msgid "{commits} commits across {n} ref, merged from {rows} rows because the refs share history."
+msgstr "{commits} ymrwymiad ar draws {n} cyfeiriad, wedi'u cyfuno o {rows} rhes am fod y cyfeiriadau'n rhannu hanes."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#one"
+msgid "{commits} commits across {n} ref."
+msgstr "{commits} ymrwymiad ar draws {n} cyfeiriad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#few"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} ymrwymiad ar draws {n} cyfeiriad, wedi'u cyfuno o {rows} rhes am fod y cyfeiriadau'n rhannu hanes."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#many"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} ymrwymiad ar draws {n} chyfeiriad, wedi'u cyfuno o {rows} rhes am fod y cyfeiriadau'n rhannu hanes."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#other"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} ymrwymiad ar draws {n} o gyfeiriadau, wedi'u cyfuno o {rows} rhes am fod y cyfeiriadau'n rhannu hanes."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#two"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} ymrwymiad ar draws {n} gyfeiriad, wedi'u cyfuno o {rows} rhes am fod y cyfeiriadau'n rhannu hanes."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#zero"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} ymrwymiad ar draws {n} o gyfeiriadau, wedi'u cyfuno o {rows} rhes am fod y cyfeiriadau'n rhannu hanes."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#few"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} ymrwymiad ar draws {n} cyfeiriad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#many"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} ymrwymiad ar draws {n} chyfeiriad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#other"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} ymrwymiad ar draws {n} o gyfeiriadau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#two"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} ymrwymiad ar draws {n} gyfeiriad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#zero"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} ymrwymiad ar draws {n} o gyfeiriadau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.bar"
+msgid "{consumer} -> {provider} via {service}"
+msgstr "{consumer} -> {provider} drwy {service}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missingTitle"
+msgid "{date} predates the current schema: {files} is missing there. The views that read from it are greyed out, because they would otherwise show the working copy under an old date."
+msgstr "Mae {date} yn rhagflaenu'r sgema cyfredol: mae {files} ar goll yno. Mae'r golygon sy'n darllen ohono wedi'u llwydo, oherwydd fel arall byddent yn dangos y copi gwaith dan hen ddyddiad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:views.missing"
+msgid "{files} does not exist at the chosen date. This view reads from it, so it would show the working copy rather than that state."
+msgstr "Nid yw {files} yn bodoli ar y dyddiad a ddewiswyd. Mae'r olwg hon yn darllen ohono, felly byddai'n dangos y copi gwaith yn hytrach na'r cyflwr hwnnw."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#few"
+msgid "{filled} of {n} rows carry a value"
+msgstr "Mae gan {filled} o {n} rhes werth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#many"
+msgid "{filled} of {n} rows carry a value"
+msgstr "Mae gan {filled} o {n} rhes werth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#one"
+msgid "{filled} of {n} rows carry a value"
+msgstr "Mae gan {filled} o {n} rhes werth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#other"
+msgid "{filled} of {n} rows carry a value"
+msgstr "Mae gan {filled} o {n} o resi werth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#two"
+msgid "{filled} of {n} rows carry a value"
+msgstr "Mae gan {filled} o {n} res werth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#zero"
+msgid "{filled} of {n} rows carry a value"
+msgstr "Mae gan {filled} o {n} o resi werth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#few"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} o {total} yn y ffenestr hon, ar draws {n} ystorfa."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#many"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} o {total} yn y ffenestr hon, ar draws {n} ystorfa."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#other"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} o {total} yn y ffenestr hon, ar draws {n} o ystorfeydd."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#two"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} o {total} yn y ffenestr hon, ar draws {n} ystorfa."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#zero"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} o {total} yn y ffenestr hon, ar draws {n} o ystorfeydd."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#one"
+msgid "{inside} of {total} in this window, across {n} repository."
+msgstr "{inside} o {total} yn y ffenestr hon, ar draws {n} ystorfa."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.undeclared"
+msgid "{key} is not declared"
+msgstr "Nid yw {key} wedi'i ddatgan"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.variable"
+msgid "{key} reads a role variable"
+msgstr "Mae {key} yn darllen newidyn rôl"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#one"
+msgid "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} rhediad CLI ar draws {roles} o rolau. Un rhes yw un rhediad o files/test/test.sh y rôl ar ôl i'r amrywiad hwnnw gael ei ddefnyddio. Nid yw profion CLI yn datgan unrhyw fflagiau <NAME>_SERVICE_ENABLED, felly nid oes gwasanaeth yn eu diffodd; mae'r golofn env yn rhestru'r hyn y mae'r rôl yn ei ddatgan."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#few"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} rhediad CLI ar draws {roles} o rolau. Un rhes yw un rhediad o files/test/test.sh y rôl ar ôl i'r amrywiad hwnnw gael ei ddefnyddio. Nid yw profion CLI yn datgan unrhyw fflagiau <NAME>_SERVICE_ENABLED, felly nid oes gwasanaeth yn eu diffodd; mae'r golofn env yn rhestru'r hyn y mae'r rôl yn ei ddatgan."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#many"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} rhediad CLI ar draws {roles} o rolau. Un rhes yw un rhediad o files/test/test.sh y rôl ar ôl i'r amrywiad hwnnw gael ei ddefnyddio. Nid yw profion CLI yn datgan unrhyw fflagiau <NAME>_SERVICE_ENABLED, felly nid oes gwasanaeth yn eu diffodd; mae'r golofn env yn rhestru'r hyn y mae'r rôl yn ei ddatgan."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#other"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} o rediadau CLI ar draws {roles} o rolau. Un rhes yw un rhediad o files/test/test.sh y rôl ar ôl i'r amrywiad hwnnw gael ei ddefnyddio. Nid yw profion CLI yn datgan unrhyw fflagiau <NAME>_SERVICE_ENABLED, felly nid oes gwasanaeth yn eu diffodd; mae'r golofn env yn rhestru'r hyn y mae'r rôl yn ei ddatgan."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#two"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} rediad CLI ar draws {roles} o rolau. Un rhes yw un rhediad o files/test/test.sh y rôl ar ôl i'r amrywiad hwnnw gael ei ddefnyddio. Nid yw profion CLI yn datgan unrhyw fflagiau <NAME>_SERVICE_ENABLED, felly nid oes gwasanaeth yn eu diffodd; mae'r golofn env yn rhestru'r hyn y mae'r rôl yn ei ddatgan."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#zero"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} o rediadau CLI ar draws {roles} o rolau. Un rhes yw un rhediad o files/test/test.sh y rôl ar ôl i'r amrywiad hwnnw gael ei ddefnyddio. Nid yw profion CLI yn datgan unrhyw fflagiau <NAME>_SERVICE_ENABLED, felly nid oes gwasanaeth yn eu diffodd; mae'r golofn env yn rhestru'r hyn y mae'r rôl yn ei ddatgan."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#few"
+msgid "{n} are left after the filters."
+msgstr "{n} sydd ar ôl wedi'r hidlo."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#many"
+msgid "{n} are left after the filters."
+msgstr "{n} sydd ar ôl wedi'r hidlo."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#other"
+msgid "{n} are left after the filters."
+msgstr "{n} sydd ar ôl wedi'r hidlo."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#two"
+msgid "{n} are left after the filters."
+msgstr "{n} sydd ar ôl wedi'r hidlo."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#zero"
+msgid "{n} are left after the filters."
+msgstr "{n} sydd ar ôl wedi'r hidlo."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#one"
+msgid "{n} bond across {roles} roles."
+msgstr "{n} rhwymyn ar draws {roles} o rolau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#few"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} rhwymyn ar draws {roles} o rolau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#many"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} rhwymyn ar draws {roles} o rolau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#other"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} o rwymynnau ar draws {roles} o rolau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#two"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} rwymyn ar draws {roles} o rolau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#zero"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} o rwymynnau ar draws {roles} o rolau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#one"
+msgid "{n} direct fork of {repo}."
+msgstr "{n} fforc uniongyrchol o {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#few"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} fforc uniongyrchol o {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#many"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} fforc uniongyrchol o {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#other"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} o fforciau uniongyrchol o {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#two"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} fforc uniongyrchol o {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#zero"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} o fforciau uniongyrchol o {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#one"
+msgid "{n} exception to the default policy, declared by {roles} roles."
+msgstr "{n} eithriad i'r polisi rhagosodedig, wedi'i ddatgan gan {roles} rôl."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#few"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} eithriad i'r polisi rhagosodedig, wedi'u datgan gan {roles} rôl."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#many"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} eithriad i'r polisi rhagosodedig, wedi'u datgan gan {roles} rôl."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#other"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} eithriad i'r polisi rhagosodedig, wedi'u datgan gan {roles} rôl."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#two"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} eithriad i'r polisi rhagosodedig, wedi'u datgan gan {roles} rôl."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#zero"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} eithriad i'r polisi rhagosodedig, wedi'u datgan gan {roles} rôl."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#one"
+msgid "{n} file with {cases} cases."
+msgstr "{n} ffeil â {cases} achos."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#few"
+msgid "{n} files with {cases} cases."
+msgstr "{n} ffeil â {cases} achos."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#many"
+msgid "{n} files with {cases} cases."
+msgstr "{n} ffeil â {cases} achos."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#other"
+msgid "{n} files with {cases} cases."
+msgstr "{n} o ffeiliau â {cases} achos."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#two"
+msgid "{n} files with {cases} cases."
+msgstr "{n} ffeil â {cases} achos."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#zero"
+msgid "{n} files with {cases} cases."
+msgstr "{n} o ffeiliau â {cases} achos."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#one"
+msgid "{n} is left after the filters."
+msgstr "{n} sydd ar ôl wedi'r hidlo."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.more"
+msgid "{n} more, type to narrow"
+msgstr "{n} arall, teipiwch i gulhau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#few"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "Mae {n} ohonynt wedi'u fforcio eto; agorwch un i gerdded yn ddyfnach."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#many"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "Mae {n} ohonynt wedi'u fforcio eto; agorwch un i gerdded yn ddyfnach."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#other"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "Mae {n} ohonynt wedi'u fforcio eto; agorwch un i gerdded yn ddyfnach."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#two"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "Mae {n} ohonynt wedi'u fforcio eto; agorwch un i gerdded yn ddyfnach."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#zero"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "Mae {n} ohonynt wedi'u fforcio eto; agorwch un i gerdded yn ddyfnach."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#one"
+msgid "{n} of them is forked again; open it to walk deeper."
+msgstr "Mae {n} ohonynt wedi'i fforcio eto; agorwch ef i gerdded yn ddyfnach."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#few"
+msgid "{n} of {all} columns."
+msgstr "{n} o {all} o golofnau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#many"
+msgid "{n} of {all} columns."
+msgstr "{n} o {all} o golofnau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#one"
+msgid "{n} of {all} columns."
+msgstr "{n} o {all} o golofnau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#other"
+msgid "{n} of {all} columns."
+msgstr "{n} o {all} o golofnau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#two"
+msgid "{n} of {all} columns."
+msgstr "{n} o {all} o golofnau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#zero"
+msgid "{n} of {all} columns."
+msgstr "{n} o {all} o golofnau."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#one"
+msgid "{n} of {total} pinned images has a newer tag of its own shape."
+msgstr "Mae gan {n} o {total} delwedd wedi'u pinio dag mwy newydd o'u siâp eu hunain."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#few"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "Mae gan {n} o {total} delwedd wedi'u pinio dag mwy newydd o'u siâp eu hunain."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#many"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "Mae gan {n} o {total} delwedd wedi'u pinio dag mwy newydd o'u siâp eu hunain."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#other"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "Mae gan {n} o {total} delwedd wedi'u pinio dag mwy newydd o'u siâp eu hunain."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#two"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "Mae gan {n} o {total} delwedd wedi'u pinio dag mwy newydd o'u siâp eu hunain."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#zero"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "Mae gan {n} o {total} delwedd wedi'u pinio dag mwy newydd o'u siâp eu hunain."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#few"
+msgid "{n} of {total} rows"
+msgstr "{n} o {total} o resi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#many"
+msgid "{n} of {total} rows"
+msgstr "{n} o {total} o resi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#one"
+msgid "{n} of {total} rows"
+msgstr "{n} o {total} o resi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#other"
+msgid "{n} of {total} rows"
+msgstr "{n} o {total} o resi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#two"
+msgid "{n} of {total} rows"
+msgstr "{n} o {total} o resi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#zero"
+msgid "{n} of {total} rows"
+msgstr "{n} o {total} o resi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#one"
+msgid "{n} open item across {files} files."
+msgstr "{n} eitem agored ar draws {files} ffeil."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#few"
+msgid "{n} open items across {files} files."
+msgstr "{n} eitem agored ar draws {files} ffeil."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#many"
+msgid "{n} open items across {files} files."
+msgstr "{n} eitem agored ar draws {files} ffeil."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#other"
+msgid "{n} open items across {files} files."
+msgstr "{n} eitem agored ar draws {files} ffeil."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#two"
+msgid "{n} open items across {files} files."
+msgstr "{n} eitem agored ar draws {files} ffeil."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#zero"
+msgid "{n} open items across {files} files."
+msgstr "{n} eitem agored ar draws {files} ffeil."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#one"
+msgid "{n} row"
+msgstr "{n} rhes"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#few"
+msgid "{n} rows"
+msgstr "{n} rhes"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#many"
+msgid "{n} rows"
+msgstr "{n} rhes"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#other"
+msgid "{n} rows"
+msgstr "{n} o resi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#two"
+msgid "{n} rows"
+msgstr "{n} res"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#zero"
+msgid "{n} rows"
+msgstr "{n} o resi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#few"
+msgid "{n} running"
+msgstr "{n} yn rhedeg"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#many"
+msgid "{n} running"
+msgstr "{n} yn rhedeg"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#one"
+msgid "{n} running"
+msgstr "{n} yn rhedeg"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#other"
+msgid "{n} running"
+msgstr "{n} yn rhedeg"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#two"
+msgid "{n} running"
+msgstr "{n} yn rhedeg"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#zero"
+msgid "{n} running"
+msgstr "{n} yn rhedeg"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#one"
+msgid "{n} service"
+msgstr "{n} gwasanaeth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#few"
+msgid "{n} services"
+msgstr "{n} gwasanaeth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#many"
+msgid "{n} services"
+msgstr "{n} gwasanaeth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#other"
+msgid "{n} services"
+msgstr "{n} o wasanaethau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#two"
+msgid "{n} services"
+msgstr "{n} wasanaeth"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#zero"
+msgid "{n} services"
+msgstr "{n} o wasanaethau"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#one"
+msgid "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} rhediad prawf ar draws {roles} o rolau. Mae {runs} yn rhedeg. Nid yw {never} byth yn rhedeg am fod gât i ffwrdd ym mhob amrywiad, mae {skipped} yn cael eu hepgor yn eu hamrywiad eu hunain yn unig. Nid yw {always} byth yn sicr am nad oes amrywiad yn setlo eu gât, mae {unknown} ar agor yn eu hamrywiad eu hunain yn unig. Un rhes yw un prawf mewn un amrywiad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#few"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} rhediad prawf ar draws {roles} o rolau. Mae {runs} yn rhedeg. Nid yw {never} byth yn rhedeg am fod gât i ffwrdd ym mhob amrywiad, mae {skipped} yn cael eu hepgor yn eu hamrywiad eu hunain yn unig. Nid yw {always} byth yn sicr am nad oes amrywiad yn setlo eu gât, mae {unknown} ar agor yn eu hamrywiad eu hunain yn unig. Un rhes yw un prawf mewn un amrywiad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#many"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} rhediad prawf ar draws {roles} o rolau. Mae {runs} yn rhedeg. Nid yw {never} byth yn rhedeg am fod gât i ffwrdd ym mhob amrywiad, mae {skipped} yn cael eu hepgor yn eu hamrywiad eu hunain yn unig. Nid yw {always} byth yn sicr am nad oes amrywiad yn setlo eu gât, mae {unknown} ar agor yn eu hamrywiad eu hunain yn unig. Un rhes yw un prawf mewn un amrywiad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#other"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} o rediadau prawf ar draws {roles} o rolau. Mae {runs} yn rhedeg. Nid yw {never} byth yn rhedeg am fod gât i ffwrdd ym mhob amrywiad, mae {skipped} yn cael eu hepgor yn eu hamrywiad eu hunain yn unig. Nid yw {always} byth yn sicr am nad oes amrywiad yn setlo eu gât, mae {unknown} ar agor yn eu hamrywiad eu hunain yn unig. Un rhes yw un prawf mewn un amrywiad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#two"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} rediad prawf ar draws {roles} o rolau. Mae {runs} yn rhedeg. Nid yw {never} byth yn rhedeg am fod gât i ffwrdd ym mhob amrywiad, mae {skipped} yn cael eu hepgor yn eu hamrywiad eu hunain yn unig. Nid yw {always} byth yn sicr am nad oes amrywiad yn setlo eu gât, mae {unknown} ar agor yn eu hamrywiad eu hunain yn unig. Un rhes yw un prawf mewn un amrywiad."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#zero"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} o rediadau prawf ar draws {roles} o rolau. Mae {runs} yn rhedeg. Nid yw {never} byth yn rhedeg am fod gât i ffwrdd ym mhob amrywiad, mae {skipped} yn cael eu hepgor yn eu hamrywiad eu hunain yn unig. Nid yw {always} byth yn sicr am nad oes amrywiad yn setlo eu gât, mae {unknown} ar agor yn eu hamrywiad eu hunain yn unig. Un rhes yw un prawf mewn un amrywiad."
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#one"
+msgid "{n} test runs less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#few"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#many"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#other"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#two"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#zero"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#one"
+msgid "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} amrywiad o {roles} o rolau. Dim ond lle mae'r amrywiad yn ei alluogi y mae rhwymyn yn cyfrif, felly mae rhes yn dangos beth mae'r amrywiad hwnnw'n ei ddefnyddio."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#few"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} amrywiad o {roles} o rolau. Dim ond lle mae'r amrywiad yn ei alluogi y mae rhwymyn yn cyfrif, felly mae rhes yn dangos beth mae'r amrywiad hwnnw'n ei ddefnyddio."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#many"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} amrywiad o {roles} o rolau. Dim ond lle mae'r amrywiad yn ei alluogi y mae rhwymyn yn cyfrif, felly mae rhes yn dangos beth mae'r amrywiad hwnnw'n ei ddefnyddio."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#other"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} o amrywiadau o {roles} o rolau. Dim ond lle mae'r amrywiad yn ei alluogi y mae rhwymyn yn cyfrif, felly mae rhes yn dangos beth mae'r amrywiad hwnnw'n ei ddefnyddio."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#two"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} amrywiad o {roles} o rolau. Dim ond lle mae'r amrywiad yn ei alluogi y mae rhwymyn yn cyfrif, felly mae rhes yn dangos beth mae'r amrywiad hwnnw'n ei ddefnyddio."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#zero"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} o amrywiadau o {roles} o rolau. Dim ond lle mae'r amrywiad yn ei alluogi y mae rhwymyn yn cyfrif, felly mae rhes yn dangos beth mae'r amrywiad hwnnw'n ei ddefnyddio."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#few"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "{open} canfyddiad agored ar draws {n} ystorfa. Dyma'r cyflwr presennol, felly nid yw'r ffenestr amser yn berthnasol."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#many"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "{open} canfyddiad agored ar draws {n} ystorfa. Dyma'r cyflwr presennol, felly nid yw'r ffenestr amser yn berthnasol."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#other"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "{open} canfyddiad agored ar draws {n} o ystorfeydd. Dyma'r cyflwr presennol, felly nid yw'r ffenestr amser yn berthnasol."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#two"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "{open} canfyddiad agored ar draws {n} ystorfa. Dyma'r cyflwr presennol, felly nid yw'r ffenestr amser yn berthnasol."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#zero"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "{open} canfyddiad agored ar draws {n} o ystorfeydd. Dyma'r cyflwr presennol, felly nid yw'r ffenestr amser yn berthnasol."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#one"
+msgid "{open} open findings in {n} repository. They are the current state, so the time window does not apply."
+msgstr "{open} canfyddiad agored ar draws {n} ystorfa. Dyma'r cyflwr presennol, felly nid yw'r ffenestr amser yn berthnasol."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.missing"
+msgid "{path} is not in the role's meta files"
+msgstr "Nid yw {path} yn ffeiliau meta'r rôl"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.closure"
+msgid "{path} settles on the deployed closure"
+msgstr "Mae {path} yn setlo ar y caead a ddefnyddiwyd"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.noCategories"
+msgid "{path}/categories.yml is missing or has no roles mapping. Mount the infinito repository meta/ directory (INFINITO_META_DIR in .env) and recreate the stack with make up."
+msgstr "Mae {path}/categories.yml ar goll neu heb fapio rolau. Gosodwch gyfeiriadur meta/ ystorfa infinito (INFINITO_META_DIR yn .env) ac ail-grëwch y pentwr gyda make up."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#one"
+msgid "{placed} of {n} tag placed."
+msgstr "{placed} o {n} tag wedi'i osod."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#few"
+msgid "{placed} of {n} tags placed."
+msgstr "{placed} o {n} tag wedi'u gosod."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#many"
+msgid "{placed} of {n} tags placed."
+msgstr "{placed} o {n} thag wedi'u gosod."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#other"
+msgid "{placed} of {n} tags placed."
+msgstr "{placed} o {n} o dagiau wedi'u gosod."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#two"
+msgid "{placed} of {n} tags placed."
+msgstr "{placed} o {n} dag wedi'u gosod."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#zero"
+msgid "{placed} of {n} tags placed."
+msgstr "{placed} o {n} o dagiau wedi'u gosod."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#one"
+msgid "{ran} of {n} line ran in run #{number}; the others are dimmed."
+msgstr "Rhedodd {ran} o'r {n} rhes yn rhediad #{number}; mae'r lleill wedi'u pylu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#few"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "Rhedodd {ran} o'r {n} rhes yn rhediad #{number}; mae'r lleill wedi'u pylu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#many"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "Rhedodd {ran} o'r {n} rhes yn rhediad #{number}; mae'r lleill wedi'u pylu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#other"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "Rhedodd {ran} o'r {n} o resi yn rhediad #{number}; mae'r lleill wedi'u pylu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#two"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "Rhedodd {ran} o'r {n} res yn rhediad #{number}; mae'r lleill wedi'u pylu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#zero"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "Rhedodd {ran} o'r {n} o resi yn rhediad #{number}; mae'r lleill wedi'u pylu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.quota"
+msgid "{remaining} of {limit} requests left this hour, {scope}."
+msgstr "{remaining} o {limit} cais ar ôl yr awr hon, {scope}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#one"
+msgid "{repo} {run}: {done} of {n} job read."
+msgstr "{repo} {run}: darllenwyd {done} o {n} swydd."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#few"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: darllenwyd {done} o {n} swydd."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#many"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: darllenwyd {done} o {n} swydd."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#other"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: darllenwyd {done} o {n} o swyddi."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#two"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: darllenwyd {done} o {n} swydd."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#zero"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: darllenwyd {done} o {n} o swyddi."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.commitIn"
+msgid "{sha} in {repo}"
+msgstr "{sha} yn {repo}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#one"
+msgid "⚠ {n} file missing"
+msgstr "⚠ {n} ffeil ar goll"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#few"
+msgid "⚠ {n} files missing"
+msgstr "⚠ {n} ffeil ar goll"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#many"
+msgid "⚠ {n} files missing"
+msgstr "⚠ {n} ffeil ar goll"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#other"
+msgid "⚠ {n} files missing"
+msgstr "⚠ {n} o ffeiliau ar goll"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#two"
+msgid "⚠ {n} files missing"
+msgstr "⚠ {n} ffeil ar goll"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#zero"
+msgid "⚠ {n} files missing"
+msgstr "⚠ {n} o ffeiliau ar goll"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.never"
+msgid "⛔ never, in no variant"
+msgstr "⛔ byth, mewn dim amrywiad"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.runs"
+msgid "✅ runs"
+msgstr "✅ yn rhedeg"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.always"
+msgid "❓ always maybe, never certain"
+msgstr "❓ efallai bob amser, byth yn sicr"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.unknown"
+msgid "❔ maybe in this variant"
+msgstr "❔ efallai yn yr amrywiad hwn"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.skipped"
+msgid "➖ not in this variant"
+msgstr "➖ nid yn yr amrywiad hwn"
+
+# translated-by: unnamed
+msgctxt "meta:graph.flow"
+msgid "➡ Global run-after flow"
+msgstr "➡ Llif run-after byd-eang"
+
+# translated-by: unnamed
+msgctxt "meta:token.title"
+msgid "🔑 GitHub token"
+msgstr "🔑 Tocyn GitHub"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbols"
+msgid "🔡 Symbols"
+msgstr "🔡 Symbolau"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.text"
+msgid "🔤 Text"
+msgstr "🔤 Testun"
+
+# translated-by: unnamed
+msgctxt "meta:variants.button"
+msgid "🧬 Variants"
+msgstr "🧬 Amrywiadau"
+

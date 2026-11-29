@@ -28,7 +28,11 @@
   "csp.reading": "meta/csp.yml a her rolê tê xwendin…",
   "csp.progress": "CSP: {done} ji {total} rolan",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} îstîsna ji polîtîkaya berdest, ji aliyê {roles} rolan ve hatiye ragihandin.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} îstîsna ji polîtîkaya berdest, ji aliyê {roles} rolan ve hatine ragihandin."
   },
   "todos.column.kind": "Nîşan",
@@ -43,7 +47,11 @@
   "todos.failed": "Neynikê bersiv neda: {message}",
   "todos.capped": "Tenê yên pêşî ji wan hatine rêzkirin.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} hêmana vekirî di {files} pelan de.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} hêmanên vekirî di {files} pelan de."
   },
   "updates.column.state": "Rewş",
@@ -61,7 +69,11 @@
   "updates.failed": "Neynikê bersiv neda: {message}",
   "updates.asked": "Di {date} de hat pirsîn.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} ji {total} wêneyên pînkirî etîketeke nûtir a bi heman şiklî hene.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ji {total} wêneyên pînkirî etîketeke nûtir a bi heman şiklî hene."
   },
   "panel.filter": "Parzûn",
@@ -147,7 +159,11 @@
   "status.scanning": "Rol têne lêkolîn ...",
   "status.scanningAt": "Rol li {date} têne lêkolîn ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Meta ya {n} rolê tê barkirin ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Meta ya {n} rolan tê barkirin ..."
   },
   "status.loadingProgress": "Meta tê barkirin {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Neynikeke herêmî tune, ji ber vê yekê cihekî xwendina komîtan tune.",
   "commits.noSource": "Tu jêder nehatiye nîşankirin. Di menuya jêderan a li jêr de şaxekê hilbijêre.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} komît di {n} referansê de.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} komît di {n} referansan de."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} komît di {n} referansê de, ji {rows} rêzan hatine yekkirin ji ber ku referans dîrokê parve dikin.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} komît di {n} referansan de, ji {rows} rêzan hatine yekkirin ji ber ku referans dîrokê parve dikin."
   },
   "commits.column.date": "Dîrok",
@@ -185,18 +209,30 @@
   "feed.noSource": "Tu jêder nehatiye nîşankirin. Di menuya jêderan a li jêr de depoyekê hilbijêre.",
   "feed.noMirror": "Neynikeke herêmî tune, ji ber vê yekê lîsteya jêderan a ji bo xwendinê tune.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ji {total} di vê pencereyê de, di {n} depoyê de.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ji {total} di vê pencereyê de, di {n} depoyan de."
   },
   "feed.failed": "GitHub bersiv da: {status}.",
   "feed.anError": "bi çewtiyekê",
   "loader.loading": "Tê barkirin …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Nûkirina din di {n} çirkeyê de",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Nûkirina din di {n} çirkeyan de"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Nûkirina dawî hat derbaskirin da ku kotaya GitHub were parastin; hewldana din di {n} çirkeyê de",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Nûkirina dawî hat derbaskirin da ku kotaya GitHub were parastin; hewldana din di {n} çirkeyan de"
   },
   "loader.menu.hint": "ji bo vebijarkên nûkirinê klîka rastê bike",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Hemû xebitandin, niha",
   "loader.menu.interval": "Bixweber dîsa bipirse",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "her {n} çirkeyê",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "her {n} çirkeyan"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "her {n} deqeyê",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "her {n} deqeyan"
   },
   "loader.menu.off": "qet",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Rûpelê ji nû ve bar bike",
   "loader.overview.title": "Tê barkirin",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} dixebite",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} dixebitin"
   },
   "loader.overview.none": "Hêj tiştek nehatiye barkirin.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Şax",
   "feed.filter.clear": "Parzûnan paqij bike",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Piştî parzûnan {n} ma.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Piştî parzûnan {n} man."
   },
   "security.source.advisories": "Agahdariyên ewlehiyê",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "hişyarkirin",
   "warnings.level.notice": "not",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Di {n} xebitandinê de: {failure} çewtî, {warning} hişyarî, {notice} not.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Di {n} xebitandinan de: {failure} çewtî, {warning} hişyarî, {notice} not."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} ji {n} karî hate xwendin.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} ji {n} karan hatin xwendin."
   },
   "warnings.noRun": "Tu ji şaxên nîşankirî xebitandineke herikîna kar tune ye.",
@@ -294,7 +354,11 @@
   "security.state.refused": "bê gihîştin",
   "security.state.failed": "bi ser neket",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} dîtinên vekirî di {n} depoyê de. Ew rewşa niha ne, ji ber vê yekê pencereya demê derbas nabe.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} dîtinên vekirî di {n} depoyan de. Ew rewşa niha ne, ji ber vê yekê pencereya demê derbas nabe."
   },
   "security.withheld": "Ev server tokena xwe ji bo hişyariyên Dependabot, skankirina kodê û skankirina nehêniyan deyn nade, ji ber ku her mêvan dê wan bibîne; li şûna wê her hejmar girêdana GitHub e. Mînakeke taybet dikare {flag} saz bike.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Daxwazên GitHub ji bo vê saetê qediyane, ji ber vê yekê ti xeta şaxê nehat xêzkirin. Tora forkan a li jor temam e. Di panela parzûnê de tokenekê zêde bike, an jî di panela sêwiranê de xetên şaxan bigire da ku budce tenê ji bo torê were xerckirin.",
   "fork.refusedOther": "GitHub ji bo dîrokên komîtan {status} bersiv da, ji ber vê yekê ti xeta şaxê nehat xêzkirin. Tora forkan a li jor temam e.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} ji {n} etîketê hate danîn.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ji {n} etîketan hatin danîn."
   },
   "fork.tagsOrphaned": "Etîketek dîrok hilnagire, ji ber vê yekê her yeka mayî dê daxwazekê bixwaze ku kotaya mayî ya saetê ji bo wê nayê xerckirin.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Depoyekê veke da ku rêyên komîtan û yekkirinên wê werin xêzkirin; paşê tewere bi wê dîrokê teng dibe.",
   "forks.reading": "{repo} tê xwendin …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} forka rasterast a {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} forkên rasterast ên {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} ji wan dîsa hatiye forkkirin; wê veke da ku kûrtir biçî.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ji wan dîsa hatine forkkirin; yekê veke da ku kûrtir biçî."
   },
   "forks.leaves": "ti yek ji wan dîsa nehatiye forkkirin, ji ber vê yekê ev tora temam e.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Ber bi jor ve rêz bike",
   "matrix.sortDesc": "Ber bi jêr ve rêz bike",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Bike {n} stûna hevpar",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Bike {n} stûnên hevpar"
   },
   "matrix.unfoldAll": "Hemû {n} veke ({rare} kêmdîtî)",
@@ -367,24 +447,44 @@
   "matrix.constant": "sabît",
   "matrix.constantTitle": "Li vir her rol heman nirxê hildigire",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rêz",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} rêz"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ji {total} rêzan",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ji {total} rêzan"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ji {all} stûnan.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ji {all} stûnan."
   },
   "matrix.noteHelp": "Ji bo rêzkirinê li sernavekê bitikîne, bi shift-tikandinê li gorî zêdetirî yekê rêz bike; wê bikişîne da ku bibî cihekî din, qiraxa wê bikişîne da ku fireh bike; li nirxekê bitikîne da ku hemûyê bixwînî, li rolekê bitikîne da ku karta wê bizeliqînî.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} bike {n} mifteya xwe ya hevpar",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} bike {n} mifteyên xwe yên hevpar"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} ji {n} rêzan nirxekê hildigirin",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} ji {n} rêzan nirxekê hildigirin"
   },
   "matrix.columnMenu": "Menuya stûnê",
@@ -427,15 +527,27 @@
   "resources.title": "Çavkanî",
   "resources.toggleTitle": "bîr, embar û pid li ser xizmetan têne berhevkirin, cpu herî zêde ye. Bitikîne da ku li gorî her xizmetê werin dabeşkirin.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} xizmet",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} xizmet"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variyanta {roles} rolan. Girêdanek tenê li cihê ku variyant wê çalak dike tê hesibandin, ji ber vê yekê rêzek nîşan dide ka ew variyant çi bicih dike.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} variyantên {roles} rolan. Girêdanek tenê li cihê ku variyant wê çalak dike tê hesibandin, ji ber vê yekê rêzek nîşan dide ka ew variyant çi bicih dike."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} girêdan di navbera {roles} rolan de.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} girêdan di navbera {roles} rolan de."
   },
   "bond.title": "Matrîksa girêdanan",
@@ -465,11 +577,19 @@
   "tests.code.run": "xebitandin",
   "tests.code.reading": "Koma ceribandinê tê xwendin…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} pel bi {cases} nimûneyan.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} pel bi {cases} nimûneyan."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Xebitandina {run} {n} ji wan ragihand.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Xebitandina {run} {n} ji wan ragihand."
   },
   "tests.code.noCases": "Di vî pelî de tu nimûne nehat dîtin.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "belkî di vê variyantê de",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT tune: default.env ya checkouta core (INFINITO_ENV_FILE) siwar bike da ku li gorî rêza bicihkirinê rêz bike.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Rêza CI li vir ji {n} rêza dîtî, bi INFINITO_DISCOVERY_SORT, hatiye derxistin. Wekhevî bi navê rolê têne çareserkirin: mifteya dawî ya wê taybetmendiyê nonceyek e ku core di her xebitandinê de dikişîne, û ti tişt nikare wê dubare bike.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Rêza CI li vir ji {n} rêzên dîtî, bi INFINITO_DISCOVERY_SORT, hatiye derxistin. Wekhevî bi navê rolê têne çareserkirin: mifteya dawî ya wê taybetmendiyê nonceyek e ku core di her xebitandinê de dikişîne, û ti tişt nikare wê dubare bike."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{n} rêza bi mercê {gate} tê nîşandan.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{n} rêzên bi mercê {gate} têne nîşandan."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} xebitandina CLI di {roles} rolan de. Rêzek xebitandineke files/test/test.sh ya rolê ye piştî ku ew variyant hate bicihkirin. Ceribandinên CLI ti alaya <NAME>_SERVICE_ENABLED ranagihînin, ji ber vê yekê ti xizmet wan nagire; stûna env nîşan dide ka rol çi radigihîne.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} xebitandinên CLI di {roles} rolan de. Rêzek xebitandineke files/test/test.sh ya rolê ye piştî ku ew variyant hate bicihkirin. Ceribandinên CLI ti alaya <NAME>_SERVICE_ENABLED ranagihînin, ji ber vê yekê ti xizmet wan nagire; stûna env nîşan dide ka rol çi radigihîne."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} xebitandina ceribandinê di {roles} rolan de. {runs} dixebitin. {never} qet naxebitin ji ber ku mercek di her variyantê de girtî ye, {skipped} tenê di variyanta xwe de têne derbaskirin. {always} qet ne misoger in ji ber ku ti variyant mercê wan diyar nake, {unknown} tenê di variyanta xwe de vekirî ne. Rêzek ceribandinek e di variyantekê de.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} xebitandinên ceribandinê di {roles} rolan de. {runs} dixebitin. {never} qet naxebitin ji ber ku mercek di her variyantê de girtî ye, {skipped} tenê di variyanta xwe de têne derbaskirin. {always} qet ne misoger in ji ber ku ti variyant mercê wan diyar nake, {unknown} tenê di variyanta xwe de vekirî ne. Rêzek ceribandinek e di variyantekê de."
   },
   "tests.card.skip": "Mercên derbaskirinê",
@@ -518,7 +654,11 @@
   "tests.run.none": "xebitandin tune",
   "tests.run.failed": "Xebitandin nehatin xwendin: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Di xebitandina #{number} de {ran} ji {n} rêzê xebitî; yên din kêmrengkirî ne.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Di xebitandina #{number} de {ran} ji {n} rêzan xebitîn; yên din kêmrengkirî ne."
   },
   "tests.run.absent": "ne di vê xebitandinê de ye",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Di tabeke nû de veke",
   "filter.all": "hemû",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "herikîna run_after: {n} rol, {edges} qiraxên rêzê",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "herikîna run_after: {n} rol, {edges} qiraxên rêzê"
   },
   "views.missing": "{files} di dîroka hilbijartî de tune ye. Ev dîmen ji wê dixwîne, ji ber vê yekê dê kopiya xebatê nîşan bide ne wê rewşê.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Ceribandin · {view}",
   "range.all": "hemû",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} pel kêm e",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} pel kêm in"
   },
   "range.missingTitle": "{date} ji şemaya niha kevintir e: {files} li wir tune ye. Dîmenên ku ji wê dixwînin gewr bûne, ji ber ku wekî din dê kopiya xebatê di bin dîrokeke kevn de nîşan bidin."

@@ -28,7 +28,11 @@
   "csp.reading": "Rol bakoitzaren meta/csp.yml irakurtzen …",
   "csp.progress": "CSP: {total} roletatik {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} salbuespen politika lehenetsian, {roles} rolek deklaratua.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} salbuespen politika lehenetsian, {roles} rolek deklaratuak."
   },
   "todos.column.kind": "Marka",
@@ -43,7 +47,11 @@
   "todos.failed": "Ispiluak ez du erantzun: {message}",
   "todos.capped": "Lehenengoak baino ez dira zerrendatzen.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} elementu irekita {files} fitxategitan.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} elementu irekita {files} fitxategitan."
   },
   "updates.column.state": "Egoera",
@@ -61,7 +69,11 @@
   "updates.failed": "Ispiluak ez du erantzun: {message}",
   "updates.asked": "{date}(e)an galdetua.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Finkatutako {total} irudietatik {n}(e)k bere formako etiketa berriago bat du.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "Finkatutako {total} irudietatik {n}(e)k bere formako etiketa berriago bat du."
   },
   "panel.filter": "Iragazkia",
@@ -147,7 +159,11 @@
   "status.scanning": "Rolak eskaneatzen ...",
   "status.scanningAt": "Rolak eskaneatzen ({date}) ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Metadatuak kargatzen: {n} rol ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Metadatuak kargatzen: {n} rol ..."
   },
   "status.loadingProgress": "Metadatuak kargatzen {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Ez dago tokiko ispilurik, beraz, ez dago commitak irakurtzeko iturririk.",
   "commits.noSource": "Ez da iturririk hautatu. Aukeratu adar bat beheko iturrien menuan.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commit {n} erreferentziatan.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commit {n} erreferentziatan."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commit {n} erreferentziatan, {rows} errenkadatik bateratuta, erreferentziek historia partekatzen dutelako.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commit {n} erreferentziatan, {rows} errenkadatik bateratuta, erreferentziek historia partekatzen dutelako."
   },
   "commits.column.date": "Data",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ez da iturririk hautatu. Aukeratu biltegi bat beheko iturrien menuan.",
   "feed.noMirror": "Ez dago tokiko ispilurik, beraz, ez dago irakurtzeko iturri-zerrendarik.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{total}(e)tik {inside} leiho honetan, {n} biltegitan.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{total}(e)tik {inside} leiho honetan, {n} biltegitan."
   },
   "feed.failed": "GitHub-ek {status} erantzun du.",
   "feed.anError": "errore batekin",
   "loader.loading": "Kargatzen …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Hurrengo freskatzea {n} segundo barru",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Hurrengo freskatzea {n} segundo barru"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Azken freskatzea saltatu egin da GitHub-en kuota aurrezteko; hurrengo saiakera {n} segundo barru",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Azken freskatzea saltatu egin da GitHub-en kuota aurrezteko; hurrengo saiakera {n} segundo barru"
   },
   "loader.menu.hint": "egin eskuineko klik birkargatzeko aukeretarako",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Exekuzio guztiak, orain",
   "loader.menu.interval": "Galdetu berriro automatikoki",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "{n} segundoro",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} segundoro"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "{n} minuturo",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} minuturo"
   },
   "loader.menu.off": "inoiz ez",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Birkargatu orria",
   "loader.overview.title": "Kargatzen",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} exekutatzen",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} exekutatzen"
   },
   "loader.overview.none": "Oraindik ez da ezer kargatu.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Adarra",
   "feed.filter.clear": "Garbitu iragazkiak",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Iragazkien ondoren {n} geratzen da.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Iragazkien ondoren {n} geratzen dira."
   },
   "security.source.advisories": "Aholkuak",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "abisua",
   "warnings.level.notice": "oharra",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} exekuziotan: {failure} errore, {warning} abisu, {notice} ohar.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} exekuziotan: {failure} errore, {warning} abisu, {notice} ohar."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} lanetik {done} irakurrita.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} lanetik {done} irakurrita."
   },
   "warnings.noRun": "Markatutako adarretako batek ere ez du lan-fluxuaren exekuziorik.",
@@ -294,7 +354,11 @@
   "security.state.refused": "sarbiderik ez",
   "security.state.failed": "huts egin du",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} aurkikuntza ireki {n} biltegitan. Egungo egoera dira; beraz, denbora-leihoa ez da aplikatzen.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} aurkikuntza ireki {n} biltegitan. Egungo egoera dira; beraz, denbora-leihoa ez da aplikatzen."
   },
   "security.withheld": "Zerbitzari honek ez du bere tokena uzten Dependabot, kode-eskaneatze eta sekretu-eskaneatze alertetarako, bisitari guztiek ikusiko lituzketelako; horren ordez, zenbaki bakoitzak GitHub-era estekatzen du. Instantzia pribatu batek {flag} ezar dezake.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub-ek ordu honetako eskaerak agortu ditu, beraz, ezin izan da adar-lerrorik marraztu. Goiko fork sarea osoa da. Gehitu token bat iragazki-panelean, edo desaktibatu adar-lerroak diseinu-panelean aurrekontua sarean soilik gastatzeko.",
   "fork.refusedOther": "GitHub-ek {status} erantzun du commit historiei buruz, beraz, ezin izan da adar-lerrorik marraztu. Goiko fork sarea osoa da.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} etiketatik {placed} kokatuta.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} etiketatik {placed} kokatuta."
   },
   "fork.tagsOrphaned": "Etiketek ez dute datarik, beraz, gainerako bakoitzak eskaera bat kostatuko luke, eta orduko gainerako kuota ez da horretan gastatzen.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Ireki biltegi bat haren commit bideak eta bateratzeak marrazteko; ardatza orduan historia horretara estutzen da.",
   "forks.reading": "{repo} irakurtzen …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork zuzen: {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork zuzen: {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Horietako {n}(e)k berriro fork bat du; ireki sakonago joateko.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Horietako {n}(e)k berriro fork bat dute; ireki bat sakonago joateko."
   },
   "forks.leaves": "horietako batek ere ez du fork berririk, beraz, hau da sare osoa.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Ordenatu gorantz",
   "matrix.sortDesc": "Ordenatu beherantz",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Zabaldu zutabe arrunt {n}etan",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Zabaldu {n} zutabe arruntetan"
   },
   "matrix.unfoldAll": "Zabaldu {n} guztiak ({rare} arraro)",
@@ -367,24 +447,44 @@
   "matrix.constant": "konstantea",
   "matrix.constantTitle": "Rol guztiek balio bera dute hemen",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} errenkada",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} errenkada"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} errenkadatik {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} errenkadatik {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} zutabetik {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} zutabetik {n}."
   },
   "matrix.noteHelp": "Egin klik goiburu batean ordenatzeko, Maius+klik bat baino gehiagoren arabera ordenatzeko; arrastatu mugitzeko, arrastatu ertza zabaltzeko; egin klik balio batean osorik irakurtzeko, egin klik rol batean haren txartela finkatzeko.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Zabaldu {id} haren gako arrunt {n}etan",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Zabaldu {id} haren {n} gako arruntetan"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} errenkadatik {filled}(e)k balioa du",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} errenkadatik {filled}(e)k balioa dute"
   },
   "matrix.columnMenu": "Zutabe-menua",
@@ -419,7 +519,7 @@
   "card.homepage": "Hasiera-orria",
   "card.watchOnSite": "Ikusi webgunean",
   "card.video": "Bideoa",
-  "resources.cpu": "PUZ",
+  "resources.cpu": "CPU",
   "resources.memRes": "Mem. erreserba",
   "resources.memLimit": "Mem. muga",
   "resources.storage": "Biltegiratzea",
@@ -427,15 +527,27 @@
   "resources.title": "Baliabideak",
   "resources.toggleTitle": "mem, biltegiratzea eta pids zerbitzu guztien batura dira, cpu gehienekoa da. Egin klik zerbitzuka banatzeko.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} zerbitzu",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} zerbitzu"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} rolen {n} aldaera. Lotura bat aldaerak gaitzen duen tokian soilik zenbatzen da, beraz, errenkada batek aldaera horrek hedatzen duena erakusten du.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} rolen {n} aldaera. Lotura bat aldaerak gaitzen duen tokian soilik zenbatzen da, beraz, errenkada batek aldaera horrek hedatzen duena erakusten du."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} lotura {roles} rolen artean.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} lotura {roles} rolen artean."
   },
   "bond.title": "Lotura-matrizea",
@@ -465,11 +577,19 @@
   "tests.code.run": "exekuzioa",
   "tests.code.reading": "Multzoa irakurtzen…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Fitxategi {n}, {cases} kasu.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fitxategi, {cases} kasu."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} exekuzioak haietako {n} jakinarazi du.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} exekuzioak haietako {n} jakinarazi ditu."
   },
   "tests.code.noCases": "Ez da kasurik aurkitu fitxategi honetan.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "agian aldaera honetan",
   "tests.note.noSort": "Ez dago INFINITO_DISCOVERY_SORT: muntatu core checkout-aren default.env (INFINITO_ENV_FILE) hedapen-ordenaren arabera ordenatzeko.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI ordena hemen aurkitutako {n} errenkadatik eratorria, INFINITO_DISCOVERY_SORT bidez. Berdinketetan rol-izenak erabakitzen du: espezifikazio horren azken gakoa core-k exekuzio bakoitzean ateratzen duen nonce bat da, eta ezerk ezin du erreproduzitu.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI ordena hemen aurkitutako {n} errenkadatik eratorria, INFINITO_DISCOVERY_SORT bidez. Berdinketetan rol-izenak erabakitzen du: espezifikazio horren azken gakoa core-k exekuzio bakoitzean ateratzen duen nonce bat da, eta ezerk ezin du erreproduzitu."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} atea duen {n} errenkada erakusten.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} atea duten {n} errenkadak erakusten."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI exekuzio {roles} roletan. Errenkada bat rolaren files/test/test.sh fitxategiaren exekuzio bat da, aldaera hori hedatu ondoren. CLI probek ez dute <NAME>_SERVICE_ENABLED banderarik deklaratzen, beraz, ezein zerbitzuk ez du bat ere desaktibatzen; env zutabeak rolak benetan deklaratzen duena zerrendatzen du.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI exekuzio {roles} roletan. Errenkada bat rolaren files/test/test.sh fitxategiaren exekuzio bat da, aldaera hori hedatu ondoren. CLI probek ez dute <NAME>_SERVICE_ENABLED banderarik deklaratzen, beraz, ezein zerbitzuk ez du bat ere desaktibatzen; env zutabeak rolak benetan deklaratzen duena zerrendatzen du."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} proba-exekuzio {roles} roletan. {runs} exekutatzen dira. {never} ez dira inoiz exekutatzen ate bat aldaera guztietan desaktibatuta dagoelako, {skipped} beren aldaeran soilik saltatzen dira. {always} ez dira inoiz ziurrak ezein aldaerak ez duelako haien atea ebazten, {unknown} beren aldaeran soilik daude irekita. Errenkada bat proba bat da aldaera batean.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} proba-exekuzio {roles} roletan. {runs} exekutatzen dira. {never} ez dira inoiz exekutatzen ate bat aldaera guztietan desaktibatuta dagoelako, {skipped} beren aldaeran soilik saltatzen dira. {always} ez dira inoiz ziurrak ezein aldaerak ez duelako haien atea ebazten, {unknown} beren aldaeran soilik daude irekita. Errenkada bat proba bat da aldaera batean."
   },
   "tests.card.skip": "Saltatze-ateak",
@@ -518,7 +654,11 @@
   "tests.run.none": "exekuziorik ez",
   "tests.run.failed": "Ezin izan dira exekuzioak irakurri: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{n} errenkadatik {ran} exekutatu da #{number} exekuzioan; besteak ilunduta daude.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{n} errenkadatik {ran} exekutatu dira #{number} exekuzioan; besteak ilunduta daude."
   },
   "tests.run.absent": "ez exekuzio honetan",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Ireki fitxa berri batean",
   "filter.all": "denak",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after fluxua: {n} rol, {edges} ordena-ertz",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after fluxua: {n} rol, {edges} ordena-ertz"
   },
   "views.missing": "{files} ez dago aukeratutako datan. Ikuspegi honek hortik irakurtzen du, beraz, laneko kopia erakutsiko luke, ez egoera hori.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Probak · {view}",
   "range.all": "denak",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fitxategi falta da",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fitxategi falta dira"
   },
   "range.missingTitle": "{date} uneko eskema baino lehenagokoa da: {files} falta da bertan. Hortik irakurtzen duten ikuspegiak grisez agertzen dira, bestela laneko kopia erakutsiko luketelako data zahar baten pean."

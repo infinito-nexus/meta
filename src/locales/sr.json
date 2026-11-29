@@ -28,8 +28,11 @@
   "csp.reading": "Читање meta/csp.yml сваке улоге …",
   "csp.progress": "CSP: {done} од {total} улога",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} изузетак од подразумеване политике, пријавила га је {roles} улога.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
     "few": "{n} изузетка од подразумеване политике, пријавиле су их {roles} улоге.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} изузетака од подразумеване политике, пријавило их је {roles} улога."
   },
   "todos.column.kind": "Ознака",
@@ -44,8 +47,11 @@
   "todos.failed": "Огледало није одговорило: {message}",
   "todos.capped": "Наведене су само прве од њих.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} отворена ставка у {files} датотека.",
+    "two": "{n} open items across {files} files.",
     "few": "{n} отворене ставке у {files} датотека.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} отворених ставки у {files} датотека."
   },
   "updates.column.state": "Стање",
@@ -63,8 +69,11 @@
   "updates.failed": "Огледало није одговорило: {message}",
   "updates.asked": "Питано {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} од {total} закачених слика има новију ознаку свог облика.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
     "few": "{n} од {total} закачених слика имају новију ознаку свог облика.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} од {total} закачених слика има новију ознаку свог облика."
   },
   "panel.filter": "Филтер",
@@ -150,8 +159,11 @@
   "status.scanning": "Скенирање улога ...",
   "status.scanningAt": "Скенирање улога на дан {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Учитавање мета-података {n} улоге ...",
+    "two": "Loading meta of {n} roles ...",
     "few": "Учитавање мета-података {n} улоге ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Учитавање мета-података {n} улога ..."
   },
   "status.loadingProgress": "Учитавање мета-података {done}/{total} ...",
@@ -161,13 +173,19 @@
   "commits.noMirror": "Нема локалног огледала, па нема одакле читати комитове.",
   "commits.noSource": "Ниједан извор није означен. Изаберите грану у менију извора испод.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} комитова кроз {n} референцу.",
+    "two": "{commits} commits across {n} refs.",
     "few": "{commits} комитова кроз {n} референце.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} комитова кроз {n} референци."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} комитова кроз {n} референцу, спојено из {rows} редова јер референце деле историју.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "few": "{commits} комитова кроз {n} референце, спојено из {rows} редова јер референце деле историју.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} комитова кроз {n} референци, спојено из {rows} редова јер референце деле историју."
   },
   "commits.column.date": "Датум",
@@ -191,21 +209,30 @@
   "feed.noSource": "Ниједан извор није означен. Изаберите репозиторијум у менију извора испод.",
   "feed.noMirror": "Нема локалног огледала, па нема листе извора за читање.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} од {total} у овом прозору, кроз {n} репозиторијум.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
     "few": "{inside} од {total} у овом прозору, кроз {n} репозиторијума.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} од {total} у овом прозору, кроз {n} репозиторијума."
   },
   "feed.failed": "GitHub је одговорио {status}.",
   "feed.anError": "грешком",
   "loader.loading": "Учитавање …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Следеће освежавање за {n} секунду",
+    "two": "Next refresh in {n} seconds",
     "few": "Следеће освежавање за {n} секунде",
+    "many": "Next refresh in {n} seconds",
     "other": "Следеће освежавање за {n} секунди"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Последње освежавање је прескочено да би се штедела квота GitHub-а; следећи покушај за {n} секунду",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "few": "Последње освежавање је прескочено да би се штедела квота GitHub-а; следећи покушај за {n} секунде",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Последње освежавање је прескочено да би се штедела квота GitHub-а; следећи покушај за {n} секунди"
   },
   "loader.menu.hint": "десни клик за опције поновног учитавања",
@@ -214,13 +241,19 @@
   "loader.menu.all": "Сва покретања, сада",
   "loader.menu.interval": "Аутоматски питај поново",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "на сваку {n} секунду",
+    "two": "every {n} seconds",
     "few": "на сваке {n} секунде",
+    "many": "every {n} seconds",
     "other": "на сваких {n} секунди"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "на сваки {n} минут",
+    "two": "every {n} minutes",
     "few": "на свака {n} минута",
+    "many": "every {n} minutes",
     "other": "на сваких {n} минута"
   },
   "loader.menu.off": "никад",
@@ -229,8 +262,11 @@
   "loader.menu.page": "Поново учитај страницу",
   "loader.overview.title": "Учитавање",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} у току",
+    "two": "{n} running",
     "few": "{n} у току",
+    "many": "{n} running",
     "other": "{n} у току"
   },
   "loader.overview.none": "Још ништа није учитано.",
@@ -262,8 +298,11 @@
   "feed.filter.branch": "Грана",
   "feed.filter.clear": "Обриши филтере",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "После филтера остаје {n} покретање.",
+    "two": "{n} are left after the filters.",
     "few": "После филтера остају {n} покретања.",
+    "many": "{n} are left after the filters.",
     "other": "После филтера остаје {n} покретања."
   },
   "security.source.advisories": "Безбедносна обавештења",
@@ -286,13 +325,19 @@
   "warnings.level.warning": "упозорење",
   "warnings.level.notice": "напомена",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Кроз {n} покретање: {failure} грешака, {warning} упозорења, {notice} напомена.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "few": "Кроз {n} покретања: {failure} грешака, {warning} упозорења, {notice} напомена.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Кроз {n} покретања: {failure} грешака, {warning} упозорења, {notice} напомена."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: прочитан {done} од {n} посла.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
     "few": "{repo} {run}: прочитано {done} од {n} посла.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: прочитано {done} од {n} послова."
   },
   "warnings.noRun": "Ниједна од означених грана нема покретање тока рада.",
@@ -309,8 +354,11 @@
   "security.state.refused": "нема приступа",
   "security.state.failed": "неуспело",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} отворених налаза у {n} репозиторијуму. То је тренутно стање, па се временски прозор не примењује.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "few": "{open} отворених налаза у {n} репозиторијума. То је тренутно стање, па се временски прозор не примењује.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} отворених налаза у {n} репозиторијума. То је тренутно стање, па се временски прозор не примењује."
   },
   "security.withheld": "Овај сервер не позајмљује свој токен за упозорења Dependabot-а, скенирања кода и скенирања тајни, јер би их видео сваки посетилац; сваки број уместо тога води на GitHub. Приватна инстанца може да постави {flag}.",
@@ -339,8 +387,11 @@
   "fork.refusedExhausted": "GitHub-у су понестали захтеви за овај сат, па линије грана нису нацртане. Мрежа форкова изнад је потпуна. Додајте токен у панелу филтера или искључите линије грана у панелу изгледа да бисте буџет потрошили само на мрежу.",
   "fork.refusedOther": "GitHub је одговорио {status} за историје комитова, па линије грана нису нацртане. Мрежа форкова изнад је потпуна.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Постављено {placed} од {n} ознаке.",
+    "two": "{placed} of {n} tags placed.",
     "few": "Постављено {placed} од {n} ознаке.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Постављено {placed} од {n} ознака."
   },
   "fork.tagsOrphaned": "Ознака нема датум, па би свака преостала коштала по један захтев, а преостала квота овог сата се на то не троши.",
@@ -349,13 +400,19 @@
   "fork.axisWhole": "{axis}. Отворите репозиторијум да нацртате његове траке комитова и спајања; оса се тада сужава на ту историју.",
   "forks.reading": "Читање {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} директан форк репозиторијума {repo}.",
+    "two": "{n} direct forks of {repo}.",
     "few": "{n} директна форка репозиторијума {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} директних форкова репозиторијума {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} од њих је поново форкован; отворите га да идете дубље.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
     "few": "{n} од њих су поново форкована; отворите један да идете дубље.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} од њих је поново форковано; отворите један да идете дубље."
   },
   "forks.leaves": "ниједан од њих није поново форкован, па је ово цела мрежа.",
@@ -374,8 +431,11 @@
   "matrix.sortAsc": "Сортирај растуће",
   "matrix.sortDesc": "Сортирај опадајуће",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Рашири у {n} заједничку колону",
+    "two": "Unfold into {n} common columns",
     "few": "Рашири у {n} заједничке колоне",
+    "many": "Unfold into {n} common columns",
     "other": "Рашири у {n} заједничких колона"
   },
   "matrix.unfoldAll": "Рашири свих {n} ({rare} ретких)",
@@ -387,29 +447,44 @@
   "matrix.constant": "константа",
   "matrix.constantTitle": "Свака улога овде има исту вредност",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ред",
+    "two": "{n} rows",
     "few": "{n} реда",
+    "many": "{n} rows",
     "other": "{n} редова"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} од {total} редова",
+    "two": "{n} of {total} rows",
     "few": "{n} од {total} редова",
+    "many": "{n} of {total} rows",
     "other": "{n} од {total} редова"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} од {all} колона.",
+    "two": "{n} of {all} columns.",
     "few": "{n} од {all} колона.",
+    "many": "{n} of {all} columns.",
     "other": "{n} од {all} колона."
   },
   "matrix.noteHelp": "Кликните наслов да сортирате, shift-клик да сортирате по више колона; превуците га да га померите, превуците ивицу да га проширите; кликните вредност да је прочитате целу, кликните улогу да закачите њену картицу.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Рашири {id} у {n} заједнички кључ",
+    "two": "Unfold {id} into its {n} common keys",
     "few": "Рашири {id} у {n} заједничка кључа",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Рашири {id} у {n} заједничких кључева"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} од {n} реда има вредност",
+    "two": "{filled} of {n} rows carry a value",
     "few": "{filled} од {n} реда има вредност",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} од {n} редова има вредност"
   },
   "matrix.columnMenu": "Мени колоне",
@@ -444,7 +519,7 @@
   "card.homepage": "Почетна страница",
   "card.watchOnSite": "Гледај на сајту",
   "card.video": "Видео",
-  "resources.cpu": "Процесор",
+  "resources.cpu": "CPU",
   "resources.memRes": "Рез. мем.",
   "resources.memLimit": "Огр. мем.",
   "resources.storage": "Складиште",
@@ -452,18 +527,27 @@
   "resources.title": "Ресурси",
   "resources.toggleTitle": "Меморија, складиште и PID-ови се сабирају по сервисима, процесор је максимум. Кликните за приказ по сервису.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} сервис",
+    "two": "{n} services",
     "few": "{n} сервиса",
+    "many": "{n} services",
     "other": "{n} сервиса"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} варијанта од {roles} улога. Веза се рачуна само тамо где је варијанта омогућава, па ред показује шта та варијанта распоређује.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "few": "{n} варијанте од {roles} улога. Веза се рачуна само тамо где је варијанта омогућава, па ред показује шта та варијанта распоређује.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} варијанти од {roles} улога. Веза се рачуна само тамо где је варијанта омогућава, па ред показује шта та варијанта распоређује."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} веза кроз {roles} улога.",
+    "two": "{n} bonds across {roles} roles.",
     "few": "{n} везе кроз {roles} улога.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} веза кроз {roles} улога."
   },
   "bond.title": "Матрица веза",
@@ -493,13 +577,19 @@
   "tests.code.run": "покретање",
   "tests.code.reading": "Читање скупа…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} датотека са {cases} случајева.",
+    "two": "{n} files with {cases} cases.",
     "few": "{n} датотеке са {cases} случајева.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} датотека са {cases} случајева."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Покретање {run} известило је о {n} од њих.",
+    "two": "Run {run} reported on {n} of them.",
     "few": "Покретање {run} известило је о {n} од њих.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Покретање {run} известило је о {n} од њих."
   },
   "tests.code.noCases": "У овој датотеци није пронађен ниједан случај.",
@@ -512,23 +602,35 @@
   "tests.gates.unknown": "можда у овој варијанти",
   "tests.note.noSort": "Нема INFINITO_DISCOVERY_SORT: монтирајте default.env из core радне копије (INFINITO_ENV_FILE) да сортирате по редоследу распоређивања.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI редослед изведен овде из {n} откривеног реда, по INFINITO_DISCOVERY_SORT. Код изједначења одлучује назив улоге: последњи кључ те спецификације је nonce који core извлачи при сваком покретању и који ништа не може да репродукује.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "few": "CI редослед изведен овде из {n} откривена реда, по INFINITO_DISCOVERY_SORT. Код изједначења одлучује назив улоге: последњи кључ те спецификације је nonce који core извлачи при сваком покретању и који ништа не може да репродукује.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI редослед изведен овде из {n} откривених редова, по INFINITO_DISCOVERY_SORT. Код изједначења одлучује назив улоге: последњи кључ те спецификације је nonce који core извлачи при сваком покретању и који ништа не може да репродукује."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Приказује се {n} ред са капијом {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
     "few": "Приказују се {n} реда са капијом {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Приказује се {n} редова са капијом {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI покретање кроз {roles} улога. Један ред је једно покретање датотеке files/test/test.sh улоге након што је та варијанта распоређена. CLI тестови не декларишу заставице <NAME>_SERVICE_ENABLED, па их ниједан сервис не искључује; колона env наводи шта улога ипак декларише.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "few": "{n} CLI покретања кроз {roles} улога. Један ред је једно покретање датотеке files/test/test.sh улоге након што је та варијанта распоређена. CLI тестови не декларишу заставице <NAME>_SERVICE_ENABLED, па их ниједан сервис не искључује; колона env наводи шта улога ипак декларише.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI покретања кроз {roles} улога. Један ред је једно покретање датотеке files/test/test.sh улоге након што је та варијанта распоређена. CLI тестови не декларишу заставице <NAME>_SERVICE_ENABLED, па их ниједан сервис не искључује; колона env наводи шта улога ипак декларише."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} покретање теста кроз {roles} улога. Покреће се: {runs}. Никад се не покреће јер је капија искључена у свакој варијанти: {never}; прескочено само у сопственој варијанти: {skipped}. Никад сигурно јер ниједна варијанта не одређује капију: {always}; отворено само у сопственој варијанти: {unknown}. Ред је један тест у једној варијанти.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "few": "{n} покретања теста кроз {roles} улога. Покреће се: {runs}. Никад се не покреће јер је капија искључена у свакој варијанти: {never}; прескочено само у сопственој варијанти: {skipped}. Никад сигурно јер ниједна варијанта не одређује капију: {always}; отворено само у сопственој варијанти: {unknown}. Ред је један тест у једној варијанти.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} покретања тестова кроз {roles} улога. Покреће се: {runs}. Никад се не покреће јер је капија искључена у свакој варијанти: {never}; прескочено само у сопственој варијанти: {skipped}. Никад сигурно јер ниједна варијанта не одређује капију: {always}; отворено само у сопственој варијанти: {unknown}. Ред је један тест у једној варијанти."
   },
   "tests.card.skip": "Капије прескакања",
@@ -552,8 +654,11 @@
   "tests.run.none": "нема покретања",
   "tests.run.failed": "Покретања није могуће прочитати: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "У покретању #{number} изведено је {ran} од {n} реда; остали су затамњени.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "few": "У покретању #{number} изведено је {ran} од {n} реда; остали су затамњени.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "У покретању #{number} изведено је {ran} од {n} редова; остали су затамњени."
   },
   "tests.run.absent": "није у овом покретању",
@@ -573,13 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -594,8 +705,11 @@
   "tests.viewer.open": "Отвори у новој картици",
   "filter.all": "све",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ток: {n} улога, {edges} ивица редоследа",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
     "few": "run_after ток: {n} улоге, {edges} ивица редоследа",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ток: {n} улога, {edges} ивица редоследа"
   },
   "views.missing": "{files} не постоји на изабрани датум. Овај приказ чита из тога, па би приказао радну копију уместо тог стања.",
@@ -603,8 +717,11 @@
   "view.testsWith": "Тестови · {view}",
   "range.all": "све",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ недостаје {n} датотека",
+    "two": "⚠ {n} files missing",
     "few": "⚠ недостају {n} датотеке",
+    "many": "⚠ {n} files missing",
     "other": "⚠ недостаје {n} датотека"
   },
   "range.missingTitle": "{date} претходи тренутној шеми: {files} тамо недостаје. Прикази који читају из тога су засивљени, јер би иначе приказали радну копију под старим датумом."

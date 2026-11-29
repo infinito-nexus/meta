@@ -28,8 +28,11 @@
   "csp.reading": "Se citește meta/csp.yml al fiecărui rol …",
   "csp.progress": "CSP: {done} din {total} roluri",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} excepție de la politica implicită, declarată de {roles} roluri.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
     "few": "{n} excepții de la politica implicită, declarate de {roles} roluri.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} de excepții de la politica implicită, declarate de {roles} roluri."
   },
   "todos.column.kind": "Marcaj",
@@ -44,8 +47,11 @@
   "todos.failed": "Oglinda nu a răspuns: {message}",
   "todos.capped": "Sunt listate doar primele dintre ele.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} element deschis în {files} fișiere.",
+    "two": "{n} open items across {files} files.",
     "few": "{n} elemente deschise în {files} fișiere.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} de elemente deschise în {files} fișiere."
   },
   "updates.column.state": "Stare",
@@ -63,8 +69,11 @@
   "updates.failed": "Oglinda nu a răspuns: {message}",
   "updates.asked": "Întrebat la {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} din {total} imagini fixate are un tag mai nou de aceeași formă.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
     "few": "{n} din {total} imagini fixate au un tag mai nou de aceeași formă.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} din {total} de imagini fixate au un tag mai nou de aceeași formă."
   },
   "panel.filter": "Filtru",
@@ -150,8 +159,11 @@
   "status.scanning": "Se scanează rolurile ...",
   "status.scanningAt": "Se scanează rolurile la {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Se încarcă metadatele pentru {n} rol ...",
+    "two": "Loading meta of {n} roles ...",
     "few": "Se încarcă metadatele pentru {n} roluri ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Se încarcă metadatele pentru {n} de roluri ..."
   },
   "status.loadingProgress": "Se încarcă metadatele {done}/{total} ...",
@@ -161,13 +173,19 @@
   "commits.noMirror": "Nu există o oglindă locală, deci nu există de unde citi commiturile.",
   "commits.noSource": "Nicio sursă bifată. Alege o ramură din meniul de surse de mai jos.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Commituri: {commits}, în {n} ref.",
+    "two": "{commits} commits across {n} refs.",
     "few": "Commituri: {commits}, în {n} ref-uri.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Commituri: {commits}, în {n} de ref-uri."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Commituri: {commits}, în {n} ref, combinate din {rows} rânduri, deoarece ref-urile au istoric comun.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "few": "Commituri: {commits}, în {n} ref-uri, combinate din {rows} rânduri, deoarece ref-urile au istoric comun.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Commituri: {commits}, în {n} de ref-uri, combinate din {rows} rânduri, deoarece ref-urile au istoric comun."
   },
   "commits.column.date": "Dată",
@@ -191,21 +209,30 @@
   "feed.noSource": "Nicio sursă bifată. Alege un depozit din meniul de surse de mai jos.",
   "feed.noMirror": "Nu există o oglindă locală, deci nu există o listă de surse din care să se citească.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} din {total} în această fereastră, în {n} depozit.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
     "few": "{inside} din {total} în această fereastră, în {n} depozite.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} din {total} în această fereastră, în {n} de depozite."
   },
   "feed.failed": "GitHub a răspuns {status}.",
   "feed.anError": "cu o eroare",
   "loader.loading": "Se încarcă …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Următoarea reîmprospătare în {n} secundă",
+    "two": "Next refresh in {n} seconds",
     "few": "Următoarea reîmprospătare în {n} secunde",
+    "many": "Next refresh in {n} seconds",
     "other": "Următoarea reîmprospătare în {n} de secunde"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Ultima reîmprospătare a fost omisă pentru a economisi cota GitHub; următoarea încercare în {n} secundă",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "few": "Ultima reîmprospătare a fost omisă pentru a economisi cota GitHub; următoarea încercare în {n} secunde",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Ultima reîmprospătare a fost omisă pentru a economisi cota GitHub; următoarea încercare în {n} de secunde"
   },
   "loader.menu.hint": "clic dreapta pentru opțiunile de reîncărcare",
@@ -214,13 +241,19 @@
   "loader.menu.all": "Toate rulările, acum",
   "loader.menu.interval": "Întreabă din nou automat",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "la fiecare {n} secundă",
+    "two": "every {n} seconds",
     "few": "la fiecare {n} secunde",
+    "many": "every {n} seconds",
     "other": "la fiecare {n} de secunde"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "la fiecare {n} minut",
+    "two": "every {n} minutes",
     "few": "la fiecare {n} minute",
+    "many": "every {n} minutes",
     "other": "la fiecare {n} de minute"
   },
   "loader.menu.off": "niciodată",
@@ -229,8 +262,11 @@
   "loader.menu.page": "Reîncarcă pagina",
   "loader.overview.title": "Se încarcă",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} în desfășurare",
+    "two": "{n} running",
     "few": "{n} în desfășurare",
+    "many": "{n} running",
     "other": "{n} în desfășurare"
   },
   "loader.overview.none": "Nu s-a încărcat încă nimic.",
@@ -262,8 +298,11 @@
   "feed.filter.branch": "Ramură",
   "feed.filter.clear": "Șterge filtrele",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "După filtre rămâne {n}.",
+    "two": "{n} are left after the filters.",
     "few": "După filtre rămân {n}.",
+    "many": "{n} are left after the filters.",
     "other": "După filtre rămân {n}."
   },
   "security.source.advisories": "Recomandări",
@@ -286,13 +325,19 @@
   "warnings.level.warning": "avertisment",
   "warnings.level.notice": "notificare",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "În {n} rulare: {failure} erori, {warning} avertismente, {notice} notificări.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "few": "În {n} rulări: {failure} erori, {warning} avertismente, {notice} notificări.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "În {n} de rulări: {failure} erori, {warning} avertismente, {notice} notificări."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} din {n} sarcină citită.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
     "few": "{repo} {run}: {done} din {n} sarcini citite.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} din {n} de sarcini citite."
   },
   "warnings.noRun": "Niciuna dintre ramurile bifate nu are o rulare de flux de lucru.",
@@ -309,8 +354,11 @@
   "security.state.refused": "fără acces",
   "security.state.failed": "eșuat",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} constatări deschise în {n} depozit. Ele reprezintă starea actuală, deci intervalul de timp nu se aplică.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "few": "{open} constatări deschise în {n} depozite. Ele reprezintă starea actuală, deci intervalul de timp nu se aplică.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} constatări deschise în {n} de depozite. Ele reprezintă starea actuală, deci intervalul de timp nu se aplică."
   },
   "security.withheld": "Acest server nu își împrumută tokenul pentru alertele Dependabot, de scanare a codului și de scanare a secretelor, deoarece le-ar vedea orice vizitator; în schimb, fiecare număr trimite la GitHub. O instanță privată poate seta {flag}.",
@@ -339,8 +387,11 @@
   "fork.refusedExhausted": "GitHub a epuizat cererile pentru această oră, așa că nu s-au putut desena linii de ramuri. Rețeaua de fork-uri de mai sus este completă. Adaugă un token în panoul de filtre sau dezactivează liniile de ramuri în panoul de aspect pentru a folosi bugetul doar pentru rețea.",
   "fork.refusedOther": "GitHub a răspuns {status} pentru istoricul commiturilor, așa că nu s-au putut desena linii de ramuri. Rețeaua de fork-uri de mai sus este completă.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} din {n} etichetă plasată.",
+    "two": "{placed} of {n} tags placed.",
     "few": "{placed} din {n} etichete plasate.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} din {n} de etichete plasate."
   },
   "fork.tagsOrphaned": "O etichetă nu are dată, așa că restul ar costa fiecare câte o cerere, iar cota rămasă pentru această oră nu este cheltuită pe ele.",
@@ -349,13 +400,19 @@
   "fork.axisWhole": "{axis}. Deschide un depozit pentru a-i desena culoarele de commituri și îmbinările; axa se restrânge apoi la acel istoric.",
   "forks.reading": "Se citește {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork direct al lui {repo}.",
+    "two": "{n} direct forks of {repo}.",
     "few": "{n} fork-uri directe ale lui {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} de fork-uri directe ale lui {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} dintre ele are la rândul său fork-uri; deschide-l pentru a merge mai adânc.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
     "few": "{n} dintre ele au la rândul lor fork-uri; deschide unul pentru a merge mai adânc.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} dintre ele au la rândul lor fork-uri; deschide unul pentru a merge mai adânc."
   },
   "forks.leaves": "niciunul dintre ele nu are la rândul său fork-uri, deci aceasta este întreaga rețea.",
@@ -374,8 +431,11 @@
   "matrix.sortAsc": "Sortează crescător",
   "matrix.sortDesc": "Sortează descrescător",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Desfășoară într-o coloană comună",
+    "two": "Unfold into {n} common columns",
     "few": "Desfășoară în {n} coloane comune",
+    "many": "Unfold into {n} common columns",
     "other": "Desfășoară în {n} de coloane comune"
   },
   "matrix.unfoldAll": "Desfășoară toate cele {n} ({rare} rare)",
@@ -387,29 +447,44 @@
   "matrix.constant": "constantă",
   "matrix.constantTitle": "Fiecare rol are aceeași valoare aici",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rând",
+    "two": "{n} rows",
     "few": "{n} rânduri",
+    "many": "{n} rows",
     "other": "{n} de rânduri"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} din {total} rânduri",
+    "two": "{n} of {total} rows",
     "few": "{n} din {total} rânduri",
+    "many": "{n} of {total} rows",
     "other": "{n} din {total} de rânduri"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} din {all} coloane.",
+    "two": "{n} of {all} columns.",
     "few": "{n} din {all} coloane.",
+    "many": "{n} of {all} columns.",
     "other": "{n} din {all} de coloane."
   },
   "matrix.noteHelp": "Clic pe un antet pentru sortare, Shift+clic pentru sortare după mai multe coloane; trage-l pentru a-l muta, trage-i marginea pentru a-l lărgi; clic pe o valoare pentru a o citi integral, clic pe un rol pentru a-i fixa fișa.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Desfășoară {id} în cheia sa comună",
+    "two": "Unfold {id} into its {n} common keys",
     "few": "Desfășoară {id} în cele {n} chei comune ale sale",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Desfășoară {id} în cele {n} de chei comune ale sale"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} din {n} rând are o valoare",
+    "two": "{filled} of {n} rows carry a value",
     "few": "{filled} din {n} rânduri au o valoare",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} din {n} de rânduri au o valoare"
   },
   "matrix.columnMenu": "Meniul coloanei",
@@ -452,18 +527,27 @@
   "resources.title": "Resurse",
   "resources.toggleTitle": "Memoria, stocarea și PID-urile sunt însumate pe servicii, CPU este maximul. Clic pentru a le detalia pe fiecare serviciu.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} serviciu",
+    "two": "{n} services",
     "few": "{n} servicii",
+    "many": "{n} services",
     "other": "{n} de servicii"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variantă din {roles} roluri. O legătură contează doar acolo unde varianta o activează, deci un rând arată ce implementează acea variantă.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "few": "{n} variante din {roles} roluri. O legătură contează doar acolo unde varianta o activează, deci un rând arată ce implementează acea variantă.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} de variante din {roles} roluri. O legătură contează doar acolo unde varianta o activează, deci un rând arată ce implementează acea variantă."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} legătură între {roles} roluri.",
+    "two": "{n} bonds across {roles} roles.",
     "few": "{n} legături între {roles} roluri.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} de legături între {roles} roluri."
   },
   "bond.title": "Matricea legăturilor",
@@ -493,13 +577,19 @@
   "tests.code.run": "rulare",
   "tests.code.reading": "Se citește suita…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fișier cu {cases} cazuri.",
+    "two": "{n} files with {cases} cases.",
     "few": "{n} fișiere cu {cases} cazuri.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} de fișiere cu {cases} cazuri."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Rularea {run} a raportat despre {n} dintre ele.",
+    "two": "Run {run} reported on {n} of them.",
     "few": "Rularea {run} a raportat despre {n} dintre ele.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Rularea {run} a raportat despre {n} dintre ele."
   },
   "tests.code.noCases": "Niciun caz nu a fost găsit în acest fișier.",
@@ -512,23 +602,35 @@
   "tests.gates.unknown": "posibil în această variantă",
   "tests.note.noSort": "Lipsește INFINITO_DISCOVERY_SORT: montează default.env din checkout-ul core (INFINITO_ENV_FILE) pentru a sorta după ordinea de implementare.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Ordinea CI derivată aici din {n} rând descoperit, după INFINITO_DISCOVERY_SORT. La egalitate se revine la numele rolului: ultima cheie a acelei specificații este un nonce pe care core îl extrage la fiecare rulare și pe care nimic nu îl poate reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "few": "Ordinea CI derivată aici din {n} rânduri descoperite, după INFINITO_DISCOVERY_SORT. La egalitate se revine la numele rolului: ultima cheie a acelei specificații este un nonce pe care core îl extrage la fiecare rulare și pe care nimic nu îl poate reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Ordinea CI derivată aici din {n} de rânduri descoperite, după INFINITO_DISCOVERY_SORT. La egalitate se revine la numele rolului: ultima cheie a acelei specificații este un nonce pe care core îl extrage la fiecare rulare și pe care nimic nu îl poate reproduce."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Se afișează singurul rând cu poarta {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
     "few": "Se afișează cele {n} rânduri cu poarta {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Se afișează cele {n} de rânduri cu poarta {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} rulare CLI în {roles} roluri. Un rând este o rulare a fișierului files/test/test.sh al rolului după ce acea variantă a fost implementată. Testele CLI nu declară fanioane <NAME>_SERVICE_ENABLED, deci niciun serviciu nu le dezactivează; coloana env listează ce declară efectiv rolul.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "few": "{n} rulări CLI în {roles} roluri. Un rând este o rulare a fișierului files/test/test.sh al rolului după ce acea variantă a fost implementată. Testele CLI nu declară fanioane <NAME>_SERVICE_ENABLED, deci niciun serviciu nu le dezactivează; coloana env listează ce declară efectiv rolul.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} de rulări CLI în {roles} roluri. Un rând este o rulare a fișierului files/test/test.sh al rolului după ce acea variantă a fost implementată. Testele CLI nu declară fanioane <NAME>_SERVICE_ENABLED, deci niciun serviciu nu le dezactivează; coloana env listează ce declară efectiv rolul."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} rulare de test în {roles} roluri. {runs} rulează. {never} nu rulează niciodată deoarece o poartă este inactivă în fiecare variantă, {skipped} sunt omise doar în propria variantă. {always} nu sunt niciodată sigure deoarece nicio variantă nu le stabilește poarta, {unknown} sunt deschise doar în propria variantă. Un rând este un test într-o variantă.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "few": "{n} rulări de test în {roles} roluri. {runs} rulează. {never} nu rulează niciodată deoarece o poartă este inactivă în fiecare variantă, {skipped} sunt omise doar în propria variantă. {always} nu sunt niciodată sigure deoarece nicio variantă nu le stabilește poarta, {unknown} sunt deschise doar în propria variantă. Un rând este un test într-o variantă.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} de rulări de test în {roles} roluri. {runs} rulează. {never} nu rulează niciodată deoarece o poartă este inactivă în fiecare variantă, {skipped} sunt omise doar în propria variantă. {always} nu sunt niciodată sigure deoarece nicio variantă nu le stabilește poarta, {unknown} sunt deschise doar în propria variantă. Un rând este un test într-o variantă."
   },
   "tests.card.skip": "Porți de omitere",
@@ -552,8 +654,11 @@
   "tests.run.none": "nicio rulare",
   "tests.run.failed": "Nu s-au putut citi rulările: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} din {n} rând a rulat în rularea #{number}; celelalte sunt estompate.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "few": "{ran} din {n} rânduri au rulat în rularea #{number}; celelalte sunt estompate.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} din {n} de rânduri au rulat în rularea #{number}; celelalte sunt estompate."
   },
   "tests.run.absent": "nu în această rulare",
@@ -573,13 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -594,8 +705,11 @@
   "tests.viewer.open": "Deschide într-o filă nouă",
   "filter.all": "toate",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "flux run_after: {n} rol, {edges} muchii de ordonare",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
     "few": "flux run_after: {n} roluri, {edges} muchii de ordonare",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "flux run_after: {n} de roluri, {edges} muchii de ordonare"
   },
   "views.missing": "{files} nu există la data aleasă. Această vizualizare citește din el, așa că ar afișa copia de lucru în locul acelei stări.",
@@ -603,8 +717,11 @@
   "view.testsWith": "Teste · {view}",
   "range.all": "toate",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fișier lipsă",
+    "two": "⚠ {n} files missing",
     "few": "⚠ {n} fișiere lipsă",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} de fișiere lipsă"
   },
   "range.missingTitle": "{date} precedă schema actuală: {files} lipsește acolo. Vizualizările care citesc din el sunt estompate, deoarece altfel ar afișa copia de lucru sub o dată veche."

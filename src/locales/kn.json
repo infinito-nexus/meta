@@ -28,7 +28,11 @@
   "csp.reading": "ಪ್ರತಿ ಪಾತ್ರದ meta/csp.yml ಓದಲಾಗುತ್ತಿದೆ …",
   "csp.progress": "CSP: {total} ಪಾತ್ರಗಳಲ್ಲಿ {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "ಪೂರ್ವನಿಯೋಜಿತ ನೀತಿಗೆ {n} ವಿನಾಯಿತಿ, {roles} ಪಾತ್ರಗಳು ಘೋಷಿಸಿವೆ.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "ಪೂರ್ವನಿಯೋಜಿತ ನೀತಿಗೆ {n} ವಿನಾಯಿತಿಗಳು, {roles} ಪಾತ್ರಗಳು ಘೋಷಿಸಿವೆ."
   },
   "todos.column.kind": "ಗುರುತು",
@@ -43,7 +47,11 @@
   "todos.failed": "ಕನ್ನಡಿ ಉತ್ತರಿಸಲಿಲ್ಲ: {message}",
   "todos.capped": "ಅವುಗಳಲ್ಲಿ ಮೊದಲಿನವು ಮಾತ್ರ ಪಟ್ಟಿಯಾಗಿವೆ.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} ಫೈಲ್‌ಗಳಲ್ಲಿ {n} ಬಾಕಿ ಐಟಂ.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} ಫೈಲ್‌ಗಳಲ್ಲಿ {n} ಬಾಕಿ ಐಟಂಗಳು."
   },
   "updates.column.state": "ಸ್ಥಿತಿ",
@@ -61,7 +69,11 @@
   "updates.failed": "ಕನ್ನಡಿ ಉತ್ತರಿಸಲಿಲ್ಲ: {message}",
   "updates.asked": "{date} ರಂದು ಕೇಳಲಾಗಿದೆ.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} ಪಿನ್ ಮಾಡಿದ ಇಮೇಜ್‌ಗಳಲ್ಲಿ {n} ತನ್ನದೇ ರೂಪದ ಹೊಸ ಟ್ಯಾಗ್ ಹೊಂದಿವೆ.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} ಪಿನ್ ಮಾಡಿದ ಇಮೇಜ್‌ಗಳಲ್ಲಿ {n} ತನ್ನದೇ ರೂಪದ ಹೊಸ ಟ್ಯಾಗ್ ಹೊಂದಿವೆ."
   },
   "panel.filter": "ಫಿಲ್ಟರ್",
@@ -147,7 +159,11 @@
   "status.scanning": "ಪಾತ್ರಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಲಾಗುತ್ತಿದೆ ...",
   "status.scanningAt": "{date} ರಲ್ಲಿನ ಪಾತ್ರಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಲಾಗುತ್ತಿದೆ ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} ಪಾತ್ರದ ಮೆಟಾ ಲೋಡ್ ಆಗುತ್ತಿದೆ ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} ಪಾತ್ರಗಳ ಮೆಟಾ ಲೋಡ್ ಆಗುತ್ತಿದೆ ..."
   },
   "status.loadingProgress": "ಮೆಟಾ ಲೋಡ್ ಆಗುತ್ತಿದೆ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "ಸ್ಥಳೀಯ ಕನ್ನಡಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಕಮಿಟ್‌ಗಳನ್ನು ಓದಲು ಏನೂ ಇಲ್ಲ.",
   "commits.noSource": "ಯಾವುದೇ ಮೂಲವನ್ನು ಗುರುತಿಸಿಲ್ಲ. ಕೆಳಗಿನ ಮೂಲಗಳ ಮೆನುವಿನಲ್ಲಿ ಒಂದು ಶಾಖೆಯನ್ನು ಆರಿಸಿ.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} ರೆಫ್‌ನಾದ್ಯಂತ {commits} ಕಮಿಟ್‌ಗಳು.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} ರೆಫ್‌ಗಳಾದ್ಯಂತ {commits} ಕಮಿಟ್‌ಗಳು."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} ರೆಫ್‌ನಾದ್ಯಂತ {commits} ಕಮಿಟ್‌ಗಳು, ರೆಫ್‌ಗಳು ಇತಿಹಾಸವನ್ನು ಹಂಚಿಕೊಳ್ಳುವುದರಿಂದ {rows} ಸಾಲುಗಳಿಂದ ವಿಲೀನಗೊಳಿಸಲಾಗಿದೆ.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} ರೆಫ್‌ಗಳಾದ್ಯಂತ {commits} ಕಮಿಟ್‌ಗಳು, ರೆಫ್‌ಗಳು ಇತಿಹಾಸವನ್ನು ಹಂಚಿಕೊಳ್ಳುವುದರಿಂದ {rows} ಸಾಲುಗಳಿಂದ ವಿಲೀನಗೊಳಿಸಲಾಗಿದೆ."
   },
   "commits.column.date": "ದಿನಾಂಕ",
@@ -185,18 +209,30 @@
   "feed.noSource": "ಯಾವುದೇ ಮೂಲವನ್ನು ಗುರುತಿಸಿಲ್ಲ. ಕೆಳಗಿನ ಮೂಲಗಳ ಮೆನುವಿನಲ್ಲಿ ಒಂದು ರೆಪೊಸಿಟರಿಯನ್ನು ಆರಿಸಿ.",
   "feed.noMirror": "ಸ್ಥಳೀಯ ಕನ್ನಡಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಓದಲು ಮೂಲಗಳ ಪಟ್ಟಿ ಇಲ್ಲ.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "ಈ ಅವಧಿಯಲ್ಲಿ {total} ರಲ್ಲಿ {inside}, {n} ರೆಪೊಸಿಟರಿಯಾದ್ಯಂತ.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "ಈ ಅವಧಿಯಲ್ಲಿ {total} ರಲ್ಲಿ {inside}, {n} ರೆಪೊಸಿಟರಿಗಳಾದ್ಯಂತ."
   },
   "feed.failed": "GitHub {status} ಉತ್ತರಿಸಿತು.",
   "feed.anError": "ದೋಷದೊಂದಿಗೆ",
   "loader.loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "ಮುಂದಿನ ರಿಫ್ರೆಶ್ {n} ಸೆಕೆಂಡಿನಲ್ಲಿ",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "ಮುಂದಿನ ರಿಫ್ರೆಶ್ {n} ಸೆಕೆಂಡುಗಳಲ್ಲಿ"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub ಕೋಟಾವನ್ನು ಉಳಿಸಲು ಕೊನೆಯ ರಿಫ್ರೆಶ್ ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ; ಮುಂದಿನ ಪ್ರಯತ್ನ {n} ಸೆಕೆಂಡಿನಲ್ಲಿ",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub ಕೋಟಾವನ್ನು ಉಳಿಸಲು ಕೊನೆಯ ರಿಫ್ರೆಶ್ ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ; ಮುಂದಿನ ಪ್ರಯತ್ನ {n} ಸೆಕೆಂಡುಗಳಲ್ಲಿ"
   },
   "loader.menu.hint": "ಮರುಲೋಡ್ ಆಯ್ಕೆಗಳಿಗಾಗಿ ಬಲ-ಕ್ಲಿಕ್ ಮಾಡಿ",
@@ -205,11 +241,19 @@
   "loader.menu.all": "ಎಲ್ಲಾ ಚಾಲನೆಗಳು, ಈಗ",
   "loader.menu.interval": "ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮತ್ತೆ ಕೇಳಿ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ಪ್ರತಿ {n} ಸೆಕೆಂಡಿಗೆ",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ಪ್ರತಿ {n} ಸೆಕೆಂಡುಗಳಿಗೆ"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ಪ್ರತಿ {n} ನಿಮಿಷಕ್ಕೆ",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ಪ್ರತಿ {n} ನಿಮಿಷಗಳಿಗೆ"
   },
   "loader.menu.off": "ಎಂದಿಗೂ ಇಲ್ಲ",
@@ -218,7 +262,11 @@
   "loader.menu.page": "ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ",
   "loader.overview.title": "ಲೋಡ್ ಆಗುತ್ತಿದೆ",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ಚಾಲನೆಯಲ್ಲಿದೆ",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ಚಾಲನೆಯಲ್ಲಿವೆ"
   },
   "loader.overview.none": "ಇನ್ನೂ ಏನೂ ಲೋಡ್ ಆಗಿಲ್ಲ.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "ಶಾಖೆ",
   "feed.filter.clear": "ಫಿಲ್ಟರ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "ಫಿಲ್ಟರ್‌ಗಳ ನಂತರ {n} ಉಳಿದಿದೆ.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "ಫಿಲ್ಟರ್‌ಗಳ ನಂತರ {n} ಉಳಿದಿವೆ."
   },
   "security.source.advisories": "ಭದ್ರತಾ ಸಲಹೆಗಳು",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "ಎಚ್ಚರಿಕೆ",
   "warnings.level.notice": "ಟಿಪ್ಪಣಿ",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} ಚಾಲನೆಯಾದ್ಯಂತ: {failure} ದೋಷಗಳು, {warning} ಎಚ್ಚರಿಕೆಗಳು, {notice} ಟಿಪ್ಪಣಿಗಳು.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} ಚಾಲನೆಗಳಾದ್ಯಂತ: {failure} ದೋಷಗಳು, {warning} ಎಚ್ಚರಿಕೆಗಳು, {notice} ಟಿಪ್ಪಣಿಗಳು."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} ಜಾಬ್‌ನಲ್ಲಿ {done} ಓದಲಾಗಿದೆ.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} ಜಾಬ್‌ಗಳಲ್ಲಿ {done} ಓದಲಾಗಿದೆ."
   },
   "warnings.noRun": "ಗುರುತಿಸಲಾದ ಯಾವುದೇ ಶಾಖೆಗೂ ವರ್ಕ್‌ಫ್ಲೋ ಚಾಲನೆ ಇಲ್ಲ.",
@@ -294,7 +354,11 @@
   "security.state.refused": "ಪ್ರವೇಶವಿಲ್ಲ",
   "security.state.failed": "ವಿಫಲ",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} ರೆಪೊಸಿಟರಿಯಲ್ಲಿ {open} ತೆರೆದ ಪತ್ತೆಗಳು. ಇವು ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ, ಆದ್ದರಿಂದ ಸಮಯದ ಅವಧಿ ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} ರೆಪೊಸಿಟರಿಗಳಲ್ಲಿ {open} ತೆರೆದ ಪತ್ತೆಗಳು. ಇವು ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ, ಆದ್ದರಿಂದ ಸಮಯದ ಅವಧಿ ಅನ್ವಯಿಸುವುದಿಲ್ಲ."
   },
   "security.withheld": "ಈ ಸರ್ವರ್ Dependabot, ಕೋಡ್ ಸ್ಕ್ಯಾನಿಂಗ್ ಮತ್ತು ರಹಸ್ಯ ಸ್ಕ್ಯಾನಿಂಗ್ ಅಲರ್ಟ್‌ಗಳಿಗೆ ತನ್ನ ಟೋಕನ್ ನೀಡುವುದಿಲ್ಲ, ಏಕೆಂದರೆ ಪ್ರತಿಯೊಬ್ಬ ಸಂದರ್ಶಕರೂ ಅವುಗಳನ್ನು ನೋಡುತ್ತಾರೆ; ಬದಲಾಗಿ ಪ್ರತಿ ಎಣಿಕೆಯು GitHub ಗೆ ಲಿಂಕ್ ಆಗುತ್ತದೆ. ಖಾಸಗಿ ನಿದರ್ಶನವು {flag} ಹೊಂದಿಸಬಹುದು.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "ಈ ಗಂಟೆಗೆ GitHub ನ ವಿನಂತಿಗಳು ಮುಗಿದಿವೆ, ಆದ್ದರಿಂದ ಶಾಖೆಯ ರೇಖೆಗಳನ್ನು ಬಿಡಿಸಲಾಗಲಿಲ್ಲ. ಮೇಲಿನ ಫೋರ್ಕ್ ಜಾಲವು ಸಂಪೂರ್ಣವಾಗಿದೆ. ಫಿಲ್ಟರ್ ಫಲಕದಲ್ಲಿ ಟೋಕನ್ ಸೇರಿಸಿ, ಅಥವಾ ಬಜೆಟ್ ಅನ್ನು ಜಾಲಕ್ಕೆ ಮಾತ್ರ ಬಳಸಲು ವಿನ್ಯಾಸ ಫಲಕದಲ್ಲಿ ಶಾಖೆಯ ರೇಖೆಗಳನ್ನು ಆಫ್ ಮಾಡಿ.",
   "fork.refusedOther": "ಕಮಿಟ್ ಇತಿಹಾಸಗಳಿಗೆ GitHub {status} ಉತ್ತರಿಸಿತು, ಆದ್ದರಿಂದ ಶಾಖೆಯ ರೇಖೆಗಳನ್ನು ಬಿಡಿಸಲಾಗಲಿಲ್ಲ. ಮೇಲಿನ ಫೋರ್ಕ್ ಜಾಲವು ಸಂಪೂರ್ಣವಾಗಿದೆ.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} ಟ್ಯಾಗ್‌ನಲ್ಲಿ {placed} ಇರಿಸಲಾಗಿದೆ.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} ಟ್ಯಾಗ್‌ಗಳಲ್ಲಿ {placed} ಇರಿಸಲಾಗಿದೆ."
   },
   "fork.tagsOrphaned": "ಟ್ಯಾಗ್‌ಗೆ ದಿನಾಂಕ ಇರುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಉಳಿದ ಪ್ರತಿಯೊಂದಕ್ಕೂ ಒಂದು ವಿನಂತಿ ಬೇಕಾಗುತ್ತದೆ, ಮತ್ತು ಗಂಟೆಯ ಉಳಿದ ಕೋಟಾವನ್ನು ಅದಕ್ಕೆ ಖರ್ಚು ಮಾಡಲಾಗುವುದಿಲ್ಲ.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. ಒಂದು ರೆಪೊಸಿಟರಿಯ ಕಮಿಟ್ ಪಥಗಳು ಮತ್ತು ವಿಲೀನಗಳನ್ನು ಬಿಡಿಸಲು ಅದನ್ನು ತೆರೆಯಿರಿ; ನಂತರ ಅಕ್ಷವು ಆ ಇತಿಹಾಸಕ್ಕೆ ಕಿರಿದಾಗುತ್ತದೆ.",
   "forks.reading": "{repo} ಓದಲಾಗುತ್ತಿದೆ …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} ನ {n} ನೇರ ಫೋರ್ಕ್.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} ನ {n} ನೇರ ಫೋರ್ಕ್‌ಗಳು."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "ಅವುಗಳಲ್ಲಿ {n} ಮತ್ತೆ ಫೋರ್ಕ್ ಆಗಿದೆ; ಆಳಕ್ಕೆ ಹೋಗಲು ಅದನ್ನು ತೆರೆಯಿರಿ.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "ಅವುಗಳಲ್ಲಿ {n} ಮತ್ತೆ ಫೋರ್ಕ್ ಆಗಿವೆ; ಆಳಕ್ಕೆ ಹೋಗಲು ಒಂದನ್ನು ತೆರೆಯಿರಿ."
   },
   "forks.leaves": "ಅವುಗಳಲ್ಲಿ ಯಾವುದೂ ಮತ್ತೆ ಫೋರ್ಕ್ ಆಗಿಲ್ಲ, ಆದ್ದರಿಂದ ಇದೇ ಸಂಪೂರ್ಣ ಜಾಲ.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "ಆರೋಹಣ ಕ್ರಮದಲ್ಲಿ ವಿಂಗಡಿಸಿ",
   "matrix.sortDesc": "ಅವರೋಹಣ ಕ್ರಮದಲ್ಲಿ ವಿಂಗಡಿಸಿ",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} ಸಾಮಾನ್ಯ ಕಾಲಮ್ ಆಗಿ ವಿಸ್ತರಿಸಿ",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} ಸಾಮಾನ್ಯ ಕಾಲಮ್‌ಗಳಾಗಿ ವಿಸ್ತರಿಸಿ"
   },
   "matrix.unfoldAll": "ಎಲ್ಲಾ {n} ವಿಸ್ತರಿಸಿ ({rare} ಅಪರೂಪದವು)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ಸ್ಥಿರ",
   "matrix.constantTitle": "ಇಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಪಾತ್ರವೂ ಒಂದೇ ಮೌಲ್ಯವನ್ನು ಹೊಂದಿದೆ",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ಸಾಲು",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ಸಾಲುಗಳು"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} ರಲ್ಲಿ {n} ಸಾಲು",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} ರಲ್ಲಿ {n} ಸಾಲುಗಳು"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} ರಲ್ಲಿ {n} ಕಾಲಮ್.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} ರಲ್ಲಿ {n} ಕಾಲಮ್‌ಗಳು."
   },
   "matrix.noteHelp": "ವಿಂಗಡಿಸಲು ಶೀರ್ಷಿಕೆಯನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ, ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಆಧಾರದಲ್ಲಿ ವಿಂಗಡಿಸಲು shift-ಕ್ಲಿಕ್ ಮಾಡಿ; ಸರಿಸಲು ಅದನ್ನು ಎಳೆಯಿರಿ, ಅಗಲಗೊಳಿಸಲು ಅದರ ಅಂಚನ್ನು ಎಳೆಯಿರಿ; ಪೂರ್ಣವಾಗಿ ಓದಲು ಮೌಲ್ಯವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ, ಪಾತ್ರದ ಕಾರ್ಡ್ ಅನ್ನು ಪಿನ್ ಮಾಡಲು ಪಾತ್ರವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} ಅನ್ನು ಅದರ {n} ಸಾಮಾನ್ಯ ಕೀ ಆಗಿ ವಿಸ್ತರಿಸಿ",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ಅನ್ನು ಅದರ {n} ಸಾಮಾನ್ಯ ಕೀಗಳಾಗಿ ವಿಸ್ತರಿಸಿ"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} ಸಾಲಿನಲ್ಲಿ {filled} ಮೌಲ್ಯವನ್ನು ಹೊಂದಿದೆ",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} ಸಾಲುಗಳಲ್ಲಿ {filled} ಮೌಲ್ಯವನ್ನು ಹೊಂದಿವೆ"
   },
   "matrix.columnMenu": "ಕಾಲಮ್ ಮೆನು",
@@ -427,15 +527,27 @@
   "resources.title": "ಸಂಪನ್ಮೂಲಗಳು",
   "resources.toggleTitle": "mem, ಸಂಗ್ರಹಣೆ ಮತ್ತು pids ಅನ್ನು ಸೇವೆಗಳಾದ್ಯಂತ ಕೂಡಿಸಲಾಗುತ್ತದೆ, cpu ಗರಿಷ್ಠವಾಗಿದೆ. ಪ್ರತಿ ಸೇವೆಗೆ ವಿಭಜಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ಸೇವೆ",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ಸೇವೆಗಳು"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} ಪಾತ್ರಗಳ {n} ರೂಪಾಂತರ. ರೂಪಾಂತರವು ಸಕ್ರಿಯಗೊಳಿಸಿದಲ್ಲಿ ಮಾತ್ರ ಬಂಧವನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ಒಂದು ಸಾಲು ಆ ರೂಪಾಂತರ ನಿಯೋಜಿಸುವುದನ್ನು ತೋರಿಸುತ್ತದೆ.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} ಪಾತ್ರಗಳ {n} ರೂಪಾಂತರಗಳು. ರೂಪಾಂತರವು ಸಕ್ರಿಯಗೊಳಿಸಿದಲ್ಲಿ ಮಾತ್ರ ಬಂಧವನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ಒಂದು ಸಾಲು ಆ ರೂಪಾಂತರ ನಿಯೋಜಿಸುವುದನ್ನು ತೋರಿಸುತ್ತದೆ."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} ಪಾತ್ರಗಳಾದ್ಯಂತ {n} ಬಂಧ.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} ಪಾತ್ರಗಳಾದ್ಯಂತ {n} ಬಂಧಗಳು."
   },
   "bond.title": "ಬಂಧ ಮ್ಯಾಟ್ರಿಕ್ಸ್",
@@ -465,11 +577,19 @@
   "tests.code.run": "ಚಾಲನೆ",
   "tests.code.reading": "ಸೂಟ್ ಓದಲಾಗುತ್ತಿದೆ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} ಪ್ರಕರಣಗಳಿರುವ {n} ಕಡತ.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} ಪ್ರಕರಣಗಳಿರುವ {n} ಕಡತಗಳು."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "ಚಾಲನೆ {run} ಅವುಗಳಲ್ಲಿ {n} ಬಗ್ಗೆ ವರದಿ ಮಾಡಿದೆ.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "ಚಾಲನೆ {run} ಅವುಗಳಲ್ಲಿ {n} ಬಗ್ಗೆ ವರದಿ ಮಾಡಿದೆ."
   },
   "tests.code.noCases": "ಈ ಕಡತದಲ್ಲಿ ಯಾವುದೇ ಪ್ರಕರಣ ಕಂಡುಬಂದಿಲ್ಲ.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ಈ ರೂಪಾಂತರದಲ್ಲಿ ಬಹುಶಃ",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ಇಲ್ಲ: ನಿಯೋಜನೆ ಕ್ರಮದ ಪ್ರಕಾರ ವಿಂಗಡಿಸಲು core ಚೆಕ್‌ಔಟ್‌ನ default.env (INFINITO_ENV_FILE) ಅನ್ನು ಮೌಂಟ್ ಮಾಡಿ.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "INFINITO_DISCOVERY_SORT ಪ್ರಕಾರ {n} ಪತ್ತೆಯಾದ ಸಾಲಿನಿಂದ ಇಲ್ಲಿ CI ಕ್ರಮವನ್ನು ಪಡೆಯಲಾಗಿದೆ. ಸಮಾನವಾದಾಗ ಪಾತ್ರದ ಹೆಸರನ್ನು ಬಳಸಲಾಗುತ್ತದೆ: ಆ ನಿರ್ದಿಷ್ಟತೆಯ ಕೊನೆಯ ಕೀ ಪ್ರತಿ ಚಾಲನೆಗೆ core ಆರಿಸುವ nonce ಆಗಿದೆ, ಅದನ್ನು ಯಾವುದೂ ಪುನರುತ್ಪಾದಿಸಲಾಗದು.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "INFINITO_DISCOVERY_SORT ಪ್ರಕಾರ {n} ಪತ್ತೆಯಾದ ಸಾಲುಗಳಿಂದ ಇಲ್ಲಿ CI ಕ್ರಮವನ್ನು ಪಡೆಯಲಾಗಿದೆ. ಸಮಾನವಾದಾಗ ಪಾತ್ರದ ಹೆಸರನ್ನು ಬಳಸಲಾಗುತ್ತದೆ: ಆ ನಿರ್ದಿಷ್ಟತೆಯ ಕೊನೆಯ ಕೀ ಪ್ರತಿ ಚಾಲನೆಗೆ core ಆರಿಸುವ nonce ಆಗಿದೆ, ಅದನ್ನು ಯಾವುದೂ ಪುನರುತ್ಪಾದಿಸಲಾಗದು."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} ದ್ವಾರದ {n} ಸಾಲನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} ದ್ವಾರದ {n} ಸಾಲುಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} ಪಾತ್ರಗಳಾದ್ಯಂತ {n} CLI ಚಾಲನೆ. ಒಂದು ಸಾಲು ಎಂದರೆ ಆ ರೂಪಾಂತರ ನಿಯೋಜನೆಯಾದ ನಂತರ ಪಾತ್ರದ files/test/test.sh ನ ಒಂದು ಚಾಲನೆ. CLI ಪರೀಕ್ಷೆಗಳು ಯಾವುದೇ <NAME>_SERVICE_ENABLED ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಘೋಷಿಸುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವ ಸೇವೆಯೂ ಅವುಗಳನ್ನು ಆಫ್ ಮಾಡುವುದಿಲ್ಲ; env ಕಾಲಮ್ ಪಾತ್ರವು ನಿಜವಾಗಿ ಘೋಷಿಸುವುದನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} ಪಾತ್ರಗಳಾದ್ಯಂತ {n} CLI ಚಾಲನೆಗಳು. ಒಂದು ಸಾಲು ಎಂದರೆ ಆ ರೂಪಾಂತರ ನಿಯೋಜನೆಯಾದ ನಂತರ ಪಾತ್ರದ files/test/test.sh ನ ಒಂದು ಚಾಲನೆ. CLI ಪರೀಕ್ಷೆಗಳು ಯಾವುದೇ <NAME>_SERVICE_ENABLED ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಘೋಷಿಸುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವ ಸೇವೆಯೂ ಅವುಗಳನ್ನು ಆಫ್ ಮಾಡುವುದಿಲ್ಲ; env ಕಾಲಮ್ ಪಾತ್ರವು ನಿಜವಾಗಿ ಘೋಷಿಸುವುದನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} ಪಾತ್ರಗಳಾದ್ಯಂತ {n} ಪರೀಕ್ಷಾ ಚಾಲನೆ. {runs} ಚಲಿಸುತ್ತವೆ. ಪ್ರತಿಯೊಂದು ರೂಪಾಂತರದಲ್ಲೂ ದ್ವಾರ ಆಫ್ ಆಗಿರುವುದರಿಂದ {never} ಎಂದಿಗೂ ಚಲಿಸುವುದಿಲ್ಲ, {skipped} ತಮ್ಮದೇ ರೂಪಾಂತರದಲ್ಲಿ ಮಾತ್ರ ಬಿಡಲ್ಪಡುತ್ತವೆ. ಯಾವುದೇ ರೂಪಾಂತರ ಅವುಗಳ ದ್ವಾರವನ್ನು ನಿರ್ಧರಿಸದ ಕಾರಣ {always} ಎಂದಿಗೂ ಖಚಿತವಲ್ಲ, {unknown} ತಮ್ಮದೇ ರೂಪಾಂತರದಲ್ಲಿ ಮಾತ್ರ ತೆರೆದಿವೆ. ಒಂದು ಸಾಲು ಎಂದರೆ ಒಂದು ರೂಪಾಂತರದಲ್ಲಿನ ಒಂದು ಪರೀಕ್ಷೆ.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} ಪಾತ್ರಗಳಾದ್ಯಂತ {n} ಪರೀಕ್ಷಾ ಚಾಲನೆಗಳು. {runs} ಚಲಿಸುತ್ತವೆ. ಪ್ರತಿಯೊಂದು ರೂಪಾಂತರದಲ್ಲೂ ದ್ವಾರ ಆಫ್ ಆಗಿರುವುದರಿಂದ {never} ಎಂದಿಗೂ ಚಲಿಸುವುದಿಲ್ಲ, {skipped} ತಮ್ಮದೇ ರೂಪಾಂತರದಲ್ಲಿ ಮಾತ್ರ ಬಿಡಲ್ಪಡುತ್ತವೆ. ಯಾವುದೇ ರೂಪಾಂತರ ಅವುಗಳ ದ್ವಾರವನ್ನು ನಿರ್ಧರಿಸದ ಕಾರಣ {always} ಎಂದಿಗೂ ಖಚಿತವಲ್ಲ, {unknown} ತಮ್ಮದೇ ರೂಪಾಂತರದಲ್ಲಿ ಮಾತ್ರ ತೆರೆದಿವೆ. ಒಂದು ಸಾಲು ಎಂದರೆ ಒಂದು ರೂಪಾಂತರದಲ್ಲಿನ ಒಂದು ಪರೀಕ್ಷೆ."
   },
   "tests.card.skip": "ಸ್ಕಿಪ್ ದ್ವಾರಗಳು",
@@ -518,7 +654,11 @@
   "tests.run.none": "ಯಾವುದೇ ಚಾಲನೆ ಇಲ್ಲ",
   "tests.run.failed": "ಚಾಲನೆಗಳನ್ನು ಓದಲಾಗಲಿಲ್ಲ: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "ಚಾಲನೆ #{number} ರಲ್ಲಿ {n} ಸಾಲಿನಲ್ಲಿ {ran} ಚಲಿಸಿತು; ಉಳಿದವು ಮಸುಕಾಗಿವೆ.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "ಚಾಲನೆ #{number} ರಲ್ಲಿ {n} ಸಾಲುಗಳಲ್ಲಿ {ran} ಚಲಿಸಿದವು; ಉಳಿದವು ಮಸುಕಾಗಿವೆ."
   },
   "tests.run.absent": "ಈ ಚಾಲನೆಯಲ್ಲಿ ಇಲ್ಲ",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ",
   "filter.all": "ಎಲ್ಲಾ",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ಹರಿವು: {n} ಪಾತ್ರ, {edges} ಕ್ರಮ ಅಂಚುಗಳು",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ಹರಿವು: {n} ಪಾತ್ರಗಳು, {edges} ಕ್ರಮ ಅಂಚುಗಳು"
   },
   "views.missing": "ಆಯ್ಕೆಮಾಡಿದ ದಿನಾಂಕದಲ್ಲಿ {files} ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ. ಈ ನೋಟ ಅದರಿಂದ ಓದುತ್ತದೆ, ಆದ್ದರಿಂದ ಅದು ಆ ಸ್ಥಿತಿಯ ಬದಲು ಕಾರ್ಯ ಪ್ರತಿಯನ್ನು ತೋರಿಸುತ್ತದೆ.",
@@ -565,7 +717,11 @@
   "view.testsWith": "ಪರೀಕ್ಷೆಗಳು · {view}",
   "range.all": "ಎಲ್ಲಾ",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ಫೈಲ್ ಕಾಣೆಯಾಗಿದೆ",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ಫೈಲ್‌ಗಳು ಕಾಣೆಯಾಗಿವೆ"
   },
   "range.missingTitle": "{date} ಪ್ರಸ್ತುತ ಸ್ಕೀಮಾಗಿಂತ ಹಿಂದಿನದು: ಅಲ್ಲಿ {files} ಕಾಣೆಯಾಗಿದೆ. ಅದರಿಂದ ಓದುವ ನೋಟಗಳನ್ನು ಬೂದುಬಣ್ಣಗೊಳಿಸಲಾಗಿದೆ, ಇಲ್ಲದಿದ್ದರೆ ಅವು ಹಳೆಯ ದಿನಾಂಕದಡಿ ಕಾರ್ಯ ಪ್ರತಿಯನ್ನು ತೋರಿಸುತ್ತಿದ್ದವು."

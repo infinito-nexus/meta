@@ -28,7 +28,11 @@
   "csp.reading": "Lezende su meta/csp.yml de cada rolu…",
   "csp.progress": "CSP: {done} de {total} rolos",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} etzetzione a sa polìtica predefinida, decrarada dae {roles} rolos.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} etzetziones a sa polìtica predefinida, decraradas dae {roles} rolos."
   },
   "todos.column.kind": "Marcadore",
@@ -43,7 +47,11 @@
   "todos.failed": "S'ispiju no at rispostu: {message}",
   "todos.capped": "Si nd'elencant isceti sos primos.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} elementu abertu in {files} archìvios.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} elementos abertos in {files} archìvios."
   },
   "updates.column.state": "Istadu",
@@ -61,7 +69,11 @@
   "updates.failed": "S'ispiju no at rispostu: {message}",
   "updates.asked": "Preguntadu su {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} de {total} immàgines fissadas tenet un'etichete prus noa de sa matessi forma.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} de {total} immàgines fissadas tenent un'etichete prus noa de sa matessi forma."
   },
   "panel.filter": "Filtru",
@@ -147,7 +159,11 @@
   "status.scanning": "Iscansione de sos rolos ...",
   "status.scanningAt": "Iscansione de sos rolos a su {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Carrighende sos metadatos de {n} rolu ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Carrighende sos metadatos de {n} rolos ..."
   },
   "status.loadingProgress": "Carrighende sos metadatos {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Nissunu ispricu locale, duncas non b'at dae ue lèghere sas cunsignas.",
   "commits.noSource": "Peruna fonte seletzionada. Sèbera unu ramu in su menù de sas fontes a suta.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} cunsignas in {n} riferimentu.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} cunsignas in {n} riferimentos."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} cunsignas in {n} riferimentu, unidas dae {rows} filas ca sos riferimentos cumpartzint s'istòria.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} cunsignas in {n} riferimentos, unidas dae {rows} filas ca sos riferimentos cumpartzint s'istòria."
   },
   "commits.column.date": "Data",
@@ -185,18 +209,30 @@
   "feed.noSource": "Peruna fonte seletzionada. Sèbera unu depòsitu in su menù de sas fontes a suta.",
   "feed.noMirror": "Nissunu ispricu locale, duncas non b'at una lista de fontes de lèghere.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} de {total} in custa ventana, in {n} depòsitu.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} de {total} in custa ventana, in {n} depòsitos."
   },
   "feed.failed": "GitHub at respostu {status}.",
   "feed.anError": "cun un'errore",
   "loader.loading": "Carrighende …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Agiornamentu imbeniente in {n} segundu",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Agiornamentu imbeniente in {n} segundos"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "S'ùrtimu agiornamentu est istadu brincadu pro isparagnare sa cuota de GitHub; tentativu imbeniente in {n} segundu",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "S'ùrtimu agiornamentu est istadu brincadu pro isparagnare sa cuota de GitHub; tentativu imbeniente in {n} segundos"
   },
   "loader.menu.hint": "clic destru pro sas optziones de torrare a carrigare",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Totu sas esecutziones, immoe",
   "loader.menu.interval": "Torra a pregontare in automàticu",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "cada {n} segundu",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "cada {n} segundos"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "cada {n} minutu",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "cada {n} minutos"
   },
   "loader.menu.off": "mai",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Torra a carrigare sa pàgina",
   "loader.overview.title": "Carrighende",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} in esecutzione",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} in esecutzione"
   },
   "loader.overview.none": "Nudda est istadu carrigadu ancora.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Ramu",
   "feed.filter.clear": "Lìmpia sos filtros",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "A pustis de sos filtros abarrat {n}.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "A pustis de sos filtros abarrant {n}."
   },
   "security.source.advisories": "Avisos",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "avisu",
   "warnings.level.notice": "nota",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "In {n} esecutzione: {failure} errores, {warning} avisos, {notice} notas.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "In {n} esecutziones: {failure} errores, {warning} avisos, {notice} notas."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} de {n} traballu lèghidu.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} de {n} traballos lèghidos."
   },
   "warnings.noRun": "Peruna de sas ramas marcadas no tenet un'esecutzione de flussu de traballu.",
@@ -294,7 +354,11 @@
   "security.state.refused": "nissunu atzessu",
   "security.state.failed": "fallidu",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} resurtados abertos in {n} depòsitu. Sunt s'istadu atuale, duncas sa ventana de tempus non s'àplicat.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} resurtados abertos in {n} depòsitos. Sunt s'istadu atuale, duncas sa ventana de tempus non s'àplicat."
   },
   "security.withheld": "Custu serbidore non prestat su getone suo pro sas alertas de Dependabot, de iscansione de su còdighe e de iscansione de sos segretos, ca los diat bìdere onni bisitadore; imbetzes, onni nùmeru ligat a GitHub. Un'istàntzia privada podet impostare {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub no at prus rechestas pro custa ora, duncas non s'est pòdida disegnare peruna lìnia de ramu. Sa rete de sos fork de susu est cumpleta. Aciungi unu getone in su pannellu de su filtru, o istuda sas lìnias de ramu in su pannellu de su disignu pro ispèndere su budget isceti in sa rete.",
   "fork.refusedOther": "GitHub at respostu {status} pro sas istòrias de sas cunsignas, duncas non s'est pòdida disegnare peruna lìnia de ramu. Sa rete de sos fork de susu est cumpleta.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} de {n} eticheta posta.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} de {n} etichetas postas."
   },
   "fork.tagsOrphaned": "Un'eticheta non tenet data, duncas sas àteras diant costare una rechesta cada una, e sa cuota chi abarrat de s'ora non s'ispendet in cussu.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Aberi unu depòsitu pro disegnare sas corsias de sas cunsignas e sas unificatziones suas; s'assu tando si restringhet a cuss'istòria.",
   "forks.reading": "Leghende {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork diretu de {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork diretos de {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} de issos est torra bifurcadu; aberi·lu pro andare prus a fundu.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} de issos sunt torra bifurcados; aberi·nde unu pro andare prus a fundu."
   },
   "forks.leaves": "perunu de issos est torra bifurcadu, duncas custa est sa rete intera.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Ordina in manera creschente",
   "matrix.sortDesc": "Ordina in manera decreschente",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Isvilupa in {n} colunna comuna",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Isvilupa in {n} colunnas comunas"
   },
   "matrix.unfoldAll": "Isvilupa totu sas {n} ({rare} raras)",
@@ -367,24 +447,44 @@
   "matrix.constant": "costante",
   "matrix.constantTitle": "Cada rolu tenet su matessi valore inoghe",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} fila",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} filas"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} de {total} filas",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} de {total} filas"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} de {all} colunnas.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} de {all} colunnas."
   },
   "matrix.noteHelp": "Clica un'intestatzione pro ordinare, shift-clic pro ordinare pro prus de una; trìsina·la pro la mòere, trìsina s'oru suo pro l'ismanniare; clica unu valore pro lu lèghere intreu, clica unu rolu pro apicare sa carta sua.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Isvilupa {id} in sa {n} crae comuna sua",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Isvilupa {id} in sas {n} craes comunas suas"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} de {n} filas tenent unu valore",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} de {n} filas tenent unu valore"
   },
   "matrix.columnMenu": "Menù de sa colunna",
@@ -427,15 +527,27 @@
   "resources.title": "Resursas",
   "resources.toggleTitle": "mem, archiviatzione e pids sunt sumados in totu sos servìtzios, cpu est su màssimu. Clica pro los dividire pro servìtziu.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} servìtziu",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} servìtzios"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variante de {roles} rolos. Unu ligàmene contat isceti in ue sa variante l'abìlitat, duncas una fila ammustrat su chi cussa variante installat.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} variantes de {roles} rolos. Unu ligàmene contat isceti in ue sa variante l'abìlitat, duncas una fila ammustrat su chi cussa variante installat."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} ligàmene in {roles} rolos.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} ligàmenes in {roles} rolos."
   },
   "bond.title": "Matrìtze de sos ligàmenes",
@@ -465,11 +577,19 @@
   "tests.code.run": "esecutzione",
   "tests.code.reading": "Leghende sa sèrie…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} archìviu cun {cases} casos.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} archìvios cun {cases} casos."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "S'esecutzione {run} nd'at informadu {n}.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "S'esecutzione {run} nd'at informadu {n}."
   },
   "tests.code.noCases": "Perunu casu no est istadu agatadu in custu archìviu.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "forsis in custa variante",
   "tests.note.noSort": "Nissunu INFINITO_DISCOVERY_SORT: monta su default.env de su checkout de su nùcleu (INFINITO_ENV_FILE) pro ordinare segundu s'òrdine de installatzione.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Òrdine CI derivadu inoghe dae {n} fila iscoberta, segundu INFINITO_DISCOVERY_SORT. Sos paris torrant a su nùmene de su rolu: s'ùrtima crae de cussa ispetzìfica est unu nonce chi su nùcleu estrat a cada esecutzione, e nudda lu podet torrare a produire.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Òrdine CI derivadu inoghe dae {n} filas iscobertas, segundu INFINITO_DISCOVERY_SORT. Sos paris torrant a su nùmene de su rolu: s'ùrtima crae de cussa ispetzìfica est unu nonce chi su nùcleu estrat a cada esecutzione, e nudda lu podet torrare a produire."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ammustrende sa {n} fila cun barriera {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ammustrende sas {n} filas cun barriera {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} esecutzione CLI in {roles} rolos. Una fila est una esecutzione de su files/test/test.sh de su rolu a pustis chi cussa variante est istada installada. Sas proas CLI non declarant perunu flag <NAME>_SERVICE_ENABLED, duncas perunu servìtziu las istudat; sa colunna env elencat su chi su rolu declarat de beru.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} esecutziones CLI in {roles} rolos. Una fila est una esecutzione de su files/test/test.sh de su rolu a pustis chi cussa variante est istada installada. Sas proas CLI non declarant perunu flag <NAME>_SERVICE_ENABLED, duncas perunu servìtziu las istudat; sa colunna env elencat su chi su rolu declarat de beru."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} esecutzione de proa in {roles} rolos. {runs} andant. {never} non andant mai ca una barriera est istudada in cada variante, {skipped} sunt sartadas isceti in sa variante issoro. {always} no sunt mai seguras ca peruna variante decidet sa barriera issoro, {unknown} sunt abertas isceti in sa variante issoro. Una fila est una proa in una variante.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} esecutziones de proa in {roles} rolos. {runs} andant. {never} non andant mai ca una barriera est istudada in cada variante, {skipped} sunt sartadas isceti in sa variante issoro. {always} no sunt mai seguras ca peruna variante decidet sa barriera issoro, {unknown} sunt abertas isceti in sa variante issoro. Una fila est una proa in una variante."
   },
   "tests.card.skip": "Barrieras de sartu",
@@ -518,7 +654,11 @@
   "tests.run.none": "peruna esecutzione",
   "tests.run.failed": "Non s'ant pòdidu lèghere sas esecutziones: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} de {n} fila est andada in s'esecutzione #{number}; sas àteras sunt iscurigadas.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} de {n} filas sunt andadas in s'esecutzione #{number}; sas àteras sunt iscurigadas."
   },
   "tests.run.absent": "no in custa esecutzione",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Aberi in un'ischeda noa",
   "filter.all": "totu",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "flussu run_after: {n} rolu, {edges} orus de ordinamentu",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "flussu run_after: {n} rolos, {edges} orus de ordinamentu"
   },
   "views.missing": "{files} non esistit in sa data seberada. Custa vista leghet dae cue, duncas diat ammustrare sa còpia de traballu imbetzes de cuss'istadu.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Proas · {view}",
   "range.all": "totu",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} archìviu mancat",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} archìvios mancant"
   },
   "range.missingTitle": "{date} est prima de s'ischema atuale: {files} inie mancat. Sas vistas chi leghent dae cue sunt in colore murru, ca si nono diant ammustrare sa còpia de traballu suta de una data betza."

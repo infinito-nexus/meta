@@ -28,7 +28,11 @@
   "csp.reading": "לייענט די meta/csp.yml פֿון יעדער ראָלע …",
   "csp.progress": "CSP: {done} פֿון {total} ראָלעס",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} אויסנאַם פֿון דער פֿאָרויסגעזעצטער פּאָליטיק, דערקלערט פֿון {roles} ראָלעס.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} אויסנאַמען פֿון דער פֿאָרויסגעזעצטער פּאָליטיק, דערקלערט פֿון {roles} ראָלעס."
   },
   "todos.column.kind": "צייכן",
@@ -43,7 +47,11 @@
   "todos.failed": "דער שפּיגל האָט נישט געענטפֿערט: {message}",
   "todos.capped": "בלויז די ערשטע פֿון זיי זײַנען אויסגערעכנט.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} אָפֿענער עלעמענט אין {files} טעקעס.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} אָפֿענע עלעמענטן אין {files} טעקעס."
   },
   "updates.column.state": "מצב",
@@ -61,7 +69,11 @@
   "updates.failed": "דער שפּיגל האָט נישט געענטפֿערט: {message}",
   "updates.asked": "געפֿרעגט {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} פֿון {total} צוגעשטעקטע בילדער האָט אַ נײַערן טעג פֿון זײַן אייגענער פֿאָרעם.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} פֿון {total} צוגעשטעקטע בילדער האָבן אַ נײַערן טעג פֿון זייער אייגענער פֿאָרעם."
   },
   "panel.filter": "פֿילטער",
@@ -147,7 +159,11 @@
   "status.scanning": "סקאַנירט ראָלעס ...",
   "status.scanningAt": "סקאַנירט ראָלעס אויף {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "לאָדט מעטאַ פֿון {n} ראָלע ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "לאָדט מעטאַ פֿון {n} ראָלעס ..."
   },
   "status.loadingProgress": "לאָדט מעטאַ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "קיין לאָקאַלער שפּיגל ניטאָ, איז ניטאָ פֿון וואַנען צו לייענען קאָמיטן.",
   "commits.noSource": "קיין קוואַל ניט אָנגעצייכנט. קלײַבט אויס אַ צווײַג אינעם קוואַלן־מעניו אונטן.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} קאָמיטן איבער {n} רעף.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} קאָמיטן איבער {n} רעפֿן."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} קאָמיטן איבער {n} רעף, צונויפֿגעגאָסן פֿון {rows} שורות ווײַל די רעפֿן טיילן אַ געשיכטע.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} קאָמיטן איבער {n} רעפֿן, צונויפֿגעגאָסן פֿון {rows} שורות ווײַל די רעפֿן טיילן אַ געשיכטע."
   },
   "commits.column.date": "דאַטע",
@@ -185,18 +209,30 @@
   "feed.noSource": "קיין קוואַל ניט אָנגעצייכנט. קלײַבט אויס אַ רעפּאָזיטאָריע אינעם קוואַלן־מעניו אונטן.",
   "feed.noMirror": "קיין לאָקאַלער שפּיגל ניטאָ, איז ניטאָ קיין קוואַלן־רשימה צו לייענען.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} פֿון {total} אין דעם פֿענצטער, איבער {n} רעפּאָזיטאָריע.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} פֿון {total} אין דעם פֿענצטער, איבער {n} רעפּאָזיטאָריעס."
   },
   "feed.failed": "GitHub האָט געענטפֿערט {status}.",
   "feed.anError": "מיט אַ פֿעלער",
   "loader.loading": "לאָדט …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "די קומענדיקע באַנײַונג אין {n} סעקונדע",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "די קומענדיקע באַנײַונג אין {n} סעקונדעס"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "די לעצטע באַנײַונג איז איבערגעהיפּערט געוואָרן כּדי צו שפּאָרן די GitHub־קוואָטע; דער קומענדיקער פּרוּוו אין {n} סעקונדע",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "די לעצטע באַנײַונג איז איבערגעהיפּערט געוואָרן כּדי צו שפּאָרן די GitHub־קוואָטע; דער קומענדיקער פּרוּוו אין {n} סעקונדעס"
   },
   "loader.menu.hint": "רעכטס־קליקט פֿאַר איבערלאָד־אָפּציעס",
@@ -205,11 +241,19 @@
   "loader.menu.all": "אַלע לויפֿן, איצט",
   "loader.menu.interval": "פֿרעגן ווידער אויטאָמאַטיש",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "יעדע {n} סעקונדע",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "יעדע {n} סעקונדעס"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "יעדע {n} מינוט",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "יעדע {n} מינוט"
   },
   "loader.menu.off": "קיין מאָל ניט",
@@ -218,7 +262,11 @@
   "loader.menu.page": "איבערלאָדן דעם בלאַט",
   "loader.overview.title": "לאָדט",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} לויפֿט",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} לויפֿן"
   },
   "loader.overview.none": "נאָך גאָרנישט ניט געלאָדן.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "צווײַג",
   "feed.filter.clear": "אויסמעקן די פֿילטערס",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} בלײַבט נאָך די פֿילטערס.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} בלײַבן נאָך די פֿילטערס."
   },
   "security.source.advisories": "זיכערהייט־מעלדונגען",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "וואָרענונג",
   "warnings.level.notice": "באַמערקונג",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "איבער {n} לויף: {failure} פֿעלערן, {warning} וואָרענונגען, {notice} באַמערקונגען.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "איבער {n} לויפֿן: {failure} פֿעלערן, {warning} וואָרענונגען, {notice} באַמערקונגען."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} פֿון {n} אַרבעט געלייענט.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} פֿון {n} אַרבעטן געלייענט."
   },
   "warnings.noRun": "קיינער פֿון די אָנגעצייכנטע צווײַגן האָט ניט קיין וואָרקפֿלאָו־לויף.",
@@ -294,7 +354,11 @@
   "security.state.refused": "קיין צוטריט",
   "security.state.failed": "דורכגעפֿאַלן",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} אָפֿענע געפֿינסן אין {n} רעפּאָזיטאָריע. זיי זענען דער איצטיקער מצב, דערפֿאַר גילט ניט דער צײַט־פֿענצטער.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} אָפֿענע געפֿינסן אין {n} רעפּאָזיטאָריעס. זיי זענען דער איצטיקער מצב, דערפֿאַר גילט ניט דער צײַט־פֿענצטער."
   },
   "security.withheld": "דער סערווער לײַט ניט זײַן טאָקען פֿאַר Dependabot־, קאָד־סקאַנירונג־ און סוד־סקאַנירונג־וואָרענונגען, ווײַל יעדער באַזוכער וואָלט זיי געזען; אַנשטאָט דעם פֿירט יעדע צאָל צו GitHub. אַ פּריוואַטע אינסטאַנץ קען שטעלן {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub האָט ניט מער קיין בקשות פֿאַר דער שעה, האָבן קיין צווײַג־ליניעס ניט געקענט ווערן געצייכנט. די פֿאָרק־נעץ אויבן איז פֿולשטענדיק. לייגט צו אַ טאָקען אינעם פֿילטער־פּאַנעל, אָדער לעשט אויס די צווײַג־ליניעס אינעם אויסזען־פּאַנעל כּדי אויסצוגעבן דעם בודזשעט נאָר אויף דער נעץ.",
   "fork.refusedOther": "GitHub האָט געענטפֿערט {status} פֿאַר די קאָמיט־געשיכטעס, האָבן קיין צווײַג־ליניעס ניט געקענט ווערן געצייכנט. די פֿאָרק־נעץ אויבן איז פֿולשטענדיק.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} פֿון {n} טאַג אַוועקגעשטעלט.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} פֿון {n} טאַגן אַוועקגעשטעלט."
   },
   "fork.tagsOrphaned": "אַ טאַג האָט קיין דאַטע ניט, וואָלט יעדער פֿון די איבעריקע געקאָסט אַ בקשה, אויף וועלכער דער רעשט פֿון דער שעה־קוואָטע ווערט ניט אויסגעגעבן.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. עפֿנט אַ רעפּאָזיטאָריע כּדי צו צייכענען אירע קאָמיט־שטעגן און צונויפֿגיסונגען; דער אַקס ווערט דאַן פֿאַרענגט צו יענער געשיכטע.",
   "forks.reading": "לייענט {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} דירעקטער פֿאָרק פֿון {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} דירעקטע פֿאָרקן פֿון {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} פֿון זיי איז ווידער געפֿאָרקט; עפֿנט אים כּדי צו גיין טיפֿער.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} פֿון זיי זײַנען ווידער געפֿאָרקט; עפֿנט איינעם כּדי צו גיין טיפֿער."
   },
   "forks.leaves": "קיינער פֿון זיי איז ניט ווידער געפֿאָרקט, איז דאָס די גאַנצע נעץ.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "סאָרטירן אַרויף",
   "matrix.sortDesc": "סאָרטירן אַראָפּ",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "צעלייגן אין {n} געוויינלעכער זײַל",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "צעלייגן אין {n} געוויינלעכע זײַלן"
   },
   "matrix.unfoldAll": "צעלייגן אַלע {n} ({rare} זעלטענע)",
@@ -367,24 +447,44 @@
   "matrix.constant": "קאָנסטאַנט",
   "matrix.constantTitle": "יעדע ראָלע האָט דאָ דעם זעלבן ווערט",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} שורה",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} שורות"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} פֿון {total} שורות",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} פֿון {total} שורות"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} פֿון {all} זײַלן.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} פֿון {all} זײַלן."
   },
   "matrix.noteHelp": "קליקט אויף אַ קעפּל צו סאָרטירן, shift־קליק צו סאָרטירן לויט מער ווי איינס; שלעפּט עס צו באַוועגן, שלעפּט זײַן ברעג צו פֿאַרברייטערן; קליקט אויף אַ ווערט אים גאַנץ צו לייענען, קליקט אויף אַ ראָלע צו באַפֿעסטיקן איר קאַרטל.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "צעלייגן {id} אין זײַן {n} געוויינלעכן שליסל",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "צעלייגן {id} אין זײַנע {n} געוויינלעכע שליסלען"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} פֿון {n} שורה האָט אַ ווערט",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} פֿון {n} שורות האָבן אַ ווערט"
   },
   "matrix.columnMenu": "זײַל־מעניו",
@@ -427,15 +527,27 @@
   "resources.title": "רעסורסן",
   "resources.toggleTitle": "mem, שפּײַכלער און pids ווערן סומירט איבער די סערוויסן, cpu איז דער מאַקסימום. קליקט זיי צעצוטיילן לויט סערוויס.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} סערוויס",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} סערוויסן"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} וואַריאַנט פֿון {roles} ראָלעס. אַ קשר ציילט זיך נאָר וווּ דער וואַריאַנט שאַלט אים אײַן, ווײַזט אַ שורה וואָס יענער וואַריאַנט פֿירט אײַן.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} וואַריאַנטן פֿון {roles} ראָלעס. אַ קשר ציילט זיך נאָר וווּ דער וואַריאַנט שאַלט אים אײַן, ווײַזט אַ שורה וואָס יענער וואַריאַנט פֿירט אײַן."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} קשר איבער {roles} ראָלעס.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} קשרים איבער {roles} ראָלעס."
   },
   "bond.title": "קשרים־מאַטריצע",
@@ -465,11 +577,19 @@
   "tests.code.run": "לויף",
   "tests.code.reading": "לייענט די זאַמלונג…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} טעקע מיט {cases} פֿאַלן.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} טעקעס מיט {cases} פֿאַלן."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "לויף {run} האָט באַריכטעט וועגן {n} פֿון זיי.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "לויף {run} האָט באַריכטעט וועגן {n} פֿון זיי."
   },
   "tests.code.noCases": "קיין פֿאַל איז ניט געפֿונען געוואָרן אין דער טעקע.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "אפֿשר אין דעם וואַריאַנט",
   "tests.note.noSort": "קיין INFINITO_DISCOVERY_SORT: מאָנטירט דעם core־אָפּקאָפּיעס default.env (INFINITO_ENV_FILE) כּדי צו סאָרטירן לויטן אײַנפֿיר־סדר.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI־סדר דאָ אָפּגעלייט פֿון {n} אַנטדעקטער שורה, לויט INFINITO_DISCOVERY_SORT. בײַ גלײַכקייט באַשליסט דער ראָלע־נאָמען: דער לעצטער שליסל פֿון יענער ספּעץ איז אַ nonce וואָס core ציט בײַ יעדן לויף, וואָס קיינער קען ניט איבערחזרן.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI־סדר דאָ אָפּגעלייט פֿון {n} אַנטדעקטע שורות, לויט INFINITO_DISCOVERY_SORT. בײַ גלײַכקייט באַשליסט דער ראָלע־נאָמען: דער לעצטער שליסל פֿון יענער ספּעץ איז אַ nonce וואָס core ציט בײַ יעדן לויף, וואָס קיינער קען ניט איבערחזרן."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "ווײַזט די {n} שורה מיט באַדינג {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "ווײַזט די {n} שורות מיט באַדינג {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI־לויף איבער {roles} ראָלעס. איין שורה איז איין לויף פֿון דער ראָלעס files/test/test.sh נאָך דעם ווי יענער וואַריאַנט איז אײַנגעפֿירט געוואָרן. CLI־טעסטן דעקלאַרירן קיין <NAME>_SERVICE_ENABLED פֿאָנען ניט, לעשט זיי קיין סערוויס ניט אויס; די env־זײַל רעכנט אויס וואָס די ראָלע דעקלאַרירט יאָ.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI־לויפֿן איבער {roles} ראָלעס. איין שורה איז איין לויף פֿון דער ראָלעס files/test/test.sh נאָך דעם ווי יענער וואַריאַנט איז אײַנגעפֿירט געוואָרן. CLI־טעסטן דעקלאַרירן קיין <NAME>_SERVICE_ENABLED פֿאָנען ניט, לעשט זיי קיין סערוויס ניט אויס; די env־זײַל רעכנט אויס וואָס די ראָלע דעקלאַרירט יאָ."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} טעסט־לויף איבער {roles} ראָלעס. {runs} לויפֿן. {never} לויפֿן קיין מאָל ניט ווײַל אַ באַדינג איז אויס אין יעדן וואַריאַנט, {skipped} ווערן איבערגעהיפּט נאָר אין זייער אייגענעם וואַריאַנט. {always} זײַנען קיין מאָל ניט זיכער ווײַל קיין וואַריאַנט באַשטימט ניט זייער באַדינג, {unknown} זײַנען אָפֿן נאָר אין זייער אייגענעם וואַריאַנט. אַ שורה איז איין טעסט אין איין וואַריאַנט.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} טעסט־לויפֿן איבער {roles} ראָלעס. {runs} לויפֿן. {never} לויפֿן קיין מאָל ניט ווײַל אַ באַדינג איז אויס אין יעדן וואַריאַנט, {skipped} ווערן איבערגעהיפּט נאָר אין זייער אייגענעם וואַריאַנט. {always} זײַנען קיין מאָל ניט זיכער ווײַל קיין וואַריאַנט באַשטימט ניט זייער באַדינג, {unknown} זײַנען אָפֿן נאָר אין זייער אייגענעם וואַריאַנט. אַ שורה איז איין טעסט אין איין וואַריאַנט."
   },
   "tests.card.skip": "איבערהיפּ־באַדינגען",
@@ -518,7 +654,11 @@
   "tests.run.none": "קיין לויף",
   "tests.run.failed": "האָט ניט געקענט לייענען די לויפֿן: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} פֿון {n} שורה איז געלאָפֿן אין לויף #{number}; די אַנדערע זענען פֿאַרטונקלט.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} פֿון {n} שורות זענען געלאָפֿן אין לויף #{number}; די אַנדערע זענען פֿאַרטונקלט."
   },
   "tests.run.absent": "ניט אין דעם לויף",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "עפֿענען אין אַ נײַעם טאַב",
   "filter.all": "אַלע",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after־שטראָם: {n} ראָלע, {edges} סדר־קאַנטן",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after־שטראָם: {n} ראָלעס, {edges} סדר־קאַנטן"
   },
   "views.missing": "{files} עקזיסטירט ניט אויף דער אויסגעקליבענער דאַטע. דער בליק לייענט דערפֿון, וואָלט ער געוויזן די אַרבעטס־קאָפּיע אַנשטאָט יענעם מצב.",
@@ -565,7 +717,11 @@
   "view.testsWith": "טעסטן · {view}",
   "range.all": "אַלץ",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} טעקע פֿעלט",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} טעקעס פֿעלן"
   },
   "range.missingTitle": "{date} איז פֿאַר דער איצטיקער סכעמע: {files} פֿעלט דאָרט. די בליקן וואָס לייענען דערפֿון זײַנען פֿאַרגרויט, ווײַל אַנדערש וואָלטן זיי געוויזן די אַרבעטס־קאָפּיע אונטער אַן אַלטער דאַטע."

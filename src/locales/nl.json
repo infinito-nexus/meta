@@ -28,7 +28,11 @@
   "csp.reading": "Bezig met het lezen van meta/csp.yml van elke rol…",
   "csp.progress": "CSP: {done} van {total} rollen",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} uitzondering op het standaardbeleid, gedeclareerd door {roles} rollen.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} uitzonderingen op het standaardbeleid, gedeclareerd door {roles} rollen."
   },
   "todos.column.kind": "Markering",
@@ -43,7 +47,11 @@
   "todos.failed": "De spiegel antwoordde niet: {message}",
   "todos.capped": "Alleen de eerste daarvan worden vermeld.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} openstaand item in {files} bestanden.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} openstaande items in {files} bestanden."
   },
   "updates.column.state": "Status",
@@ -61,7 +69,11 @@
   "updates.failed": "De spiegel antwoordde niet: {message}",
   "updates.asked": "Gevraagd op {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} van {total} vastgezette images heeft een nieuwere tag van dezelfde vorm.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} van {total} vastgezette images hebben een nieuwere tag van dezelfde vorm."
   },
   "panel.filter": "Filter",
@@ -147,7 +159,11 @@
   "status.scanning": "Rollen scannen ...",
   "status.scanningAt": "Rollen scannen op {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Meta van {n} rol laden ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Meta van {n} rollen laden ..."
   },
   "status.loadingProgress": "Meta laden {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Geen lokale spiegel, dus er is niets om commits uit te lezen.",
   "commits.noSource": "Geen bron aangevinkt. Kies een branch in het bronnenmenu hieronder.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commits over {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commits over {n} refs."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commits over {n} ref, samengevoegd uit {rows} rijen omdat de refs geschiedenis delen.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commits over {n} refs, samengevoegd uit {rows} rijen omdat de refs geschiedenis delen."
   },
   "commits.column.date": "Datum",
@@ -185,18 +209,30 @@
   "feed.noSource": "Geen bron aangevinkt. Kies een repository in het bronnenmenu hieronder.",
   "feed.noMirror": "Geen lokale spiegel, dus er is geen bronnenlijst om uit te lezen.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} van {total} in dit venster, over {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} van {total} in dit venster, over {n} repository's."
   },
   "feed.failed": "GitHub antwoordde {status}.",
   "feed.anError": "met een fout",
   "loader.loading": "Laden …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Volgende verversing over {n} seconde",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Volgende verversing over {n} seconden"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "De laatste verversing is overgeslagen om het GitHub-quotum te sparen; volgende poging over {n} seconde",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "De laatste verversing is overgeslagen om het GitHub-quotum te sparen; volgende poging over {n} seconden"
   },
   "loader.menu.hint": "rechtsklik voor herlaadopties",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Alle runs, nu",
   "loader.menu.interval": "Automatisch opnieuw vragen",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "elke {n} seconde",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "elke {n} seconden"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "elke {n} minuut",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "elke {n} minuten"
   },
   "loader.menu.off": "nooit",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Pagina herladen",
   "loader.overview.title": "Laden",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} bezig",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} bezig"
   },
   "loader.overview.none": "Er is nog niets geladen.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Branch",
   "feed.filter.clear": "Filters wissen",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Na de filters blijft er {n} over.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Na de filters blijven er {n} over."
   },
   "security.source.advisories": "Beveiligingsadviezen",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "waarschuwing",
   "warnings.level.notice": "opmerking",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Over {n} run: {failure} fouten, {warning} waarschuwingen, {notice} opmerkingen.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Over {n} runs: {failure} fouten, {warning} waarschuwingen, {notice} opmerkingen."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} van {n} job gelezen.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} van {n} jobs gelezen."
   },
   "warnings.noRun": "Geen van de aangevinkte branches heeft een workflowrun.",
@@ -294,7 +354,11 @@
   "security.state.refused": "geen toegang",
   "security.state.failed": "mislukt",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} open bevindingen in {n} repository. Dit is de huidige stand, dus het tijdvenster is niet van toepassing.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} open bevindingen in {n} repository's. Dit is de huidige stand, dus het tijdvenster is niet van toepassing."
   },
   "security.withheld": "Deze server leent zijn token niet uit voor Dependabot-, codescan- en geheimenscanmeldingen, omdat elke bezoeker ze zou zien; elk aantal linkt in plaats daarvan naar GitHub. Een privé-instantie kan {flag} instellen.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub heeft voor dit uur geen verzoeken meer, dus er konden geen branchlijnen worden getekend. Het forknetwerk hierboven is compleet. Voeg een token toe in het filterpaneel of zet de branchlijnen uit in het ontwerppaneel om het budget alleen aan het netwerk te besteden.",
   "fork.refusedOther": "GitHub antwoordde {status} voor de commitgeschiedenissen, dus er konden geen branchlijnen worden getekend. Het forknetwerk hierboven is compleet.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} van {n} tag geplaatst.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} van {n} tags geplaatst."
   },
   "fork.tagsOrphaned": "Een tag heeft geen datum, dus de rest zou elk een verzoek kosten waaraan het resterende uurquotum niet wordt besteed.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Open een repository om de commitbanen en merges te tekenen; de as versmalt dan tot die geschiedenis.",
   "forks.reading": "{repo} lezen …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} directe fork van {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} directe forks van {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} daarvan is opnieuw geforkt; open hem om dieper te gaan.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} daarvan zijn opnieuw geforkt; open er een om dieper te gaan."
   },
   "forks.leaves": "geen daarvan is opnieuw geforkt, dus dit is het hele netwerk.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Oplopend sorteren",
   "matrix.sortDesc": "Aflopend sorteren",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Uitklappen in {n} gangbare kolom",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Uitklappen in {n} gangbare kolommen"
   },
   "matrix.unfoldAll": "Alle {n} uitklappen ({rare} zeldzaam)",
@@ -367,24 +447,44 @@
   "matrix.constant": "constant",
   "matrix.constantTitle": "Elke rol heeft hier dezelfde waarde",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rij",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} rijen"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} van {total} rijen",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} van {total} rijen"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} van {all} kolommen.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} van {all} kolommen."
   },
   "matrix.noteHelp": "Klik op een kop om te sorteren, shift-klik om op meer dan één te sorteren; sleep hem om hem te verplaatsen, sleep aan de rand om hem breder te maken; klik op een waarde om alles te lezen, klik op een rol om de kaart vast te zetten.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} uitklappen in zijn {n} gangbare sleutel",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} uitklappen in zijn {n} gangbare sleutels"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} van {n} rij heeft een waarde",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} van {n} rijen hebben een waarde"
   },
   "matrix.columnMenu": "Kolommenu",
@@ -427,15 +527,27 @@
   "resources.title": "Middelen",
   "resources.toggleTitle": "geheugen, opslag en pids worden over de diensten opgeteld, cpu is het maximum. Klik om ze per dienst uit te splitsen.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} dienst",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} diensten"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variant van {roles} rollen. Een binding telt alleen waar de variant hem inschakelt, dus een rij toont wat die variant uitrolt.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} varianten van {roles} rollen. Een binding telt alleen waar de variant hem inschakelt, dus een rij toont wat die variant uitrolt."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} binding over {roles} rollen.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} bindingen over {roles} rollen."
   },
   "bond.title": "Bindingsmatrix",
@@ -465,11 +577,19 @@
   "tests.code.run": "run",
   "tests.code.reading": "De suite lezen…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} bestand met {cases} gevallen.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} bestanden met {cases} gevallen."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Run {run} rapporteerde over {n} daarvan.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Run {run} rapporteerde over {n} daarvan."
   },
   "tests.code.noCases": "Er is geen geval gevonden in dit bestand.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "misschien in deze variant",
   "tests.note.noSort": "Geen INFINITO_DISCOVERY_SORT: koppel de default.env van de core-checkout (INFINITO_ENV_FILE) om op uitrolvolgorde te sorteren.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI-volgorde hier afgeleid uit {n} ontdekte rij, via INFINITO_DISCOVERY_SORT. Bij gelijkstand geldt de rolnaam: de laatste sleutel van die specificatie is een nonce die core per run trekt en die niets kan reproduceren.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI-volgorde hier afgeleid uit {n} ontdekte rijen, via INFINITO_DISCOVERY_SORT. Bij gelijkstand geldt de rolnaam: de laatste sleutel van die specificatie is een nonce die core per run trekt en die niets kan reproduceren."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "De {n} rij met poort {gate} wordt getoond.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "De {n} rijen met poort {gate} worden getoond."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-run over {roles} rollen. Eén rij is één run van de files/test/test.sh van de rol nadat die variant is uitgerold. CLI-tests declareren geen <NAME>_SERVICE_ENABLED-vlaggen, dus geen dienst schakelt er een uit; de env-kolom toont wat de rol wel declareert.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-runs over {roles} rollen. Eén rij is één run van de files/test/test.sh van de rol nadat die variant is uitgerold. CLI-tests declareren geen <NAME>_SERVICE_ENABLED-vlaggen, dus geen dienst schakelt er een uit; de env-kolom toont wat de rol wel declareert."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} testrun over {roles} rollen. {runs} draaien. {never} draaien nooit omdat een poort in elke variant uit staat, {skipped} worden alleen in hun eigen variant overgeslagen. {always} zijn nooit zeker omdat geen variant hun poort beslist, {unknown} zijn alleen in hun eigen variant open. Een rij is één test in één variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} testruns over {roles} rollen. {runs} draaien. {never} draaien nooit omdat een poort in elke variant uit staat, {skipped} worden alleen in hun eigen variant overgeslagen. {always} zijn nooit zeker omdat geen variant hun poort beslist, {unknown} zijn alleen in hun eigen variant open. Een rij is één test in één variant."
   },
   "tests.card.skip": "Overslapoorten",
@@ -518,7 +654,11 @@
   "tests.run.none": "geen run",
   "tests.run.failed": "Kon de runs niet lezen: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} van {n} rij draaide in run #{number}; de andere zijn gedimd.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} van {n} rijen draaiden in run #{number}; de andere zijn gedimd."
   },
   "tests.run.absent": "niet in deze run",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Openen in een nieuw tabblad",
   "filter.all": "alle",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after-stroom: {n} rol, {edges} volgorde-verbindingen",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after-stroom: {n} rollen, {edges} volgorde-verbindingen"
   },
   "views.missing": "{files} bestaat niet op de gekozen datum. Deze weergave leest eruit, dus zou ze de werkkopie tonen in plaats van die stand.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Tests · {view}",
   "range.all": "alle",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} bestand ontbreekt",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} bestanden ontbreken"
   },
   "range.missingTitle": "{date} is ouder dan het huidige schema: {files} ontbreekt daar. De weergaven die eruit lezen zijn grijs gemaakt, omdat ze anders de werkkopie onder een oude datum zouden tonen."

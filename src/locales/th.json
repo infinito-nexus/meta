@@ -28,6 +28,11 @@
   "csp.reading": "กำลังอ่าน meta/csp.yml ของทุกบทบาท …",
   "csp.progress": "CSP: {done} จาก {total} บทบาท",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} ข้อยกเว้นจากนโยบายเริ่มต้น ประกาศโดย {roles} บทบาท"
   },
   "todos.column.kind": "เครื่องหมาย",
@@ -42,6 +47,11 @@
   "todos.failed": "มิเรอร์ไม่ตอบ: {message}",
   "todos.capped": "แสดงเฉพาะรายการแรก ๆ เท่านั้น",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} รายการที่ค้างอยู่ใน {files} ไฟล์"
   },
   "updates.column.state": "สถานะ",
@@ -59,6 +69,11 @@
   "updates.failed": "มิเรอร์ไม่ตอบ: {message}",
   "updates.asked": "ถามเมื่อ {date}",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} จาก {total} อิมเมจที่ตรึงไว้มีแท็กใหม่กว่าในรูปแบบเดียวกัน"
   },
   "panel.filter": "ตัวกรอง",
@@ -144,6 +159,11 @@
   "status.scanning": "กำลังสแกนบทบาท ...",
   "status.scanningAt": "กำลังสแกนบทบาท ณ {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "กำลังโหลดเมตาของ {n} บทบาท ..."
   },
   "status.loadingProgress": "กำลังโหลดเมตา {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "ไม่มีมิเรอร์ในเครื่อง จึงไม่มีที่ให้อ่านคอมมิต",
   "commits.noSource": "ไม่ได้เลือกแหล่งที่มา เลือกสาขาในเมนูแหล่งที่มาด้านล่าง",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} คอมมิตใน {n} การอ้างอิง"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} คอมมิตใน {n} การอ้างอิง รวมจาก {rows} แถว เพราะการอ้างอิงเหล่านี้มีประวัติร่วมกัน"
   },
   "commits.column.date": "วันที่",
@@ -179,15 +209,30 @@
   "feed.noSource": "ไม่ได้เลือกแหล่งที่มา เลือกรีโพสิทอรีในเมนูแหล่งที่มาด้านล่าง",
   "feed.noMirror": "ไม่มีมิเรอร์ในเครื่อง จึงไม่มีรายการแหล่งที่มาให้อ่าน",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} จาก {total} ในช่วงนี้ ใน {n} รีโพสิทอรี"
   },
   "feed.failed": "GitHub ตอบกลับ {status}",
   "feed.anError": "พร้อมข้อผิดพลาด",
   "loader.loading": "กำลังโหลด …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "รีเฟรชครั้งถัดไปใน {n} วินาที"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "ข้ามการรีเฟรชครั้งล่าสุดเพื่อประหยัดโควตา GitHub ลองใหม่ครั้งถัดไปใน {n} วินาที"
   },
   "loader.menu.hint": "คลิกขวาเพื่อดูตัวเลือกการโหลดใหม่",
@@ -196,9 +241,19 @@
   "loader.menu.all": "การรันทั้งหมด ตอนนี้",
   "loader.menu.interval": "ถามใหม่อัตโนมัติ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ทุก {n} วินาที"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ทุก {n} นาที"
   },
   "loader.menu.off": "ไม่เคย",
@@ -207,6 +262,11 @@
   "loader.menu.page": "โหลดหน้าใหม่",
   "loader.overview.title": "กำลังโหลด",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "กำลังรัน {n} รายการ"
   },
   "loader.overview.none": "ยังไม่มีอะไรโหลดเสร็จ",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "สาขา",
   "feed.filter.clear": "ล้างตัวกรอง",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "เหลือ {n} รายการหลังใช้ตัวกรอง"
   },
   "security.source.advisories": "คำแนะนำด้านความปลอดภัย",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "คำเตือน",
   "warnings.level.notice": "ข้อสังเกต",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "จาก {n} การรัน: ข้อผิดพลาด {failure} รายการ คำเตือน {warning} รายการ ข้อสังเกต {notice} รายการ"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: อ่านแล้ว {done} จาก {n} งาน"
   },
   "warnings.noRun": "ไม่มีสาขาที่เลือกไว้สาขาใดมีการรันเวิร์กโฟลว์",
@@ -279,6 +354,11 @@
   "security.state.refused": "ไม่มีสิทธิ์เข้าถึง",
   "security.state.failed": "ล้มเหลว",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "พบ {open} รายการที่ยังเปิดอยู่ใน {n} รีโพสิทอรี เป็นสถานะปัจจุบัน ช่วงเวลาจึงไม่มีผล"
   },
   "security.withheld": "เซิร์ฟเวอร์นี้ไม่ให้ยืมโทเค็นของตนสำหรับการแจ้งเตือนของ Dependabot การสแกนโค้ด และการสแกนข้อมูลลับ เพราะผู้เข้าชมทุกคนจะเห็นได้ ตัวเลขแต่ละตัวจึงลิงก์ไปยัง GitHub แทน อินสแตนซ์ส่วนตัวสามารถตั้งค่า {flag} ได้",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "GitHub หมดคำขอสำหรับชั่วโมงนี้ จึงวาดเส้นสาขาไม่ได้ เครือข่ายฟอร์กด้านบนสมบูรณ์ เพิ่มโทเค็นในแผงตัวกรอง หรือปิดเส้นสาขาในแผงการออกแบบเพื่อใช้โควตากับเครือข่ายเท่านั้น",
   "fork.refusedOther": "GitHub ตอบกลับ {status} สำหรับประวัติคอมมิต จึงวาดเส้นสาขาไม่ได้ เครือข่ายฟอร์กด้านบนสมบูรณ์",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "วางแล้ว {placed} จาก {n} แท็ก"
   },
   "fork.tagsOrphaned": "แท็กไม่มีวันที่ แท็กที่เหลือจึงต้องใช้คำขอแท็กละหนึ่งครั้ง และโควตาที่เหลือของชั่วโมงนี้ไม่ได้ถูกใช้ไปกับสิ่งนั้น",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis} เปิดรีโพสิทอรีเพื่อวาดเลนคอมมิตและการผสาน แล้วแกนจะแคบลงเหลือประวัตินั้น",
   "forks.reading": "กำลังอ่าน {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "ฟอร์กโดยตรงของ {repo} {n} รายการ"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} รายการในนั้นถูกฟอร์กต่อ เปิดรายการหนึ่งเพื่อลงลึกขึ้น"
   },
   "forks.leaves": "ไม่มีรายการใดถูกฟอร์กต่อ นี่จึงเป็นเครือข่ายทั้งหมด",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "เรียงจากน้อยไปมาก",
   "matrix.sortDesc": "เรียงจากมากไปน้อย",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "กางออกเป็น {n} คอลัมน์ทั่วไป"
   },
   "matrix.unfoldAll": "กางออกทั้งหมด {n} ({rare} ที่พบน้อย)",
@@ -347,19 +447,44 @@
   "matrix.constant": "คงที่",
   "matrix.constantTitle": "ทุกบทบาทมีค่าเดียวกันที่นี่",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} แถว"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} จาก {total} แถว"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} จาก {all} คอลัมน์"
   },
   "matrix.noteHelp": "คลิกหัวคอลัมน์เพื่อเรียง shift-คลิกเพื่อเรียงมากกว่าหนึ่งคอลัมน์ ลากหัวคอลัมน์เพื่อย้าย ลากขอบเพื่อขยาย คลิกค่าเพื่ออ่านทั้งหมด คลิกบทบาทเพื่อปักหมุดการ์ด",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "กาง {id} ออกเป็น {n} คีย์ทั่วไป"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} จาก {n} แถวมีค่า"
   },
   "matrix.columnMenu": "เมนูคอลัมน์",
@@ -402,12 +527,27 @@
   "resources.title": "ทรัพยากร",
   "resources.toggleTitle": "หน่วยความจำ พื้นที่จัดเก็บ และ pids คือผลรวมของทุกบริการ ส่วน cpu คือค่าสูงสุด คลิกเพื่อแยกตามบริการ",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} บริการ"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} รูปแบบของ {roles} บทบาท พันธะนับเฉพาะที่รูปแบบนั้นเปิดใช้ แต่ละแถวจึงแสดงสิ่งที่รูปแบบนั้นติดตั้ง"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} พันธะใน {roles} บทบาท"
   },
   "bond.title": "เมทริกซ์พันธะ",
@@ -437,9 +577,19 @@
   "tests.code.run": "การรัน",
   "tests.code.reading": "กำลังอ่านชุดทดสอบ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} ไฟล์ มี {cases} เคส"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "การรัน {run} รายงานไป {n} รายการจากทั้งหมดนี้"
   },
   "tests.code.noCases": "ไม่พบเคสใดในไฟล์นี้",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "อาจอยู่ในรูปแบบนี้",
   "tests.note.noSort": "ไม่มี INFINITO_DISCOVERY_SORT: เมานต์ default.env ของ core checkout (INFINITO_ENV_FILE) เพื่อเรียงตามลำดับการติดตั้ง",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "ลำดับ CI คำนวณที่นี่จาก {n} แถวที่ค้นพบ ตาม INFINITO_DISCOVERY_SORT ค่าที่เท่ากันจะเรียงตามชื่อบทบาท: คีย์สุดท้ายของสเปกนั้นเป็นค่าสุ่มที่ core สุ่มในแต่ละการรัน ซึ่งไม่มีสิ่งใดทำซ้ำได้"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "แสดง {n} แถวที่มีเกต {gate}"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} การรัน CLI ใน {roles} บทบาท หนึ่งแถวคือการรัน files/test/test.sh ของบทบาทหนึ่งครั้งหลังรูปแบบนั้นติดตั้งแล้ว การทดสอบ CLI ไม่ได้ประกาศแฟล็ก <NAME>_SERVICE_ENABLED จึงไม่มีบริการใดปิดมันได้ คอลัมน์ env แสดงสิ่งที่บทบาทประกาศไว้จริง"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} การรันทดสอบใน {roles} บทบาท {runs} ทำงาน {never} ไม่เคยทำงานเพราะเกตปิดในทุกรูปแบบ {skipped} ถูกข้ามเฉพาะในรูปแบบของตัวเอง {always} ไม่เคยแน่นอนเพราะไม่มีรูปแบบใดตัดสินเกต {unknown} เปิดอยู่เฉพาะในรูปแบบของตัวเอง หนึ่งแถวคือหนึ่งการทดสอบในหนึ่งรูปแบบ"
   },
   "tests.card.skip": "เกตข้าม",
@@ -484,6 +654,11 @@
   "tests.run.none": "ไม่มีการรัน",
   "tests.run.failed": "อ่านการรันไม่ได้: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} จาก {n} แถวทำงานในการรัน #{number} แถวอื่นถูกทำให้จางลง"
   },
   "tests.run.absent": "ไม่อยู่ในการรันนี้",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "เปิดในแท็บใหม่",
   "filter.all": "ทั้งหมด",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "ลำดับ run_after: {n} บทบาท {edges} เส้นเชื่อมลำดับ"
   },
   "views.missing": "{files} ไม่มีอยู่ ณ วันที่เลือก มุมมองนี้อ่านจากไฟล์นั้น จึงจะแสดงสำเนาทำงานแทนสถานะนั้น",
@@ -527,6 +717,11 @@
   "view.testsWith": "การทดสอบ · {view}",
   "range.all": "ทั้งหมด",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ ไฟล์หายไป {n} ไฟล์"
   },
   "range.missingTitle": "{date} เก่ากว่าสคีมาปัจจุบัน: {files} ไม่มีอยู่ที่นั่น มุมมองที่อ่านจากไฟล์นั้นจึงเป็นสีเทา เพราะไม่เช่นนั้นจะแสดงสำเนาทำงานภายใต้วันที่เก่า"

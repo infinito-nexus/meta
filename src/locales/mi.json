@@ -28,7 +28,11 @@
   "csp.reading": "E pānui ana i te meta/csp.yml o ia tūranga…",
   "csp.progress": "CSP: {done} o ngā tūranga {total}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} tuku motuhake i te kaupapahere taunoa, i whakapuakina e ngā tūranga {roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} tuku motuhake i te kaupapahere taunoa, i whakapuakina e ngā tūranga {roles}."
   },
   "todos.column.kind": "Tohu",
@@ -43,7 +47,11 @@
   "todos.failed": "Kāore te whakaata i whakautu: {message}",
   "todos.capped": "Ko ngā mea tuatahi anake kua rārangihia.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} tūemi tuwhera i roto i ngā kōnae {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} tūemi tuwhera i roto i ngā kōnae {files}."
   },
   "updates.column.state": "Tūnga",
@@ -61,7 +69,11 @@
   "updates.failed": "Kāore te whakaata i whakautu: {message}",
   "updates.asked": "I pātaitia i te {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} o ngā atahanga kua pine {total} he tūtohu hou ake tō rātou āhua anō.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} o ngā atahanga kua pine {total} he tūtohu hou ake tō rātou āhua anō."
   },
   "panel.filter": "Tātari",
@@ -147,7 +159,11 @@
   "status.scanning": "E matawai ana i ngā tūranga ...",
   "status.scanningAt": "E matawai ana i ngā tūranga i te {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "E uta ana i te meta o te {n} tūranga ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "E uta ana i te meta o ngā tūranga e {n} ..."
   },
   "status.loadingProgress": "E uta ana i te meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Kāore he whakaata ā-rohe, nō reira kāore he wāhi hei pānui tukunga.",
   "commits.noSource": "Kāore he mātāpuna kua tohua. Tīpakohia he peka i te tahua mātāpuna i raro.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} tukunga puta noa i te {n} tohutoro.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} tukunga puta noa i ngā tohutoro e {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} tukunga puta noa i te {n} tohutoro, i hanumitia mai i ngā rārangi e {rows} nā te mea he hītori kotahi tō ngā tohutoro.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} tukunga puta noa i ngā tohutoro e {n}, i hanumitia mai i ngā rārangi e {rows} nā te mea he hītori kotahi tō ngā tohutoro."
   },
   "commits.column.date": "Rā",
@@ -185,18 +209,30 @@
   "feed.noSource": "Kāore he mātāpuna kua tohua. Tīpakohia he pātaka i te tahua mātāpuna i raro.",
   "feed.noMirror": "Kāore he whakaata ā-rohe, nō reira kāore he rārangi mātāpuna hei pānui.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} o te {total} i tēnei matapihi, puta noa i te {n} pātaka.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} o te {total} i tēnei matapihi, puta noa i ngā pātaka e {n}."
   },
   "feed.failed": "I whakahoki a GitHub i te {status}.",
   "feed.anError": "me tētahi hapa",
   "loader.loading": "E uta ana …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Te whakahou e whai ake nei ā te {n} hēkona",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Te whakahou e whai ake nei ā te {n} hēkona"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "I hipa te whakahou whakamutunga kia tiakina te wāhanga o GitHub; te ngana e whai ake nei ā te {n} hēkona",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "I hipa te whakahou whakamutunga kia tiakina te wāhanga o GitHub; te ngana e whai ake nei ā te {n} hēkona"
   },
   "loader.menu.hint": "pāwhiri matau mō ngā kōwhiringa uta anō",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ngā rerenga katoa, ināianei",
   "loader.menu.interval": "Pātai anō aunoa",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ia {n} hēkona",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ia {n} hēkona"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ia {n} meneti",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ia {n} meneti"
   },
   "loader.menu.off": "kore rawa",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Uta anō te whārangi",
   "loader.overview.title": "E uta ana",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} e rere ana",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} e rere ana"
   },
   "loader.overview.none": "Kāore anō tētahi mea kia utaina.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Peka",
   "feed.filter.clear": "Ūkuia ngā tātari",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Ka toe te {n} i muri i ngā tātari.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Ka toe ngā {n} i muri i ngā tātari."
   },
   "security.source.advisories": "Ngā Tohutohu",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "whakatūpato",
   "warnings.level.notice": "pānui",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Puta noa i te rerenga {n}: {failure} hapa, {warning} whakatūpato, {notice} pānui.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Puta noa i ngā rerenga {n}: {failure} hapa, {warning} whakatūpato, {notice} pānui."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} o te mahi {n} kua pānuitia.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} o ngā mahi {n} kua pānuitia."
   },
   "warnings.noRun": "Kāore he rerenga rere mahi i tētahi o ngā peka kua tohua.",
@@ -294,7 +354,11 @@
   "security.state.refused": "kāore he uru",
   "security.state.failed": "i rahua",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} kitenga tuwhera i te {n} pātaka. Ko te āhua o nāianei ēnei, nō reira kāore te matapihi wā e pā ana.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} kitenga tuwhera i ngā pātaka e {n}. Ko te āhua o nāianei ēnei, nō reira kāore te matapihi wā e pā ana."
   },
   "security.withheld": "Kāore tēnei tūmau e tuku i tōna tohu uru mō ngā matohi Dependabot, matawai waehere, matawai muna hoki, nā te mea ka kitea e ia manuhiri; engari ka hono ia tatau ki GitHub. Ka taea e tētahi tauira tūmataiti te tautuhi i {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Kua pau ngā tono a GitHub mō tēnei hāora, nō reira kāore i taea te tuhi rārangi peka. Kua oti katoa te kōtuitui pāoka i runga. Tāpirihia he tohu uru ki te paewhiri tātari, whakawetohia rānei ngā rārangi peka i te paewhiri hoahoa kia whakapaua te tahua ki te kōtuitui anake.",
   "fork.refusedOther": "I whakahoki a GitHub i te {status} mō ngā hītori tukunga, nō reira kāore i taea te tuhi rārangi peka. Kua oti katoa te kōtuitui pāoka i runga.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} o te {n} tūtohu kua whakanohoia.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} o ngā tūtohu e {n} kua whakanohoia."
   },
   "fork.tagsOrphaned": "Kāore he rā o te tūtohu, nō reira ka utu tēnā o ērā atu i tētahi tono, ā, kāore te toenga o te wāhanga o te hāora e whakapaua ki tērā.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Huakina tētahi pātaka hei tuhi i ōna huarahi tukunga me ōna hanumitanga; kātahi ka whāiti te tuaka ki taua hītori.",
   "forks.reading": "E pānui ana i {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} pāoka tōtika o {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} ngā pāoka tōtika o {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} o ērā kua pāokatia anō; huakina kia hōhonu ake te hīkoi.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} o ērā kua pāokatia anō; huakina tētahi kia hōhonu ake te hīkoi."
   },
   "forks.leaves": "kāore tētahi o ērā i pāokatia anō, nō reira koinei te kōtuitui katoa.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Kōmaka piki",
   "matrix.sortDesc": "Kōmaka heke",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Wherahia ki te {n} tīwae noa",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Wherahia ki ngā tīwae noa e {n}"
   },
   "matrix.unfoldAll": "Wherahia katoa ngā {n} ({rare} onge)",
@@ -367,24 +447,44 @@
   "matrix.constant": "pūmau",
   "matrix.constantTitle": "He ōrite te uara o ia tūranga i konei",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rārangi",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ngā rārangi"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} o ngā rārangi e {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} o ngā rārangi e {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} o ngā tīwae e {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} o ngā tīwae e {all}."
   },
   "matrix.noteHelp": "Pāwhiria he pane hei kōmaka, shift-pāwhiri hei kōmaka mā te nui ake i te kotahi; tōia hei neke, tōia tōna tapa hei whakawhānui; pāwhiria he uara hei pānui katoa, pāwhiria he tūranga hei titi i tōna kāri.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Wherahia a {id} ki tōna {n} kī noa",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Wherahia a {id} ki ōna kī noa e {n}"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} o te {n} rārangi he uara tō",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} o ngā rārangi e {n} he uara tō"
   },
   "matrix.columnMenu": "Tahua tīwae",
@@ -427,15 +527,27 @@
   "resources.title": "Rauemi",
   "resources.toggleTitle": "ka tāpirihia te pūmahara, te rokiroki me ngā pids puta noa i ngā ratonga, ko te cpu te mōrahi. Pāwhiria hei wehewehe mō ia ratonga.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ratonga",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ngā ratonga"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} momo o ngā tūranga e {roles}. Ka tatauria te here ki te wāhi anake e whakahohe ana te momo, nō reira ka whakaatu te rārangi i ngā mea e whakatūria ana e taua momo.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} ngā momo o ngā tūranga e {roles}. Ka tatauria te here ki te wāhi anake e whakahohe ana te momo, nō reira ka whakaatu te rārangi i ngā mea e whakatūria ana e taua momo."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} here puta noa i ngā tūranga e {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} ngā here puta noa i ngā tūranga e {roles}."
   },
   "bond.title": "Tūtohi here",
@@ -465,11 +577,19 @@
   "tests.code.run": "rerenga",
   "tests.code.reading": "E pānui ana i te huinga…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} kōnae me ngā kēhi {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} ngā kōnae me ngā kēhi {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "I pūrongo te rerenga {run} mō te {n} o rātou.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "I pūrongo te rerenga {run} mō ngā {n} o rātou."
   },
   "tests.code.noCases": "Kāore i kitea he kēhi i tēnei kōnae.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "tērā pea i tēnei momo",
   "tests.note.noSort": "Kāore he INFINITO_DISCOVERY_SORT: kōkuhuna te default.env o te tāruatanga core (INFINITO_ENV_FILE) hei kōmaka mā te raupapa whakatū.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "I ahu mai te raupapa CI i konei i te {n} rārangi kua kitea, mā INFINITO_DISCOVERY_SORT. Ina ōrite, ka hoki ki te ingoa tūranga: ko te kī whakamutunga o taua tautuhinga he uara kotahi-wā ka tīkina e core i ia rerenga, kāore he mea e taea te whakaputa anō.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "I ahu mai te raupapa CI i konei i ngā rārangi e {n} kua kitea, mā INFINITO_DISCOVERY_SORT. Ina ōrite, ka hoki ki te ingoa tūranga: ko te kī whakamutunga o taua tautuhinga he uara kotahi-wā ka tīkina e core i ia rerenga, kāore he mea e taea te whakaputa anō."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "E whakaatu ana i te {n} rārangi me te kēti {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "E whakaatu ana i ngā rārangi e {n} me te kēti {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} rerenga CLI puta noa i ngā tūranga e {roles}. Ko te rārangi kotahi he rerenga kotahi o te files/test/test.sh o te tūranga i muri i te whakatūnga o taua momo. Kāore ngā whakamātautau CLI e whakapuaki haki <NAME>_SERVICE_ENABLED, nō reira kāore he ratonga e whakaweto; ka whakarārangi te tīwae env i ngā mea e whakapuakina ana e te tūranga.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} ngā rerenga CLI puta noa i ngā tūranga e {roles}. Ko te rārangi kotahi he rerenga kotahi o te files/test/test.sh o te tūranga i muri i te whakatūnga o taua momo. Kāore ngā whakamātautau CLI e whakapuaki haki <NAME>_SERVICE_ENABLED, nō reira kāore he ratonga e whakaweto; ka whakarārangi te tīwae env i ngā mea e whakapuakina ana e te tūranga."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} rerenga whakamātautau puta noa i ngā tūranga e {roles}. {runs} ka rere. {never} kāore rawa e rere nā te mea kua weto tētahi kēti i ia momo, {skipped} ka pekehia i tō rātou ake momo anake. {always} kāore rawa e tino mōhiotia nā te mea kāore he momo e whakatau ana i tō rātou kēti, {unknown} ka tuwhera i tō rātou ake momo anake. Ko te rārangi he whakamātautau kotahi i te momo kotahi.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} ngā rerenga whakamātautau puta noa i ngā tūranga e {roles}. {runs} ka rere. {never} kāore rawa e rere nā te mea kua weto tētahi kēti i ia momo, {skipped} ka pekehia i tō rātou ake momo anake. {always} kāore rawa e tino mōhiotia nā te mea kāore he momo e whakatau ana i tō rātou kēti, {unknown} ka tuwhera i tō rātou ake momo anake. Ko te rārangi he whakamātautau kotahi i te momo kotahi."
   },
   "tests.card.skip": "Ngā kēti peke",
@@ -518,7 +654,11 @@
   "tests.run.none": "kāore he rerenga",
   "tests.run.failed": "Kāore i taea te pānui i ngā rerenga: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} o te {n} rārangi i rere i te rerenga #{number}; kua whakapōuritia ērā atu.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} o ngā rārangi e {n} i rere i te rerenga #{number}; kua whakapōuritia ērā atu."
   },
   "tests.run.absent": "kāore i tēnei rerenga",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Huakina ki tētahi ripa hou",
   "filter.all": "katoa",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "rere run_after: {n} tūranga, {edges} hononga raupapa",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "rere run_after: {n} ngā tūranga, {edges} hononga raupapa"
   },
   "views.missing": "Kāore a {files} i te tīari i te rā kua tīpakohia. Ka pānui tēnei tirohanga i reira, nō reira ka whakaatu i te tāruatanga mahi, kaua i taua āhua.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Whakamātautau · {view}",
   "range.all": "katoa",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} kōnae kei te ngaro",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ngā kōnae kei te ngaro"
   },
   "range.missingTitle": "Nō mua a {date} i te hanganga o nāianei: kei te ngaro a {files} i reira. Kua kiwikiwitia ngā tirohanga e pānui ana i reira, nā te mea ki te kore ka whakaatu rātou i te tāruatanga mahi i raro i tētahi rā tawhito."

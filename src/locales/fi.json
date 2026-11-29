@@ -28,7 +28,11 @@
   "csp.reading": "Luetaan jokaisen roolin meta/csp.yml …",
   "csp.progress": "CSP: {done}/{total} roolia",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} poikkeus oletuskäytäntöön, ilmoitettu {roles} roolista.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} poikkeusta oletuskäytäntöön, ilmoitettu {roles} roolista."
   },
   "todos.column.kind": "Merkintä",
@@ -43,7 +47,11 @@
   "todos.failed": "Peili ei vastannut: {message}",
   "todos.capped": "Vain ensimmäiset niistä on lueteltu.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} avoin kohta {files} tiedostossa.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} avointa kohtaa {files} tiedostossa."
   },
   "updates.column.state": "Tila",
@@ -61,7 +69,11 @@
   "updates.failed": "Peili ei vastannut: {message}",
   "updates.asked": "Kysytty {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n}/{total} kiinnitetyllä levykuvalla on uudempi samanmuotoinen tagi.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n}/{total} kiinnitetyllä levykuvalla on uudempi samanmuotoinen tagi."
   },
   "panel.filter": "Suodatin",
@@ -147,7 +159,11 @@
   "status.scanning": "Tutkitaan rooleja ...",
   "status.scanningAt": "Tutkitaan rooleja päivältä {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ladataan {n} roolin metatietoja ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ladataan {n} roolin metatietoja ..."
   },
   "status.loadingProgress": "Ladataan metatietoja {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Paikallista peiliä ei ole, joten committeja ei voi lukea mistään.",
   "commits.noSource": "Lähdettä ei ole valittu. Valitse haara alla olevasta lähdevalikosta.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} committia, {n} viittaus.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} committia, {n} viittausta."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} committia, {n} viittaus; yhdistetty {rows} rivistä, koska viittauksilla on yhteistä historiaa.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} committia, {n} viittausta; yhdistetty {rows} rivistä, koska viittauksilla on yhteistä historiaa."
   },
   "commits.column.date": "Päivämäärä",
@@ -185,18 +209,30 @@
   "feed.noSource": "Lähdettä ei ole valittu. Valitse repositorio alla olevasta lähdevalikosta.",
   "feed.noMirror": "Paikallista peiliä ei ole, joten lähdeluetteloa ei voi lukea mistään.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside}/{total} tässä ikkunassa, {n} repositoriossa.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside}/{total} tässä ikkunassa, yhteensä {n} repositoriossa."
   },
   "feed.failed": "GitHub vastasi koodilla {status}.",
   "feed.anError": "virheellä",
   "loader.loading": "Ladataan …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Seuraava päivitys {n} sekunnin kuluttua",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Seuraava päivitys {n} sekunnin kuluttua"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Edellinen päivitys ohitettiin GitHubin kiintiön säästämiseksi; seuraava yritys {n} sekunnin kuluttua",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Edellinen päivitys ohitettiin GitHubin kiintiön säästämiseksi; seuraava yritys {n} sekunnin kuluttua"
   },
   "loader.menu.hint": "napsauta hiiren kakkospainikkeella nähdäksesi uudelleenlatausvalinnat",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Jokainen ajo, nyt",
   "loader.menu.interval": "Kysy automaattisesti uudelleen",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "{n} sekunnin välein",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} sekunnin välein"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "{n} minuutin välein",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} minuutin välein"
   },
   "loader.menu.off": "ei koskaan",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Lataa sivu uudelleen",
   "loader.overview.title": "Ladataan",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} käynnissä",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} käynnissä"
   },
   "loader.overview.none": "Mitään ei ole vielä ladattu.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Haara",
   "feed.filter.clear": "Tyhjennä suodattimet",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Suodattimien jälkeen jäljellä on {n}.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Suodattimien jälkeen jäljellä on {n}."
   },
   "security.source.advisories": "Tiedotteet",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "varoitus",
   "warnings.level.notice": "huomautus",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} ajossa: {failure} virhettä, {warning} varoitusta, {notice} huomautusta.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} ajossa: {failure} virhettä, {warning} varoitusta, {notice} huomautusta."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: luettu {done}/{n} työ.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: luettu {done}/{n} työtä."
   },
   "warnings.noRun": "Yhdelläkään valitulla haaralla ei ole työnkulun ajoa.",
@@ -294,7 +354,11 @@
   "security.state.refused": "ei pääsyä",
   "security.state.failed": "epäonnistui",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} avointa löydöstä {n} repositoriossa. Ne ovat nykytila, joten aikaikkuna ei koske niitä.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} avointa löydöstä yhteensä {n} repositoriossa. Ne ovat nykytila, joten aikaikkuna ei koske niitä."
   },
   "security.withheld": "Tämä palvelin ei lainaa tokeniaan Dependabotin, koodin skannauksen ja salaisuuksien skannauksen hälytyksiin, koska jokainen vierailija näkisi ne; jokainen luku linkittää sen sijaan GitHubiin. Yksityinen instanssi voi asettaa {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHubin pyynnöt ovat loppuneet tältä tunnilta, joten haarojen viivoja ei voitu piirtää. Yllä oleva forkkiverkosto on täydellinen. Lisää token suodatinpaneelissa tai poista haarojen viivat ulkoasupaneelissa käyttääksesi kiintiön pelkkään verkostoon.",
   "fork.refusedOther": "GitHub vastasi commit-historioihin koodilla {status}, joten haarojen viivoja ei voitu piirtää. Yllä oleva forkkiverkosto on täydellinen.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Sijoitettu {placed}/{n} tagista.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Sijoitettu {placed}/{n} tagista."
   },
   "fork.tagsOrphaned": "Tagilla ei ole päivämäärää, joten jokainen loput vaatisi pyynnön, johon tunnin jäljellä olevaa kiintiötä ei käytetä.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Avaa repositorio piirtääksesi sen commit-kaistat ja yhdistämiset; akseli kapenee silloin siihen historiaan.",
   "forks.reading": "Luetaan {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} suora forkki repositoriosta {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} suoraa forkkia repositoriosta {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} niistä on forkattu uudelleen; avaa se mennäksesi syvemmälle.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} niistä on forkattu uudelleen; avaa yksi mennäksesi syvemmälle."
   },
   "forks.leaves": "yhtäkään niistä ei ole forkattu uudelleen, joten tämä on koko verkosto.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Lajittele nousevasti",
   "matrix.sortDesc": "Lajittele laskevasti",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Avaa {n} yleiseksi sarakkeeksi",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Avaa {n} yleiseksi sarakkeeksi"
   },
   "matrix.unfoldAll": "Avaa kaikki {n} ({rare} harvinaista)",
@@ -367,24 +447,44 @@
   "matrix.constant": "vakio",
   "matrix.constantTitle": "Jokaisella roolilla on tässä sama arvo",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rivi",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} riviä"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n}/{total} riviä",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n}/{total} riviä"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n}/{all} saraketta.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n}/{all} saraketta."
   },
   "matrix.noteHelp": "Lajittele napsauttamalla otsikkoa, useamman mukaan vaihto-napsautuksella; siirrä vetämällä otsikkoa, levennä vetämällä sen reunaa; napsauta arvoa lukeaksesi sen kokonaan, napsauta roolia kiinnittääksesi sen kortin.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Avaa {id} sen {n} yleiseksi avaimeksi",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Avaa {id} sen {n} yleiseksi avaimeksi"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled}/{n} rivillä on arvo",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled}/{n} rivillä on arvo"
   },
   "matrix.columnMenu": "Sarakevalikko",
@@ -427,15 +527,27 @@
   "resources.title": "Resurssit",
   "resources.toggleTitle": "muisti, tallennustila ja pid:t lasketaan yhteen palveluiden yli, cpu on suurin arvo. Napsauta eritelläksesi ne palveluittain.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} palvelu",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} palvelua"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variantti {roles} roolista. Sidos lasketaan vain, jos variantti ottaa sen käyttöön, joten rivi näyttää, mitä kyseinen variantti ottaa käyttöön.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} varianttia {roles} roolista. Sidos lasketaan vain, jos variantti ottaa sen käyttöön, joten rivi näyttää, mitä kyseinen variantti ottaa käyttöön."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} sidos {roles} roolin kesken.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} sidosta {roles} roolin kesken."
   },
   "bond.title": "Sidosmatriisi",
@@ -465,11 +577,19 @@
   "tests.code.run": "ajo",
   "tests.code.reading": "Luetaan sarjaa…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} tiedosto, {cases} tapausta.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} tiedostoa, {cases} tapausta."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Ajo {run} raportoi niistä {n}.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Ajo {run} raportoi niistä {n}."
   },
   "tests.code.noCases": "Tästä tiedostosta ei löytynyt yhtään tapausta.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ehkä tässä variantissa",
   "tests.note.noSort": "Ei INFINITO_DISCOVERY_SORT-arvoa: liitä core-työkopion default.env (INFINITO_ENV_FILE) lajitellaksesi käyttöönottojärjestyksen mukaan.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI-järjestys johdettu tässä {n} löydetystä rivistä INFINITO_DISCOVERY_SORT-arvon mukaan. Tasatilanteet ratkaistaan roolin nimellä: määrityksen viimeinen avain on nonce, jonka core arpoo jokaiselle ajolle, eikä sitä voi toistaa.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI-järjestys johdettu tässä {n} löydetystä rivistä INFINITO_DISCOVERY_SORT-arvon mukaan. Tasatilanteet ratkaistaan roolin nimellä: määrityksen viimeinen avain on nonce, jonka core arpoo jokaiselle ajolle, eikä sitä voi toistaa."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Näytetään {n} rivi portilla {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Näytetään {n} riviä portilla {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-ajo {roles} roolissa. Yksi rivi on yksi roolin files/test/test.sh -ajo sen jälkeen, kun kyseinen variantti on otettu käyttöön. CLI-testit eivät määrittele <NAME>_SERVICE_ENABLED-lippuja, joten mikään palvelu ei kytke niitä pois; env-sarake luettelee, mitä rooli määrittelee.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-ajoa {roles} roolissa. Yksi rivi on yksi roolin files/test/test.sh -ajo sen jälkeen, kun kyseinen variantti on otettu käyttöön. CLI-testit eivät määrittele <NAME>_SERVICE_ENABLED-lippuja, joten mikään palvelu ei kytke niitä pois; env-sarake luettelee, mitä rooli määrittelee."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} testiajo {roles} roolissa. {runs} ajetaan. {never} ei ajeta koskaan, koska portti on pois päältä jokaisessa variantissa, {skipped} ohitetaan vain omassa variantissaan. {always} eivät ole koskaan varmoja, koska mikään variantti ei ratkaise niiden porttia, {unknown} ovat avoimia vain omassa variantissaan. Rivi on yksi testi yhdessä variantissa.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} testiajoa {roles} roolissa. {runs} ajetaan. {never} ei ajeta koskaan, koska portti on pois päältä jokaisessa variantissa, {skipped} ohitetaan vain omassa variantissaan. {always} eivät ole koskaan varmoja, koska mikään variantti ei ratkaise niiden porttia, {unknown} ovat avoimia vain omassa variantissaan. Rivi on yksi testi yhdessä variantissa."
   },
   "tests.card.skip": "Ohitusportit",
@@ -518,7 +654,11 @@
   "tests.run.none": "ei ajoa",
   "tests.run.failed": "Ajoja ei voitu lukea: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Ajossa #{number} ajettiin {ran}/{n} rivi; muut on himmennetty.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Ajossa #{number} ajettiin {ran}/{n} riviä; muut on himmennetty."
   },
   "tests.run.absent": "ei tässä ajossa",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Avaa uudessa välilehdessä",
   "filter.all": "kaikki",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after-kulku: {n} rooli, {edges} järjestyskaarta",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after-kulku: {n} roolia, {edges} järjestyskaarta"
   },
   "views.missing": "{files} ei ole olemassa valittuna päivänä. Tämä näkymä lukee siitä, joten se näyttäisi työkopion eikä sitä tilaa.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Testit · {view}",
   "range.all": "kaikki",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} tiedosto puuttuu",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} tiedostoa puuttuu"
   },
   "range.missingTitle": "{date} on nykyistä skeemaa vanhempi: {files} puuttuu siitä. Siitä lukevat näkymät on harmaannutettu, koska ne näyttäisivät muuten työkopion vanhan päivämäärän alla."

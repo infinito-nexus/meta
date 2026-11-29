@@ -28,7 +28,11 @@
   "csp.reading": "Ri khou vhala meta/csp.yml ya mushumo muṅwe na muṅwe …",
   "csp.progress": "CSP: {done} kha {total} mishumo",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Tshiphambano {n} kha mbekanyamaitele ya u thoma, mishumo {roles} yo tshi bula.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Ziphambano {n} kha mbekanyamaitele ya u thoma, mishumo {roles} yo zwi bula."
   },
   "todos.column.kind": "Tswayo",
@@ -43,7 +47,11 @@
   "todos.failed": "Khophi a yo ngo fhindula: {message}",
   "todos.capped": "Ndi zwa u thoma fhedzi zwo ṅwaliwaho.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Tshithu {n} tsho vulea kha faela {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Zwithu {n} zwo vulea kha faela {files}."
   },
   "updates.column.state": "Tshiimo",
@@ -61,7 +69,11 @@
   "updates.failed": "Khophi a yo ngo fhindula: {message}",
   "updates.asked": "Zwo vhudziswa nga {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} kha zwifanyiso zwa {total} zwo vhofhiwaho zwi na tag ntswa ya tshivhumbeo tshazwo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} kha zwifanyiso zwa {total} zwo vhofhiwaho zwi na tag ntswa ya tshivhumbeo tshazwo."
   },
   "panel.filter": "Tshisefo",
@@ -147,7 +159,11 @@
   "status.scanning": "Mishumo i khou sedzuluswa ...",
   "status.scanningAt": "Mishumo ya nga ḓuvha ḽa {date} i khou sedzuluswa ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Meta ya mushumo {n} i khou hwaliwa ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Meta ya mishumo {n} i khou hwaliwa ..."
   },
   "status.loadingProgress": "Meta i khou hwaliwa {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "A hu na khophi ya henefha, nga zwenezwo a hu na hune ra nga vhala tshanduko.",
   "commits.noSource": "A hu na vhubvo ho khethwaho. Khethani davhi kha menyu ya mabvo i re fhasi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Tshanduko {commits} kha ref {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Tshanduko {commits} kha refs {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Tshanduko {commits} kha ref {n}, dzo ṱanganywa u bva kha mitaladzi {rows} ngauri refs dzi kovhekana ḓivhazwakale.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Tshanduko {commits} kha refs {n}, dzo ṱanganywa u bva kha mitaladzi {rows} ngauri refs dzi kovhekana ḓivhazwakale."
   },
   "commits.column.date": "Ḓuvha",
@@ -185,18 +209,30 @@
   "feed.noSource": "A hu na vhubvo ho khethwaho. Khethani vhulungelo kha menyu ya mabvo i re fhasi.",
   "feed.noMirror": "A hu na khophi ya henefha, nga zwenezwo a hu na mutevhe wa mabvo wa u vhala.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} kha {total} kha tshino tshifhinga, kha vhulungelo {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} kha {total} kha tshino tshifhinga, kha vhulungelo {n}."
   },
   "feed.failed": "GitHub yo fhindula {status}.",
   "feed.anError": "na vhukhakhi",
   "loader.loading": "Zwi khou hwaliwa …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Mvusuluso i tevhelaho nga murahu ha sekhondo ya {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Mvusuluso i tevhelaho nga murahu ha sekhondo dza {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Mvusuluso wa u fhedza wo pfukiwa u itela u vhulunga tshipiḓa tsha GitHub; lingedzo ḽi tevhelaho nga murahu ha sekhondo ya {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Mvusuluso wa u fhedza wo pfukiwa u itela u vhulunga tshipiḓa tsha GitHub; lingedzo ḽi tevhelaho nga murahu ha sekhondo dza {n}"
   },
   "loader.menu.hint": "kiḽikani nga tshanḓa tsha u ḽa u itela khetho dza u hwala hafhu",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Tshimbidzo dzoṱhe, zwino",
   "loader.menu.interval": "Vhudzisa hafhu nga nḓila ya othomathiki",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sekhondo iṅwe na iṅwe ya {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "sekhondo dziṅwe na dziṅwe dza {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "minithi iṅwe na iṅwe ya {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "minithi dziṅwe na dziṅwe dza {n}"
   },
   "loader.menu.off": "na luthihi",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Hwala hafhu siaṱari",
   "loader.overview.title": "Zwi khou hwaliwa",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} zwi khou tshimbila",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} zwi khou tshimbila"
   },
   "loader.overview.none": "A hu na tshe tsha hwaliwa zwazwino.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Tavhi",
   "feed.filter.clear": "Bvisa zwisefo",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Ho sala {n} nga murahu ha zwisefo.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Ho sala {n} nga murahu ha zwisefo."
   },
   "security.source.advisories": "Nyeletshedzo",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "tsevhiso",
   "warnings.level.notice": "notsi",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Kha tshimbidzo ya {n}: vhukhakhi {failure}, tsevhiso {warning}, notsi {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Kha tshimbidzo dza {n}: vhukhakhi {failure}, tsevhiso {warning}, notsi {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} kha mushumo wa {n} wo vhalwa.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} kha mishumo ya {n} yo vhalwa."
   },
   "warnings.noRun": "A hu na tavhi ḽo swayiwaho ḽi re na tshimbidzo ya maitele a mushumo.",
@@ -294,7 +354,11 @@
   "security.state.refused": "a hu na ndaela",
   "security.state.failed": "zwo kundelwa",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Zwo wanalaho zwi re {open} zwo vulea kha vhulungelo {n}. Ndi tshiimo tsha zwino, nga zwenezwo tshifhinga tsho nangiwaho a tshi shumi.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Zwo wanalaho zwi re {open} zwo vulea kha vhulungelo {n}. Ndi tshiimo tsha zwino, nga zwenezwo tshifhinga tsho nangiwaho a tshi shumi."
   },
   "security.withheld": "Ino seva a i adzimi thokheni yayo kha tsevhiso dza Dependabot, dza u ṱolisisa khoudu na dza u ṱolisisa zwiphiri, ngauri mudalani muṅwe na muṅwe o vha a tshi ḓo dzi vhona; tshivhalo tshiṅwe na tshiṅwe tshi ṱumanya na GitHub. Tshiimiswa tsha tshiphiri tshi nga vhea {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub yo fhelelwa nga khumbelo dza ino awara, nga zwenezwo a ho ngo kona u olwa mitevhe ya matavhi. Netiweke ya fork i re nṱha yo fhelela. Engedzani thokheni kha phanele ya tshisefo, kana ni thivhe mitevhe ya matavhi kha phanele ya tshivhumbeo u itela u shumisa mugaganyagwama kha netiweke fhedzi.",
   "fork.refusedOther": "GitHub yo fhindula {status} kha ḓivhazwakale ya tshanduko, nga zwenezwo a ho ngo kona u olwa mitevhe ya matavhi. Netiweke ya fork i re nṱha yo fhelela.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Thegi {placed} kha {n} yo vhewa.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Thegi {placed} kha {n} dzo vhewa."
   },
   "fork.tagsOrphaned": "Thegi a i na ḓuvha, nga zwenezwo iṅwe na iṅwe ya dzo salaho yo vha i tshi ḓo ṱoḓa khumbelo, ine tshipiḓa tsho salaho tsha awara tsha sa shumiswe khayo.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Vulani vhulungelo u itela u ola nḓila dza tshanduko na u ṱanganywa hadzo; nga murahu aksisi i ḓo ṱukufhala u swika kha yeneyo ḓivhazwakale.",
   "forks.reading": "Ri khou vhala {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork {n} ya tshayo ya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Fork {n} dza tshayo dza {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} kha dzenedzo yo forkiwa hafhu; i vuleni u dzhena nga ngomu.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} kha dzenedzo dzo forkiwa hafhu; vulani nthihi u dzhena nga ngomu."
   },
   "forks.leaves": "a hu na na nthihi yadzo yo forkiwaho hafhu, nga zwenezwo iyi ndi netiweke yoṱhe.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Dzudzanya u bva fhasi u ya nṱha",
   "matrix.sortDesc": "Dzudzanya u bva nṱha u ya fhasi",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Andadza kha kholomu {n} i ḓoweleaho",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Andadza kha kholomu {n} dzi ḓoweleaho"
   },
   "matrix.unfoldAll": "Andadza dzoṱhe {n} ({rare} dzi sa wanali)",
@@ -367,24 +447,44 @@
   "matrix.constant": "a i shanduki",
   "matrix.constantTitle": "Mushumo muṅwe na muṅwe u na ndeme i fanaho fhano",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "mutaladzi {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "mitaladzi {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} kha mitaladzi {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} kha mitaladzi {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} kha kholomu {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} kha kholomu {all}."
   },
   "matrix.noteHelp": "Kiḽikani kha ṱhoho u dzudzanya, kiḽikani na shift u dzudzanya nga zwi fhiraho tshithihi; i kokodzeni u i sudzulusa, kokodzani mulomo wayo u i hudza; kiḽikani kha ndeme u i vhala yoṱhe, kiḽikani kha mushumo u khwaṱhisa karaṱa yawo.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Andadza {id} kha khii yayo {n} i ḓoweleaho",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Andadza {id} kha khii dzayo {n} dzi ḓoweleaho"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Mitaladzi {filled} kha {n} i na ndeme",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Mitaladzi {filled} kha {n} i na ndeme"
   },
   "matrix.columnMenu": "Menyu ya kholomu",
@@ -427,15 +527,27 @@
   "resources.title": "Zwiko",
   "resources.toggleTitle": "muhumbulo, tshivhulungelo na pids zwi ṱanganyiswa kha tshumelo dzoṱhe, cpu ndi ya nṱhesa. Kiḽikani u zwi khethekanya nga tshumelo.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "tshumelo {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "tshumelo {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Tshaka {n} ya mishumo {roles}. Vhushaka vhu vhalwa fhedzi hune tshaka ya vhu tendela, nga zwenezwo mutaladzi u sumbedza zwine yeneyo tshaka ya zwi vhea.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Dzitshaka {n} dza mishumo {roles}. Vhushaka vhu vhalwa fhedzi hune tshaka ya vhu tendela, nga zwenezwo mutaladzi u sumbedza zwine yeneyo tshaka ya zwi vhea."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Vhushaka {n} kha mishumo {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Vhushaka {n} kha mishumo {roles}."
   },
   "bond.title": "Thebulu ya vhushaka",
@@ -465,11 +577,19 @@
   "tests.code.run": "tshimbidzo",
   "tests.code.reading": "Ri khou vhala ndingo…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Faela ya {n} na mafhungo a {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Dzifaela dza {n} na mafhungo a {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Tshimbidzo {run} yo vhiga nga ha {n} dzazwo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Tshimbidzo {run} yo vhiga nga ha {n} dzazwo."
   },
   "tests.code.noCases": "A hu na mafhungo o wanalaho kha ino faela.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "zwi nga itea kha iyi tshaka",
   "tests.note.noSort": "A hu na INFINITO_DISCOVERY_SORT: ṱumanyani default.env ya khophi ya core (INFINITO_ENV_FILE) u itela u dzudzanya nga nzudzanyo ya u vhea.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Nzudzanyo ya CI yo bviswa fhano kha mutaladzi {n} wo wanalaho, nga INFINITO_DISCOVERY_SORT. Zwi linganaho zwi humela kha dzina ḽa mushumo: khii ya u fhedza ya iyo spec ndi nonce ine core ya i khetha nga tshimbidzo iṅwe na iṅwe, ine a hu na tshine tsha nga i dovholola.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Nzudzanyo ya CI yo bviswa fhano kha mitaladzi {n} yo wanalaho, nga INFINITO_DISCOVERY_SORT. Zwi linganaho zwi humela kha dzina ḽa mushumo: khii ya u fhedza ya iyo spec ndi nonce ine core ya i khetha nga tshimbidzo iṅwe na iṅwe, ine a hu na tshine tsha nga i dovholola."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ri khou sumbedza mutaladzi {n} u re na khoro {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ri khou sumbedza mitaladzi {n} i re na khoro {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Tshimbidzo {n} ya CLI kha mishumo {roles}. Mutaladzi muthihi ndi tshimbidzo nthihi ya files/test/test.sh ya mushumo musi yeneyo tshaka yo vhewa. Ndingo dza CLI a dzi ḓivhadzi mifulaga ya <NAME>_SERVICE_ENABLED, nga zwenezwo a hu na tshumelo i i thivhaho; kholomu ya env i sumbedza zwine mushumo wa zwi ḓivhadza.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Tshimbidzo {n} dza CLI kha mishumo {roles}. Mutaladzi muthihi ndi tshimbidzo nthihi ya files/test/test.sh ya mushumo musi yeneyo tshaka yo vhewa. Ndingo dza CLI a dzi ḓivhadzi mifulaga ya <NAME>_SERVICE_ENABLED, nga zwenezwo a hu na tshumelo i i thivhaho; kholomu ya env i sumbedza zwine mushumo wa zwi ḓivhadza."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Tshimbidzo {n} ya ndingo kha mishumo {roles}. {runs} dzi a shuma. {never} a dzi vhuyi dza shuma ngauri khoro yo thivhiwa kha tshaka iṅwe na iṅwe, {skipped} dzi a pfukiwa kha tshaka yadzo fhedzi. {always} a dzi vhuyi dza khwaṱha ngauri a hu na tshaka i tiaho khoro yadzo, {unknown} dzo vuleya kha tshaka yadzo fhedzi. Mutaladzi muthihi ndi ndingo nthihi kha tshaka nthihi.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Tshimbidzo {n} dza ndingo kha mishumo {roles}. {runs} dzi a shuma. {never} a dzi vhuyi dza shuma ngauri khoro yo thivhiwa kha tshaka iṅwe na iṅwe, {skipped} dzi a pfukiwa kha tshaka yadzo fhedzi. {always} a dzi vhuyi dza khwaṱha ngauri a hu na tshaka i tiaho khoro yadzo, {unknown} dzo vuleya kha tshaka yadzo fhedzi. Mutaladzi muthihi ndi ndingo nthihi kha tshaka nthihi."
   },
   "tests.card.skip": "Khoro dza skip",
@@ -518,7 +654,11 @@
   "tests.run.none": "a hu na tshimbidzo",
   "tests.run.failed": "A ro ngo kona u vhala tshimbidzo: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} kha mutaladzi wa {n} wo shuma kha tshimbidzo #{number}; miṅwe yo swiswiswa.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} kha mitaladzi ya {n} yo shuma kha tshimbidzo #{number}; miṅwe yo swiswiswa."
   },
   "tests.run.absent": "a si kha iyi tshimbidzo",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Vula kha thebu ntswa",
   "filter.all": "zwoṱhe",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "Mueleo wa run_after: mushumo {n}, zwiṱumani zwa nzudzanyo {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "Mueleo wa run_after: mishumo {n}, zwiṱumani zwa nzudzanyo {edges}"
   },
   "views.missing": "{files} a i ho nga ḓuvha ḽo khethwaho. Iyi mbonalo i vhala khayo, nga zwenezwo i nga sumbedza khophi ya mushumo nṱhani ha tshenetsho tshiimo.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Ndingo · {view}",
   "range.all": "zwoṱhe",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ faela {n} a i ho",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ faela {n} a dzi ho"
   },
   "range.missingTitle": "{date} ndi ya kale u fhira sikhimu ya zwino: {files} a i ho henefho. Mbonalo dzi vhalaho khayo dzo swifhadzwa, ngauri arali zwi si nga u ralo dzi nga sumbedza khophi ya mushumo nga fhasi ha ḓuvha ḽa kale."

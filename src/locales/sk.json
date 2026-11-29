@@ -28,7 +28,9 @@
   "csp.reading": "Číta sa meta/csp.yml každej roly …",
   "csp.progress": "CSP: {done} z {total} rol",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} výnimka z predvolenej politiky, deklarovaná {roles} rolami.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
     "few": "{n} výnimky z predvolenej politiky, deklarované {roles} rolami.",
     "many": "{n} výnimky z predvolenej politiky, deklarovanej {roles} rolami.",
     "other": "{n} výnimiek z predvolenej politiky, deklarovaných {roles} rolami."
@@ -45,7 +47,9 @@
   "todos.failed": "Zrkadlo neodpovedalo: {message}",
   "todos.capped": "Uvedené sú len prvé z nich.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} otvorená položka v {files} súboroch.",
+    "two": "{n} open items across {files} files.",
     "few": "{n} otvorené položky v {files} súboroch.",
     "many": "{n} otvorenej položky v {files} súboroch.",
     "other": "{n} otvorených položiek v {files} súboroch."
@@ -65,7 +69,9 @@
   "updates.failed": "Zrkadlo neodpovedalo: {message}",
   "updates.asked": "Dopytované {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} z {total} pripnutých obrazov má novší tag vlastného tvaru.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
     "few": "{n} z {total} pripnutých obrazov majú novší tag vlastného tvaru.",
     "many": "{n} z {total} pripnutých obrazov má novší tag vlastného tvaru.",
     "other": "{n} z {total} pripnutých obrazov má novší tag vlastného tvaru."
@@ -153,7 +159,9 @@
   "status.scanning": "Prehľadávajú sa roly ...",
   "status.scanningAt": "Prehľadávajú sa roly k {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Načítavajú sa metadáta: {n} rola ...",
+    "two": "Loading meta of {n} roles ...",
     "few": "Načítavajú sa metadáta: {n} roly ...",
     "many": "Načítavajú sa metadáta: {n} roly ...",
     "other": "Načítavajú sa metadáta: {n} rolí ..."
@@ -165,13 +173,17 @@
   "commits.noMirror": "Nie je k dispozícii lokálne zrkadlo, takže niet odkiaľ čítať commity.",
   "commits.noSource": "Nie je zaškrtnutý žiadny zdroj. Vyberte vetvu v ponuke zdrojov nižšie.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commitov z {n} referencie.",
+    "two": "{commits} commits across {n} refs.",
     "few": "{commits} commitov z {n} referencií.",
     "many": "{commits} commitov z {n} referencie.",
     "other": "{commits} commitov z {n} referencií."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commitov z {n} referencie, zlúčených z {rows} riadkov, pretože referencie zdieľajú históriu.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "few": "{commits} commitov z {n} referencií, zlúčených z {rows} riadkov, pretože referencie zdieľajú históriu.",
     "many": "{commits} commitov z {n} referencie, zlúčených z {rows} riadkov, pretože referencie zdieľajú históriu.",
     "other": "{commits} commitov z {n} referencií, zlúčených z {rows} riadkov, pretože referencie zdieľajú históriu."
@@ -197,7 +209,9 @@
   "feed.noSource": "Nie je zaškrtnutý žiadny zdroj. Vyberte repozitár v ponuke zdrojov nižšie.",
   "feed.noMirror": "Nie je k dispozícii lokálne zrkadlo, takže niet zoznamu zdrojov na čítanie.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} z {total} v tomto okne, z {n} repozitára.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
     "few": "{inside} z {total} v tomto okne, z {n} repozitárov.",
     "many": "{inside} z {total} v tomto okne, z {n} repozitára.",
     "other": "{inside} z {total} v tomto okne, z {n} repozitárov."
@@ -206,13 +220,17 @@
   "feed.anError": "s chybou",
   "loader.loading": "Načítava sa …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Ďalšie obnovenie o {n} sekundu",
+    "two": "Next refresh in {n} seconds",
     "few": "Ďalšie obnovenie o {n} sekundy",
     "many": "Ďalšie obnovenie o {n} sekundy",
     "other": "Ďalšie obnovenie o {n} sekúnd"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Posledné obnovenie bolo vynechané, aby sa šetrila kvóta GitHubu; ďalší pokus o {n} sekundu",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "few": "Posledné obnovenie bolo vynechané, aby sa šetrila kvóta GitHubu; ďalší pokus o {n} sekundy",
     "many": "Posledné obnovenie bolo vynechané, aby sa šetrila kvóta GitHubu; ďalší pokus o {n} sekundy",
     "other": "Posledné obnovenie bolo vynechané, aby sa šetrila kvóta GitHubu; ďalší pokus o {n} sekúnd"
@@ -223,13 +241,17 @@
   "loader.menu.all": "Všetky behy, teraz",
   "loader.menu.interval": "Pýtať sa znova automaticky",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "každú {n} sekundu",
+    "two": "every {n} seconds",
     "few": "každé {n} sekundy",
     "many": "každých {n} sekundy",
     "other": "každých {n} sekúnd"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "každú {n} minútu",
+    "two": "every {n} minutes",
     "few": "každé {n} minúty",
     "many": "každých {n} minúty",
     "other": "každých {n} minút"
@@ -240,7 +262,9 @@
   "loader.menu.page": "Znovu načítať stránku",
   "loader.overview.title": "Načítavanie",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} beží",
+    "two": "{n} running",
     "few": "{n} bežia",
     "many": "{n} beží",
     "other": "{n} beží"
@@ -274,7 +298,9 @@
   "feed.filter.branch": "Vetva",
   "feed.filter.clear": "Zrušiť filtre",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Po filtroch zostáva {n} beh.",
+    "two": "{n} are left after the filters.",
     "few": "Po filtroch zostávajú {n} behy.",
     "many": "Po filtroch zostáva {n} behu.",
     "other": "Po filtroch zostáva {n} behov."
@@ -299,13 +325,17 @@
   "warnings.level.warning": "varovanie",
   "warnings.level.notice": "poznámka",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Za {n} beh: {failure} chýb, {warning} varovaní, {notice} poznámok.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "few": "Za {n} behy: {failure} chýb, {warning} varovaní, {notice} poznámok.",
     "many": "Za {n} behu: {failure} chýb, {warning} varovaní, {notice} poznámok.",
     "other": "Za {n} behov: {failure} chýb, {warning} varovaní, {notice} poznámok."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: prečítaná {done} z {n} úlohy.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
     "few": "{repo} {run}: prečítané {done} zo {n} úloh.",
     "many": "{repo} {run}: prečítané {done} z {n} úlohy.",
     "other": "{repo} {run}: prečítané {done} z {n} úloh."
@@ -324,7 +354,9 @@
   "security.state.refused": "bez prístupu",
   "security.state.failed": "zlyhalo",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} otvorených nálezov v {n} repozitári. Ide o aktuálny stav, preto sa časové okno neuplatňuje.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "few": "{open} otvorených nálezov v {n} repozitároch. Ide o aktuálny stav, preto sa časové okno neuplatňuje.",
     "many": "{open} otvorených nálezov v {n} repozitára. Ide o aktuálny stav, preto sa časové okno neuplatňuje.",
     "other": "{open} otvorených nálezov v {n} repozitároch. Ide o aktuálny stav, preto sa časové okno neuplatňuje."
@@ -355,7 +387,9 @@
   "fork.refusedExhausted": "GitHubu na túto hodinu došli požiadavky, takže sa nedali nakresliť žiadne čiary vetiev. Sieť forkov vyššie je úplná. Pridajte token v paneli filtra alebo vypnite čiary vetiev v paneli vzhľadu, aby sa rozpočet minul len na sieť.",
   "fork.refusedOther": "GitHub odpovedal {status} na históriu commitov, takže sa nedali nakresliť žiadne čiary vetiev. Sieť forkov vyššie je úplná.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Umiestnené: {placed} z {n} značky.",
+    "two": "{placed} of {n} tags placed.",
     "few": "Umiestnené: {placed} z {n} značiek.",
     "many": "Umiestnené: {placed} z {n} značky.",
     "other": "Umiestnené: {placed} z {n} značiek."
@@ -366,13 +400,17 @@
   "fork.axisWhole": "{axis}. Otvorte repozitár, aby sa nakreslili jeho dráhy commitov a zlúčenia; os sa potom zúži na túto históriu.",
   "forks.reading": "Číta sa {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} priamy fork repozitára {repo}.",
+    "two": "{n} direct forks of {repo}.",
     "few": "{n} priame forky repozitára {repo}.",
     "many": "{n} priameho forku repozitára {repo}.",
     "other": "{n} priamych forkov repozitára {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} z nich má ďalší fork; otvorte ho a choďte hlbšie.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
     "few": "{n} z nich majú ďalšie forky; otvorte jeden a choďte hlbšie.",
     "many": "{n} z nich má ďalšie forky; otvorte jeden a choďte hlbšie.",
     "other": "{n} z nich má ďalšie forky; otvorte jeden a choďte hlbšie."
@@ -393,7 +431,9 @@
   "matrix.sortAsc": "Zoradiť vzostupne",
   "matrix.sortDesc": "Zoradiť zostupne",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Rozbaliť na {n} bežný stĺpec",
+    "two": "Unfold into {n} common columns",
     "few": "Rozbaliť na {n} bežné stĺpce",
     "many": "Rozbaliť na {n} bežného stĺpca",
     "other": "Rozbaliť na {n} bežných stĺpcov"
@@ -407,32 +447,42 @@
   "matrix.constant": "konštantné",
   "matrix.constantTitle": "Každá rola tu má rovnakú hodnotu",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} riadok",
+    "two": "{n} rows",
     "few": "{n} riadky",
     "many": "{n} riadka",
     "other": "{n} riadkov"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} z {total} riadkov",
+    "two": "{n} of {total} rows",
     "few": "{n} z {total} riadkov",
     "many": "{n} z {total} riadkov",
     "other": "{n} z {total} riadkov"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} z {all} stĺpcov.",
+    "two": "{n} of {all} columns.",
     "few": "{n} z {all} stĺpcov.",
     "many": "{n} z {all} stĺpcov.",
     "other": "{n} z {all} stĺpcov."
   },
   "matrix.noteHelp": "Kliknutím na hlavičku zoradíte, Shift+kliknutím zoradíte podľa viacerých; ťahaním ju presuniete, ťahaním jej okraja ju rozšírite; kliknutím na hodnotu ju prečítate celú, kliknutím na rolu pripnete jej kartu.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Rozbaliť {id} na jeho {n} bežný kľúč",
+    "two": "Unfold {id} into its {n} common keys",
     "few": "Rozbaliť {id} na jeho {n} bežné kľúče",
     "many": "Rozbaliť {id} na jeho {n} bežného kľúča",
     "other": "Rozbaliť {id} na jeho {n} bežných kľúčov"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Hodnotu má {filled} z {n} riadka",
+    "two": "{filled} of {n} rows carry a value",
     "few": "Hodnotu má {filled} z {n} riadkov",
     "many": "Hodnotu má {filled} z {n} riadka",
     "other": "Hodnotu má {filled} z {n} riadkov"
@@ -477,19 +527,25 @@
   "resources.title": "Prostriedky",
   "resources.toggleTitle": "mem, úložisko a pids sa sčítavajú cez služby, cpu je maximum. Kliknutím ich rozpíšete podľa služieb.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} služba",
+    "two": "{n} services",
     "few": "{n} služby",
     "many": "{n} služby",
     "other": "{n} služieb"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variant z {roles} rolí. Väzba sa počíta len tam, kde ju variant zapína, takže riadok ukazuje, čo daný variant nasadzuje.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "few": "{n} varianty z {roles} rolí. Väzba sa počíta len tam, kde ju variant zapína, takže riadok ukazuje, čo daný variant nasadzuje.",
     "many": "{n} variantu z {roles} rolí. Väzba sa počíta len tam, kde ju variant zapína, takže riadok ukazuje, čo daný variant nasadzuje.",
     "other": "{n} variantov z {roles} rolí. Väzba sa počíta len tam, kde ju variant zapína, takže riadok ukazuje, čo daný variant nasadzuje."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} väzba naprieč {roles} rolami.",
+    "two": "{n} bonds across {roles} roles.",
     "few": "{n} väzby naprieč {roles} rolami.",
     "many": "{n} väzby naprieč {roles} rolami.",
     "other": "{n} väzieb naprieč {roles} rolami."
@@ -521,13 +577,17 @@
   "tests.code.run": "beh",
   "tests.code.reading": "Číta sa testovacia sada…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} súbor s {cases} prípadmi.",
+    "two": "{n} files with {cases} cases.",
     "few": "{n} súbory s {cases} prípadmi.",
     "many": "{n} súboru s {cases} prípadmi.",
     "other": "{n} súborov s {cases} prípadmi."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Beh {run} ich nahlásil {n}.",
+    "two": "Run {run} reported on {n} of them.",
     "few": "Beh {run} ich nahlásil {n}.",
     "many": "Beh {run} ich nahlásil {n}.",
     "other": "Beh {run} ich nahlásil {n}."
@@ -542,25 +602,33 @@
   "tests.gates.unknown": "možno v tomto variante",
   "tests.note.noSort": "Chýba INFINITO_DISCOVERY_SORT: pripojte default.env z checkoutu core (INFINITO_ENV_FILE), aby sa dalo zoradiť podľa poradia nasadenia.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Poradie CI odvodené tu z {n} objaveného riadka podľa INFINITO_DISCOVERY_SORT. Pri zhode rozhoduje názov roly: posledný kľúč tejto špecifikácie je nonce, ktorý core losuje pri každom behu, a ten nič nezreprodukuje.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "few": "Poradie CI odvodené tu z {n} objavených riadkov podľa INFINITO_DISCOVERY_SORT. Pri zhode rozhoduje názov roly: posledný kľúč tejto špecifikácie je nonce, ktorý core losuje pri každom behu, a ten nič nezreprodukuje.",
     "many": "Poradie CI odvodené tu z {n} objaveného riadka podľa INFINITO_DISCOVERY_SORT. Pri zhode rozhoduje názov roly: posledný kľúč tejto špecifikácie je nonce, ktorý core losuje pri každom behu, a ten nič nezreprodukuje.",
     "other": "Poradie CI odvodené tu z {n} objavených riadkov podľa INFINITO_DISCOVERY_SORT. Pri zhode rozhoduje názov roly: posledný kľúč tejto špecifikácie je nonce, ktorý core losuje pri každom behu, a ten nič nezreprodukuje."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Zobrazuje sa {n} riadok s bránou {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
     "few": "Zobrazujú sa {n} riadky s bránou {gate}.",
     "many": "Zobrazuje sa {n} riadka s bránou {gate}.",
     "other": "Zobrazuje sa {n} riadkov s bránou {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} beh CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru files/test/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "few": "{n} behy CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru files/test/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
     "many": "{n} behu CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru files/test/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
     "other": "{n} behov CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru files/test/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} beh testu naprieč {roles} rolami. Beží: {runs}. Nikdy nebeží, lebo brána je vypnutá v každom variante: {never}; preskočené len vo vlastnom variante: {skipped}. Nikdy isté, lebo žiadny variant nerozhodne ich bránu: {always}; otvorené len vo vlastnom variante: {unknown}. Riadok je jeden test v jednom variante.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "few": "{n} behy testov naprieč {roles} rolami. Beží: {runs}. Nikdy nebeží, lebo brána je vypnutá v každom variante: {never}; preskočené len vo vlastnom variante: {skipped}. Nikdy isté, lebo žiadny variant nerozhodne ich bránu: {always}; otvorené len vo vlastnom variante: {unknown}. Riadok je jeden test v jednom variante.",
     "many": "{n} behu testov naprieč {roles} rolami. Beží: {runs}. Nikdy nebeží, lebo brána je vypnutá v každom variante: {never}; preskočené len vo vlastnom variante: {skipped}. Nikdy isté, lebo žiadny variant nerozhodne ich bránu: {always}; otvorené len vo vlastnom variante: {unknown}. Riadok je jeden test v jednom variante.",
     "other": "{n} behov testov naprieč {roles} rolami. Beží: {runs}. Nikdy nebeží, lebo brána je vypnutá v každom variante: {never}; preskočené len vo vlastnom variante: {skipped}. Nikdy isté, lebo žiadny variant nerozhodne ich bránu: {always}; otvorené len vo vlastnom variante: {unknown}. Riadok je jeden test v jednom variante."
@@ -586,7 +654,9 @@
   "tests.run.none": "žiadny beh",
   "tests.run.failed": "Behy sa nepodarilo prečítať: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "V behu #{number} bežalo {ran} z {n} riadku; ostatné sú stlmené.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "few": "V behu #{number} bežalo {ran} z {n} riadkov; ostatné sú stlmené.",
     "many": "V behu #{number} bežalo {ran} z {n} riadku; ostatné sú stlmené.",
     "other": "V behu #{number} bežalo {ran} z {n} riadkov; ostatné sú stlmené."
@@ -608,13 +678,17 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
@@ -631,7 +705,9 @@
   "tests.viewer.open": "Otvoriť na novej karte",
   "filter.all": "všetko",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "tok run_after: {n} rola, {edges} hrán poradia",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
     "few": "tok run_after: {n} roly, {edges} hrán poradia",
     "many": "tok run_after: {n} roly, {edges} hrán poradia",
     "other": "tok run_after: {n} rolí, {edges} hrán poradia"
@@ -641,7 +717,9 @@
   "view.testsWith": "Testy · {view}",
   "range.all": "všetko",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ chýba {n} súbor",
+    "two": "⚠ {n} files missing",
     "few": "⚠ chýbajú {n} súbory",
     "many": "⚠ chýba {n} súboru",
     "other": "⚠ chýba {n} súborov"

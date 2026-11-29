@@ -28,7 +28,11 @@
   "csp.reading": "ஒவ்வொரு பாத்திரத்தின் meta/csp.yml படிக்கிறது …",
   "csp.progress": "CSP: {total} பாத்திரங்களில் {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "இயல்புநிலைக் கொள்கையில் {n} விதிவிலக்கு, {roles} பாத்திரங்கள் அறிவித்தன.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "இயல்புநிலைக் கொள்கையில் {n} விதிவிலக்குகள், {roles} பாத்திரங்கள் அறிவித்தன."
   },
   "todos.column.kind": "குறி",
@@ -43,7 +47,11 @@
   "todos.failed": "மிரர் பதிலளிக்கவில்லை: {message}",
   "todos.capped": "அவற்றில் முதலானவை மட்டுமே பட்டியலிடப்பட்டுள்ளன.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} கோப்புகளில் {n} திறந்த உருப்படி.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} கோப்புகளில் {n} திறந்த உருப்படிகள்."
   },
   "updates.column.state": "நிலை",
@@ -61,7 +69,11 @@
   "updates.failed": "மிரர் பதிலளிக்கவில்லை: {message}",
   "updates.asked": "{date} அன்று கேட்கப்பட்டது.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "பின் செய்த {total} இமேஜ்களில் {n} தனது வடிவத்தின் புதிய குறிச்சொல்லைக் கொண்டுள்ளன.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "பின் செய்த {total} இமேஜ்களில் {n} தனது வடிவத்தின் புதிய குறிச்சொல்லைக் கொண்டுள்ளன."
   },
   "panel.filter": "வடிகட்டி",
@@ -147,7 +159,11 @@
   "status.scanning": "பாத்திரங்களை வருடுகிறது ...",
   "status.scanningAt": "{date} இல் பாத்திரங்களை வருடுகிறது ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} பாத்திரத்தின் மெட்டா ஏற்றப்படுகிறது ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} பாத்திரங்களின் மெட்டா ஏற்றப்படுகிறது ..."
   },
   "status.loadingProgress": "மெட்டா ஏற்றப்படுகிறது {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "உள்ளூர் மிரர் இல்லை, எனவே கமிட்களைப் படிக்க எதுவும் இல்லை.",
   "commits.noSource": "எந்த மூலமும் தேர்வு செய்யப்படவில்லை. கீழே உள்ள மூலங்கள் பட்டியலில் ஒரு கிளையைத் தேர்ந்தெடுக்கவும்.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} குறிப்பில் {commits} கமிட்கள்.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} குறிப்புகளில் {commits} கமிட்கள்."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} குறிப்பில் {commits} கமிட்கள், குறிப்புகள் வரலாற்றைப் பகிர்வதால் {rows} வரிசைகளிலிருந்து இணைக்கப்பட்டன.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} குறிப்புகளில் {commits} கமிட்கள், குறிப்புகள் வரலாற்றைப் பகிர்வதால் {rows} வரிசைகளிலிருந்து இணைக்கப்பட்டன."
   },
   "commits.column.date": "தேதி",
@@ -185,18 +209,30 @@
   "feed.noSource": "எந்த மூலமும் தேர்வு செய்யப்படவில்லை. கீழே உள்ள மூலங்கள் பட்டியலில் ஒரு களஞ்சியத்தைத் தேர்ந்தெடுக்கவும்.",
   "feed.noMirror": "உள்ளூர் மிரர் இல்லை, எனவே படிக்க மூலப் பட்டியல் இல்லை.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "இந்தச் சாளரத்தில் {total} இல் {inside}, {n} களஞ்சியத்தில்.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "இந்தச் சாளரத்தில் {total} இல் {inside}, {n} களஞ்சியங்களில்."
   },
   "feed.failed": "GitHub {status} என்று பதிலளித்தது.",
   "feed.anError": "பிழையுடன்",
   "loader.loading": "ஏற்றப்படுகிறது …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "அடுத்த புதுப்பிப்பு {n} விநாடியில்",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "அடுத்த புதுப்பிப்பு {n} விநாடிகளில்"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub ஒதுக்கீட்டைச் சேமிக்க கடைசி புதுப்பிப்பு தவிர்க்கப்பட்டது; அடுத்த முயற்சி {n} விநாடியில்",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub ஒதுக்கீட்டைச் சேமிக்க கடைசி புதுப்பிப்பு தவிர்க்கப்பட்டது; அடுத்த முயற்சி {n} விநாடிகளில்"
   },
   "loader.menu.hint": "மீண்டும் ஏற்றும் விருப்பங்களுக்கு வலது-கிளிக் செய்யவும்",
@@ -205,11 +241,19 @@
   "loader.menu.all": "அனைத்து ஓட்டங்களும், இப்போது",
   "loader.menu.interval": "தானாக மீண்டும் கேள்",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ஒவ்வொரு {n} விநாடிக்கும்",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ஒவ்வொரு {n} விநாடிகளுக்கும்"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ஒவ்வொரு {n} நிமிடத்துக்கும்",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ஒவ்வொரு {n} நிமிடங்களுக்கும்"
   },
   "loader.menu.off": "ஒருபோதும் இல்லை",
@@ -218,7 +262,11 @@
   "loader.menu.page": "பக்கத்தை மீண்டும் ஏற்று",
   "loader.overview.title": "ஏற்றுதல்",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} இயங்குகிறது",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} இயங்குகின்றன"
   },
   "loader.overview.none": "இதுவரை எதுவும் ஏற்றப்படவில்லை.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "கிளை",
   "feed.filter.clear": "வடிகட்டிகளை அழி",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "வடிகட்டிகளுக்குப் பிறகு {n} மீதமுள்ளது.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "வடிகட்டிகளுக்குப் பிறகு {n} மீதமுள்ளன."
   },
   "security.source.advisories": "பாதுகாப்பு அறிவுறுத்தல்கள்",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "எச்சரிக்கை",
   "warnings.level.notice": "குறிப்பு",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} ஓட்டத்தில்: {failure} பிழைகள், {warning} எச்சரிக்கைகள், {notice} குறிப்புகள்.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} ஓட்டங்களில்: {failure} பிழைகள், {warning} எச்சரிக்கைகள், {notice} குறிப்புகள்."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} பணியில் {done} படிக்கப்பட்டது.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} பணிகளில் {done} படிக்கப்பட்டன."
   },
   "warnings.noRun": "தேர்வு செய்யப்பட்ட கிளைகளில் எதற்கும் பணிப்பாய்வு ஓட்டம் இல்லை.",
@@ -294,7 +354,11 @@
   "security.state.refused": "அணுகல் இல்லை",
   "security.state.failed": "தோல்வியடைந்தது",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} களஞ்சியத்தில் {open} திறந்த கண்டறிதல்கள். இவை தற்போதைய நிலை, எனவே கால சாளரம் பொருந்தாது.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} களஞ்சியங்களில் {open} திறந்த கண்டறிதல்கள். இவை தற்போதைய நிலை, எனவே கால சாளரம் பொருந்தாது."
   },
   "security.withheld": "ஒவ்வொரு பார்வையாளரும் அவற்றைப் பார்ப்பார்கள் என்பதால், இந்தச் சேவையகம் Dependabot, குறியீட்டு ஸ்கேனிங் மற்றும் ரகசிய ஸ்கேனிங் எச்சரிக்கைகளுக்குத் தனது டோக்கனைக் கொடுப்பதில்லை; அதற்குப் பதிலாக ஒவ்வொரு எண்ணிக்கையும் GitHub உடன் இணைக்கிறது. தனிப்பட்ட நிகழ்வு {flag} ஐ அமைக்கலாம்.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "இந்த மணிநேரத்திற்கு GitHub இடம் கோரிக்கைகள் தீர்ந்துவிட்டன, எனவே கிளைக் கோடுகளை வரைய முடியவில்லை. மேலே உள்ள ஃபோர்க் வலையமைப்பு முழுமையானது. வடிகட்டிப் பலகத்தில் டோக்கனைச் சேர்க்கவும், அல்லது ஒதுக்கீட்டை வலையமைப்புக்கு மட்டும் செலவிட வடிவமைப்புப் பலகத்தில் கிளைக் கோடுகளை அணைக்கவும்.",
   "fork.refusedOther": "கமிட் வரலாறுகளுக்கு GitHub {status} என்று பதிலளித்தது, எனவே கிளைக் கோடுகளை வரைய முடியவில்லை. மேலே உள்ள ஃபோர்க் வலையமைப்பு முழுமையானது.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} குறிச்சொல்லில் {placed} வைக்கப்பட்டது.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} குறிச்சொற்களில் {placed} வைக்கப்பட்டன."
   },
   "fork.tagsOrphaned": "குறிச்சொல்லுக்குத் தேதி இல்லை, எனவே மீதமுள்ளவை ஒவ்வொன்றும் ஒரு கோரிக்கையைச் செலவழிக்கும்; மணிநேரத்தின் மீதமுள்ள ஒதுக்கீடு அதற்குச் செலவிடப்படுவதில்லை.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. ஒரு களஞ்சியத்தின் கமிட் பாதைகளையும் இணைப்புகளையும் வரைய அதைத் திறக்கவும்; அச்சு பின் அந்த வரலாற்றுக்குச் சுருங்கும்.",
   "forks.reading": "{repo} ஐப் படிக்கிறது …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} இன் {n} நேரடி ஃபோர்க்.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} இன் {n} நேரடி ஃபோர்க்குகள்."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "அவற்றில் {n} மீண்டும் ஃபோர்க் செய்யப்பட்டுள்ளது; ஆழமாகச் செல்ல அதைத் திறக்கவும்.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "அவற்றில் {n} மீண்டும் ஃபோர்க் செய்யப்பட்டுள்ளன; ஆழமாகச் செல்ல ஒன்றைத் திறக்கவும்."
   },
   "forks.leaves": "அவற்றில் எதுவும் மீண்டும் ஃபோர்க் செய்யப்படவில்லை, எனவே இதுவே முழு வலையமைப்பு.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "ஏறுவரிசையில் அடுக்கு",
   "matrix.sortDesc": "இறங்குவரிசையில் அடுக்கு",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} பொதுவான நெடுவரிசையாக விரி",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} பொதுவான நெடுவரிசைகளாக விரி"
   },
   "matrix.unfoldAll": "அனைத்து {n} ஐயும் விரி ({rare} அரிதானவை)",
@@ -367,24 +447,44 @@
   "matrix.constant": "நிலையானது",
   "matrix.constantTitle": "இங்கே ஒவ்வொரு பாத்திரமும் ஒரே மதிப்பைக் கொண்டுள்ளது",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} வரிசை",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} வரிசைகள்"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} வரிசைகளில் {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} வரிசைகளில் {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} நெடுவரிசைகளில் {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} நெடுவரிசைகளில் {n}."
   },
   "matrix.noteHelp": "அடுக்க ஒரு தலைப்பைச் சொடுக்கவும், ஒன்றுக்கு மேற்பட்டவற்றால் அடுக்க shift-சொடுக்கு; நகர்த்த அதை இழுக்கவும், அகலமாக்க அதன் விளிம்பை இழுக்கவும்; முழுவதும் படிக்க ஒரு மதிப்பைச் சொடுக்கவும், அட்டையைப் பொருத்த ஒரு பாத்திரத்தைச் சொடுக்கவும்.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} ஐ அதன் {n} பொதுவான விசையாக விரி",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ஐ அதன் {n} பொதுவான விசைகளாக விரி"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} வரிசையில் {filled} மதிப்பைக் கொண்டுள்ளன",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} வரிசைகளில் {filled} மதிப்பைக் கொண்டுள்ளன"
   },
   "matrix.columnMenu": "நெடுவரிசை மெனு",
@@ -427,15 +527,27 @@
   "resources.title": "வளங்கள்",
   "resources.toggleTitle": "நினைவகம், சேமிப்பகம், pids ஆகியவை சேவைகளின் மீது கூட்டப்படுகின்றன, cpu அதிகபட்சம். சேவை வாரியாகப் பிரிக்கச் சொடுக்கவும்.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} சேவை",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} சேவைகள்"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} பாத்திரங்களின் {n} மாறுபாடு. மாறுபாடு இயக்கும் இடத்தில் மட்டுமே பிணைப்பு கணக்கிடப்படும், எனவே ஒரு வரிசை அந்த மாறுபாடு எதை வரிசைப்படுத்துகிறது என்பதைக் காட்டுகிறது.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} பாத்திரங்களின் {n} மாறுபாடுகள். மாறுபாடு இயக்கும் இடத்தில் மட்டுமே பிணைப்பு கணக்கிடப்படும், எனவே ஒரு வரிசை அந்த மாறுபாடு எதை வரிசைப்படுத்துகிறது என்பதைக் காட்டுகிறது."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} பாத்திரங்களில் {n} பிணைப்பு.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} பாத்திரங்களில் {n} பிணைப்புகள்."
   },
   "bond.title": "பிணைப்பு அணி",
@@ -465,11 +577,19 @@
   "tests.code.run": "ஓட்டம்",
   "tests.code.reading": "தொகுப்பைப் படிக்கிறது…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} வழக்குகளுடன் {n} கோப்பு.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} வழக்குகளுடன் {n} கோப்புகள்."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "ஓட்டம் {run} அவற்றில் {n} பற்றி அறிவித்தது.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "ஓட்டம் {run} அவற்றில் {n} பற்றி அறிவித்தது."
   },
   "tests.code.noCases": "இந்தக் கோப்பில் எந்த வழக்கும் கிடைக்கவில்லை.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "இந்த மாறுபாட்டில் இருக்கலாம்",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT இல்லை: வரிசைப்படுத்தல் வரிசைப்படி அடுக்க core checkout இன் default.env ஐ ஏற்றவும் (INFINITO_ENV_FILE).",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI வரிசை இங்கே {n} கண்டறியப்பட்ட வரிசையிலிருந்து INFINITO_DISCOVERY_SORT மூலம் பெறப்பட்டது. சமநிலைகளில் பாத்திரப் பெயர் தீர்மானிக்கும்: அந்த விவரக்குறிப்பின் கடைசி விசை core ஒவ்வொரு ஓட்டத்திலும் எடுக்கும் nonce, அதை எதுவும் மீண்டும் உருவாக்க முடியாது.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI வரிசை இங்கே {n} கண்டறியப்பட்ட வரிசைகளிலிருந்து INFINITO_DISCOVERY_SORT மூலம் பெறப்பட்டது. சமநிலைகளில் பாத்திரப் பெயர் தீர்மானிக்கும்: அந்த விவரக்குறிப்பின் கடைசி விசை core ஒவ்வொரு ஓட்டத்திலும் எடுக்கும் nonce, அதை எதுவும் மீண்டும் உருவாக்க முடியாது."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} நிபந்தனையுள்ள {n} வரிசை காட்டப்படுகிறது.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} நிபந்தனையுள்ள {n} வரிசைகள் காட்டப்படுகின்றன."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} பாத்திரங்களில் {n} CLI ஓட்டம். ஒரு வரிசை என்பது அந்த மாறுபாடு வரிசைப்படுத்தப்பட்ட பின் பாத்திரத்தின் files/test/test.sh இன் ஒரு ஓட்டம். CLI சோதனைகள் <NAME>_SERVICE_ENABLED கொடிகளை அறிவிப்பதில்லை, எனவே எந்தச் சேவையும் ஒன்றை அணைப்பதில்லை; env நெடுவரிசை பாத்திரம் அறிவிப்பதைப் பட்டியலிடுகிறது.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} பாத்திரங்களில் {n} CLI ஓட்டங்கள். ஒரு வரிசை என்பது அந்த மாறுபாடு வரிசைப்படுத்தப்பட்ட பின் பாத்திரத்தின் files/test/test.sh இன் ஒரு ஓட்டம். CLI சோதனைகள் <NAME>_SERVICE_ENABLED கொடிகளை அறிவிப்பதில்லை, எனவே எந்தச் சேவையும் ஒன்றை அணைப்பதில்லை; env நெடுவரிசை பாத்திரம் அறிவிப்பதைப் பட்டியலிடுகிறது."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} பாத்திரங்களில் {n} சோதனை ஓட்டம். {runs} இயங்குகின்றன. ஒவ்வொரு மாறுபாட்டிலும் நிபந்தனை அணைக்கப்பட்டுள்ளதால் {never} ஒருபோதும் இயங்காது, {skipped} தங்கள் சொந்த மாறுபாட்டில் மட்டுமே தவிர்க்கப்படுகின்றன. எந்த மாறுபாடும் நிபந்தனையைத் தீர்மானிக்காததால் {always} ஒருபோதும் உறுதியில்லை, {unknown} தங்கள் சொந்த மாறுபாட்டில் மட்டுமே திறந்துள்ளன. ஒரு வரிசை என்பது ஒரு மாறுபாட்டில் ஒரு சோதனை.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} பாத்திரங்களில் {n} சோதனை ஓட்டங்கள். {runs} இயங்குகின்றன. ஒவ்வொரு மாறுபாட்டிலும் நிபந்தனை அணைக்கப்பட்டுள்ளதால் {never} ஒருபோதும் இயங்காது, {skipped} தங்கள் சொந்த மாறுபாட்டில் மட்டுமே தவிர்க்கப்படுகின்றன. எந்த மாறுபாடும் நிபந்தனையைத் தீர்மானிக்காததால் {always} ஒருபோதும் உறுதியில்லை, {unknown} தங்கள் சொந்த மாறுபாட்டில் மட்டுமே திறந்துள்ளன. ஒரு வரிசை என்பது ஒரு மாறுபாட்டில் ஒரு சோதனை."
   },
   "tests.card.skip": "தவிர்ப்பு நிபந்தனைகள்",
@@ -518,7 +654,11 @@
   "tests.run.none": "ஓட்டம் இல்லை",
   "tests.run.failed": "ஓட்டங்களைப் படிக்க முடியவில்லை: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "ஓட்டம் #{number} இல் {n} வரிசையில் {ran} இயங்கியது; மற்றவை மங்கலாக்கப்பட்டுள்ளன.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "ஓட்டம் #{number} இல் {n} வரிசைகளில் {ran} இயங்கின; மற்றவை மங்கலாக்கப்பட்டுள்ளன."
   },
   "tests.run.absent": "இந்த ஓட்டத்தில் இல்லை",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "புதிய தாவலில் திற",
   "filter.all": "அனைத்தும்",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ஓட்டம்: {n} பாத்திரம், {edges} வரிசை விளிம்புகள்",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ஓட்டம்: {n} பாத்திரங்கள், {edges} வரிசை விளிம்புகள்"
   },
   "views.missing": "தேர்ந்தெடுத்த தேதியில் {files} இல்லை. இந்தப் பார்வை அதிலிருந்து படிக்கிறது, எனவே அந்த நிலைக்குப் பதிலாகப் பணி நகலைக் காட்டும்.",
@@ -565,7 +717,11 @@
   "view.testsWith": "சோதனைகள் · {view}",
   "range.all": "அனைத்தும்",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} கோப்பு இல்லை",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} கோப்புகள் இல்லை"
   },
   "range.missingTitle": "{date} தற்போதைய திட்டவரைவுக்கு முந்தையது: அங்கே {files} இல்லை. அதிலிருந்து படிக்கும் பார்வைகள் சாம்பல் நிறமாக்கப்பட்டுள்ளன, இல்லையெனில் அவை பழைய தேதியின் கீழ் பணி நகலைக் காட்டும்."

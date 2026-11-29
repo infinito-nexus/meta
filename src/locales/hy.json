@@ -28,7 +28,11 @@
   "csp.reading": "Յուրաքանչյուր դերի meta/csp.yml-ի ընթերցում …",
   "csp.progress": "CSP՝ {total}-ից {done} դեր",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} բացառություն լռելյայն քաղաքականությունից՝ հայտարարված {roles} դերի կողմից։",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} բացառություն լռելյայն քաղաքականությունից՝ հայտարարված {roles} դերերի կողմից։"
   },
   "todos.column.kind": "Նշիչ",
@@ -43,7 +47,11 @@
   "todos.failed": "Հայելին չպատասխանեց՝ {message}",
   "todos.capped": "Թվարկված են միայն առաջինները։",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} բաց տարր {files} ֆայլում։",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} բաց տարր {files} ֆայլերում։"
   },
   "updates.column.state": "Վիճակ",
@@ -61,7 +69,11 @@
   "updates.failed": "Հայելին չպատասխանեց՝ {message}",
   "updates.asked": "Հարցված է {date}։",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} ամրագրված պատկերից {n}-ն ունի իր ձևի ավելի նոր պիտակ։",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} ամրագրված պատկերից {n}-ն ունի իր ձևի ավելի նոր պիտակ։"
   },
   "panel.filter": "Զտիչ",
@@ -147,7 +159,11 @@
   "status.scanning": "Դերերի սկանավորում ...",
   "status.scanningAt": "Դերերի սկանավորում {date}-ի դրությամբ ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} դերի մետատվյալների բեռնում ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} դերի մետատվյալների բեռնում ..."
   },
   "status.loadingProgress": "Մետատվյալների բեռնում {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Տեղային հայելի չկա, ուստի քոմիթներ կարդալու տեղ չկա։",
   "commits.noSource": "Ոչ մի աղբյուր նշված չէ։ Ընտրեք ճյուղ ստորև աղբյուրների ընտրացանկում։",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} քոմիթ {n} հղումում։",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} քոմիթ {n} հղումներում։"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} քոմիթ {n} հղումում, միավորված {rows} տողից, քանի որ հղումներն ունեն ընդհանուր պատմություն։",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} քոմիթ {n} հղումներում, միավորված {rows} տողից, քանի որ հղումներն ունեն ընդհանուր պատմություն։"
   },
   "commits.column.date": "Ամսաթիվ",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ոչ մի աղբյուր նշված չէ։ Ընտրեք պահոց ստորև աղբյուրների ընտրացանկում։",
   "feed.noMirror": "Տեղային հայելի չկա, ուստի կարդալու աղբյուրների ցանկ չկա։",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside}-ը {total}-ից այս պատուհանում, {n} պահոցում։",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside}-ը {total}-ից այս պատուհանում, {n} պահոցներում։"
   },
   "feed.failed": "GitHub-ը պատասխանեց {status}։",
   "feed.anError": "սխալով",
   "loader.loading": "Բեռնում …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Հաջորդ թարմացումը {n} վայրկյանից",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Հաջորդ թարմացումը {n} վայրկյանից"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Վերջին թարմացումը բաց է թողնվել GitHub-ի սահմանաչափը խնայելու համար, հաջորդ փորձը {n} վայրկյանից",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Վերջին թարմացումը բաց է թողնվել GitHub-ի սահմանաչափը խնայելու համար, հաջորդ փորձը {n} վայրկյանից"
   },
   "loader.menu.hint": "աջ սեղմում՝ վերաբեռնման ընտրանքների համար",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Բոլոր գործարկումները, հիմա",
   "loader.menu.interval": "Ավտոմատ կրկին հարցնել",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "{n} վայրկյանը մեկ",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} վայրկյանը մեկ"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "{n} րոպեն մեկ",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} րոպեն մեկ"
   },
   "loader.menu.off": "երբեք",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Վերաբեռնել էջը",
   "loader.overview.title": "Բեռնում",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ընթացքում",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ընթացքում"
   },
   "loader.overview.none": "Դեռ ոչինչ չի բեռնվել։",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Ճյուղ",
   "feed.filter.clear": "Մաքրել զտիչները",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Զտիչներից հետո մնացել է {n}։",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Զտիչներից հետո մնացել է {n}։"
   },
   "security.source.advisories": "Անվտանգության ծանուցումներ",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "զգուշացում",
   "warnings.level.notice": "ծանուցում",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} գործարկման ընթացքում՝ {failure} սխալ, {warning} զգուշացում, {notice} ծանուցում։",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} գործարկումների ընթացքում՝ {failure} սխալ, {warning} զգուշացում, {notice} ծանուցում։"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}՝ {n} առաջադրանքից {done}-ը կարդացվեց։",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}՝ {n} առաջադրանքից {done}-ը կարդացվեց։"
   },
   "warnings.noRun": "Նշված ճյուղերից ոչ մեկը աշխատահոսքի գործարկում չունի։",
@@ -294,7 +354,11 @@
   "security.state.refused": "մուտք չկա",
   "security.state.failed": "ձախողված",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} բաց արդյունք {n} պահոցում։ Դրանք ընթացիկ վիճակն են, ուստի ժամանակային պատուհանը չի կիրառվում։",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} բաց արդյունք {n} պահոցներում։ Դրանք ընթացիկ վիճակն են, ուստի ժամանակային պատուհանը չի կիրառվում։"
   },
   "security.withheld": "Այս սերվերը չի տրամադրում իր թոքենը Dependabot-ի, կոդի սկանավորման և գաղտնիքների սկանավորման ահազանգերի համար, քանի որ յուրաքանչյուր այցելու կտեսներ դրանք․ փոխարենը յուրաքանչյուր թիվ հղում է GitHub-ին։ Մասնավոր օրինակը կարող է սահմանել {flag}։",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub-ի հարցումներն այս ժամի համար սպառվել են, ուստի ճյուղերի գծեր չհաջողվեց նկարել։ Վերևի ֆորքերի ցանցն ամբողջական է։ Ավելացրեք թոքեն զտիչի վահանակում կամ անջատեք ճյուղերի գծերը տեսքի վահանակում՝ բյուջեն միայն ցանցի վրա ծախսելու համար։",
   "fork.refusedOther": "GitHub-ը քոմիթների պատմության համար պատասխանեց {status}, ուստի ճյուղերի գծեր չհաջողվեց նկարել։ Վերևի ֆորքերի ցանցն ամբողջական է։",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} պիտակից տեղադրված է {placed}-ը։",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} պիտակից տեղադրված է {placed}-ը։"
   },
   "fork.tagsOrphaned": "Պիտակն ամսաթիվ չունի, ուստի մնացածներից յուրաքանչյուրը մեկ հարցում կարժենար, իսկ ժամի մնացած սահմանաչափը դրա վրա չի ծախսվում։",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}։ Բացեք պահոց՝ նրա քոմիթների ուղիներն ու միավորումները նկարելու համար. առանցքն այնուհետև նեղանում է այդ պատմությամբ։",
   "forks.reading": "{repo}-ի ընթերցում …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo}-ի {n} ուղղակի ֆորք։",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo}-ի {n} ուղղակի ֆորք։"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Դրանցից {n}-ը կրկին ֆորք է արվել. բացեք այն՝ ավելի խորը գնալու համար։",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Դրանցից {n}-ը կրկին ֆորք են արվել. բացեք մեկը՝ ավելի խորը գնալու համար։"
   },
   "forks.leaves": "դրանցից ոչ մեկը կրկին ֆորք չի արվել, ուստի սա ամբողջ ցանցն է։",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Դասավորել աճման կարգով",
   "matrix.sortDesc": "Դասավորել նվազման կարգով",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Բացել {n} ընդհանուր սյունակի",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Բացել {n} ընդհանուր սյունակների"
   },
   "matrix.unfoldAll": "Բացել բոլոր {n}-ը ({rare} հազվադեպ)",
@@ -367,24 +447,44 @@
   "matrix.constant": "հաստատուն",
   "matrix.constantTitle": "Բոլոր դերերն այստեղ ունեն նույն արժեքը",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} տող",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} տող"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n}-ը {total} տողից",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n}-ը {total} տողից"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n}-ը {all} սյունակից։",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n}-ը {all} սյունակից։"
   },
   "matrix.noteHelp": "Սեղմեք վերնագրին՝ դասավորելու համար, shift-սեղմումով՝ մեկից ավելի սյունակով դասավորելու համար. քաշեք այն՝ տեղափոխելու համար, քաշեք նրա եզրը՝ լայնացնելու համար. սեղմեք արժեքին՝ ամբողջը կարդալու համար, սեղմեք դերին՝ նրա քարտն ամրացնելու համար։",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Բացել {id}-ը նրա {n} ընդհանուր բանալու",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Բացել {id}-ը նրա {n} ընդհանուր բանալիների"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} տողից {filled}-ն ունի արժեք",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} տողից {filled}-ն ունի արժեք"
   },
   "matrix.columnMenu": "Սյունակի ընտրացանկ",
@@ -427,15 +527,27 @@
   "resources.title": "Ռեսուրսներ",
   "resources.toggleTitle": "հիշողությունը, պահեստը և PID-երը գումարվում են ծառայությունների վրա, CPU-ն առավելագույնն է։ Սեղմեք՝ ըստ ծառայության բաժանելու համար։",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ծառայություն",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ծառայություն"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} դերի {n} տարբերակ։ Կապը հաշվվում է միայն այնտեղ, որտեղ տարբերակը միացնում է այն, ուստի տողը ցույց է տալիս, թե ինչ է տեղակայում այդ տարբերակը։",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} դերի {n} տարբերակ։ Կապը հաշվվում է միայն այնտեղ, որտեղ տարբերակը միացնում է այն, ուստի տողը ցույց է տալիս, թե ինչ է տեղակայում այդ տարբերակը։"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} կապ {roles} դերի միջև։",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} կապ {roles} դերի միջև։"
   },
   "bond.title": "Կապերի մատրից",
@@ -451,7 +563,7 @@
   "tests.kind.unit": "Միավոր",
   "tests.kind.integration": "Ինտեգրում",
   "tests.kind.external": "Արտաքին",
-  "tests.kind.lint": "Լինտ",
+  "tests.kind.lint": "Lint",
   "tests.kind.performance": "Արագագործություն",
   "tests.kind.regression": "Ռեգրեսիա",
   "tests.language.python": "Python",
@@ -465,11 +577,19 @@
   "tests.code.run": "գործարկում",
   "tests.code.reading": "Հավաքածուի ընթերցում…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} ֆայլ՝ {cases} դեպքով։",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} ֆայլ՝ {cases} դեպքով։"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} գործարկումը հաղորդել է դրանցից {n}-ի մասին։",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} գործարկումը հաղորդել է դրանցից {n}-ի մասին։"
   },
   "tests.code.noCases": "Այս ֆայլում ոչ մի դեպք չգտնվեց։",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "գուցե այս տարբերակում",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT չկա. միացրեք core-ի պատճենի default.env-ը (INFINITO_ENV_FILE)՝ ըստ տեղակայման կարգի դասավորելու համար։",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI կարգն այստեղ ստացված է {n} հայտնաբերված տողից՝ ըստ INFINITO_DISCOVERY_SORT-ի։ Հավասարության դեպքում որոշում է դերի անունը. այդ սահմանման վերջին բանալին միանգամյա արժեք է, որը core-ը քաշում է յուրաքանչյուր գործարկման ժամանակ, և ոչինչ չի կարող այն վերարտադրել։",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI կարգն այստեղ ստացված է {n} հայտնաբերված տողերից՝ ըստ INFINITO_DISCOVERY_SORT-ի։ Հավասարության դեպքում որոշում է դերի անունը. այդ սահմանման վերջին բանալին միանգամյա արժեք է, որը core-ը քաշում է յուրաքանչյուր գործարկման ժամանակ, և ոչինչ չի կարող այն վերարտադրել։"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ցուցադրվում է {gate} դարպասով {n} տողը։",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ցուցադրվում են {gate} դարպասով {n} տողերը։"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI գործարկում {roles} դերում։ Մեկ տողը դերի files/test/test.sh-ի մեկ գործարկումն է այդ տարբերակի տեղակայումից հետո։ CLI թեստերը <NAME>_SERVICE_ENABLED դրոշներ չեն հայտարարում, ուստի ոչ մի ծառայություն դրանք չի անջատում. env սյունակը թվարկում է այն, ինչ դերն իրականում հայտարարում է։",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI գործարկում {roles} դերում։ Մեկ տողը դերի files/test/test.sh-ի մեկ գործարկումն է այդ տարբերակի տեղակայումից հետո։ CLI թեստերը <NAME>_SERVICE_ENABLED դրոշներ չեն հայտարարում, ուստի ոչ մի ծառայություն դրանք չի անջատում. env սյունակը թվարկում է այն, ինչ դերն իրականում հայտարարում է։"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} թեստի գործարկում {roles} դերում։ {runs}-ն աշխատում են։ {never}-ը երբեք չեն աշխատում, քանի որ դարպասն անջատված է բոլոր տարբերակներում, {skipped}-ը բաց են թողնվում միայն իրենց տարբերակում։ {always}-ը երբեք հաստատ չեն, քանի որ ոչ մի տարբերակ չի որոշում նրանց դարպասը, {unknown}-ը բաց են միայն իրենց տարբերակում։ Տողը մեկ թեստ է մեկ տարբերակում։",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} թեստի գործարկում {roles} դերում։ {runs}-ն աշխատում են։ {never}-ը երբեք չեն աշխատում, քանի որ դարպասն անջատված է բոլոր տարբերակներում, {skipped}-ը բաց են թողնվում միայն իրենց տարբերակում։ {always}-ը երբեք հաստատ չեն, քանի որ ոչ մի տարբերակ չի որոշում նրանց դարպասը, {unknown}-ը բաց են միայն իրենց տարբերակում։ Տողը մեկ թեստ է մեկ տարբերակում։"
   },
   "tests.card.skip": "Բաց թողնելու դարպասներ",
@@ -518,7 +654,11 @@
   "tests.run.none": "գործարկում չկա",
   "tests.run.failed": "Չհաջողվեց կարդալ գործարկումները՝ {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "#{number} գործարկման մեջ {n} տողից {ran}-ն աշխատեց, մնացածները խամրեցված են։",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "#{number} գործարկման մեջ {n} տողից {ran}-ն աշխատեց, մնացածները խամրեցված են։"
   },
   "tests.run.absent": "այս գործարկման մեջ չէ",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Բացել նոր ներդիրում",
   "filter.all": "բոլորը",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after հոսք՝ {n} դեր, {edges} կարգավորման կող",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after հոսք՝ {n} դեր, {edges} կարգավորման կող"
   },
   "views.missing": "{files}-ը ընտրված ամսաթվին գոյություն չունի։ Այս տեսքը կարդում է դրանից, ուստի այն ցույց կտար աշխատանքային պատճենը, ոչ թե այդ վիճակը։",
@@ -565,7 +717,11 @@
   "view.testsWith": "Թեստեր · {view}",
   "range.all": "բոլորը",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ֆայլ բացակայում է",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ֆայլ բացակայում է"
   },
   "range.missingTitle": "{date}-ը ընթացիկ սխեմայից առաջ է. այնտեղ {files}-ը բացակայում է։ Դրանից կարդացող տեսքերը մոխրագույն են, քանի որ հակառակ դեպքում նրանք ցույց կտային աշխատանքային պատճենը հին ամսաթվով։"

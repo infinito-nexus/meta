@@ -28,7 +28,11 @@
   "csp.reading": "Һәр ролдең meta/csp.yml файлы уҡыла…",
   "csp.progress": "CSP: {total} ролдән {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} иҫтисна төп сәйәсәткә, {roles} рол иғлан иткән.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} иҫтисна төп сәйәсәткә, {roles} рол иғлан иткән."
   },
   "todos.column.kind": "Билдә",
@@ -43,7 +47,11 @@
   "todos.failed": "Көҙгө яуап бирмәне: {message}",
   "todos.capped": "Тик тәүгеләре генә күрһәтелә.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} файлда {n} асыҡ элемент.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} файлда {n} асыҡ элемент."
   },
   "updates.column.state": "Торош",
@@ -61,7 +69,11 @@
   "updates.failed": "Көҙгө яуап бирмәне: {message}",
   "updates.asked": "{date} һоралды.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} беркетелгән образдың {n}-һында үҙ формаһындағы яңыраҡ тег бар.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} беркетелгән образдың {n}-һында үҙ формаһындағы яңыраҡ тег бар."
   },
   "panel.filter": "Фильтр",
@@ -147,7 +159,11 @@
   "status.scanning": "Ролдәр тикшерелә ...",
   "status.scanningAt": "{date} көйөнсә ролдәр тикшерелә ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} ролдең метаһы йөкләнә ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} ролдең метаһы йөкләнә ..."
   },
   "status.loadingProgress": "Мета йөкләнә {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Урындағы көҙгө юҡ, шуға күрә коммиттарҙы уҡыр урын юҡ.",
   "commits.noSource": "Бер сығанаҡ та билдәләнмәгән. Аҫтағы сығанаҡтар менюһында тармаҡ һайлағыҙ.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} ref буйынса {commits} коммит.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} ref буйынса {commits} коммит."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} ref буйынса {commits} коммит, ref-тар тарихты уртаҡлашҡанға күрә {rows} юлдан берләштерелгән.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} ref буйынса {commits} коммит, ref-тар тарихты уртаҡлашҡанға күрә {rows} юлдан берләштерелгән."
   },
   "commits.column.date": "Дата",
@@ -185,18 +209,30 @@
   "feed.noSource": "Бер сығанаҡ та билдәләнмәгән. Аҫтағы сығанаҡтар менюһында репозиторий һайлағыҙ.",
   "feed.noMirror": "Урындағы көҙгө юҡ, шуға күрә уҡыр өсөн сығанаҡтар исемлеге юҡ.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "Был арауыҡта {total} араһынан {inside}, {n} репозиторий буйынса.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "Был арауыҡта {total} араһынан {inside}, {n} репозиторий буйынса."
   },
   "feed.failed": "GitHub {status} яуабын бирҙе.",
   "feed.anError": "хата менән",
   "loader.loading": "Йөкләнә …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Киләһе яңыртыу {n} секундтан һуң",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Киләһе яңыртыу {n} секундтан һуң"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub квотаһын һаҡлау өсөн һуңғы яңыртыу үткәреп ебәрелде; киләһе тырышыу {n} секундтан һуң",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub квотаһын һаҡлау өсөн һуңғы яңыртыу үткәреп ебәрелде; киләһе тырышыу {n} секундтан һуң"
   },
   "loader.menu.hint": "яңынан йөкләү параметрҙары өсөн уң яҡ төймә менән баҫығыҙ",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Һәр башҡарыу, хәҙер",
   "loader.menu.interval": "Автоматик рәүештә ҡабат һорарға",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "{n} секунд һайын",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} секунд һайын"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "{n} минут һайын",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} минут һайын"
   },
   "loader.menu.off": "бер ҡасан да",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Битте яңынан йөкләргә",
   "loader.overview.title": "Йөкләнә",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} башҡарыла",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} башҡарыла"
   },
   "loader.overview.none": "Әлегә бер нәмә лә йөкләнмәне.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Тармаҡ",
   "feed.filter.clear": "Фильтрҙарҙы таҙартыу",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Фильтрҙарҙан һуң {n} ҡалды.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Фильтрҙарҙан һуң {n} ҡалды."
   },
   "security.source.advisories": "Кәңәштәр",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "киҫәтеү",
   "warnings.level.notice": "иҫкәрмә",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} башҡарыуҙа: {failure} хата, {warning} киҫәтеү, {notice} иҫкәрмә.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} башҡарыуҙа: {failure} хата, {warning} киҫәтеү, {notice} иҫкәрмә."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} эштең {done}-ы уҡылды.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} эштең {done}-ы уҡылды."
   },
   "warnings.noRun": "Билдәләнгән тармаҡтарҙың береһенең дә workflow башҡарыуы юҡ.",
@@ -294,7 +354,11 @@
   "security.state.refused": "инеү юҡ",
   "security.state.failed": "уңышһыҙ",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} репозиторийҙа {open} асыҡ табыш. Улар хәҙерге торош, шуға күрә ваҡыт арауығы ҡулланылмай.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} репозиторийҙа {open} асыҡ табыш. Улар хәҙерге торош, шуға күрә ваҡыт арауығы ҡулланылмай."
   },
   "security.withheld": "Был сервер үҙ токенын Dependabot, кодты тикшереү һәм серҙәрҙе тикшереү иҫкәртеүҙәре өсөн бирмәй, сөнки уларҙы һәр килеүсе күрер ине; уның урынына һәр һан GitHub-ҡа һылтанма бирә. Шәхси инстанция {flag} ҡуя ала.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub-тың был сәғәткә һорауҙары бөттө, шуға күрә тармаҡ һыҙыҡтарын һыҙып булманы. Өҫтәге форк селтәре тулы. Фильтр панеленә токен өҫтәгеҙ йәки лимитты селтәргә генә тотоу өсөн дизайн панелендә тармаҡ һыҙыҡтарын һүндерегеҙ.",
   "fork.refusedOther": "GitHub коммит тарихтары өсөн {status} яуабын бирҙе, шуға күрә тармаҡ һыҙыҡтарын һыҙып булманы. Өҫтәге форк селтәре тулы.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} тегтан {placed} урынлаштырылды.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} тегтан {placed} урынлаштырылды."
   },
   "fork.tagsOrphaned": "Тегта дата булмай, шуға күрә ҡалғандарының һәр береһе бер һорау тотор ине, ә сәғәттең ҡалған квотаһы уға тотолмай.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Коммит һыҙаттарын һәм берләштереүҙәрен һыҙыу өсөн репозиторийҙы асығыҙ; шунан күсәр шул тарихҡа тиклем тарая.",
   "forks.reading": "{repo} уҡыла …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} репозиторийының {n} туранан-тура форкы.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} репозиторийының {n} туранан-тура форкы."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Уларҙың {n} тағы форкланған; тәрәнерәк үтеү өсөн уны асығыҙ.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Уларҙың {n} тағы форкланған; тәрәнерәк үтеү өсөн берәйһен асығыҙ."
   },
   "forks.leaves": "уларҙың береһе лә яңынан форкланмаған, шуға күрә был бөтә селтәр.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Үҫеү буйынса тәртипкә һалырға",
   "matrix.sortDesc": "Кәмеү буйынса тәртипкә һалырға",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} киң таралған бағанаға асырға",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} киң таралған бағанаға асырға"
   },
   "matrix.unfoldAll": "Бөтә {n} асырға ({rare} һирәк)",
@@ -367,24 +447,44 @@
   "matrix.constant": "даими",
   "matrix.constantTitle": "Бында һәр ролдең ҡиммәте бер үк",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} юл",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} юл"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} юлдан {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} юлдан {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} бағананан {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} бағананан {n}."
   },
   "matrix.noteHelp": "Тәртипкә һалыу өсөн башлыҡҡа баҫығыҙ, бер нисә буйынса тәртипкә һалыу өсөн shift менән баҫығыҙ; күсереү өсөн уны тартығыҙ, киңәйтеү өсөн ситен тартығыҙ; тулыһынса уҡыу өсөн ҡиммәткә баҫығыҙ, карточкаһын беркетеү өсөн ролгә баҫығыҙ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} бағанаһын уның {n} киң таралған асҡысына асырға",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} бағанаһын уның {n} киң таралған асҡысына асырға"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} юлдан {filled} юлда ҡиммәт бар",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} юлдан {filled} юлда ҡиммәт бар"
   },
   "matrix.columnMenu": "Бағана менюһы",
@@ -427,15 +527,27 @@
   "resources.title": "Ресурстар",
   "resources.toggleTitle": "хәтер, һаҡлағыс һәм pids хеҙмәттәр буйынса ҡушыла, cpu иң ҙуры. Хеҙмәттәр буйынса бүлеү өсөн баҫығыҙ.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} хеҙмәт",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} хеҙмәт"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} ролдең {n} варианты. Бәйләнеш вариант уны ҡабыҙған урында ғына иҫәпләнә, шуға күрә юл шул варианттың нимә йәйелдергәнен күрһәтә.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} ролдең {n} варианты. Бәйләнеш вариант уны ҡабыҙған урында ғына иҫәпләнә, шуға күрә юл шул варианттың нимә йәйелдергәнен күрһәтә."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} роль буйынса {n} бәйләнеш.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} роль буйынса {n} бәйләнеш."
   },
   "bond.title": "Бәйләнеш матрицаһы",
@@ -465,11 +577,19 @@
   "tests.code.run": "башҡарыу",
   "tests.code.reading": "Тест йыйылмаһы уҡыла…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} файл, {cases} осраҡ.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} файл, {cases} осраҡ."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} башҡарыуы улар араһынан {n}-ы тураһында хәбәр итте.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} башҡарыуы улар араһынан {n}-ы тураһында хәбәр итте."
   },
   "tests.code.noCases": "Был файлда бер осраҡ та табылманы.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "был вариантта бәлки",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT юҡ: йәйелдереү тәртибе буйынса тәртипкә һалыу өсөн core күсермәһенең default.env файлын (INFINITO_ENV_FILE) тоташтырығыҙ.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI тәртибе бында табылған {n} юлдан INFINITO_DISCOVERY_SORT буйынса сығарылған. Тиңлектә роль исеменә ҡайтыла: был спецификацияның һуңғы асҡысы core һәр башҡарыуҙа һайлаған nonce, уны бер нәмә лә ҡабатлай алмай.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI тәртибе бында табылған {n} юлдан INFINITO_DISCOVERY_SORT буйынса сығарылған. Тиңлектә роль исеменә ҡайтыла: был спецификацияның һуңғы асҡысы core һәр башҡарыуҙа һайлаған nonce, уны бер нәмә лә ҡабатлай алмай."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} ҡапҡалы {n} юл күрһәтелә.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} ҡапҡалы {n} юл күрһәтелә."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} роль буйынса {n} CLI башҡарыуы. Бер юл, шул вариант йәйелдерелгәндән һуң ролдең files/test/test.sh файлының бер башҡарыуы. CLI тестары <NAME>_SERVICE_ENABLED флагтарын иғлан итмәй, шуға күрә бер хеҙмәт тә уны һүндермәй; env бағанаһы ролдең нимә иғлан иткәнен күрһәтә.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} роль буйынса {n} CLI башҡарыуы. Бер юл, шул вариант йәйелдерелгәндән һуң ролдең files/test/test.sh файлының бер башҡарыуы. CLI тестары <NAME>_SERVICE_ENABLED флагтарын иғлан итмәй, шуға күрә бер хеҙмәт тә уны һүндермәй; env бағанаһы ролдең нимә иғлан иткәнен күрһәтә."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} роль буйынса {n} тест башҡарыуы. {runs} башҡарыла. {never} бер ҡасан да башҡарылмай, сөнки ҡапҡа һәр вариантта һүндерелгән, {skipped} үҙ вариантында ғына үткәрелә. {always} бер ҡасан да теүәл түгел, сөнки бер вариант та уларҙың ҡапҡаһын хәл итмәй, {unknown} үҙ вариантында ғына асыҡ. Бер юл, бер варианттағы бер тест.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} роль буйынса {n} тест башҡарыуы. {runs} башҡарыла. {never} бер ҡасан да башҡарылмай, сөнки ҡапҡа һәр вариантта һүндерелгән, {skipped} үҙ вариантында ғына үткәрелә. {always} бер ҡасан да теүәл түгел, сөнки бер вариант та уларҙың ҡапҡаһын хәл итмәй, {unknown} үҙ вариантында ғына асыҡ. Бер юл, бер варианттағы бер тест."
   },
   "tests.card.skip": "Skip ҡапҡалары",
@@ -518,7 +654,11 @@
   "tests.run.none": "башҡарыу юҡ",
   "tests.run.failed": "Башҡарыуҙарҙы уҡып булманы: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{n} юлдан {ran} юл #{number} башҡарыуында эшләне; ҡалғандары тоноҡлатылған.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{n} юлдан {ran} юл #{number} башҡарыуында эшләне; ҡалғандары тоноҡлатылған."
   },
   "tests.run.absent": "был башҡарыуҙа түгел",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Яңы вкладкала асырға",
   "filter.all": "барыһы",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ағымы: {n} роль, {edges} тәртип ҡабырғаһы",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ағымы: {n} роль, {edges} тәртип ҡабырғаһы"
   },
   "views.missing": "{files} һайланған датала юҡ. Был күренеш унан уҡый, шуға күрә ул шул торош урынына эш күсермәһен күрһәтер ине.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Тестар · {view}",
   "range.all": "барыһы",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} файл юҡ",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} файл юҡ"
   },
   "range.missingTitle": "{date} хәҙерге схеманан элегерәк: унда {files} юҡ. Унан уҡыған күренештәр һоро төҫкә буялған, сөнки улар башҡаса иҫке дата аҫтында эш күсермәһен күрһәтер ине."

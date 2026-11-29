@@ -28,8 +28,11 @@
   "csp.reading": "Lohká juohke rolla meta/csp.yml …",
   "csp.progress": "CSP: {done} / {total} rolla",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} spiehkastat standárdapolitihkas, {roles} rolla dan dieđihit.",
     "two": "{n} spiehkastaga standárdapolitihkas, {roles} rolla daid dieđihit.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} spiehkastaga standárdapolitihkas, {roles} rolla daid dieđihit."
   },
   "todos.column.kind": "Mearka",
@@ -44,8 +47,11 @@
   "todos.failed": "Speadjal ii vástidan: {message}",
   "todos.capped": "Dušše vuosttažat leat listtus.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} rabas oassi {files} fiillas.",
     "two": "{n} rabas oasi {files} fiillas.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} rabas oasi {files} fiillas."
   },
   "updates.column.state": "Dilli",
@@ -63,8 +69,11 @@
   "updates.failed": "Speadjal ii vástidan: {message}",
   "updates.asked": "Jerrojuvvon {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} {total} giddejuvvon govain lea ođđasut tag iežaset hámis.",
     "two": "{n} {total} giddejuvvon govain lea ođđasut tag iežaset hámis.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} {total} giddejuvvon govain lea ođđasut tag iežaset hámis."
   },
   "panel.filter": "Sillen",
@@ -150,8 +159,11 @@
   "status.scanning": "Skánne rollaid ...",
   "status.scanningAt": "Skánne rollaid {date} dili mielde ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Viežžá {n} rolla metadieđuid ...",
     "two": "Viežžá {n} rolla metadieđuid ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Viežžá {n} rolla metadieđuid ..."
   },
   "status.loadingProgress": "Viežžá metadieđuid {done}/{total} ...",
@@ -161,13 +173,19 @@
   "commits.noMirror": "Báikkálaš speadjal ii gávdno, nu ahte ii leat mas lohkat commitaid.",
   "commits.noSource": "Ii oktage gáldu leat merkejuvvon. Vállje oksa vuolábeale gáldomenus.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commita {n} referánssas.",
     "two": "{commits} commita {n} referánssas.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commita {n} referánssas."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commita {n} referánssas, ovttastuvvon {rows} ráiddus go referánssain lea oktasaš historjá.",
     "two": "{commits} commita {n} referánssas, ovttastuvvon {rows} ráiddus go referánssain lea oktasaš historjá.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commita {n} referánssas, ovttastuvvon {rows} ráiddus go referánssain lea oktasaš historjá."
   },
   "commits.column.date": "Beaivi",
@@ -191,21 +209,30 @@
   "feed.noSource": "Ii oktage gáldu leat merkejuvvon. Vállje vuorkká vuolábeale gáldomenus.",
   "feed.noMirror": "Báikkálaš speadjal ii gávdno, nu ahte ii leat gáldolistu maid lohkat.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} {total} gaskkas dán láses, {n} vuorkkás.",
     "two": "{inside} {total} gaskkas dán láses, {n} vuorkkás.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} {total} gaskkas dán láses, {n} vuorkkás."
   },
   "feed.failed": "GitHub vástidii {status}.",
   "feed.anError": "meattáhusain",
   "loader.loading": "Viežžá …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Boahtte ođasmahttin {n} sekundda geažes",
     "two": "Boahtte ođasmahttin {n} sekundda geažes",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Boahtte ođasmahttin {n} sekundda geažes"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Maŋimuš ođasmahttin šluhttejuvvui GitHub-kvohta seastima dihte; boahtte geahččaleapmi {n} sekundda geažes",
     "two": "Maŋimuš ođasmahttin šluhttejuvvui GitHub-kvohta seastima dihte; boahtte geahččaleapmi {n} sekundda geažes",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Maŋimuš ođasmahttin šluhttejuvvui GitHub-kvohta seastima dihte; boahtte geahččaleapmi {n} sekundda geažes"
   },
   "loader.menu.hint": "coahkkal olgeš boaluin oažžut ođđasit viežžama molssaeavttuid",
@@ -214,13 +241,19 @@
   "loader.menu.all": "Buot vuodjimat, dál",
   "loader.menu.interval": "Jeara fas automáhtalaččat",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "juohke {n} sekundda",
     "two": "juohke {n} sekundda",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "juohke {n} sekundda"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "juohke {n} minuhta",
     "two": "juohke {n} minuhta",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "juohke {n} minuhta"
   },
   "loader.menu.off": "ii goassege",
@@ -229,8 +262,11 @@
   "loader.menu.page": "Viežža siiddu ođđasit",
   "loader.overview.title": "Viežžá",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} vuodjimin",
     "two": "{n} vuodjimin",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} vuodjimin"
   },
   "loader.overview.none": "Ii mihkkege leat vel viežžojuvvon.",
@@ -262,8 +298,11 @@
   "feed.filter.branch": "Oaksi",
   "feed.filter.clear": "Sihko sillemiid",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} báhcá sillemiid maŋŋá.",
     "two": "{n} báhciba sillemiid maŋŋá.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} báhcet sillemiid maŋŋá."
   },
   "security.source.advisories": "Rávvagat",
@@ -286,13 +325,19 @@
   "warnings.level.warning": "várrehus",
   "warnings.level.notice": "fuomášupmi",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} vuodjimis: {failure} meattáhusa, {warning} várrehusa, {notice} fuomášumi.",
     "two": "{n} vuodjimis: {failure} meattáhusa, {warning} várrehusa, {notice} fuomášumi.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} vuodjimis: {failure} meattáhusa, {warning} várrehusa, {notice} fuomášumi."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: lohkkojuvvon {done} {n} barggus.",
     "two": "{repo} {run}: lohkkojuvvon {done} {n} barggus.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: lohkkojuvvon {done} {n} barggus."
   },
   "warnings.noRun": "Ii ovttasge merkejuvvon oavssis leat bargogolgadaga vuodjin.",
@@ -309,8 +354,11 @@
   "security.state.refused": "beassan váilu",
   "security.state.failed": "ii lihkostuvvan",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} rabas gávdnosa {n} vuorkkás. Dat leat dálá dilli, danin áigeláse ii guoskka daidda.",
     "two": "{open} rabas gávdnosa {n} vuorkkás. Dat leat dálá dilli, danin áigeláse ii guoskka daidda.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} rabas gávdnosa {n} vuorkkás. Dat leat dálá dilli, danin áigeláse ii guoskka daidda."
   },
   "security.withheld": "Dát bálvá ii luoikkat iežas čoavdaga Dependabot-, kodaskánnen- ja čiegusdieđuid skánnenvárrehusaide, go juohke guossi oaidnalii daid; juohke lohku liŋke baicca GitHubii. Priváhta ovdamearka sáhttá bidjat {flag}.",
@@ -339,8 +387,11 @@
   "fork.refusedExhausted": "GitHubis leat nohkan jearaldagat dán diimmu, nu ahte oksalinnját eai sáhttán sárgojuvvot. Bajábeale fork-fierpmádat lea ollislaš. Lasit čoavdaga sillenpanelis, dahje jaddat oksalinnjáid hábmenpanelis vai budjeahtta geavahuvvo dušše fierpmádahkii.",
   "fork.refusedOther": "GitHub vástidii {status} commithistorjáide, nu ahte oksalinnját eai sáhttán sárgojuvvot. Bajábeale fork-fierpmádat lea ollislaš.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} {n} merkkas biddjon.",
     "two": "{placed} {n} merkkas biddjon.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} {n} merkkas biddjon."
   },
   "fork.tagsOrphaned": "Merkkas ii leat beaivemearri, nu ahte eará merkkat gáibidivčče juohkehaš jearaldaga masa diimmu báhcán kvohta ii geavahuvvo.",
@@ -349,13 +400,19 @@
   "fork.axisWhole": "{axis}. Raba vuorkká sárgut dan commitgeainnuid ja ovttastemiid; ákso de gáržu dan historjái.",
   "forks.reading": "Lohká {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} njuolggo fork {repo} vuorkkás.",
     "two": "{n} njuolggo fork {repo} vuorkkás.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} njuolggo fork {repo} vuorkkás."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} dain lea fas forkejuvvon; raba dan mannat čiekŋalebbui.",
     "two": "{n} dain leaba fas forkejuvvon; raba ovtta mannat čiekŋalebbui.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} dain leat fas forkejuvvon; raba ovtta mannat čiekŋalebbui."
   },
   "forks.leaves": "ii oktage dain leat fas forkejuvvon, nu ahte dát lea olles fierpmádat.",
@@ -374,8 +431,11 @@
   "matrix.sortAsc": "Sortte goarkŋuvaš ortnegii",
   "matrix.sortDesc": "Sortte njiedjavaš ortnegii",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Rahpa {n} dábálaš čuoldan",
     "two": "Rahpa {n} dábálaš čuoldan",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Rahpa {n} dábálaš čuoldan"
   },
   "matrix.unfoldAll": "Rahpa buot {n} ({rare} hárvenaš)",
@@ -387,29 +447,44 @@
   "matrix.constant": "bissovaš",
   "matrix.constantTitle": "Juohke rollas lea seamma árvu dáppe",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ráidu",
     "two": "{n} ráiddu",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ráiddu"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} {total} ráiddus",
     "two": "{n} {total} ráiddus",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} {total} ráiddus"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} {all} čuoldagis.",
     "two": "{n} {all} čuoldagis.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} {all} čuoldagis."
   },
   "matrix.noteHelp": "Coahkkal oaivvi sortet, shift-coahkkal sortet eambbo go ovtta mielde; geasut dan sirdit, geasut dan ravdda viiddidit; coahkkal árvvu lohkat dan ollislaččat, coahkkal rolla giddet dan koartta.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Rahpa {id} dan {n} dábálaš čoavdagin",
     "two": "Rahpa {id} dan {n} dábálaš čoavdagin",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Rahpa {id} dan {n} dábálaš čoavdagin"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} {n} ráiddus sisttisdollet árvvu",
     "two": "{filled} {n} ráiddus sisttisdollet árvvu",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} {n} ráiddus sisttisdollet árvvu"
   },
   "matrix.columnMenu": "Čuoldamenu",
@@ -452,18 +527,27 @@
   "resources.title": "Resurssat",
   "resources.toggleTitle": "muitu, vurkkodat ja PID:t submejuvvojit bálvalusaid badjel, CPU lea alimus. Coahkkal juohkit daid bálvalusa mielde.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} bálvalus",
     "two": "{n} bálvalusa",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} bálvalusa"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variánta {roles} rollas. Čanastat lohkkojuvvo dušše doppe gos variánta dan doarju, nu ahte ráidu čájeha maid dat variánta ásaha.",
     "two": "{n} variántta {roles} rollas. Čanastat lohkkojuvvo dušše doppe gos variánta dan doarju, nu ahte ráidu čájeha maid dat variánta ásaha.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} variántta {roles} rollas. Čanastat lohkkojuvvo dušše doppe gos variánta dan doarju, nu ahte ráidu čájeha maid dat variánta ásaha."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} čanastat {roles} rolla gaskkas.",
     "two": "{n} čanastaga {roles} rolla gaskkas.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} čanastaga {roles} rolla gaskkas."
   },
   "bond.title": "Čanastatmatriisa",
@@ -493,13 +577,19 @@
   "tests.code.run": "vuodjin",
   "tests.code.reading": "Lohká ráiddu…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fiila {cases} dáhpáhusain.",
     "two": "{n} fiilla {cases} dáhpáhusain.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fiilla {cases} dáhpáhusain."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Vuodjin {run} raporterii {n} daid gaskkas.",
     "two": "Vuodjin {run} raporterii {n} daid gaskkas.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Vuodjin {run} raporterii {n} daid gaskkas."
   },
   "tests.code.noCases": "Dán fiillas ii gávdnon oktage dáhpáhus.",
@@ -512,23 +602,35 @@
   "tests.gates.unknown": "várra dán variánttas",
   "tests.note.noSort": "Ii leat INFINITO_DISCOVERY_SORT: čatnna core-checkouta default.env (INFINITO_ENV_FILE) sortet ásahanortnega mielde.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI-ortnet lea dáppe gávdnojuvvon {n} gávdnon ráiddus INFINITO_DISCOVERY_SORT mielde. Go leat ovttadássásaččat, rollanamma mearrida: dan spesifikašuvnna maŋimuš čoavdda lea nonce maid core válljeha juohke vuodjimii, ja maid ii oktage sáhte ođđasit ráhkadit.",
     "two": "CI-ortnet lea dáppe gávdnojuvvon {n} gávdnon ráiddus INFINITO_DISCOVERY_SORT mielde. Go leat ovttadássásaččat, rollanamma mearrida: dan spesifikašuvnna maŋimuš čoavdda lea nonce maid core válljeha juohke vuodjimii, ja maid ii oktage sáhte ođđasit ráhkadit.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI-ortnet lea dáppe gávdnojuvvon {n} gávdnon ráiddus INFINITO_DISCOVERY_SORT mielde. Go leat ovttadássásaččat, rollanamma mearrida: dan spesifikašuvnna maŋimuš čoavdda lea nonce maid core válljeha juohke vuodjimii, ja maid ii oktage sáhte ođđasit ráhkadit."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Čájeha {n} ráiddu uvssain {gate}.",
     "two": "Čájeha {n} ráiddu uvssain {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Čájeha {n} ráiddu uvssain {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-vuodjin {roles} rollas. Okta ráidu lea rolla files/test/test.sh okta vuodjin maŋŋel go dat variánta lea ásahuvvon. CLI-testat eai almmut <NAME>_SERVICE_ENABLED-leavggaid, nu ahte ii oktage bálvalus jaddá daid; env-čuolda listu maid rolla almmuha.",
     "two": "{n} CLI-vuodjima {roles} rollas. Okta ráidu lea rolla files/test/test.sh okta vuodjin maŋŋel go dat variánta lea ásahuvvon. CLI-testat eai almmut <NAME>_SERVICE_ENABLED-leavggaid, nu ahte ii oktage bálvalus jaddá daid; env-čuolda listu maid rolla almmuha.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-vuodjima {roles} rollas. Okta ráidu lea rolla files/test/test.sh okta vuodjin maŋŋel go dat variánta lea ásahuvvon. CLI-testat eai almmut <NAME>_SERVICE_ENABLED-leavggaid, nu ahte ii oktage bálvalus jaddá daid; env-čuolda listu maid rolla almmuha."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} testavuodjin {roles} rollas. {runs} vudjet. {never} eai goassege vuoje go uksa lea giddejuvvon juohke variánttas, {skipped} njuikejuvvojit dušše iežaset variánttas. {always} eai leat goassege sihkarat go ii oktage variánta mearrit sin uvssa, {unknown} leat rabas dušše iežaset variánttas. Okta ráidu lea okta testa ovtta variánttas.",
     "two": "{n} testavuodjima {roles} rollas. {runs} vudjet. {never} eai goassege vuoje go uksa lea giddejuvvon juohke variánttas, {skipped} njuikejuvvojit dušše iežaset variánttas. {always} eai leat goassege sihkarat go ii oktage variánta mearrit sin uvssa, {unknown} leat rabas dušše iežaset variánttas. Okta ráidu lea okta testa ovtta variánttas.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} testavuodjima {roles} rollas. {runs} vudjet. {never} eai goassege vuoje go uksa lea giddejuvvon juohke variánttas, {skipped} njuikejuvvojit dušše iežaset variánttas. {always} eai leat goassege sihkarat go ii oktage variánta mearrit sin uvssa, {unknown} leat rabas dušše iežaset variánttas. Okta ráidu lea okta testa ovtta variánttas."
   },
   "tests.card.skip": "Njuikunuvssat",
@@ -552,8 +654,11 @@
   "tests.run.none": "ii vuodjin",
   "tests.run.failed": "Ii sáhttán lohkat vuodjimiid: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} {n} ráiddus vudjojuvvui vuodjimis #{number}; earát leat seavdnjaduvvon.",
     "two": "{ran} {n} ráidduin vudjojuvvojedje vuodjimis #{number}; earát leat seavdnjaduvvon.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} {n} ráidduin vudjojuvvojedje vuodjimis #{number}; earát leat seavdnjaduvvon."
   },
   "tests.run.absent": "ii dán vuodjimis",
@@ -573,13 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
     "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -594,8 +705,11 @@
   "tests.viewer.open": "Raba ođđa gilkoris",
   "filter.all": "buot",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after-rávdnji: {n} rolla, {edges} ortnetravdda",
     "two": "run_after-rávdnji: {n} rolla, {edges} ortnetravdda",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after-rávdnji: {n} rolla, {edges} ortnetravdda"
   },
   "views.missing": "{files} ii gávdno válljejuvvon beaivvi. Dát čájáhus lohká das, nu ahte dat čájehivččii bargokopiija iige dan dili.",
@@ -603,8 +717,11 @@
   "view.testsWith": "Testat · {view}",
   "range.all": "buot",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fiila váilu",
     "two": "⚠ {n} fiilla váilu",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fiilla váilu"
   },
   "range.missingTitle": "{date} lea boarrásat go dálá skeamá: {files} váilu doppe. Čájáhusat mat lohket das leat ránesin, dannego muđui čájehivčče bargokopiija boares beaivvi vuolde."

@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 MARKER = b"nocheck: " + b"prefix-folder"
 EXEMPT_FILE = ".nocheck"
 FOLDER_NAME = re.compile(r"^[a-z_]+$")
+GETTEXT_FOLDER = "LC_MESSAGES"
 SEPARATOR = re.compile(r"[-_.]|(?<=[a-z0-9])(?=[A-Z])")
 
 
@@ -42,7 +43,9 @@ def bad_folders(files):
     return sorted(
         str(folder)
         for folder in folders
-        if not FOLDER_NAME.match(folder.name) and folder not in exempt
+        if not FOLDER_NAME.match(folder.name)
+        and folder.name != GETTEXT_FOLDER
+        and folder not in exempt
     )
 
 
@@ -91,6 +94,7 @@ def test_rules_on_a_synthetic_tree():
         "src/vendor/simple-icons/git.svg",
         "src/vendor/fonts/fa-solid.woff2", "src/vendor/fonts/fa-brands.woff2",
         "tests/e2e/test_http.sh", "lib/packageA.json", "lib/packageB.json",
+        "locale/de/LC_MESSAGES/meta.po",
     )]
     assert stray_groups(files, lambda path: path.name == "packageB.json") == {
         "src/fork/": ["forkPlot.js", "forkTree.js"],

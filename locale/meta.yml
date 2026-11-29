@@ -1,0 +1,651 @@
+view.roles: Roles
+# nocheck: untranslatable
+view.graph: Cosmos
+view.bond: Bond
+# nocheck: untranslatable
+view.matrix: Matrix
+view.forks: Timeline
+view.tests: Tests
+view.commits: Commits
+view.pulls: PR
+view.actions: Actions
+view.security: Security
+view.alerts: GitHub Alerts
+view.csp: CSP
+view.securityWith: Security · {view}
+view.items: Items
+view.itemsWith: Items · {view}
+view.todos: Todos
+view.updates: Updates
+view.warnings: CI Warnings
+csp.column.kind: Exception
+csp.column.role: Role
+csp.column.directive: Directive
+csp.column.source: Source
+csp.column.reason: Reason
+csp.kind.wildcard: wildcard
+csp.kind.scheme: scheme
+csp.kind.host: host
+csp.reading: Reading every role’s meta/csp.yml…
+csp.progress: 'CSP: {done} of {total} roles'
+csp.note#zero: '{n} exceptions to the default policy, declared by {roles} roles.'
+csp.note#one: '{n} exception to the default policy, declared by {roles} roles.'
+csp.note#two: '{n} exceptions to the default policy, declared by {roles} roles.'
+csp.note#few: '{n} exceptions to the default policy, declared by {roles} roles.'
+csp.note#many: '{n} exceptions to the default policy, declared by {roles} roles.'
+csp.note#other: '{n} exceptions to the default policy, declared by {roles} roles.'
+todos.column.kind: Marker
+todos.column.where: Where
+todos.column.item: Item
+todos.kind.todo: TODO
+todos.kind.fixme: FIXME
+todos.kind.xxx: XXX
+todos.kind.hack: HACK
+todos.kind.note: TODO.md
+todos.reading: Reading what the repository still owes itself…
+todos.failed: 'The mirror did not answer: {message}'
+todos.capped: Only the first of them are listed.
+todos.note#zero: '{n} open items across {files} files.'
+todos.note#one: '{n} open item across {files} files.'
+todos.note#two: '{n} open items across {files} files.'
+todos.note#few: '{n} open items across {files} files.'
+todos.note#many: '{n} open items across {files} files.'
+todos.note#other: '{n} open items across {files} files.'
+updates.column.state: State
+updates.column.role: Role
+updates.column.service: Service
+updates.column.image: Image
+updates.column.version: Pinned
+updates.column.latest: Newest
+updates.column.pull: PR
+updates.state.behind: behind
+updates.state.current: current
+updates.state.floating: unpinned
+updates.state.unknown: unknown
+updates.reading: Asking every registry what it has newer…
+updates.failed: 'The mirror did not answer: {message}'
+updates.asked: Asked at {date}.
+updates.note#zero: '{n} of {total} pinned images have a newer tag of their own shape.'
+updates.note#one: '{n} of {total} pinned images has a newer tag of its own shape.'
+updates.note#two: '{n} of {total} pinned images have a newer tag of their own shape.'
+updates.note#few: '{n} of {total} pinned images have a newer tag of their own shape.'
+updates.note#many: '{n} of {total} pinned images have a newer tag of their own shape.'
+updates.note#other: '{n} of {total} pinned images have a newer tag of their own shape.'
+panel.filter: Filter
+panel.design: Design
+design.theme: Theme
+design.themeSystem: Follow the system
+design.themeDay: Day
+design.themeNight: Night
+design.fontSize: Font size
+design.font: Font
+design.fontSans: Sans
+design.fontSerif: Serif
+design.fontMono: Mono
+design.roleNames: Role names
+symbols.text: 🔤 Text
+symbols.textTitle: Show role names as text
+symbols.symbols: 🔡 Symbols
+symbols.symbolsTitle: Show role names as symbols
+design.resources: Ressources in the role card
+design.tags: Tags on the timeline
+design.tagsHelp: Free from the local mirror. Without it a tag carries no date, so each one outside the fetched commits costs its own request.
+design.branches: Branch lines in the fork plot
+design.branchesHelp: One request per repository. Turn it off to spend the hourly budget on the fork network alone.
+design.opacity: Background transparency
+design.matrixColumns: Matrix columns
+matrix.filterColumns: Filter columns …
+matrix.default: Default
+matrix.defaultTitle: The twelve default columns
+# nocheck: untranslatable
+design.zoom: Zoom
+design.language: Language
+design.languageAuto: Automatic (browser)
+filter.searchRole: Search Role
+filter.typeToFilter: Type to filter…
+filter.role: Role
+forks.repository: Repository
+forks.repositoryPlaceholder: owner/name
+forks.token: Token
+forks.tokenPlaceholder: optional, raises 60/h to 5000/h
+forks.tokenHelp: Read-only, public scope. Kept in this browser, never put in the URL.
+forks.tokenOwned: This instance carries its own token, so requests go through the server and the limit is 5000 an hour. Nothing to enter here.
+forks.forget: Drop the cache and the token
+tests.order: Order
+tests.sortBy: Sort rows by
+tests.sort.name: role name ▲
+tests.sort.ci: CI chunk order
+tests.gate: Gate
+tests.gateOption.all: all
+tests.gateOption.runs: ✅ runs
+tests.gateOption.never: ⛔ never, in no variant
+tests.gateOption.skipped: ➖ not in this variant
+tests.gateOption.always: ❓ always maybe, never certain
+tests.gateOption.unknown: ❔ maybe in this variant
+filter.data: Data
+variants.button: 🧬 Variants
+variants.off: 'Variant aware: off'
+variants.on: 'Variant aware: on'
+edges.title: Edges
+edges.role-deps: Role Dependencies
+edges.role-dependents: Role Dependents
+edges.dependencies: Application Dependencies
+edges.dependents: Application Dependents
+edges.run-after: Run-after flow
+edges.visible: Show connection lines
+filter.author: Author
+filter.lifecycle: Lifecycle
+filter.mode: Deploy mode
+graph.flow: ➡ Global run-after flow
+graph.interval: Interval
+graph.seconds: Seconds
+graph.reload: Reload Graph
+legend.start: Start node
+legend.selected: Selected
+legend.pending: Pending ⏳ (auto-expanding)
+legend.internal: Internal
+legend.leaf: Leaf
+legend.appDep: app dep
+legend.optional: optional
+legend.roleDep: role dep
+range.sources: Sources
+range.from: How far back commits are pulled
+range.to: The state every view reads
+bottom.source: Source
+status.scanning: Scanning roles ...
+status.scanningAt: Scanning roles at {date} ...
+status.loadingMeta#zero: Loading meta of {n} roles ...
+status.loadingMeta#one: Loading meta of {n} role ...
+status.loadingMeta#two: Loading meta of {n} roles ...
+status.loadingMeta#few: Loading meta of {n} roles ...
+status.loadingMeta#many: Loading meta of {n} roles ...
+status.loadingMeta#other: Loading meta of {n} roles ...
+status.loadingProgress: Loading meta {done}/{total} ...
+status.failed: 'Initialization failed: {message}'
+status.jsError: 'JS error: {message}'
+commits.reading: Reading the mirror …
+commits.noMirror: No local mirror, so there is nothing to read commits from.
+commits.noSource: No source ticked. Pick a branch in the sources menu below.
+commits.note#zero: '{commits} commits across {n} refs.'
+commits.note#one: '{commits} commits across {n} ref.'
+commits.note#two: '{commits} commits across {n} refs.'
+commits.note#few: '{commits} commits across {n} refs.'
+commits.note#many: '{commits} commits across {n} refs.'
+commits.note#other: '{commits} commits across {n} refs.'
+commits.noteMerged#zero: '{commits} commits across {n} refs, merged from {rows} rows because the refs share history.'
+commits.noteMerged#one: '{commits} commits across {n} ref, merged from {rows} rows because the refs share history.'
+commits.noteMerged#two: '{commits} commits across {n} refs, merged from {rows} rows because the refs share history.'
+commits.noteMerged#few: '{commits} commits across {n} refs, merged from {rows} rows because the refs share history.'
+commits.noteMerged#many: '{commits} commits across {n} refs, merged from {rows} rows because the refs share history.'
+commits.noteMerged#other: '{commits} commits across {n} refs, merged from {rows} rows because the refs share history.'
+commits.column.date: Date
+commits.column.repository: Repository
+commits.column.ref: Ref
+commits.column.commit: Commit
+commits.column.subject: Subject
+feed.pulls.title: Pull requests
+feed.pulls.updated: Updated
+feed.pulls.repository: Repository
+feed.pulls.state: State
+feed.pulls.number: PR
+feed.pulls.subject: Title
+feed.actions.title: Workflow runs
+feed.actions.started: Started
+feed.actions.repository: Repository
+feed.actions.result: Result
+feed.actions.run: Run
+feed.actions.workflow: Workflow
+feed.asking: Asking GitHub …
+feed.noSource: No source ticked. Pick a repository in the sources menu below.
+feed.noMirror: No local mirror, so there is no source list to read from.
+feed.note#zero: '{inside} of {total} in this window, across {n} repositories.'
+feed.note#one: '{inside} of {total} in this window, across {n} repository.'
+feed.note#two: '{inside} of {total} in this window, across {n} repositories.'
+feed.note#few: '{inside} of {total} in this window, across {n} repositories.'
+feed.note#many: '{inside} of {total} in this window, across {n} repositories.'
+feed.note#other: '{inside} of {total} in this window, across {n} repositories.'
+feed.failed: GitHub answered {status}.
+feed.anError: with an error
+loader.loading: Loading …
+loader.next#zero: Next refresh in {n} seconds
+loader.next#one: Next refresh in {n} second
+loader.next#two: Next refresh in {n} seconds
+loader.next#few: Next refresh in {n} seconds
+loader.next#many: Next refresh in {n} seconds
+loader.next#other: Next refresh in {n} seconds
+loader.paused#zero: The last refresh was skipped to spare the GitHub quota; next try in {n} seconds
+loader.paused#one: The last refresh was skipped to spare the GitHub quota; next try in {n} second
+loader.paused#two: The last refresh was skipped to spare the GitHub quota; next try in {n} seconds
+loader.paused#few: The last refresh was skipped to spare the GitHub quota; next try in {n} seconds
+loader.paused#many: The last refresh was skipped to spare the GitHub quota; next try in {n} seconds
+loader.paused#other: The last refresh was skipped to spare the GitHub quota; next try in {n} seconds
+loader.menu.hint: right-click for reload options
+loader.menu.title: Reload
+loader.menu.changes: Only what changed, now
+loader.menu.all: Every run, now
+loader.menu.interval: Ask again automatically
+loader.menu.seconds#zero: every {n} seconds
+loader.menu.seconds#one: every {n} second
+loader.menu.seconds#two: every {n} seconds
+loader.menu.seconds#few: every {n} seconds
+loader.menu.seconds#many: every {n} seconds
+loader.menu.seconds#other: every {n} seconds
+loader.menu.minutes#zero: every {n} minutes
+loader.menu.minutes#one: every {n} minute
+loader.menu.minutes#two: every {n} minutes
+loader.menu.minutes#few: every {n} minutes
+loader.menu.minutes#many: every {n} minutes
+loader.menu.minutes#other: every {n} minutes
+loader.menu.off: never
+loader.menu.view: This tab, now
+loader.menu.cache: Forget the cached GitHub answers
+loader.menu.page: Reload the page
+loader.overview.title: Loading
+loader.overview.running#zero: '{n} running'
+loader.overview.running#one: '{n} running'
+loader.overview.running#two: '{n} running'
+loader.overview.running#few: '{n} running'
+loader.overview.running#many: '{n} running'
+loader.overview.running#other: '{n} running'
+loader.overview.none: Nothing has loaded yet.
+loader.overview.page: Page {page} of {pages}
+loader.overview.newer: Newer
+loader.overview.older: Older
+loader.task.boot: Reading the roles and their meta
+loader.task.view: Drawing {view}
+loader.task.changes: Asking GitHub what changed
+loader.task.everything: Asking GitHub for every run
+loader.task.artifacts: 'Artifacts of run #{number}: {done} of {total}'
+loader.task.warnings: 'Warnings: {done} of {total} jobs'
+loader.task.artifact: Artifact {name}
+loader.task.github: GitHub {path}
+loader.task.failed: 'failed: {message}'
+loader.task.retry: Load again
+feed.actions.pick: Show this run's tests
+feed.actions.ended: Ended
+feed.actions.duration: Duration
+feed.actions.running: running
+feed.actions.longest: The longest run shown took {duration} ({run}).
+feed.actions.open: Open
+feed.actions.jump.playwright: Playwright suite of this run
+feed.actions.jump.unit: The repository’s own suites at this run
+feed.actions.jump.warnings: Warnings of this run
+feed.filter.search: Search
+feed.filter.all: all
+feed.filter.event: Event
+feed.filter.branch: Branch
+feed.filter.clear: Clear the filters
+feed.filter.shown#zero: '{n} are left after the filters.'
+feed.filter.shown#one: '{n} is left after the filters.'
+feed.filter.shown#two: '{n} are left after the filters.'
+feed.filter.shown#few: '{n} are left after the filters.'
+feed.filter.shown#many: '{n} are left after the filters.'
+feed.filter.shown#other: '{n} are left after the filters.'
+security.source.advisories: Advisories
+security.source.dependabot: Dependabot
+security.source.codeScanning: Code scanning
+security.source.secretScanning: Secret scanning
+security.column.severity: Severity
+security.column.repository: Repository
+security.column.source: Source
+security.column.alert: Alert
+security.column.summary: Summary
+warnings.column.level: Level
+warnings.column.repository: Repository
+warnings.column.run: Run
+warnings.column.job: Job
+warnings.column.where: Where
+warnings.column.title: Title
+warnings.column.message: Message
+warnings.level.failure: error
+warnings.level.warning: warning
+warnings.level.notice: notice
+warnings.note#zero: 'Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.'
+warnings.note#one: 'Across {n} run: {failure} errors, {warning} warnings, {notice} notices.'
+warnings.note#two: 'Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.'
+warnings.note#few: 'Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.'
+warnings.note#many: 'Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.'
+warnings.note#other: 'Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.'
+warnings.run#zero: '{repo} {run}: {done} of {n} jobs read.'
+warnings.run#one: '{repo} {run}: {done} of {n} job read.'
+warnings.run#two: '{repo} {run}: {done} of {n} jobs read.'
+warnings.run#few: '{repo} {run}: {done} of {n} jobs read.'
+warnings.run#many: '{repo} {run}: {done} of {n} jobs read.'
+warnings.run#other: '{repo} {run}: {done} of {n} jobs read.'
+warnings.noRun: None of the ticked branches has a workflow run.
+security.column.since: Since
+security.severity.critical: critical
+security.severity.high: high
+security.severity.medium: medium
+security.severity.low: low
+security.severity.error: error
+security.severity.warning: warning
+security.severity.note: note
+security.severity.unknown: unrated
+security.state.withheld: withheld
+security.state.refused: no access
+security.state.failed: failed
+security.note#zero: '{open} open findings in {n} repositories. They are the current state, so the time window does not apply.'
+security.note#one: '{open} open findings in {n} repository. They are the current state, so the time window does not apply.'
+security.note#two: '{open} open findings in {n} repositories. They are the current state, so the time window does not apply.'
+security.note#few: '{open} open findings in {n} repositories. They are the current state, so the time window does not apply.'
+security.note#many: '{open} open findings in {n} repositories. They are the current state, so the time window does not apply.'
+security.note#other: '{open} open findings in {n} repositories. They are the current state, so the time window does not apply.'
+security.withheld: This server does not lend its token for Dependabot, code scanning and secret scanning alerts, because every visitor would see them; each count links to GitHub instead. A private instance can set {flag}.
+security.refused: '"no access" means no token, a token without read permission for that alert type, or the feature is off for that repository.'
+security.capped: A source showing {n} findings may hold more; GitHub lists the rest.
+token.title: 🔑 GitHub token
+token.intro: GitHub answers 60 requests an hour to an address that sends no token. A full fork tree costs around 32, so the second visit runs dry. A token lifts the ceiling to 5000 an hour.
+token.create: Create one
+token.step1: Open Settings, Developer settings, Personal access tokens, Fine-grained tokens, then Generate new token.
+token.step2: 'Resource owner: your own account. Expiration: any date, the tree needs nothing long lived.'
+token.step3: 'Repository access: {scope}.'
+token.step4: Leave every permission untouched. Public repository metadata needs none of them.
+token.step5: Generate, then copy the {token} value. GitHub shows it exactly once.
+token.classic: 'A classic token works as well: create one with no scope ticked at all. An empty scope still reads public data at the authenticated rate.'
+token.paste: Paste it into the field
+token.stays: It stays in this browser under the key {key} and travels only to {host}. It is never written into the address bar, so a link you share carries the view and not the credential. The button below the field erases it again together with the cache.
+token.persist: Or persist it in .env
+token.persistHow: 'Put the token into the {env} file of the server that hosts this page, beside {port}:'
+token.proxy: and start it with {make}. The container then writes an nginx snippet that attaches the {header} header to a {path} proxy, so the browser calls its own origin and never receives the token. This field disappears and every visitor shares the one budget of 5000 an hour.
+token.createLink: Create a token
+token.limitsLink: Rate limits
+fork.commitIn: '{sha} in {repo}'
+fork.parents: Parents
+fork.root: root
+fork.refused404: 'No branch lines: {message}. A 404 here is either a branch that does not exist or a path the server proxy does not carry; the fork network above is complete either way.'
+fork.refusedExhausted: GitHub is out of requests for this hour, so no branch lines could be drawn. The fork network above is complete. Add a token in the filter panel, or turn the branch lines off in the design panel to spend the budget on the network alone.
+fork.refusedOther: GitHub answered {status} for the commit histories, so no branch lines could be drawn. The fork network above is complete.
+fork.tagsPlaced#zero: '{placed} of {n} tags placed.'
+fork.tagsPlaced#one: '{placed} of {n} tag placed.'
+fork.tagsPlaced#two: '{placed} of {n} tags placed.'
+fork.tagsPlaced#few: '{placed} of {n} tags placed.'
+fork.tagsPlaced#many: '{placed} of {n} tags placed.'
+fork.tagsPlaced#other: '{placed} of {n} tags placed.'
+fork.tagsOrphaned: A tag carries no date, so the rest would each cost a request that the hour's remaining quota is not spent on.
+fork.axis: 'Axis: {from} to {to}'
+fork.axisZoomed: '{axis}, the window of the loaded commits and tags. Fork lines older than it are clamped to the left edge.'
+fork.axisWhole: '{axis}. Open a repository to draw its commit lanes and merges; the axis then narrows to that history.'
+forks.reading: Reading {repo} …
+forks.direct#zero: '{n} direct forks of {repo}.'
+forks.direct#one: '{n} direct fork of {repo}.'
+forks.direct#two: '{n} direct forks of {repo}.'
+forks.direct#few: '{n} direct forks of {repo}.'
+forks.direct#many: '{n} direct forks of {repo}.'
+forks.direct#other: '{n} direct forks of {repo}.'
+forks.deeper#zero: '{n} of them are forked again; open one to walk deeper.'
+forks.deeper#one: '{n} of them is forked again; open it to walk deeper.'
+forks.deeper#two: '{n} of them are forked again; open one to walk deeper.'
+forks.deeper#few: '{n} of them are forked again; open one to walk deeper.'
+forks.deeper#many: '{n} of them are forked again; open one to walk deeper.'
+forks.deeper#other: '{n} of them are forked again; open one to walk deeper.'
+forks.leaves: none of them are forked again, so this is the whole network.
+forks.lazy: Click a repository to show its branches beneath it on the same time axis.
+forks.quota: '{remaining} of {limit} requests left this hour, {scope}.'
+forks.scope.server: through the server's token
+forks.scope.token: with your token
+forks.scope.none: unauthenticated
+forks.exhausted: GitHub is out of requests for this hour. Add a token in the filter panel to raise the limit from 60 to 5000, or come back after the hour turns.
+forks.answered: 'GitHub answered {status}: {message}'
+matrix.preset.overview: Overview
+matrix.preset.galaxy: Galaxy
+matrix.preset.ressources: Ressources
+matrix.preset.network: Network
+matrix.openFirst: Open the matrix once to list its columns.
+matrix.sortAsc: Sort ascending
+matrix.sortDesc: Sort descending
+matrix.unfoldCommon#zero: Unfold into {n} common columns
+matrix.unfoldCommon#one: Unfold into {n} common column
+matrix.unfoldCommon#two: Unfold into {n} common columns
+matrix.unfoldCommon#few: Unfold into {n} common columns
+matrix.unfoldCommon#many: Unfold into {n} common columns
+matrix.unfoldCommon#other: Unfold into {n} common columns
+matrix.unfoldAll: Unfold all {n} ({rare} rare)
+matrix.foldInto: Fold into {parent}
+matrix.itsParent: its parent
+matrix.remove: Remove this column
+matrix.addColumn: Add a column …
+matrix.more: '{n} more, type to narrow'
+matrix.constant: constant
+matrix.constantTitle: Every role carries the same value here
+matrix.noteRows#zero: '{n} rows'
+matrix.noteRows#one: '{n} row'
+matrix.noteRows#two: '{n} rows'
+matrix.noteRows#few: '{n} rows'
+matrix.noteRows#many: '{n} rows'
+matrix.noteRows#other: '{n} rows'
+matrix.noteRowsOf#zero: '{n} of {total} rows'
+matrix.noteRowsOf#one: '{n} of {total} rows'
+matrix.noteRowsOf#two: '{n} of {total} rows'
+matrix.noteRowsOf#few: '{n} of {total} rows'
+matrix.noteRowsOf#many: '{n} of {total} rows'
+matrix.noteRowsOf#other: '{n} of {total} rows'
+matrix.noteColumns#zero: '{n} of {all} columns.'
+matrix.noteColumns#one: '{n} of {all} columns.'
+matrix.noteColumns#two: '{n} of {all} columns.'
+matrix.noteColumns#few: '{n} of {all} columns.'
+matrix.noteColumns#many: '{n} of {all} columns.'
+matrix.noteColumns#other: '{n} of {all} columns.'
+matrix.noteHelp: Click a heading to sort, shift-click to sort by more than one; drag it to move it, drag its edge to widen it; click a value to read all of it, click a role to pin its card.
+matrix.unfoldTitle#zero: Unfold {id} into its {n} common keys
+matrix.unfoldTitle#one: Unfold {id} into its {n} common key
+matrix.unfoldTitle#two: Unfold {id} into its {n} common keys
+matrix.unfoldTitle#few: Unfold {id} into its {n} common keys
+matrix.unfoldTitle#many: Unfold {id} into its {n} common keys
+matrix.unfoldTitle#other: Unfold {id} into its {n} common keys
+matrix.fillTitle#zero: '{filled} of {n} rows carry a value'
+matrix.fillTitle#one: '{filled} of {n} rows carry a value'
+matrix.fillTitle#two: '{filled} of {n} rows carry a value'
+matrix.fillTitle#few: '{filled} of {n} rows carry a value'
+matrix.fillTitle#many: '{filled} of {n} rows carry a value'
+matrix.fillTitle#other: '{filled} of {n} rows carry a value'
+matrix.columnMenu: Column menu
+matrix.dragToWiden: Drag to widen
+common.yes: 'yes'
+common.no: 'no'
+matrix.search: Search the visible columns …
+matrix.complexity: Complexity
+matrix.complexityTitle: Adds the complexity columns and orders the rows heaviest first.
+matrix.columnsButton: Columns {shown}/{all} ▾
+matrix.density.compact: Compact
+matrix.density.comfort: Comfort
+matrix.csvTitle: Download the rows and columns shown, in their order
+matrix.reading: Reading every meta/*.yml …
+tests.why.undeclared: '{key} is not declared'
+tests.why.variable: '{key} reads a role variable'
+tests.why.missing: '{path} is not in the role''s meta files'
+tests.why.closure: '{path} settles on the deployed closure'
+card.close: Close
+card.minimize: Minimize
+card.maximize: Maximize
+card.restore: Restore
+status.noCategories: '{path}/categories.yml is missing or has no roles mapping. Mount the infinito repository meta/ directory (INFINITO_META_DIR in .env) and recreate the stack with make up.'
+card.weight: Weight
+card.provides: Provides
+card.modes: Modes
+card.author: Author
+card.license: License
+card.providedBy: provided by {provider}
+card.services: Services
+card.tags: Tags
+card.homepage: Homepage
+card.watchOnSite: Watch on site
+card.video: Video
+resources.cpu: CPU
+resources.memRes: Mem res.
+resources.memLimit: Mem limit
+resources.storage: Storage
+resources.pids: PIDs
+resources.title: Ressources
+resources.toggleTitle: mem, storage and pids are summed over the services, cpu is the maximum. Click to break them down per service.
+resources.services#zero: '{n} services'
+resources.services#one: '{n} service'
+resources.services#two: '{n} services'
+resources.services#few: '{n} services'
+resources.services#many: '{n} services'
+resources.services#other: '{n} services'
+bond.scopeVariants#zero: '{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.'
+bond.scopeVariants#one: '{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.'
+bond.scopeVariants#two: '{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.'
+bond.scopeVariants#few: '{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.'
+bond.scopeVariants#many: '{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.'
+bond.scopeVariants#other: '{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.'
+bond.scopeBonds#zero: '{n} bonds across {roles} roles.'
+bond.scopeBonds#one: '{n} bond across {roles} roles.'
+bond.scopeBonds#two: '{n} bonds across {roles} roles.'
+bond.scopeBonds#few: '{n} bonds across {roles} roles.'
+bond.scopeBonds#many: '{n} bonds across {roles} roles.'
+bond.scopeBonds#other: '{n} bonds across {roles} roles.'
+bond.title: Bond matrix
+bond.help: Row to column above, column to row below. A bond of 0 is the page, 1 is its opposite. Hover crosses the pair in yellow, a click locks it in violet until the next click. Read only; run the infinito bond CLI to edit.
+bond.bar: '{consumer} -> {provider} via {service}'
+tests.status.runs: every skip gate is on
+tests.status.never: a skip gate is off in every variant, so this test never runs
+tests.status.skipped: a skip gate is off here; the test runs in another variant
+tests.status.always: no variant settles this gate, so the test is never certain
+tests.status.unknown: this variant leaves the gate open; another one settles it
+tests.kind.playwright: Playwright
+tests.kind.cli: CLI
+tests.kind.unit: Unit
+tests.kind.integration: Integration
+tests.kind.external: External
+tests.kind.lint: Lint
+tests.kind.performance: Performance
+tests.kind.regression: Regression
+tests.language.python: Python
+tests.language.javascript: JavaScript
+tests.language.php: PHP
+tests.language.ruby: Ruby
+tests.code.folder: folder
+tests.code.file: file
+tests.code.language: language
+tests.code.cases: cases
+tests.code.run: run
+tests.code.reading: Reading the suite…
+tests.code.note#zero: '{n} files with {cases} cases.'
+tests.code.note#one: '{n} file with {cases} cases.'
+tests.code.note#two: '{n} files with {cases} cases.'
+tests.code.note#few: '{n} files with {cases} cases.'
+tests.code.note#many: '{n} files with {cases} cases.'
+tests.code.note#other: '{n} files with {cases} cases.'
+tests.code.held#zero: Run {run} reported on {n} of them.
+tests.code.held#one: Run {run} reported on {n} of them.
+tests.code.held#two: Run {run} reported on {n} of them.
+tests.code.held#few: Run {run} reported on {n} of them.
+tests.code.held#many: Run {run} reported on {n} of them.
+tests.code.held#other: Run {run} reported on {n} of them.
+tests.code.noCases: No case was found in this file.
+tests.code.noTree: The tests tree is not served at {path}.
+tests.gates.all: all
+tests.gates.runs: runs
+tests.gates.never: never
+tests.gates.skipped: not in this variant
+tests.gates.always: always maybe
+tests.gates.unknown: maybe in this variant
+tests.note.noSort: 'No INFINITO_DISCOVERY_SORT: mount the core checkout''s default.env (INFINITO_ENV_FILE) to sort by the deploy order.'
+tests.note.ciSort#zero: 'CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.'
+tests.note.ciSort#one: 'CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.'
+tests.note.ciSort#two: 'CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.'
+tests.note.ciSort#few: 'CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.'
+tests.note.ciSort#many: 'CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.'
+tests.note.ciSort#other: 'CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.'
+tests.note.narrowed#zero: Showing the {n} rows gated {gate}.
+tests.note.narrowed#one: Showing the {n} row gated {gate}.
+tests.note.narrowed#two: Showing the {n} rows gated {gate}.
+tests.note.narrowed#few: Showing the {n} rows gated {gate}.
+tests.note.narrowed#many: Showing the {n} rows gated {gate}.
+tests.note.narrowed#other: Showing the {n} rows gated {gate}.
+tests.note.cli#zero: '{n} CLI runs across {roles} roles. One row is one run of the role''s files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.'
+tests.note.cli#one: '{n} CLI run across {roles} roles. One row is one run of the role''s files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.'
+tests.note.cli#two: '{n} CLI runs across {roles} roles. One row is one run of the role''s files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.'
+tests.note.cli#few: '{n} CLI runs across {roles} roles. One row is one run of the role''s files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.'
+tests.note.cli#many: '{n} CLI runs across {roles} roles. One row is one run of the role''s files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.'
+tests.note.cli#other: '{n} CLI runs across {roles} roles. One row is one run of the role''s files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.'
+tests.note.playwright#zero: '{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.'
+tests.note.playwright#one: '{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.'
+tests.note.playwright#two: '{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.'
+tests.note.playwright#few: '{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.'
+tests.note.playwright#many: '{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.'
+tests.note.playwright#other: '{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.'
+tests.card.skip: Skip gates
+tests.card.branch: Branch gates
+tests.card.flags: Env flags
+tests.card.shared: Shared harness
+tests.reading: Reading every role’s test suite…
+tests.failed: 'Could not read the test suites: {message}'
+tests.card.variant: Variant
+tests.base: base
+tests.card.rank: CI rank
+tests.card.undiscovered: not discovered
+tests.card.timeout: Timeout
+tests.card.why: Why
+tests.undeployed: CI discovery does not deploy this role and variant
+tests.axis.role: role
+tests.axis.variant: variant
+tests.axis.rank: rank
+tests.axis.run: run
+tests.run.label: Actions run
+tests.run.none: no run
+tests.run.failed: 'The runs could not be read: {message}'
+tests.run.ran#zero: '{ran} of {n} lines ran in run #{number}; the others are dimmed.'
+tests.run.ran#one: '{ran} of {n} line ran in run #{number}; the others are dimmed.'
+tests.run.ran#two: '{ran} of {n} lines ran in run #{number}; the others are dimmed.'
+tests.run.ran#few: '{ran} of {n} lines ran in run #{number}; the others are dimmed.'
+tests.run.ran#many: '{ran} of {n} lines ran in run #{number}; the others are dimmed.'
+tests.run.ran#other: '{ran} of {n} lines ran in run #{number}; the others are dimmed.'
+tests.run.absent: not in this run
+tests.card.run: 'Run #{number}'
+tests.card.loadingArtifact: Downloading the artifact …
+tests.card.notInArtifact: not in the artifact
+tests.card.artifactFailed: 'the artifact could not be read: {message}'
+tests.card.video: Video
+tests.card.report: Report
+tests.card.spec: Spec
+tests.card.coverage: In CI
+tests.card.ci: CI rows
+tests.axis.ci: CI
+tests.ci.pick.branch: CI snapshot
+tests.ci.pick.base: compared with
+tests.ci.shape: 'not a variant_split snapshot: it lacks sweeps or rounds'
+tests.ci.failed: 'The snapshot {name} could not be read: {message}'
+tests.ci.none: no CI row deploys this role at this variant
+tests.ci.note#zero: 'CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.'
+tests.ci.note#one: 'CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.'
+tests.ci.note#two: 'CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.'
+tests.ci.note#few: 'CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.'
+tests.ci.note#many: 'CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.'
+tests.ci.note#other: 'CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.'
+tests.ci.lost#zero: '{n} tests run less than in the compared snapshot (red, framed): {tests}'
+tests.ci.lost#one: '{n} test runs less than in the compared snapshot (red, framed): {tests}'
+tests.ci.lost#two: '{n} tests run less than in the compared snapshot (red, framed): {tests}'
+tests.ci.lost#few: '{n} tests run less than in the compared snapshot (red, framed): {tests}'
+tests.ci.lost#many: '{n} tests run less than in the compared snapshot (red, framed): {tests}'
+tests.ci.lost#other: '{n} tests run less than in the compared snapshot (red, framed): {tests}'
+tests.ci.drift: The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.
+tests.ci.state.covered: runs in a CI row
+tests.ci.state.maybe: only behind a gate the deployed closure settles
+tests.ci.state.hole: no CI row runs it
+tests.ci.state.lost: ran in the compared snapshot, runs less here
+tests.ci.state.excluded: CI discovery leaves the role out
+tests.result.passed: passed
+tests.result.failed: failed
+tests.result.skipped: skipped
+tests.viewer.open: Open in a new tab
+filter.all: all
+graph.flowStatus#zero: 'run_after flow: {n} roles, {edges} ordering edges'
+graph.flowStatus#one: 'run_after flow: {n} role, {edges} ordering edges'
+graph.flowStatus#two: 'run_after flow: {n} roles, {edges} ordering edges'
+graph.flowStatus#few: 'run_after flow: {n} roles, {edges} ordering edges'
+graph.flowStatus#many: 'run_after flow: {n} roles, {edges} ordering edges'
+graph.flowStatus#other: 'run_after flow: {n} roles, {edges} ordering edges'
+views.missing: '{files} does not exist at the chosen date. This view reads from it, so it would show the working copy rather than that state.'
+view.rolesWith: Roles · {view}
+view.testsWith: Tests · {view}
+range.all: all
+range.missing#zero: ⚠ {n} files missing
+range.missing#one: ⚠ {n} file missing
+range.missing#two: ⚠ {n} files missing
+range.missing#few: ⚠ {n} files missing
+range.missing#many: ⚠ {n} files missing
+range.missing#other: ⚠ {n} files missing
+range.missingTitle: '{date} predates the current schema: {files} is missing there. The views that read from it are greyed out, because they would otherwise show the working copy under an old date.'

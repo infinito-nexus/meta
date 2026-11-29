@@ -28,6 +28,11 @@
   "csp.reading": "各ロールの meta/csp.yml を読み込み中 …",
   "csp.progress": "CSP: {total} 個中 {done} 個のロール",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "既定のポリシーに対する例外 {n} 件、{roles} 個のロールが宣言。"
   },
   "todos.column.kind": "マーカー",
@@ -42,6 +47,11 @@
   "todos.failed": "ミラーが応答しませんでした: {message}",
   "todos.capped": "最初のものだけを表示しています。",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} 個のファイルにまたがる未処理の項目 {n} 件。"
   },
   "updates.column.state": "状態",
@@ -59,6 +69,11 @@
   "updates.failed": "ミラーが応答しませんでした: {message}",
   "updates.asked": "{date} に問い合わせ。",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "固定された {total} 個のイメージのうち {n} 個に同じ形式の新しいタグがあります。"
   },
   "panel.filter": "フィルター",
@@ -144,6 +159,11 @@
   "status.scanning": "ロールをスキャン中 ...",
   "status.scanningAt": "{date} 時点のロールをスキャン中 ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} 個のロールのメタデータを読み込み中 ..."
   },
   "status.loadingProgress": "メタデータを読み込み中 {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "ローカルミラーがないため、コミットを読み込む元がありません。",
   "commits.noSource": "ソースが選択されていません。下のソースメニューでブランチを選んでください。",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} 個の ref にわたる {commits} 件のコミット。"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} 個の ref にわたる {commits} 件のコミット。ref が履歴を共有しているため、{rows} 行から統合しました。"
   },
   "commits.column.date": "日付",
@@ -179,15 +209,30 @@
   "feed.noSource": "ソースが選択されていません。下のソースメニューでリポジトリを選んでください。",
   "feed.noMirror": "ローカルミラーがないため、読み込むソース一覧がありません。",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "この期間内に {total} 件中 {inside} 件、{n} 個のリポジトリにわたります。"
   },
   "feed.failed": "GitHub の応答: {status}。",
   "feed.anError": "エラーあり",
   "loader.loading": "読み込み中 …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "次の更新まで {n} 秒"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub のリクエスト枠を節約するため前回の更新をスキップしました。次の試行まで {n} 秒"
   },
   "loader.menu.hint": "右クリックで再読み込みオプション",
@@ -196,9 +241,19 @@
   "loader.menu.all": "すべての実行、今すぐ",
   "loader.menu.interval": "自動で再問い合わせ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} 秒ごと"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} 分ごと"
   },
   "loader.menu.off": "しない",
@@ -207,6 +262,11 @@
   "loader.menu.page": "ページを再読み込み",
   "loader.overview.title": "読み込み中",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} 件実行中"
   },
   "loader.overview.none": "まだ何も読み込まれていません。",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "ブランチ",
   "feed.filter.clear": "フィルターをクリア",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "フィルター後に {n} 件が残っています。"
   },
   "security.source.advisories": "アドバイザリ",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "警告",
   "warnings.level.notice": "通知",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} 件の実行全体で、エラー {failure} 件、警告 {warning} 件、通知 {notice} 件。"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} 件中 {done} 件のジョブを読み込みました。"
   },
   "warnings.noRun": "チェックしたブランチのいずれにもワークフローの実行がありません。",
@@ -279,6 +354,11 @@
   "security.state.refused": "アクセス不可",
   "security.state.failed": "失敗",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} 個のリポジトリに未解決の検出結果が {open} 件あります。これは現在の状態なので、期間は適用されません。"
   },
   "security.withheld": "このサーバーは Dependabot、コードスキャン、シークレットスキャンのアラートにトークンを貸しません。すべての訪問者に見えてしまうためです。代わりに各件数は GitHub へリンクしています。プライベートなインスタンスでは {flag} を設定できます。",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "GitHub のこの1時間のリクエスト枠が尽きたため、ブランチ線を描けませんでした。上のフォークネットワークは完全です。フィルターパネルでトークンを追加するか、デザインパネルでブランチ線をオフにして予算をネットワークだけに使ってください。",
   "fork.refusedOther": "コミット履歴に対して GitHub が {status} を返したため、ブランチ線を描けませんでした。上のフォークネットワークは完全です。",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} 個中 {placed} 個のタグを配置しました。"
   },
   "fork.tagsOrphaned": "タグには日付がないため、残りはそれぞれ1リクエストかかりますが、この1時間の残り枠はそれには使われません。",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}。リポジトリを開くとコミットレーンとマージが描かれ、軸はその履歴に絞られます。",
   "forks.reading": "{repo} を読み込み中 …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} の直接フォークは {n} 個。"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "そのうち {n} 個はさらにフォークされています。開くとさらに深くたどれます。"
   },
   "forks.leaves": "どれもさらにフォークされていないため、これがネットワーク全体です。",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "昇順で並べ替え",
   "matrix.sortDesc": "降順で並べ替え",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} 個の共通列に展開"
   },
   "matrix.unfoldAll": "{n} 個すべてを展開（うち {rare} 個はまれ）",
@@ -347,19 +447,44 @@
   "matrix.constant": "定数",
   "matrix.constantTitle": "ここではすべてのロールが同じ値を持っています",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} 行"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} 行中 {n} 行"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} 列中 {n} 列。"
   },
   "matrix.noteHelp": "見出しをクリックで並べ替え、Shift+クリックで複数条件の並べ替え。見出しをドラッグで移動、端をドラッグで幅を変更。値をクリックで全文表示、ロールをクリックでカードを固定。",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} を {n} 個の共通キーに展開"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} 行中 {filled} 行に値があります"
   },
   "matrix.columnMenu": "列メニュー",
@@ -402,12 +527,27 @@
   "resources.title": "リソース",
   "resources.toggleTitle": "メモリ、ストレージ、PID はサービス全体の合計、CPU は最大値です。クリックするとサービスごとの内訳を表示します。",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} 個のサービス"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} 個のロールの {n} 個のバリアント。ボンドはバリアントが有効にしている場合にのみ数えられるため、各行はそのバリアントがデプロイするものを示します。"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} 個のロールにわたる {n} 個のボンド。"
   },
   "bond.title": "ボンドマトリクス",
@@ -437,9 +577,19 @@
   "tests.code.run": "実行",
   "tests.code.reading": "スイートを読み込み中…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} 件のファイル、{cases} 件のケース。"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "実行 {run} はそのうち {n} 件を報告しました。"
   },
   "tests.code.noCases": "このファイルにはケースが見つかりませんでした。",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "このバリアントでは不確定",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT がありません。デプロイ順で並べ替えるには、core チェックアウトの default.env をマウントしてください（INFINITO_ENV_FILE）。",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "INFINITO_DISCOVERY_SORT に基づき、検出された {n} 行からここで導出した CI 順序。同順位はロール名で決まります。その指定の最後のキーは core が実行ごとに引くノンスで、何によっても再現できません。"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "ゲート {gate} の {n} 行を表示中。"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} 個のロールにわたる {n} 回の CLI 実行。1行は、そのバリアントのデプロイ後にロールの files/test/test.sh を1回実行したものです。CLI テストは <NAME>_SERVICE_ENABLED フラグを宣言しないため、サービスによって無効化されることはありません。env 列にはロールが実際に宣言しているものを示します。"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} 個のロールにわたる {n} 回のテスト実行。{runs} 件が実行されます。{never} 件はどのバリアントでもゲートがオフのため実行されず、{skipped} 件は自身のバリアントでのみスキップされます。{always} 件はどのバリアントもゲートを確定しないため確実ではなく、{unknown} 件は自身のバリアントでのみ未確定です。1行は1つのバリアントにおける1つのテストです。"
   },
   "tests.card.skip": "スキップゲート",
@@ -484,6 +654,11 @@
   "tests.run.none": "実行なし",
   "tests.run.failed": "実行を読み込めませんでした: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "実行 #{number} では {n} 行中 {ran} 行が実行されました。残りは淡色表示です。"
   },
   "tests.run.absent": "この実行には含まれていません",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "新しいタブで開く",
   "filter.all": "すべて",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after フロー: {n} 個のロール、{edges} 本の順序エッジ"
   },
   "views.missing": "選択した日付には {files} が存在しません。このビューはそこから読み込むため、その時点の状態ではなく作業コピーを表示してしまいます。",
@@ -527,6 +717,11 @@
   "view.testsWith": "テスト · {view}",
   "range.all": "すべて",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} 個のファイルが欠落"
   },
   "range.missingTitle": "{date} は現在のスキーマより前の日付です。そこには {files} がありません。そこから読み込むビューはグレー表示になります。そうしないと古い日付のまま作業コピーを表示してしまうためです。"

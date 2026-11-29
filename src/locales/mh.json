@@ -28,7 +28,11 @@
   "csp.reading": "Ej riiti meta/csp.yml an jabdewōt jerbal …",
   "csp.progress": "CSP: {done} iaan {total} jerbal",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} oktak jān kien eo eṃōj kōjenolọke, {roles} jerbal raar kwaḷọke.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} oktak jān kien eo eṃōj kōjenolọke, {roles} jerbal raar kwaḷọke."
   },
   "todos.column.kind": "Kakōḷḷe",
@@ -43,7 +47,11 @@
   "todos.failed": "Mirror eo ear jab uwaak: {message}",
   "todos.capped": "Ko moktata wōt rej walọk.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} men ej pād ilo {files} faile.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} men ko rej pād ilo {files} faile."
   },
   "updates.column.state": "Wāween eo",
@@ -61,7 +69,11 @@
   "updates.failed": "Mirror eo ear jab uwaak: {message}",
   "updates.asked": "Kajjitōk ilo {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} ilo {total} pija ko kōpeel ewōr juon tag ekāāl ilo wāween eo an make.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ilo {total} pija ko kōpeel ewōr juon tag ekāāl ilo wāween eo an make."
   },
   "panel.filter": "Kāālōt",
@@ -147,7 +159,11 @@
   "status.scanning": "Ej etale jerbal ko ...",
   "status.scanningAt": "Ej etale jerbal ko ilo {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ej bōk meta in {n} jerbal ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ej bōk meta in {n} jerbal ko ..."
   },
   "status.loadingProgress": "Ej bōk meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Ejjeļọk mirror ijin, kōn men in ejjeļọk jikin riiti kōmit ko jāne.",
   "commits.noSource": "Ejjeļọk jikin jino kwaar kāālōt. Kāālōt juon ra ilo menu in jikin jino ko ilal.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} kōmit ilo {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} kōmit ilo {n} ref ko."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} kōmit ilo {n} ref, kobaik jān {rows} laajrak bwe ref ko rej kōm̧m̧ane juon wōt bwebwenato.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} kōmit ilo {n} ref ko, kobaik jān {rows} laajrak bwe ref ko rej kōm̧m̧ane juon wōt bwebwenato."
   },
   "commits.column.date": "Raan",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ejjeļọk jikin jino kwaar kāālōt. Kāālōt juon jikin kōjparok ilo menu in jikin jino ko ilal.",
   "feed.noMirror": "Ejjeļọk mirror ijin, kōn men in ejjeļọk laajrak in jikin jino ñan riiti.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} jān {total} ilo wūnto in, ilo {n} jikin kōjparok.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} jān {total} ilo wūnto in, ilo {n} jikin kōjparok ko."
   },
   "feed.failed": "GitHub ear uwaak {status}.",
   "feed.anError": "ippān juon bōd",
   "loader.loading": "Ej bōk …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Bar bōk eo tok ilo {n} jekōn",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Bar bōk eo tok ilo {n} jekōn ko"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Bar bōk eo āliktata kar jab kōm̧m̧an bwe en kōjparok kajjitōk ko an GitHub; kōjjeļaļ eo tok ilo {n} jekōn",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Bar bōk eo āliktata kar jab kōm̧m̧an bwe en kōjparok kajjitōk ko an GitHub; kōjjeļaļ eo tok ilo {n} jekōn ko"
   },
   "loader.menu.hint": "jiped ilo anmooṇ ñan kāālōt ko an bar bōk",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Aolep kōjerbal, kiiō",
   "loader.menu.interval": "Bar kajjitōk make",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "aolep {n} jekōn",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "aolep {n} jekōn ko"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "aolep {n} minit",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "aolep {n} minit ko"
   },
   "loader.menu.off": "jamin",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Bar bōk peij eo",
   "loader.overview.title": "Ej bōk",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ej kōjerbal",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} rej kōjerbal"
   },
   "loader.overview.none": "Ejjañin wōt juon men ear bōk.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Ra",
   "feed.filter.clear": "Jolọk kāālōt ko",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} kōjerbal ej pād ālikin kāālōt ko.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} kōjerbal ko rej pād ālikin kāālōt ko."
   },
   "security.source.advisories": "Naan in rōjañ ko",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "kakkōl",
   "warnings.level.notice": "jeje",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Ilo {n} kōjerbal: {failure} bōd, {warning} kakkōl, {notice} jeje.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Ilo {n} kōjerbal ko: {failure} bōd, {warning} kakkōl, {notice} jeje."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} jān {n} jerbal ear riiti.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} jān {n} jerbal ko rar riiti."
   },
   "warnings.noRun": "Ejjeļọk iaan ra ko rej kakōļļe ewōr an kōjerbal in wāween jerbal.",
@@ -294,7 +354,11 @@
   "security.state.refused": "ejjeļọk kōmaroñ deḷọñ",
   "security.state.failed": "ear jab tōprak",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} men ko rej kab peļọk ilo {n} jikin kōjparok. Men kein rej kōn wāween eo kiiō, innem iien eo ejjab jerbal.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} men ko rej kab peļọk ilo {n} jikin kōjparok ko. Men kein rej kōn wāween eo kiiō, innem iien eo ejjab jerbal."
   },
   "security.withheld": "Server in ejjab letok tōken eo an ñan kōjjeļaḷ ko an Dependabot, etale kōōt im etale men in kōttino, bwe aolep ro rej itok renaaj loi; kajjojo oran ej link ñan GitHub. Juon server eo an juon wōt armej emaroñ kōṃṃan {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ejjeļọk an kajjitōk ilo awa in, kōn men in ejjeļọk ļain in ra kwaar kōm̧m̧ani. Netwōk in fork ko ilōñ ej aolep. Kobaik juon tōken ilo peinel in kāālōt, ak kōkkiki ļain in ra ko ilo peinel in wāween bwe bajet eo en ñan netwōk eo wōt.",
   "fork.refusedOther": "GitHub ear uwaak {status} kōn bwebwenato in kōmit ko, kōn men in ejjeļọk ļain in ra kwaar kōm̧m̧ani. Netwōk in fork ko ilōñ ej aolep.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} jān {n} taaj ej pād ilo jikin eo an.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} jān {n} taaj ko rej pād ilo jikin eo aer."
   },
   "fork.tagsOrphaned": "Ejjeļọk raan an juon taaj, kōn men in kajjojo eo ejjeļọk ej aikuj juon kajjitōk, im kajjitōk ko rej bwe ilo awa in rejjab etal ñan er.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Kōpeļọk juon jikin kōjparok bwe en kōm̧m̧ane iaļ in kōmit im kobaik ko an; innām laajrak eo ej diktakļọk ñan bwebwenato eo.",
   "forks.reading": "Ej riiti {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork jimwe an {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork ko jimwe an {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} iaan er ej bar fork; kōpeļọk bwe kwōn etal ilowaan.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} iaan er rej bar fork; kōpeļọk juon bwe kwōn etal ilowaan."
   },
   "forks.leaves": "ejjeļọk iaan er ej bar fork, kōn men in men in ej netwōk eo aolep.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Kōkkar ñan ilōñ",
   "matrix.sortDesc": "Kōkkar ñan ilal",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Kōpeļọk ñan {n} kolōm̧ eo ekkā",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Kōpeļọk ñan {n} kolōm̧ ko rekkā"
   },
   "matrix.unfoldAll": "Kōpeļọk aolep {n} ({rare} rejjab ekkā)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ejjab oktak",
   "matrix.constantTitle": "Kajjojo jerbal ewōr juon wōt wōnāān ijin",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} laajrak",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} laajrak ko"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} jān {total} laajrak",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} jān {total} laajrak ko"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} jān {all} kolōm̧.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} jān {all} kolōm̧ ko."
   },
   "matrix.noteHelp": "Kiliki juon bōran bwe en kōkkar, shift-kiliki bwe en kōkkar kōn eļaptata juon; pijaik bwe en kōm̧akūti, pijaik tōrerein bwe en kōļapļọk; kiliki juon wōnāān bwe kwōn riiti aolepān, kiliki juon jerbal bwe en kōpāādik kaat eo an.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Kōpeļọk {id} ñan {n} ki eo ekkā",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Kōpeļọk {id} ñan {n} ki ko rekkā"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} jān {n} laajrak ewōr wōnāān",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} jān {n} laajrak ko ewōr wōnāān"
   },
   "matrix.columnMenu": "Menu in kolōm̧",
@@ -427,15 +527,27 @@
   "resources.title": "Kein jerbal",
   "resources.toggleTitle": "mem, kōjparok im pids rej kobaik ilo aolep jipañ ko, cpu ej eo eļap tata. Kiliki bwe en kwaļọk ekkar ñan kajjojo jipañ.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} jipañ",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} jipañ ko"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} kain an {roles} jerbal. Juon kōbaatat ej bōk wōt ijo kain eo ej kōbwiaike, kōn men in juon laajrak ej kwaļọk men eo kain eo ej kōjerbale.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} kain ko an {roles} jerbal. Juon kōbaatat ej bōk wōt ijo kain eo ej kōbwiaike, kōn men in juon laajrak ej kwaļọk men eo kain eo ej kōjerbale."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} kōbaatat ikōtaan {roles} jerbal.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} kōbaatat ko ikōtaan {roles} jerbal."
   },
   "bond.title": "Metrik in kōbaatat",
@@ -465,11 +577,19 @@
   "tests.code.run": "kōjerbal",
   "tests.code.reading": "Ej riiti teej ko…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} faiļ kōn {cases} keej.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} faiļ ko kōn {cases} keej."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Kōjerbal {run} ear kwaļọk kōn {n} iaer.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Kōjerbal {run} ear kwaļọk kōn {n} iaer."
   },
   "tests.code.noCases": "Ejjeļọk keej ear lo ilo faiļ in.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "bōlen ilo kain in",
   "tests.note.noSort": "Ejjeļọk INFINITO_DISCOVERY_SORT: kōbaik default.env an core checkout (INFINITO_ENV_FILE) bwe en kōkkar ekkar ñan kōkkar in kōjerbal.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Kōkkar in CI ijin ej itok jān {n} laajrak kwaar lo, kōn INFINITO_DISCOVERY_SORT. Ñe rej jonan wōt juon, etan jerbal eo ej pepe: ki eo āliktata an spec eo ej juon nonce core ej bōk ilo kajjojo kōjerbal, im ejjeļọk men ej maroñ bar kōm̧m̧ane.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Kōkkar in CI ijin ej itok jān {n} laajrak ko kwaar lo, kōn INFINITO_DISCOVERY_SORT. Ñe rej jonan wōt juon, etan jerbal eo ej pepe: ki eo āliktata an spec eo ej juon nonce core ej bōk ilo kajjojo kōjerbal, im ejjeļọk men ej maroñ bar kōm̧m̧ane."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ej kwaļọk {n} laajrak ewōr kōjām {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ej kwaļọk {n} laajrak ko ewōr kōjām {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} kōjerbal in CLI ilo {roles} jerbal. Juon laajrak ej juon kōjerbal in files/test/test.sh an jerbal eo ālkin an kain eo kōjerbal. Teej in CLI rejjab kwaļọk kakōļļe <NAME>_SERVICE_ENABLED, kōn men in ejjeļọk jipañ ej kōkkiki er; kolōm̧ in env ej kwaļọk men eo jerbal eo ej lukkuun kwaļọk.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} kōjerbal ko in CLI ilo {roles} jerbal. Juon laajrak ej juon kōjerbal in files/test/test.sh an jerbal eo ālkin an kain eo kōjerbal. Teej in CLI rejjab kwaļọk kakōļļe <NAME>_SERVICE_ENABLED, kōn men in ejjeļọk jipañ ej kōkkiki er; kolōm̧ in env ej kwaļọk men eo jerbal eo ej lukkuun kwaļọk."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} kōjerbal in teej ilo {roles} jerbal. {runs} rej jerbal. {never} jamin jerbal bwe juon kōjām ej kiki ilo kajjojo kain, {skipped} rej kōtlo̧k wōt ilo kain eo aer. {always} jamin lukkuun bwe ejjeļọk kain ej pepe kōjām eo aer, {unknown} rej pellọk wōt ilo kain eo aer. Juon laajrak ej juon teej ilo juon kain.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} kōjerbal ko in teej ilo {roles} jerbal. {runs} rej jerbal. {never} jamin jerbal bwe juon kōjām ej kiki ilo kajjojo kain, {skipped} rej kōtlo̧k wōt ilo kain eo aer. {always} jamin lukkuun bwe ejjeļọk kain ej pepe kōjām eo aer, {unknown} rej pellọk wōt ilo kain eo aer. Juon laajrak ej juon teej ilo juon kain."
   },
   "tests.card.skip": "Kōjām in kōtlo̧k",
@@ -518,7 +654,11 @@
   "tests.run.none": "ejjeļọk kōjerbal",
   "tests.run.failed": "Ear jab maroñ riiti kōjerbal ko: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} jān {n} laajrak ear jerbal ilo kōjerbal #{number}; ko jet rej marok jidik.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} jān {n} laajrak ko rar jerbal ilo kōjerbal #{number}; ko jet rej marok jidik."
   },
   "tests.run.absent": "ejjab ilo kōjerbal in",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Kōpeļọk ilo juon tab ekāāl",
   "filter.all": "aolep",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "tōre in run_after: {n} jerbal, {edges} ļain in kōkkar",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "tōre in run_after: {n} jerbal ko, {edges} ļain in kōkkar"
   },
   "views.missing": "{files} ejjeļọk ilo raan eo kwaar kāālōt. Kilen lale in ej riiti jāne, kōn men in enaaj kwaļọk kape eo kwōj jerbal ie im jab wāween eo.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Teej ko · {view}",
   "range.all": "aolep",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} faiļ ejjeļọk",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} faiļ ko rejjeļọk"
   },
   "range.missingTitle": "{date} ej m̧okta jān schema eo kiiō: {files} ejjeļọk ijo. Kilen lale ko rej riiti jāne rej būļōn, bwe ñe jab enaaj kwaļọk kape eo kwōj jerbal ie ium̧win juon raan etto."

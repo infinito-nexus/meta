@@ -28,7 +28,11 @@
   "csp.reading": "Ανάγνωση του meta/csp.yml κάθε ρόλου…",
   "csp.progress": "CSP: {done} από {total} ρόλους",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} εξαίρεση στην προεπιλεγμένη πολιτική, δηλωμένη από {roles} ρόλους.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} εξαιρέσεις στην προεπιλεγμένη πολιτική, δηλωμένες από {roles} ρόλους."
   },
   "todos.column.kind": "Σήμανση",
@@ -43,7 +47,11 @@
   "todos.failed": "Ο καθρέφτης δεν απάντησε: {message}",
   "todos.capped": "Παρατίθενται μόνο τα πρώτα από αυτά.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} ανοιχτό στοιχείο σε {files} αρχεία.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} ανοιχτά στοιχεία σε {files} αρχεία."
   },
   "updates.column.state": "Κατάσταση",
@@ -61,7 +69,11 @@
   "updates.failed": "Ο καθρέφτης δεν απάντησε: {message}",
   "updates.asked": "Ερωτήθηκε στις {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} από {total} καρφιτσωμένες εικόνες έχει νεότερη ετικέτα της ίδιας μορφής.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} από {total} καρφιτσωμένες εικόνες έχουν νεότερη ετικέτα της ίδιας μορφής."
   },
   "panel.filter": "Φίλτρο",
@@ -147,7 +159,11 @@
   "status.scanning": "Σάρωση ρόλων ...",
   "status.scanningAt": "Σάρωση ρόλων στις {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Φόρτωση meta {n} ρόλου ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Φόρτωση meta {n} ρόλων ..."
   },
   "status.loadingProgress": "Φόρτωση meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Δεν υπάρχει τοπικός καθρέφτης, οπότε δεν υπάρχει από πού να διαβαστούν υποβολές.",
   "commits.noSource": "Δεν έχει επιλεγεί πηγή. Διαλέξτε έναν κλάδο στο μενού πηγών παρακάτω.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} υποβολές σε {n} αναφορά.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} υποβολές σε {n} αναφορές."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} υποβολές σε {n} αναφορά, συγχωνευμένες από {rows} γραμμές επειδή οι αναφορές μοιράζονται ιστορικό.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} υποβολές σε {n} αναφορές, συγχωνευμένες από {rows} γραμμές επειδή οι αναφορές μοιράζονται ιστορικό."
   },
   "commits.column.date": "Ημερομηνία",
@@ -185,18 +209,30 @@
   "feed.noSource": "Δεν έχει επιλεγεί πηγή. Διαλέξτε ένα αποθετήριο στο μενού πηγών παρακάτω.",
   "feed.noMirror": "Δεν υπάρχει τοπικός καθρέφτης, οπότε δεν υπάρχει λίστα πηγών για ανάγνωση.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} από {total} σε αυτό το παράθυρο, σε {n} αποθετήριο.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} από {total} σε αυτό το παράθυρο, σε {n} αποθετήρια."
   },
   "feed.failed": "Το GitHub απάντησε {status}.",
   "feed.anError": "με σφάλμα",
   "loader.loading": "Φόρτωση …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Επόμενη ανανέωση σε {n} δευτερόλεπτο",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Επόμενη ανανέωση σε {n} δευτερόλεπτα"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Η τελευταία ανανέωση παραλείφθηκε για εξοικονόμηση του ορίου του GitHub· επόμενη προσπάθεια σε {n} δευτερόλεπτο",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Η τελευταία ανανέωση παραλείφθηκε για εξοικονόμηση του ορίου του GitHub· επόμενη προσπάθεια σε {n} δευτερόλεπτα"
   },
   "loader.menu.hint": "δεξί κλικ για επιλογές επαναφόρτωσης",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Κάθε εκτέλεση, τώρα",
   "loader.menu.interval": "Αυτόματη επανάληψη ερώτησης",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "κάθε {n} δευτερόλεπτο",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "κάθε {n} δευτερόλεπτα"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "κάθε {n} λεπτό",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "κάθε {n} λεπτά"
   },
   "loader.menu.off": "ποτέ",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Επαναφόρτωση της σελίδας",
   "loader.overview.title": "Φόρτωση",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} εκτελείται",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} εκτελούνται"
   },
   "loader.overview.none": "Δεν έχει φορτωθεί τίποτα ακόμη.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Κλάδος",
   "feed.filter.clear": "Εκκαθάριση φίλτρων",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Μετά τα φίλτρα απομένει {n}.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Μετά τα φίλτρα απομένουν {n}."
   },
   "security.source.advisories": "Συμβουλές ασφαλείας",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "προειδοποίηση",
   "warnings.level.notice": "σημείωση",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Σε {n} εκτέλεση: {failure} σφάλματα, {warning} προειδοποιήσεις, {notice} σημειώσεις.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Σε {n} εκτελέσεις: {failure} σφάλματα, {warning} προειδοποιήσεις, {notice} σημειώσεις."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: διαβάστηκε {done} από {n} εργασία.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: διαβάστηκαν {done} από {n} εργασίες."
   },
   "warnings.noRun": "Κανένας από τους επιλεγμένους κλάδους δεν έχει εκτέλεση ροής εργασίας.",
@@ -294,7 +354,11 @@
   "security.state.refused": "χωρίς πρόσβαση",
   "security.state.failed": "απέτυχε",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} ανοιχτά ευρήματα σε {n} αποθετήριο. Είναι η τρέχουσα κατάσταση, οπότε το χρονικό παράθυρο δεν ισχύει.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} ανοιχτά ευρήματα σε {n} αποθετήρια. Είναι η τρέχουσα κατάσταση, οπότε το χρονικό παράθυρο δεν ισχύει."
   },
   "security.withheld": "Αυτός ο διακομιστής δεν δανείζει το διακριτικό του για ειδοποιήσεις Dependabot, σάρωσης κώδικα και σάρωσης μυστικών, επειδή θα τις έβλεπε κάθε επισκέπτης· αντί γι' αυτό, κάθε αριθμός οδηγεί στο GitHub. Μια ιδιωτική εγκατάσταση μπορεί να ορίσει {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Το GitHub εξάντλησε τα αιτήματα αυτής της ώρας, οπότε δεν σχεδιάστηκαν γραμμές κλάδων. Το δίκτυο διακλαδώσεων παραπάνω είναι πλήρες. Προσθέστε ένα διακριτικό στο πάνελ φίλτρων ή απενεργοποιήστε τις γραμμές κλάδων στο πάνελ εμφάνισης για να διαθέσετε το όριο μόνο στο δίκτυο.",
   "fork.refusedOther": "Το GitHub απάντησε {status} για τα ιστορικά υποβολών, οπότε δεν σχεδιάστηκαν γραμμές κλάδων. Το δίκτυο διακλαδώσεων παραπάνω είναι πλήρες.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Τοποθετήθηκαν {placed} από {n} ετικέτα.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Τοποθετήθηκαν {placed} από {n} ετικέτες."
   },
   "fork.tagsOrphaned": "Μια ετικέτα δεν έχει ημερομηνία, οπότε καθεμία από τις υπόλοιπες θα κόστιζε ένα αίτημα, και το υπόλοιπο όριο της ώρας δεν ξοδεύεται σε αυτά.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Ανοίξτε ένα αποθετήριο για να σχεδιάσετε τις λωρίδες υποβολών και τις συγχωνεύσεις του· ο άξονας τότε στενεύει σε εκείνο το ιστορικό.",
   "forks.reading": "Ανάγνωση {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} άμεση διακλάδωση του {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} άμεσες διακλαδώσεις του {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} από αυτές έχει διακλαδωθεί ξανά· ανοίξτε την για να πάτε βαθύτερα.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} από αυτές έχουν διακλαδωθεί ξανά· ανοίξτε μία για να πάτε βαθύτερα."
   },
   "forks.leaves": "καμία από αυτές δεν έχει διακλαδωθεί ξανά, οπότε αυτό είναι όλο το δίκτυο.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Αύξουσα ταξινόμηση",
   "matrix.sortDesc": "Φθίνουσα ταξινόμηση",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Ανάπτυξη σε {n} κοινή στήλη",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Ανάπτυξη σε {n} κοινές στήλες"
   },
   "matrix.unfoldAll": "Ανάπτυξη όλων των {n} ({rare} σπάνιες)",
@@ -367,24 +447,44 @@
   "matrix.constant": "σταθερό",
   "matrix.constantTitle": "Κάθε ρόλος έχει την ίδια τιμή εδώ",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} γραμμή",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} γραμμές"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} από {total} γραμμές",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} από {total} γραμμές"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} από {all} στήλες.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} από {all} στήλες."
   },
   "matrix.noteHelp": "Κάντε κλικ σε μια επικεφαλίδα για ταξινόμηση, shift-κλικ για ταξινόμηση κατά περισσότερες στήλες· σύρετέ την για να τη μετακινήσετε, σύρετε την άκρη της για να τη διευρύνετε· κάντε κλικ σε μια τιμή για να τη διαβάσετε ολόκληρη, κάντε κλικ σε έναν ρόλο για να καρφιτσώσετε την κάρτα του.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Ανάπτυξη του {id} στο {n} κοινό κλειδί του",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Ανάπτυξη του {id} στα {n} κοινά κλειδιά του"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} από {n} γραμμές έχουν τιμή",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} από {n} γραμμές έχουν τιμή"
   },
   "matrix.columnMenu": "Μενού στήλης",
@@ -427,15 +527,27 @@
   "resources.title": "Πόροι",
   "resources.toggleTitle": "Η μνήμη, η αποθήκευση και τα pids αθροίζονται για όλες τις υπηρεσίες, η cpu είναι η μέγιστη τιμή. Κάντε κλικ για ανάλυση ανά υπηρεσία.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} υπηρεσία",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} υπηρεσίες"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} παραλλαγή {roles} ρόλων. Ένας δεσμός μετρά μόνο όπου τον ενεργοποιεί η παραλλαγή, οπότε μια γραμμή δείχνει τι αναπτύσσει εκείνη η παραλλαγή.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} παραλλαγές {roles} ρόλων. Ένας δεσμός μετρά μόνο όπου τον ενεργοποιεί η παραλλαγή, οπότε μια γραμμή δείχνει τι αναπτύσσει εκείνη η παραλλαγή."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} δεσμός σε {roles} ρόλους.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} δεσμοί σε {roles} ρόλους."
   },
   "bond.title": "Πίνακας δεσμών",
@@ -465,11 +577,19 @@
   "tests.code.run": "εκτέλεση",
   "tests.code.reading": "Ανάγνωση της σουίτας…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} αρχείο με {cases} περιπτώσεις.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} αρχεία με {cases} περιπτώσεις."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Η εκτέλεση {run} ανέφερε {n} από αυτές.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Η εκτέλεση {run} ανέφερε {n} από αυτές."
   },
   "tests.code.noCases": "Δεν βρέθηκε καμία περίπτωση σε αυτό το αρχείο.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ίσως σε αυτή την παραλλαγή",
   "tests.note.noSort": "Δεν υπάρχει INFINITO_DISCOVERY_SORT: προσαρτήστε το default.env του αντιγράφου του core (INFINITO_ENV_FILE) για ταξινόμηση κατά τη σειρά ανάπτυξης.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Σειρά CI που προκύπτει εδώ από {n} εντοπισμένη γραμμή, μέσω INFINITO_DISCOVERY_SORT. Οι ισοπαλίες καταλήγουν στο όνομα ρόλου: το τελευταίο κλειδί αυτής της προδιαγραφής είναι ένα nonce που το core κληρώνει σε κάθε εκτέλεση και που τίποτα δεν μπορεί να αναπαραγάγει.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Σειρά CI που προκύπτει εδώ από {n} εντοπισμένες γραμμές, μέσω INFINITO_DISCOVERY_SORT. Οι ισοπαλίες καταλήγουν στο όνομα ρόλου: το τελευταίο κλειδί αυτής της προδιαγραφής είναι ένα nonce που το core κληρώνει σε κάθε εκτέλεση και που τίποτα δεν μπορεί να αναπαραγάγει."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Εμφανίζεται η {n} γραμμή με πύλη {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Εμφανίζονται οι {n} γραμμές με πύλη {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} εκτέλεση CLI σε {roles} ρόλους. Μία γραμμή είναι μία εκτέλεση του files/test/test.sh του ρόλου αφού αναπτύχθηκε εκείνη η παραλλαγή. Οι δοκιμές CLI δεν δηλώνουν σημαίες <NAME>_SERVICE_ENABLED, οπότε καμία υπηρεσία δεν τις απενεργοποιεί· η στήλη env δείχνει τι δηλώνει ο ρόλος.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} εκτελέσεις CLI σε {roles} ρόλους. Μία γραμμή είναι μία εκτέλεση του files/test/test.sh του ρόλου αφού αναπτύχθηκε εκείνη η παραλλαγή. Οι δοκιμές CLI δεν δηλώνουν σημαίες <NAME>_SERVICE_ENABLED, οπότε καμία υπηρεσία δεν τις απενεργοποιεί· η στήλη env δείχνει τι δηλώνει ο ρόλος."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} εκτέλεση δοκιμής σε {roles} ρόλους. {runs} εκτελούνται. {never} δεν εκτελούνται ποτέ επειδή μια πύλη είναι ανενεργή σε κάθε παραλλαγή, {skipped} παραλείπονται μόνο στη δική τους παραλλαγή. {always} δεν είναι ποτέ βέβαιες επειδή καμία παραλλαγή δεν καθορίζει την πύλη τους, {unknown} είναι ανοιχτές μόνο στη δική τους παραλλαγή. Μια γραμμή είναι μία δοκιμή σε μία παραλλαγή.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} εκτελέσεις δοκιμών σε {roles} ρόλους. {runs} εκτελούνται. {never} δεν εκτελούνται ποτέ επειδή μια πύλη είναι ανενεργή σε κάθε παραλλαγή, {skipped} παραλείπονται μόνο στη δική τους παραλλαγή. {always} δεν είναι ποτέ βέβαιες επειδή καμία παραλλαγή δεν καθορίζει την πύλη τους, {unknown} είναι ανοιχτές μόνο στη δική τους παραλλαγή. Μια γραμμή είναι μία δοκιμή σε μία παραλλαγή."
   },
   "tests.card.skip": "Πύλες παράλειψης",
@@ -518,7 +654,11 @@
   "tests.run.none": "καμία εκτέλεση",
   "tests.run.failed": "Δεν ήταν δυνατή η ανάγνωση των εκτελέσεων: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} από {n} γραμμή εκτελέστηκε στην εκτέλεση #{number}· οι υπόλοιπες είναι αχνές.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} από {n} γραμμές εκτελέστηκαν στην εκτέλεση #{number}· οι υπόλοιπες είναι αχνές."
   },
   "tests.run.absent": "όχι σε αυτή την εκτέλεση",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Άνοιγμα σε νέα καρτέλα",
   "filter.all": "όλα",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "ροή run_after: {n} ρόλος, {edges} ακμές διάταξης",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "ροή run_after: {n} ρόλοι, {edges} ακμές διάταξης"
   },
   "views.missing": "Το {files} δεν υπάρχει στην επιλεγμένη ημερομηνία. Αυτή η προβολή διαβάζει από αυτό, οπότε θα έδειχνε το αντίγραφο εργασίας αντί για εκείνη την κατάσταση.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Δοκιμές · {view}",
   "range.all": "όλα",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ λείπει {n} αρχείο",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ λείπουν {n} αρχεία"
   },
   "range.missingTitle": "Η {date} προηγείται του τρέχοντος σχήματος: το {files} λείπει εκεί. Οι προβολές που διαβάζουν από αυτό είναι γκριζαρισμένες, γιατί αλλιώς θα έδειχναν το αντίγραφο εργασίας κάτω από μια παλιά ημερομηνία."

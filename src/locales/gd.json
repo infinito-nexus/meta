@@ -28,9 +28,11 @@
   "csp.reading": "A’ leughadh meta/csp.yml gach dreuchd …",
   "csp.progress": "CSP: {done} à {total} dreuchdan",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} eisgeachd bhon phoileasaidh thùsail, air a h-innse le {roles} dreuchdan.",
     "two": "{n} eisgeachd bhon phoileasaidh thùsail, air an innse le {roles} dreuchdan.",
     "few": "{n} eisgeachdan bhon phoileasaidh thùsail, air an innse le {roles} dreuchdan.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} eisgeachd bhon phoileasaidh thùsail, air an innse le {roles} dreuchdan."
   },
   "todos.column.kind": "Comharra",
@@ -45,9 +47,11 @@
   "todos.failed": "Cha do fhreagair an sgàthan: {message}",
   "todos.capped": "Chan eil ach a’ chiad fheadhainn air an liostadh.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} nì fosgailte thar {files} faidhlichean.",
     "two": "{n} nì fosgailte thar {files} faidhlichean.",
     "few": "{n} nithean fosgailte thar {files} faidhlichean.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} nì fosgailte thar {files} faidhlichean."
   },
   "updates.column.state": "Staid",
@@ -65,9 +69,11 @@
   "updates.failed": "Cha do fhreagair an sgàthan: {message}",
   "updates.asked": "Air fhaighneachd air {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Tha taga nas ùire den chumadh fhèin aig {n} de {total} ìomhaigh phrìnichte.",
     "two": "Tha taga nas ùire den chumadh fhèin aig {n} de {total} ìomhaigh phrìnichte.",
     "few": "Tha taga nas ùire den chumadh fhèin aig {n} de {total} ìomhaigh phrìnichte.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "Tha taga nas ùire den chumadh fhèin aig {n} de {total} ìomhaigh phrìnichte."
   },
   "panel.filter": "Criathrag",
@@ -153,9 +159,11 @@
   "status.scanning": "A’ sganadh nan dreuchdan ...",
   "status.scanningAt": "A’ sganadh nan dreuchdan aig {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "A’ luchdadh meata {n} dreuchd ...",
     "two": "A’ luchdadh meata {n} dhreuchd ...",
     "few": "A’ luchdadh meata {n} dreuchdan ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "A’ luchdadh meata {n} dreuchd ..."
   },
   "status.loadingProgress": "A’ luchdadh meata {done}/{total} ...",
@@ -165,15 +173,19 @@
   "commits.noMirror": "Chan eil sgàthan ionadail ann, mar sin chan eil àite ann às an leughar commits.",
   "commits.noSource": "Cha deach tùs a chomharradh. Tagh meur ann an clàr-taice nan tùsan gu h-ìosal.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commits thar {n} ref.",
     "two": "{commits} commits thar {n} ref.",
     "few": "{commits} commits thar {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commits thar {n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commits thar {n} ref, air an co-aonachadh o {rows} ràghan a chionn ’s gu bheil eachdraidh choitcheann aig na refs.",
     "two": "{commits} commits thar {n} ref, air an co-aonachadh o {rows} ràghan a chionn ’s gu bheil eachdraidh choitcheann aig na refs.",
     "few": "{commits} commits thar {n} refs, air an co-aonachadh o {rows} ràghan a chionn ’s gu bheil eachdraidh choitcheann aig na refs.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commits thar {n} ref, air an co-aonachadh o {rows} ràghan a chionn ’s gu bheil eachdraidh choitcheann aig na refs."
   },
   "commits.column.date": "Ceann-latha",
@@ -197,24 +209,30 @@
   "feed.noSource": "Cha deach tùs a chomharradh. Tagh ionad-tasgaidh ann an clàr-taice nan tùsan gu h-ìosal.",
   "feed.noMirror": "Chan eil sgàthan ionadail ann, mar sin chan eil liosta thùsan ann ri leughadh.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} à {total} san uinneag seo, thar {n} ionad-tasgaidh.",
     "two": "{inside} à {total} san uinneag seo, thar {n} ionad-tasgaidh.",
     "few": "{inside} à {total} san uinneag seo, thar {n} ionadan-tasgaidh.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} à {total} san uinneag seo, thar {n} ionad-tasgaidh."
   },
   "feed.failed": "Fhreagair GitHub {status}.",
   "feed.anError": "le mearachd",
   "loader.loading": "A’ luchdadh …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Ath-nuadhachadh eile an ceann {n} diog",
     "two": "Ath-nuadhachadh eile an ceann {n} dhiog",
     "few": "Ath-nuadhachadh eile an ceann {n} diogan",
+    "many": "Next refresh in {n} seconds",
     "other": "Ath-nuadhachadh eile an ceann {n} diog"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Chaidh an ath-nuadhachadh mu dheireadh a leum gus cuibhreann GitHub a chaomhnadh; an ath oidhirp an ceann {n} diog",
     "two": "Chaidh an ath-nuadhachadh mu dheireadh a leum gus cuibhreann GitHub a chaomhnadh; an ath oidhirp an ceann {n} dhiog",
     "few": "Chaidh an ath-nuadhachadh mu dheireadh a leum gus cuibhreann GitHub a chaomhnadh; an ath oidhirp an ceann {n} diogan",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Chaidh an ath-nuadhachadh mu dheireadh a leum gus cuibhreann GitHub a chaomhnadh; an ath oidhirp an ceann {n} diog"
   },
   "loader.menu.hint": "briog deas airson roghainnean ath-luchdaidh",
@@ -223,15 +241,19 @@
   "loader.menu.all": "Gach ruith, an-dràsta",
   "loader.menu.interval": "Faighnich a-rithist gu fèin-obrachail",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "gach {n} diog",
     "two": "gach {n} dhiog",
     "few": "gach {n} diogan",
+    "many": "every {n} seconds",
     "other": "gach {n} diog"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "gach {n} mionaid",
     "two": "gach {n} mhionaid",
     "few": "gach {n} mionaidean",
+    "many": "every {n} minutes",
     "other": "gach {n} mionaid"
   },
   "loader.menu.off": "chan ann idir",
@@ -240,9 +262,11 @@
   "loader.menu.page": "Ath-luchdaich an duilleag",
   "loader.overview.title": "A’ luchdadh",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} a’ ruith",
     "two": "{n} a’ ruith",
     "few": "{n} a’ ruith",
+    "many": "{n} running",
     "other": "{n} a’ ruith"
   },
   "loader.overview.none": "Cha deach dad a luchdadh fhathast.",
@@ -274,9 +298,11 @@
   "feed.filter.branch": "Meur",
   "feed.filter.clear": "Glan na criathragan",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Tha {n} air fhàgail às dèidh nan criathragan.",
     "two": "Tha {n} air fhàgail às dèidh nan criathragan.",
     "few": "Tha {n} air fhàgail às dèidh nan criathragan.",
+    "many": "{n} are left after the filters.",
     "other": "Tha {n} air fhàgail às dèidh nan criathragan."
   },
   "security.source.advisories": "Comhairlean",
@@ -299,15 +325,19 @@
   "warnings.level.warning": "rabhadh",
   "warnings.level.notice": "brath",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Thar {n} ruith: {failure} mearachdan, {warning} rabhaidhean, {notice} brathan.",
     "two": "Thar {n} ruith: {failure} mearachdan, {warning} rabhaidhean, {notice} brathan.",
     "few": "Thar {n} ruithean: {failure} mearachdan, {warning} rabhaidhean, {notice} brathan.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Thar {n} ruith: {failure} mearachdan, {warning} rabhaidhean, {notice} brathan."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} à {n} obair air a leughadh.",
     "two": "{repo} {run}: {done} à {n} obair air an leughadh.",
     "few": "{repo} {run}: {done} à {n} obraichean air an leughadh.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} à {n} obair air an leughadh."
   },
   "warnings.noRun": "Chan eil ruith workflow aig gin dhe na meuran a chaidh a thaghadh.",
@@ -324,9 +354,11 @@
   "security.state.refused": "gun chothrom",
   "security.state.failed": "dh’fhàillig",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} toraidhean fosgailte ann an {n} ionad-tasgaidh. ’S e seo an staid làithreach, mar sin chan eil an uinneag-ama an sàs.",
     "two": "{open} toraidhean fosgailte ann an {n} ionad-tasgaidh. ’S e seo an staid làithreach, mar sin chan eil an uinneag-ama an sàs.",
     "few": "{open} toraidhean fosgailte ann an {n} ionadan-tasgaidh. ’S e seo an staid làithreach, mar sin chan eil an uinneag-ama an sàs.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} toraidhean fosgailte ann an {n} ionad-tasgaidh. ’S e seo an staid làithreach, mar sin chan eil an uinneag-ama an sàs."
   },
   "security.withheld": "Cha toir am frithealaiche seo an tòcan aige air iasad airson caismeachdan Dependabot, sganadh còd is sganadh dìomhaireachdan, oir chitheadh gach aoigh iad; tha gach àireamh a’ ceangal ri GitHub na àite. ’S urrainn do dh’ionstans prìobhaideach {flag} a shuidheachadh.",
@@ -355,9 +387,11 @@
   "fork.refusedExhausted": "Tha GitHub às aonais iarrtasan airson na h-uarach seo, mar sin cha b’ urrainn loidhne mheuran a tharraing. Tha lìonra nam forcaichean gu h-àrd slàn. Cuir tòcan ris ann am panail na criathraige, no cuir loidhnichean nam meuran dheth ann am panail a’ choltais gus am buidseat a chosg air an lìonra a-mhàin.",
   "fork.refusedOther": "Fhreagair GitHub {status} airson eachdraidhean nan commits, mar sin cha b’ urrainn loidhne mheuran a tharraing. Tha lìonra nam forcaichean gu h-àrd slàn.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Chaidh {placed} à {n} taga a chur na àite.",
     "two": "Chaidh {placed} à {n} thaga a chur nan àite.",
     "few": "Chaidh {placed} à {n} tagaichean a chur nan àite.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Chaidh {placed} à {n} taga a chur nan àite."
   },
   "fork.tagsOrphaned": "Chan eil ceann-latha aig taga, mar sin chosgadh gach fear eile iarrtas nach tèid cuibhreann na h-uarach a tha air fhàgail a chosg air.",
@@ -366,15 +400,19 @@
   "fork.axisWhole": "{axis}. Fosgail ionad-tasgaidh gus na slighean commit is na co-aonaidhean aige a tharraing; teannaichidh an aiseal an uairsin chun na h-eachdraidh sin.",
   "forks.reading": "A’ leughadh {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} forc dìreach de {repo}.",
     "two": "{n} fhorc dhìreach de {repo}.",
     "few": "{n} forcaichean dìreach de {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} forc dìreach de {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Chaidh {n} dhiubh fhorcadh a-rithist; fosgail e gus a dhol nas doimhne.",
     "two": "Chaidh {n} dhiubh fhorcadh a-rithist; fosgail fear gus a dhol nas doimhne.",
     "few": "Chaidh {n} dhiubh fhorcadh a-rithist; fosgail fear gus a dhol nas doimhne.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Chaidh {n} dhiubh fhorcadh a-rithist; fosgail fear gus a dhol nas doimhne."
   },
   "forks.leaves": "cha deach gin dhiubh fhorcadh a-rithist, mar sin seo an lìonra slàn.",
@@ -393,9 +431,11 @@
   "matrix.sortAsc": "Seòrsaich a’ dìreadh",
   "matrix.sortDesc": "Seòrsaich a’ teàrnadh",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Fosgail ann an {n} cholbh cumanta",
     "two": "Fosgail ann an {n} cholbh cumanta",
     "few": "Fosgail ann an {n} colbhan cumanta",
+    "many": "Unfold into {n} common columns",
     "other": "Fosgail ann an {n} colbh cumanta"
   },
   "matrix.unfoldAll": "Fosgail na {n} uile ({rare} ainneamh)",
@@ -407,34 +447,44 @@
   "matrix.constant": "seasmhach",
   "matrix.constantTitle": "Tha an aon luach aig gach dreuchd an-seo",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ràgh",
     "two": "{n} ràgh",
     "few": "{n} ràghan",
+    "many": "{n} rows",
     "other": "{n} ràgh"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} à {total} ràgh",
     "two": "{n} à {total} ràgh",
     "few": "{n} à {total} ràgh",
+    "many": "{n} of {total} rows",
     "other": "{n} à {total} ràgh"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} à {all} colbh.",
     "two": "{n} à {all} colbh.",
     "few": "{n} à {all} colbh.",
+    "many": "{n} of {all} columns.",
     "other": "{n} à {all} colbh."
   },
   "matrix.noteHelp": "Briog air ceann-colbh gus seòrsachadh, shift-bhriog gus seòrsachadh a-rèir barrachd air aon; slaod e gus a ghluasad, slaod an oir aige gus a leudachadh; briog air luach gus a leughadh gu lèir, briog air dreuchd gus a cairt a phrìneachadh.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Fosgail {id} na {n} iuchair chumanta",
     "two": "Fosgail {id} na {n} iuchair chumanta",
     "few": "Fosgail {id} na {n} iuchraichean cumanta",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Fosgail {id} na {n} iuchair chumanta"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Tha luach aig {filled} à {n} ràgh",
     "two": "Tha luach aig {filled} à {n} ràgh",
     "few": "Tha luach aig {filled} à {n} ràghan",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Tha luach aig {filled} à {n} ràgh"
   },
   "matrix.columnMenu": "Clàr-taice a’ cholbh",
@@ -477,21 +527,27 @@
   "resources.title": "Goireasan",
   "resources.toggleTitle": "tha cuimhne, stòras is pids air an cur ri chèile thar nan seirbheisean, ’s e cpu an t-uas-mheud. Briog gus am briseadh sìos a-rèir seirbheis.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} seirbheis",
     "two": "{n} sheirbheis",
     "few": "{n} seirbheisean",
+    "many": "{n} services",
     "other": "{n} seirbheis"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} caochladh de {roles} dreuchd. Chan eil ceangal a’ cunntadh ach far an cuir an caochladh an comas e, mar sin seallaidh ràgh na tha an caochladh sin a’ cur an sàs.",
     "two": "{n} chaochladh de {roles} dreuchd. Chan eil ceangal a’ cunntadh ach far an cuir an caochladh an comas e, mar sin seallaidh ràgh na tha an caochladh sin a’ cur an sàs.",
     "few": "{n} caochlaidhean de {roles} dreuchd. Chan eil ceangal a’ cunntadh ach far an cuir an caochladh an comas e, mar sin seallaidh ràgh na tha an caochladh sin a’ cur an sàs.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} caochladh de {roles} dreuchd. Chan eil ceangal a’ cunntadh ach far an cuir an caochladh an comas e, mar sin seallaidh ràgh na tha an caochladh sin a’ cur an sàs."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} cheangal thar {roles} dreuchd.",
     "two": "{n} cheangal thar {roles} dreuchd.",
     "few": "{n} ceanglaichean thar {roles} dreuchd.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} ceangal thar {roles} dreuchd."
   },
   "bond.title": "Meatrags nan ceangal",
@@ -521,15 +577,19 @@
   "tests.code.run": "ruith",
   "tests.code.reading": "A’ leughadh an t-sreath…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fhaidhle le {cases} cùisean.",
     "two": "{n} fhaidhle le {cases} cùisean.",
     "few": "{n} faidhlichean le {cases} cùisean.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} faidhle le {cases} cùisean."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Dh’aithris ruith {run} air {n} dhiubh.",
     "two": "Dh’aithris ruith {run} air {n} dhiubh.",
     "few": "Dh’aithris ruith {run} air {n} dhiubh.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Dh’aithris ruith {run} air {n} dhiubh."
   },
   "tests.code.noCases": "Cha deach cùis sam bith a lorg san fhaidhle seo.",
@@ -542,27 +602,35 @@
   "tests.gates.unknown": "’s dòcha sa chaochladh seo",
   "tests.note.noSort": "Chan eil INFINITO_DISCOVERY_SORT ann: munntaich default.env aig lethbhreac core (INFINITO_ENV_FILE) gus seòrsachadh a-rèir òrdugh a’ chur an sàs.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Òrdugh CI air a thoirt a-mach an-seo o {n} ràgh a chaidh a lorg, le INFINITO_DISCOVERY_SORT. Ma tha ceangal ann, tillidh e gu ainm na dreuchd: ’s e an iuchair mu dheireadh san t-sònrachas sin nonce a tharraingeas core airson gach ruith, rud nach urrainn dad ath-chruthachadh.",
     "two": "Òrdugh CI air a thoirt a-mach an-seo o {n} ràgh a chaidh a lorg, le INFINITO_DISCOVERY_SORT. Ma tha ceangal ann, tillidh e gu ainm na dreuchd: ’s e an iuchair mu dheireadh san t-sònrachas sin nonce a tharraingeas core airson gach ruith, rud nach urrainn dad ath-chruthachadh.",
     "few": "Òrdugh CI air a thoirt a-mach an-seo o {n} ràghan a chaidh a lorg, le INFINITO_DISCOVERY_SORT. Ma tha ceangal ann, tillidh e gu ainm na dreuchd: ’s e an iuchair mu dheireadh san t-sònrachas sin nonce a tharraingeas core airson gach ruith, rud nach urrainn dad ath-chruthachadh.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Òrdugh CI air a thoirt a-mach an-seo o {n} ràgh a chaidh a lorg, le INFINITO_DISCOVERY_SORT. Ma tha ceangal ann, tillidh e gu ainm na dreuchd: ’s e an iuchair mu dheireadh san t-sònrachas sin nonce a tharraingeas core airson gach ruith, rud nach urrainn dad ath-chruthachadh."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "A’ sealltainn an {n} ràgh le geata {gate}.",
     "two": "A’ sealltainn an {n} ràgh le geata {gate}.",
     "few": "A’ sealltainn nan {n} ràghan le geata {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "A’ sealltainn nan {n} ràgh le geata {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} ruith CLI thar {roles} dreuchd. ’S e aon ràgh aon ruith de files/test/test.sh na dreuchd às dèidh don chaochladh sin a bhith air a chur an sàs. Cha ghairm deuchainnean CLI bratach <NAME>_SERVICE_ENABLED sam bith, mar sin cha chuir seirbheis sam bith dheth iad; liostaichidh an colbh env na ghairmeas an dreuchd.",
     "two": "{n} ruith CLI thar {roles} dreuchd. ’S e aon ràgh aon ruith de files/test/test.sh na dreuchd às dèidh don chaochladh sin a bhith air a chur an sàs. Cha ghairm deuchainnean CLI bratach <NAME>_SERVICE_ENABLED sam bith, mar sin cha chuir seirbheis sam bith dheth iad; liostaichidh an colbh env na ghairmeas an dreuchd.",
     "few": "{n} ruithean CLI thar {roles} dreuchd. ’S e aon ràgh aon ruith de files/test/test.sh na dreuchd às dèidh don chaochladh sin a bhith air a chur an sàs. Cha ghairm deuchainnean CLI bratach <NAME>_SERVICE_ENABLED sam bith, mar sin cha chuir seirbheis sam bith dheth iad; liostaichidh an colbh env na ghairmeas an dreuchd.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} ruith CLI thar {roles} dreuchd. ’S e aon ràgh aon ruith de files/test/test.sh na dreuchd às dèidh don chaochladh sin a bhith air a chur an sàs. Cha ghairm deuchainnean CLI bratach <NAME>_SERVICE_ENABLED sam bith, mar sin cha chuir seirbheis sam bith dheth iad; liostaichidh an colbh env na ghairmeas an dreuchd."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} ruith deuchainn thar {roles} dreuchd. Ruithidh {runs}. Cha ruith {never} idir oir tha geata dheth anns gach caochladh, thèid {skipped} a leum sa chaochladh aca fhèin a-mhàin. Cha bhi {always} cinnteach idir oir cha shocraich caochladh sam bith an geata aca, tha {unknown} fosgailte sa chaochladh aca fhèin a-mhàin. ’S e ràgh aon deuchainn ann an aon chaochladh.",
     "two": "{n} ruith deuchainn thar {roles} dreuchd. Ruithidh {runs}. Cha ruith {never} idir oir tha geata dheth anns gach caochladh, thèid {skipped} a leum sa chaochladh aca fhèin a-mhàin. Cha bhi {always} cinnteach idir oir cha shocraich caochladh sam bith an geata aca, tha {unknown} fosgailte sa chaochladh aca fhèin a-mhàin. ’S e ràgh aon deuchainn ann an aon chaochladh.",
     "few": "{n} ruithean deuchainn thar {roles} dreuchd. Ruithidh {runs}. Cha ruith {never} idir oir tha geata dheth anns gach caochladh, thèid {skipped} a leum sa chaochladh aca fhèin a-mhàin. Cha bhi {always} cinnteach idir oir cha shocraich caochladh sam bith an geata aca, tha {unknown} fosgailte sa chaochladh aca fhèin a-mhàin. ’S e ràgh aon deuchainn ann an aon chaochladh.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} ruith deuchainn thar {roles} dreuchd. Ruithidh {runs}. Cha ruith {never} idir oir tha geata dheth anns gach caochladh, thèid {skipped} a leum sa chaochladh aca fhèin a-mhàin. Cha bhi {always} cinnteach idir oir cha shocraich caochladh sam bith an geata aca, tha {unknown} fosgailte sa chaochladh aca fhèin a-mhàin. ’S e ràgh aon deuchainn ann an aon chaochladh."
   },
   "tests.card.skip": "Geataichean leum",
@@ -586,9 +654,11 @@
   "tests.run.none": "gun ruith",
   "tests.run.failed": "Cha b’ urrainn dhuinn na ruithean a leughadh: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Ruith {ran} à {n} ràgh ann an ruith #{number}; tha càch air an doilleireachadh.",
     "two": "Ruith {ran} à {n} ràgh ann an ruith #{number}; tha càch air an doilleireachadh.",
     "few": "Ruith {ran} à {n} ràghan ann an ruith #{number}; tha càch air an doilleireachadh.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Ruith {ran} à {n} ràgh ann an ruith #{number}; tha càch air an doilleireachadh."
   },
   "tests.run.absent": "chan ann san ruith seo",
@@ -608,15 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
     "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -631,9 +705,11 @@
   "tests.viewer.open": "Fosgail ann an taba ùr",
   "filter.all": "na h-uile",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "sruth run_after: {n} dreuchd, {edges} oirean òrdachaidh",
     "two": "sruth run_after: {n} dhreuchd, {edges} oirean òrdachaidh",
     "few": "sruth run_after: {n} dreuchdan, {edges} oirean òrdachaidh",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "sruth run_after: {n} dreuchd, {edges} oirean òrdachaidh"
   },
   "views.missing": "Chan eil {files} ann aig a’ cheann-latha a thagh thu. Leughaidh an sealladh seo às, mar sin shealladh e an lethbhreac-obrach seach an staid sin.",
@@ -641,9 +717,11 @@
   "view.testsWith": "Deuchainnean · {view}",
   "range.all": "na h-uile",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fhaidhle a dhìth",
     "two": "⚠ {n} fhaidhle a dhìth",
     "few": "⚠ {n} faidhlichean a dhìth",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} faidhle a dhìth"
   },
   "range.missingTitle": "Tha {date} ro sgeama làithreach: tha {files} a dhìth an sin. Tha na seallaidhean a leughas às liath, oir air dhòigh eile shealladh iad an lethbhreac-obrach fo sheann cheann-latha."

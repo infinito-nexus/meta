@@ -28,7 +28,11 @@
   "csp.reading": "Ɛrekenkan dwumadi biara ne meta/csp.yml …",
   "csp.progress": "CSP: dwumadi {total} mu {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Nyiyi {n} wɔ nhyehyɛeɛ titire no so, dwumadi {roles} na ɛkaeɛ.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Nyiyi {n} wɔ nhyehyɛeɛ titire no so, dwumadi {roles} na ɛkaeɛ."
   },
   "todos.column.kind": "Agyiraeɛ",
@@ -43,7 +47,11 @@
   "todos.failed": "Ahwehwɛ no ammua: {message}",
   "todos.capped": "Deɛ ɛdi kan nko ara na wɔakyerɛ.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Adeɛ {n} a ɛda hɔ wɔ nkrataa {files} mu.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Nneɛma {n} a ɛda hɔ wɔ nkrataa {files} mu."
   },
   "updates.column.state": "Tebea",
@@ -61,7 +69,11 @@
   "updates.failed": "Ahwehwɛ no ammua: {message}",
   "updates.asked": "Wobisaa wɔ {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Mfonini {total} a wɔakyekyere mu {n} wɔ tag foforo a ne nsusuwii yɛ pɛ.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "Mfonini {total} a wɔakyekyere mu {n} wɔ tag foforo a ne nsusuwii yɛ pɛ."
   },
   "panel.filter": "Nyiyimu",
@@ -147,7 +159,11 @@
   "status.scanning": "Ɛrehwehwɛ dwumadi ...",
   "status.scanningAt": "Ɛrehwehwɛ dwumadi wɔ {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Dwumadi {n} meta reba ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Dwumadi {n} meta reba ..."
   },
   "status.loadingProgress": "Meta reba {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Ahwehwɛ biara nni ha, enti baabiara nni hɔ a wobɛkenkan nsakrae afi.",
   "commits.noSource": "Wɔnhyɛɛ fibea biara agyiraehyɛde. Paw dubaa wɔ fibea menu a ɛwɔ ase ha no mu.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Nsakrae {commits} wɔ ref {n} mu.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Nsakrae {commits} wɔ ref {n} mu."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Nsakrae {commits} wɔ ref {n} mu, wɔaka abom afi nsensanee {rows} mu efisɛ ref no kyɛ abakɔsɛm.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Nsakrae {commits} wɔ ref {n} mu, wɔaka abom afi nsensanee {rows} mu efisɛ ref no kyɛ abakɔsɛm."
   },
   "commits.column.date": "Da",
@@ -185,18 +209,30 @@
   "feed.noSource": "Wɔnhyɛɛ fibea biara agyiraehyɛde. Paw akorae wɔ fibea menu a ɛwɔ ase ha no mu.",
   "feed.noMirror": "Ahwehwɛ biara nni ha, enti fibea din krataa biara nni hɔ a wobɛkenkan.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} wɔ {total} mu wɔ mfɛnsere yi mu, wɔ akorae {n} mu.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} wɔ {total} mu wɔ mfɛnsere yi mu, wɔ akorae {n} mu."
   },
   "feed.failed": "GitHub buae {status}.",
   "feed.anError": "ne mfomso",
   "loader.loading": "Ɛreba …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Foforɔyɛ a edi hɔ wɔ sɛkɛn {n} mu",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Foforɔyɛ a edi hɔ wɔ sɛkɛn {n} mu"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Wɔtoo foforɔyɛ a etwa to no mu sɛnea GitHub abisa no bɛkora; mmɔden a edi hɔ wɔ sɛkɛn {n} mu",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Wɔtoo foforɔyɛ a etwa to no mu sɛnea GitHub abisa no bɛkora; mmɔden a edi hɔ wɔ sɛkɛn {n} mu"
   },
   "loader.menu.hint": "mia nifa so hwɛ akwan a wɔfa so san bɔ",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Mmirika nyinaa, seisei",
   "loader.menu.interval": "San bisa ankasa",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sɛkɛn {n} biara",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "sɛkɛn {n} biara"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "simma {n} biara",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "simma {n} biara"
   },
   "loader.menu.off": "mmisa da",
@@ -218,7 +262,11 @@
   "loader.menu.page": "San bɔ krataafa no",
   "loader.overview.title": "Ɛreba",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ɛretu mmirika",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ɛretu mmirika"
   },
   "loader.overview.none": "Biribiara mmaeɛ da.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Dubaa",
   "feed.filter.clear": "Pepa nyiyimu no",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} na aka wɔ nyiyimu akyi.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} na aka wɔ nyiyimu akyi."
   },
   "security.source.advisories": "Afotusɛm",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "kɔkɔbɔ",
   "warnings.level.notice": "nsɛm",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Mmirika {n} mu: mfomso {failure}, kɔkɔbɔ {warning}, nsɛm {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Mmirika {n} mu: mfomso {failure}, kɔkɔbɔ {warning}, nsɛm {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: wɔakenkan {done} wɔ adwuma {n} mu.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: wɔakenkan {done} wɔ adwuma {n} mu."
   },
   "warnings.noRun": "Dubaa a wɔahyɛ agyiraehyɛde no mu biara nni adwuma nsene mmirika.",
@@ -294,7 +354,11 @@
   "security.state.refused": "kwan nni hɔ",
   "security.state.failed": "anyɛ yie",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Nneɛma {open} a wɔahu na ɛda so bue wɔ akorae {n} mu. Ɛyɛ seisei tebea, enti bere mfɛnsere no mfa ho.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Nneɛma {open} a wɔahu na ɛda so bue wɔ akorae {n} mu. Ɛyɛ seisei tebea, enti bere mfɛnsere no mfa ho."
   },
   "security.withheld": "Sɛva yi mfɛm ne tɔkɛn mma Dependabot, koodu hwehwɛ ne ahintasɛm hwehwɛ kɔkɔbɔ, efisɛ nsrahwɛfo biara bɛhu; mmom akontaa biara de wo kɔ GitHub. Dwumadibea a ɛyɛ kokoam betumi de {flag} asi hɔ.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub abisa asa wɔ dɔnhwerew yi mu, enti wɔantumi ansiesie dubaa nsensanee biara. Fork ntam a ɛwɔ soro no yɛ pɛ. Fa tɔkɛn ka ho wɔ nyiyimu panel no mu, anaa dum dubaa nsensanee wɔ nhyehyɛe panel no mu na wode sika no ahyɛ ntam no nkutoo.",
   "fork.refusedOther": "GitHub buae {status} wɔ nsakrae abakɔsɛm ho, enti wɔantumi ansiesie dubaa nsensanee biara. Fork ntam a ɛwɔ soro no yɛ pɛ.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Wɔde ahyɛnsode {placed} wɔ {n} mu asi hɔ.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Wɔde ahyɛnsode {placed} wɔ {n} mu asi hɔ."
   },
   "fork.tagsOrphaned": "Ahyɛnsode nni da, enti nea aka no biara begye abisa a wɔremfa dɔnhwerew yi abisa a aka no nsɛe ho.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Bue akorae na sie ne nsakrae akwan ne nkabom; afei nsensanee no bɛyɛ teateaa akɔ saa abakɔsɛm no so.",
   "forks.reading": "Ɛrekenkan {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} fork tee {n}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} fork tee {n}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Wɔn mu {n} wɔafork no bio; bue no na kɔ mu dɔ.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Wɔn mu {n} wɔafork wɔn bio; bue baako na kɔ mu dɔ."
   },
   "forks.leaves": "wɔn mu biara wɔnfork no bio, enti yei ne ntam no nyinaa.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Hyehyɛ fi ase kɔ soro",
   "matrix.sortDesc": "Hyehyɛ fi soro kɔ ase",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Trɛw mu yɛ no afadum {n} a ɛtaa ba",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Trɛw mu yɛ no afadum {n} a ɛtaa ba"
   },
   "matrix.unfoldAll": "Trɛw {n} no nyinaa mu ({rare} a ɛnntaa mma)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ɛnsesa",
   "matrix.constantTitle": "Dwumadi biara kura bo koro wɔ ha",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "Nsensanee {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "Nsensanee {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "Nsensanee {n} wɔ {total} mu",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "Nsensanee {n} wɔ {total} mu"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "Afadum {n} wɔ {all} mu.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "Afadum {n} wɔ {all} mu."
   },
   "matrix.noteHelp": "Mia ti so na hyehyɛ, shift-mia na hyehyɛ sɛdeɛ nneɛma pii te; twe no na tu no, twe n'ano na trɛw no; mia bo so na kenkan ne nyinaa, mia dwumadi so na fa ne kaad no bɔ hɔ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Trɛw {id} mu yɛ no ne safe {n} a ɛtaa ba",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Trɛw {id} mu yɛ no ne safe {n} a ɛtaa ba"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Nsensanee {filled} wɔ {n} mu kura bo",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Nsensanee {filled} wɔ {n} mu kura bo"
   },
   "matrix.columnMenu": "Afadum menu",
@@ -427,15 +527,27 @@
   "resources.title": "Ahonyade",
   "resources.toggleTitle": "nkaeɛ, nkorabea ne pid no, wɔka som adwuma nyinaa bom, cpu no yɛ nea ɛso sen biara. Mia na kyekyɛ mu ma som adwuma biara.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "Som adwuma {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "Som adwuma {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Su {n} a ɛfa dwumadi {roles} ho. Nkabom ka ho baabi a su no ma ɛyɛ adwuma nko ara, enti nsensanee kyerɛ nea saa su no si hɔ.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Su {n} a ɛfa dwumadi {roles} ho. Nkabom ka ho baabi a su no ma ɛyɛ adwuma nko ara, enti nsensanee kyerɛ nea saa su no si hɔ."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Nkabom {n} wɔ dwumadi {roles} ntam.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Nkabom {n} wɔ dwumadi {roles} ntam."
   },
   "bond.title": "Nkabom matrikis",
@@ -465,11 +577,19 @@
   "tests.code.run": "mmirika",
   "tests.code.reading": "Ɛrekenkan nsɔhwɛ no…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Krataa {n} a nsɔhwɛde {cases} wɔ mu.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Nkrataa {n} a nsɔhwɛde {cases} wɔ mu."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Mmirika {run} bɔɔ {n} ho amanneɛ.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Mmirika {run} bɔɔ {n} ho amanneɛ."
   },
   "tests.code.noCases": "Wɔanhu nsɔhwɛde biara wɔ krataa yi mu.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ebia su yi mu",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT nni hɔ: fa core checkout no default.env (INFINITO_ENV_FILE) hyɛ mu na hyehyɛ sɛnea wɔsi hɔ ntoatoaso te.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI ntoatoaso a wonyaa wɔ ha fi nsensanee {n} a wɔahu mu, denam INFINITO_DISCOVERY_SORT so. Sɛ wɔsɛ a, dwumadi din no na ɛkyerɛ: saa nkyerɛkyerɛmu no safe a etwa to yɛ nonce a core twe wɔ mmirika biara mu, a biribiara ntumi nsan nyɛ.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI ntoatoaso a wonyaa wɔ ha fi nsensanee {n} a wɔahu mu, denam INFINITO_DISCOVERY_SORT so. Sɛ wɔsɛ a, dwumadi din no na ɛkyerɛ: saa nkyerɛkyerɛmu no safe a etwa to yɛ nonce a core twe wɔ mmirika biara mu, a biribiara ntumi nsan nyɛ."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ɛrekyerɛ nsensanee {n} a ɛpono no yɛ {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ɛrekyerɛ nsensanee {n} a ɛpono no yɛ {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "CLI mmirika {n} wɔ dwumadi {roles} mu. Nsensanee baako yɛ dwumadi no files/test/test.sh mmirika baako wɔ bere a wɔasi saa su no hɔ akyi. CLI nsɔhwɛ mmɔ <NAME>_SERVICE_ENABLED frankaa biara ho dawuru, enti som adwuma biara nnum no; env afadum no kyerɛ nea dwumadi no bɔ ho dawuru.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "CLI mmirika {n} wɔ dwumadi {roles} mu. Nsensanee baako yɛ dwumadi no files/test/test.sh mmirika baako wɔ bere a wɔasi saa su no hɔ akyi. CLI nsɔhwɛ mmɔ <NAME>_SERVICE_ENABLED frankaa biara ho dawuru, enti som adwuma biara nnum no; env afadum no kyerɛ nea dwumadi no bɔ ho dawuru."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Nsɔhwɛ mmirika {n} wɔ dwumadi {roles} mu. {runs} tu mmirika. {never} ntu mmirika da efisɛ ɛpono bi adum wɔ su biara mu, wɔtwa {skipped} mu wɔ wɔn ankasa su mu nko ara. {always} nyɛ pintinn da efisɛ su biara nsi wɔn ɛpono pi, {unknown} yɛ bue wɔ wɔn ankasa su mu nko ara. Nsensanee baako yɛ nsɔhwɛ baako wɔ su baako mu.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Nsɔhwɛ mmirika {n} wɔ dwumadi {roles} mu. {runs} tu mmirika. {never} ntu mmirika da efisɛ ɛpono bi adum wɔ su biara mu, wɔtwa {skipped} mu wɔ wɔn ankasa su mu nko ara. {always} nyɛ pintinn da efisɛ su biara nsi wɔn ɛpono pi, {unknown} yɛ bue wɔ wɔn ankasa su mu nko ara. Nsensanee baako yɛ nsɔhwɛ baako wɔ su baako mu."
   },
   "tests.card.skip": "Twa-mu apono",
@@ -518,7 +654,11 @@
   "tests.run.none": "mmirika biara nni hɔ",
   "tests.run.failed": "Wɔantumi ankenkan mmirika no: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Nsensanee {ran} wɔ {n} mu na ɛtuu mmirika wɔ mmirika #{number} mu; wɔabɔ afoforo no ho sum.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Nsensanee {ran} wɔ {n} mu na ɛtuu mmirika wɔ mmirika #{number} mu; wɔabɔ afoforo no ho sum."
   },
   "tests.run.absent": "ɛnyɛ mmirika yi mu",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Bue wɔ tab foforo mu",
   "filter.all": "ne nyinaa",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after nsene: dwumadi {n}, ntoatoaso ahoma {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after nsene: dwumadi {n}, ntoatoaso ahoma {edges}"
   },
   "views.missing": "{files} nni hɔ wɔ da a wopaw no. Nhwɛso yi kenkan fi mu, enti ɛbɛkyerɛ adwuma nsɛsoɔ no mmom sen saa tebea no.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Nsɔhwɛ · {view}",
   "range.all": "ne nyinaa",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ Fael {n} ayera",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ Fael {n} ayera"
   },
   "range.missingTitle": "{date} di nhyehyɛe a ɛwɔ hɔ seesei no kan: {files} nni hɔ saa bere no. Nhwɛso a ɛkenkan fi mu no ayɛ kusuu, efisɛ anyɛ saa a anka wɔbɛkyerɛ adwuma nsɛsoɔ no wɔ da dedaw ase."

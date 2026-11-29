@@ -28,6 +28,11 @@
   "csp.reading": "각 역할의 meta/csp.yml을 읽는 중…",
   "csp.progress": "CSP: 역할 {total}개 중 {done}개",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "기본 정책의 예외 {n}개, 역할 {roles}개가 선언했습니다."
   },
   "todos.column.kind": "표시",
@@ -42,6 +47,11 @@
   "todos.failed": "미러가 응답하지 않았습니다: {message}",
   "todos.capped": "그중 처음 것들만 표시됩니다.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "파일 {files}개에 열린 항목 {n}개."
   },
   "updates.column.state": "상태",
@@ -59,6 +69,11 @@
   "updates.failed": "미러가 응답하지 않았습니다: {message}",
   "updates.asked": "{date}에 조회함.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "고정된 이미지 {total}개 중 {n}개에 같은 형식의 더 새로운 태그가 있습니다."
   },
   "panel.filter": "필터",
@@ -144,6 +159,11 @@
   "status.scanning": "역할 검색 중 ...",
   "status.scanningAt": "{date} 기준으로 역할 검색 중 ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "역할 {n}개의 메타 로드 중 ..."
   },
   "status.loadingProgress": "메타 로드 중 {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "로컬 미러가 없어 커밋을 읽을 곳이 없습니다.",
   "commits.noSource": "선택된 소스가 없습니다. 아래 소스 메뉴에서 브랜치를 선택하세요.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "참조 {n}개에 걸친 커밋 {commits}개."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "참조 {n}개에 걸친 커밋 {commits}개. 참조들이 이력을 공유하므로 {rows}개 행에서 병합되었습니다."
   },
   "commits.column.date": "날짜",
@@ -179,15 +209,30 @@
   "feed.noSource": "선택된 소스가 없습니다. 아래 소스 메뉴에서 저장소를 선택하세요.",
   "feed.noMirror": "로컬 미러가 없어 읽을 소스 목록이 없습니다.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "이 기간에 {total}개 중 {inside}개, 저장소 {n}개."
   },
   "feed.failed": "GitHub 응답: {status}.",
   "feed.anError": "오류와 함께",
   "loader.loading": "로드 중 …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "{n}초 후 다음 새로 고침"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub 한도를 아끼기 위해 마지막 새로 고침을 건너뛰었습니다. {n}초 후 다시 시도"
   },
   "loader.menu.hint": "마우스 오른쪽 버튼으로 새로 고침 옵션 열기",
@@ -196,9 +241,19 @@
   "loader.menu.all": "모든 실행, 지금",
   "loader.menu.interval": "자동으로 다시 요청",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n}초마다"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n}분마다"
   },
   "loader.menu.off": "안 함",
@@ -207,6 +262,11 @@
   "loader.menu.page": "페이지 새로 고침",
   "loader.overview.title": "로드 중",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n}개 실행 중"
   },
   "loader.overview.none": "아직 로드된 항목이 없습니다.",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "브랜치",
   "feed.filter.clear": "필터 지우기",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "필터 적용 후 {n}개가 남았습니다."
   },
   "security.source.advisories": "보안 권고",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "경고",
   "warnings.level.notice": "알림",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "실행 {n}개 전체: 오류 {failure}개, 경고 {warning}개, 알림 {notice}개."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: 작업 {n}개 중 {done}개를 읽음."
   },
   "warnings.noRun": "선택한 브랜치 중 워크플로 실행이 있는 것이 없습니다.",
@@ -279,6 +354,11 @@
   "security.state.refused": "접근 불가",
   "security.state.failed": "실패",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "저장소 {n}개에 열린 발견 항목 {open}개. 현재 상태이므로 기간은 적용되지 않습니다."
   },
   "security.withheld": "이 서버는 Dependabot, 코드 스캔, 비밀 스캔 알림에 자신의 토큰을 빌려주지 않습니다. 모든 방문자가 보게 되기 때문입니다. 대신 각 개수는 GitHub로 연결됩니다. 비공개 인스턴스는 {flag}을(를) 설정할 수 있습니다.",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "이번 시간의 GitHub 요청 한도가 소진되어 브랜치 선을 그릴 수 없습니다. 위의 포크 네트워크는 완전합니다. 필터 패널에서 토큰을 추가하거나, 디자인 패널에서 브랜치 선을 꺼서 한도를 네트워크에만 사용하세요.",
   "fork.refusedOther": "커밋 이력에 대해 GitHub가 {status}(으)로 응답하여 브랜치 선을 그릴 수 없습니다. 위의 포크 네트워크는 완전합니다.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "태그 {n}개 중 {placed}개 배치됨."
   },
   "fork.tagsOrphaned": "태그에는 날짜가 없으므로 나머지는 각각 요청이 하나씩 필요하며, 이번 시간의 남은 한도는 거기에 쓰지 않습니다.",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}. 저장소를 열면 커밋 레인과 병합이 그려지고, 축이 그 이력으로 좁혀집니다.",
   "forks.reading": "{repo} 읽는 중 …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo}의 직접 포크 {n}개."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "그중 {n}개가 다시 포크되었습니다. 하나를 열어 더 깊이 탐색하세요."
   },
   "forks.leaves": "다시 포크된 것이 없으므로 이것이 전체 네트워크입니다.",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "오름차순 정렬",
   "matrix.sortDesc": "내림차순 정렬",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "공통 열 {n}개로 펼치기"
   },
   "matrix.unfoldAll": "{n}개 모두 펼치기 (드문 열 {rare}개)",
@@ -347,19 +447,44 @@
   "matrix.constant": "상수",
   "matrix.constantTitle": "모든 역할이 여기서 같은 값을 가집니다",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n}개 행"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total}개 행 중 {n}개"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all}개 열 중 {n}개."
   },
   "matrix.noteHelp": "제목을 클릭하면 정렬, Shift+클릭하면 여러 기준으로 정렬합니다. 끌어서 이동하고 가장자리를 끌어 넓힙니다. 값을 클릭하면 전체를 읽고, 역할을 클릭하면 카드를 고정합니다.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id}을(를) 공통 키 {n}개로 펼치기"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n}개 행 중 {filled}개에 값이 있음"
   },
   "matrix.columnMenu": "열 메뉴",
@@ -402,12 +527,27 @@
   "resources.title": "리소스",
   "resources.toggleTitle": "메모리, 스토리지, PID는 서비스 전체의 합계이고 CPU는 최댓값입니다. 클릭하면 서비스별로 나눠 봅니다.",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "서비스 {n}개"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "역할 {roles}개의 변형 {n}개. 결합은 변형이 활성화한 곳에서만 집계되므로, 각 행은 해당 변형이 배포하는 것을 보여 줍니다."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "역할 {roles}개에 걸친 결합 {n}개."
   },
   "bond.title": "결합 매트릭스",
@@ -437,9 +577,19 @@
   "tests.code.run": "실행",
   "tests.code.reading": "스위트를 읽는 중…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "파일 {n}개, 케이스 {cases}개."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "실행 {run}이 그중 {n}개를 보고함."
   },
   "tests.code.noCases": "이 파일에서 케이스를 찾지 못했습니다.",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "이 변형에서 불확실",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT 없음: 배포 순서로 정렬하려면 core 체크아웃의 default.env(INFINITO_ENV_FILE)를 마운트하세요.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "발견된 행 {n}개에서 INFINITO_DISCOVERY_SORT에 따라 여기서 도출한 CI 순서입니다. 동률은 역할 이름으로 정합니다. 해당 사양의 마지막 키는 core가 실행마다 뽑는 nonce이므로 무엇으로도 재현할 수 없습니다."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "게이트가 {gate}인 행 {n}개 표시 중."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "역할 {roles}개에 걸친 CLI 실행 {n}건. 한 행은 해당 변형을 배포한 뒤 역할의 files/test/test.sh를 한 번 실행한 것입니다. CLI 테스트는 <NAME>_SERVICE_ENABLED 플래그를 선언하지 않으므로 어떤 서비스도 이를 끄지 않습니다. env 열에는 역할이 실제로 선언한 것이 나열됩니다."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "역할 {roles}개에 걸친 테스트 실행 {n}건. {runs}건 실행됨. {never}건은 모든 변형에서 게이트가 꺼져 있어 실행되지 않고, {skipped}건은 자기 변형에서만 건너뜁니다. {always}건은 게이트를 확정하는 변형이 없어 결코 확실하지 않고, {unknown}건은 자기 변형에서만 열려 있습니다. 한 행은 한 변형의 테스트 하나입니다."
   },
   "tests.card.skip": "건너뛰기 게이트",
@@ -484,6 +654,11 @@
   "tests.run.none": "실행 없음",
   "tests.run.failed": "실행을 읽을 수 없음: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "실행 #{number}에서 {n}개 행 중 {ran}개가 실행됨. 나머지는 흐리게 표시됨."
   },
   "tests.run.absent": "이 실행에 없음",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "새 탭에서 열기",
   "filter.all": "전체",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after 흐름: 역할 {n}개, 순서 간선 {edges}개"
   },
   "views.missing": "선택한 날짜에는 {files}이(가) 없습니다. 이 뷰는 그 파일을 읽으므로 해당 상태 대신 작업 사본을 보여 주게 됩니다.",
@@ -527,6 +717,11 @@
   "view.testsWith": "테스트 · {view}",
   "range.all": "전체",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ 파일 {n}개 없음"
   },
   "range.missingTitle": "{date}은(는) 현재 스키마 이전입니다. 그 시점에는 {files}이(가) 없습니다. 이를 읽는 뷰는 회색으로 표시됩니다. 그렇지 않으면 오래된 날짜 아래 작업 사본을 보여 주기 때문입니다."

@@ -1,0 +1,3280 @@
+# Chinese translations for infinito-nexus.
+# Copyright (C) 2026 Kevin Veen-Birkenbach
+# This file is distributed under the licence of the repository that holds it.
+# Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>, 2026.
+# https://infinito.nexus
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: infinito-nexus VERSION\n"
+"Report-Msgid-Bugs-To: contact@infinito.nexus\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Language: zh\n"
+"Language-Team: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+# translated-by: unnamed
+msgctxt "meta:security.refused"
+msgid "\"no access\" means no token, a token without read permission for that alert type, or the feature is off for that repository."
+msgstr "“无权访问”表示没有令牌、令牌没有该警报类型的读取权限，或该仓库未启用此功能。"
+
+# translated-by: unnamed
+msgctxt "meta:token.classic"
+msgid "A classic token works as well: create one with no scope ticked at all. An empty scope still reads public data at the authenticated rate."
+msgstr "经典令牌同样可用：创建时不勾选任何范围即可。范围为空时仍能以认证后的速率读取公开数据。"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.capped"
+msgid "A source showing {n} findings may hold more; GitHub lists the rest."
+msgstr "显示 {n} 条发现的来源可能还有更多；其余的由 GitHub 列出。"
+
+# translated-by: unnamed
+msgctxt "meta:fork.tagsOrphaned"
+msgid "A tag carries no date, so the rest would each cost a request that the hour's remaining quota is not spent on."
+msgstr "标签不带日期，其余每个标签都需一次请求，而本小时剩余的额度不会花在这上面。"
+
+#, python-brace-format
+msgctxt "meta:warnings.note#one"
+msgid "Across {n} run: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.note#few"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.note#many"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#other"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "{n} 次运行中共有 {failure} 个错误、{warning} 个警告、{notice} 个提示。"
+
+#, python-brace-format
+msgctxt "meta:warnings.note#two"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.note#zero"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+msgctxt "meta:view.actions"
+msgid "Actions"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.label"
+msgid "Actions run"
+msgstr "Actions 运行"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.addColumn"
+msgid "Add a column …"
+msgstr "添加列 …"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexityTitle"
+msgid "Adds the complexity columns and orders the rows heaviest first."
+msgstr "添加复杂度列，并将最重的行排在最前。"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.advisories"
+msgid "Advisories"
+msgstr "安全公告"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.alert"
+msgid "Alert"
+msgstr "警报"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependencies"
+msgid "Application Dependencies"
+msgstr "应用依赖"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependents"
+msgid "Application Dependents"
+msgstr "依赖此应用的应用"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifact"
+msgid "Artifact {name}"
+msgstr "工件 {name}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifacts"
+msgid "Artifacts of run #{number}: {done} of {total}"
+msgstr "运行 #{number} 的工件：{done} / {total}"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.interval"
+msgid "Ask again automatically"
+msgstr "自动再次询问"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.asked"
+msgid "Asked at {date}."
+msgstr "查询于 {date}。"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.everything"
+msgid "Asking GitHub for every run"
+msgstr "正在向 GitHub 获取全部运行"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.changes"
+msgid "Asking GitHub what changed"
+msgstr "正在向 GitHub 查询变更内容"
+
+# translated-by: unnamed
+msgctxt "meta:feed.asking"
+msgid "Asking GitHub …"
+msgstr "正在询问 GitHub …"
+
+# translated-by: unnamed
+msgctxt "meta:updates.reading"
+msgid "Asking every registry what it has newer…"
+msgstr "正在询问每个镜像仓库有哪些更新的版本…"
+
+# translated-by: unnamed
+msgctxt "meta:card.author"
+msgid "Author"
+msgstr "作者"
+
+# translated-by: unnamed
+msgctxt "meta:filter.author"
+msgid "Author"
+msgstr "作者"
+
+# translated-by: unnamed
+msgctxt "meta:design.languageAuto"
+msgid "Automatic (browser)"
+msgstr "自动（浏览器）"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axis"
+msgid "Axis: {from} to {to}"
+msgstr "坐标轴：{from} 至 {to}"
+
+# translated-by: unnamed
+msgctxt "meta:design.opacity"
+msgid "Background transparency"
+msgstr "背景透明度"
+
+# translated-by: unnamed
+msgctxt "meta:view.bond"
+msgid "Bond"
+msgstr "关联"
+
+# translated-by: unnamed
+msgctxt "meta:bond.title"
+msgid "Bond matrix"
+msgstr "关联矩阵"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.branch"
+msgid "Branch"
+msgstr "分支"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.branch"
+msgid "Branch gates"
+msgstr "分支闸门"
+
+# translated-by: unnamed
+msgctxt "meta:design.branches"
+msgid "Branch lines in the fork plot"
+msgstr "分叉图中的分支线"
+
+msgctxt "meta:tests.axis.ci"
+msgid "CI"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:view.warnings"
+msgid "CI Warnings"
+msgstr "CI 警告"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.ci"
+msgid "CI chunk order"
+msgstr "CI 分块顺序"
+
+# translated-by: unnamed
+msgctxt "meta:tests.undeployed"
+msgid "CI discovery does not deploy this role and variant"
+msgstr "CI 发现不会部署此角色和变体"
+
+msgctxt "meta:tests.ci.state.excluded"
+msgid "CI discovery leaves the role out"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#one"
+msgid "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#few"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#many"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#other"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "此处根据 INFINITO_DISCOVERY_SORT 从 {n} 个已发现的行推导出 CI 顺序。并列时按角色名称排序：该规则的最后一个键是 core 每次运行随机抽取的一次性值，无法复现。"
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#two"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#zero"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.rank"
+msgid "CI rank"
+msgstr "CI 排名"
+
+msgctxt "meta:tests.card.ci"
+msgid "CI rows"
+msgstr ""
+
+msgctxt "meta:tests.ci.pick.branch"
+msgid "CI snapshot"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#one"
+msgid "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#few"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#many"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#other"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#two"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#zero"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.progress"
+msgid "CSP: {done} of {total} roles"
+msgstr "CSP：{total} 个角色中的 {done} 个"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.clear"
+msgid "Clear the filters"
+msgstr "清除筛选"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.noteHelp"
+msgid "Click a heading to sort, shift-click to sort by more than one; drag it to move it, drag its edge to widen it; click a value to read all of it, click a role to pin its card."
+msgstr "点击列标题排序，按住 Shift 点击可按多列排序；拖动标题可移动列，拖动其边缘可调宽；点击值可查看全文，点击角色可固定其卡片。"
+
+# translated-by: unnamed
+msgctxt "meta:forks.lazy"
+msgid "Click a repository to show its branches beneath it on the same time axis."
+msgstr "点击某个仓库，即可在同一时间轴上于其下方显示它的分支。"
+
+# translated-by: unnamed
+msgctxt "meta:card.close"
+msgid "Close"
+msgstr "关闭"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.codeScanning"
+msgid "Code scanning"
+msgstr "代码扫描"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.columnMenu"
+msgid "Column menu"
+msgstr "列菜单"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.columnsButton"
+msgid "Columns {shown}/{all} ▾"
+msgstr "列 {shown}/{all} ▾"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.comfort"
+msgid "Comfort"
+msgstr "舒适"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.commit"
+msgid "Commit"
+msgstr "提交"
+
+# translated-by: unnamed
+msgctxt "meta:view.commits"
+msgid "Commits"
+msgstr "提交"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.compact"
+msgid "Compact"
+msgstr "紧凑"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexity"
+msgid "Complexity"
+msgstr "复杂度"
+
+# translated-by: unnamed
+msgctxt "meta:view.graph"
+msgid "Cosmos"
+msgstr "宇宙"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.failed"
+msgid "Could not read the test suites: {message}"
+msgstr "无法读取测试套件：{message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.createLink"
+msgid "Create a token"
+msgstr "创建令牌"
+
+# translated-by: unnamed
+msgctxt "meta:token.create"
+msgid "Create one"
+msgstr "创建令牌"
+
+# translated-by: unnamed
+msgctxt "meta:filter.data"
+msgid "Data"
+msgstr "数据"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.date"
+msgid "Date"
+msgstr "日期"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeDay"
+msgid "Day"
+msgstr "日间"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.default"
+msgid "Default"
+msgstr "默认"
+
+msgctxt "meta:security.source.dependabot"
+msgid "Dependabot"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:filter.mode"
+msgid "Deploy mode"
+msgstr "部署模式"
+
+# translated-by: unnamed
+msgctxt "meta:panel.design"
+msgid "Design"
+msgstr "外观"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.directive"
+msgid "Directive"
+msgstr "指令"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.csvTitle"
+msgid "Download the rows and columns shown, in their order"
+msgstr "按当前顺序下载所显示的行和列"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.loadingArtifact"
+msgid "Downloading the artifact …"
+msgstr "正在下载工件…"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.dragToWiden"
+msgid "Drag to widen"
+msgstr "拖动以调宽"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.view"
+msgid "Drawing {view}"
+msgstr "正在绘制 {view}"
+
+# translated-by: unnamed
+msgctxt "meta:forks.forget"
+msgid "Drop the cache and the token"
+msgstr "清除缓存和令牌"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.duration"
+msgid "Duration"
+msgstr "时长"
+
+# translated-by: unnamed
+msgctxt "meta:edges.title"
+msgid "Edges"
+msgstr "边"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.ended"
+msgid "Ended"
+msgstr "结束时间"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.flags"
+msgid "Env flags"
+msgstr "环境标志"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.event"
+msgid "Event"
+msgstr "事件"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constantTitle"
+msgid "Every role carries the same value here"
+msgstr "所有角色在此处的值都相同"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.all"
+msgid "Every run, now"
+msgstr "全部运行，立即"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.kind"
+msgid "Exception"
+msgstr "例外"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.external"
+msgid "External"
+msgstr "外部"
+
+# translated-by: unnamed
+msgctxt "meta:panel.filter"
+msgid "Filter"
+msgstr "筛选"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.filterColumns"
+msgid "Filter columns …"
+msgstr "筛选列 …"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.foldInto"
+msgid "Fold into {parent}"
+msgstr "折叠到 {parent}"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeSystem"
+msgid "Follow the system"
+msgstr "跟随系统"
+
+# translated-by: unnamed
+msgctxt "meta:design.font"
+msgid "Font"
+msgstr "字体"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSize"
+msgid "Font size"
+msgstr "字号"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.cache"
+msgid "Forget the cached GitHub answers"
+msgstr "忘记已缓存的 GitHub 回答"
+
+# translated-by: unnamed
+msgctxt "meta:design.tagsHelp"
+msgid "Free from the local mirror. Without it a tag carries no date, so each one outside the fetched commits costs its own request."
+msgstr "从本地镜像免费获取。没有镜像时标签不带日期，已获取提交之外的每个标签都需单独发出一次请求。"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.galaxy"
+msgid "Galaxy"
+msgstr "星系"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gate"
+msgid "Gate"
+msgstr "闸门"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.step5"
+msgid "Generate, then copy the {token} value. GitHub shows it exactly once."
+msgstr "点击生成，然后复制 {token} 的值。GitHub 只显示一次。"
+
+# translated-by: unnamed
+msgctxt "meta:view.alerts"
+msgid "GitHub Alerts"
+msgstr "GitHub 警报"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refusedOther"
+msgid "GitHub answered {status} for the commit histories, so no branch lines could be drawn. The fork network above is complete."
+msgstr "GitHub 对提交历史返回了 {status}，因此无法绘制分支线。上方的分叉网络是完整的。"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.failed"
+msgid "GitHub answered {status}."
+msgstr "GitHub 返回 {status}。"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.answered"
+msgid "GitHub answered {status}: {message}"
+msgstr "GitHub 返回 {status}：{message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.intro"
+msgid "GitHub answers 60 requests an hour to an address that sends no token. A full fork tree costs around 32, so the second visit runs dry. A token lifts the ceiling to 5000 an hour."
+msgstr "对于不发送令牌的地址，GitHub 每小时只响应 60 次请求。一棵完整的分叉树大约需要 32 次，因此第二次访问就会耗尽额度。令牌可将上限提高到每小时 5000 次。"
+
+# translated-by: unnamed
+msgctxt "meta:fork.refusedExhausted"
+msgid "GitHub is out of requests for this hour, so no branch lines could be drawn. The fork network above is complete. Add a token in the filter panel, or turn the branch lines off in the design panel to spend the budget on the network alone."
+msgstr "GitHub 本小时的请求额度已用完，因此无法绘制分支线。上方的分叉网络是完整的。请在筛选面板中添加令牌，或在外观面板中关闭分支线，把额度只用于网络。"
+
+# translated-by: unnamed
+msgctxt "meta:forks.exhausted"
+msgid "GitHub is out of requests for this hour. Add a token in the filter panel to raise the limit from 60 to 5000, or come back after the hour turns."
+msgstr "GitHub 本小时的请求额度已用完。请在筛选面板中添加令牌，将上限从 60 提高到 5000，或等到下一个小时再来。"
+
+#, python-brace-format
+msgctxt "meta:loader.task.github"
+msgid "GitHub {path}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:card.homepage"
+msgid "Homepage"
+msgstr "主页"
+
+# translated-by: unnamed
+msgctxt "meta:range.from"
+msgid "How far back commits are pulled"
+msgstr "向前拉取提交的范围"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.image"
+msgid "Image"
+msgstr "镜像"
+
+msgctxt "meta:tests.card.coverage"
+msgid "In CI"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.failed"
+msgid "Initialization failed: {message}"
+msgstr "初始化失败：{message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.integration"
+msgid "Integration"
+msgstr "集成"
+
+# translated-by: unnamed
+msgctxt "meta:legend.internal"
+msgid "Internal"
+msgstr "内部"
+
+# translated-by: unnamed
+msgctxt "meta:graph.interval"
+msgid "Interval"
+msgstr "间隔"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.stays"
+msgid "It stays in this browser under the key {key} and travels only to {host}. It is never written into the address bar, so a link you share carries the view and not the credential. The button below the field erases it again together with the cache."
+msgstr "它以键 {key} 保存在此浏览器中，只会发送到 {host}。它从不写入地址栏，因此你分享的链接只包含视图，不包含凭据。输入框下方的按钮会将它连同缓存一起清除。"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.item"
+msgid "Item"
+msgstr "条目"
+
+# translated-by: unnamed
+msgctxt "meta:view.items"
+msgid "Items"
+msgstr "条目"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.itemsWith"
+msgid "Items · {view}"
+msgstr "条目 · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.jsError"
+msgid "JS error: {message}"
+msgstr "JS 错误：{message}"
+
+msgctxt "meta:tests.language.javascript"
+msgid "JavaScript"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.job"
+msgid "Job"
+msgstr "作业"
+
+# translated-by: unnamed
+msgctxt "meta:design.language"
+msgid "Language"
+msgstr "语言"
+
+# translated-by: unnamed
+msgctxt "meta:legend.leaf"
+msgid "Leaf"
+msgstr "叶节点"
+
+# translated-by: unnamed
+msgctxt "meta:token.step4"
+msgid "Leave every permission untouched. Public repository metadata needs none of them."
+msgstr "所有权限保持不变。读取公开仓库的元数据不需要任何权限。"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.level"
+msgid "Level"
+msgstr "级别"
+
+# translated-by: unnamed
+msgctxt "meta:card.license"
+msgid "License"
+msgstr "许可证"
+
+# translated-by: unnamed
+msgctxt "meta:filter.lifecycle"
+msgid "Lifecycle"
+msgstr "生命周期"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.retry"
+msgid "Load again"
+msgstr "重新加载"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.title"
+msgid "Loading"
+msgstr "加载"
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#one"
+msgid "Loading meta of {n} role ..."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#few"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#many"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#other"
+msgid "Loading meta of {n} roles ..."
+msgstr "正在加载 {n} 个角色的元数据 ..."
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#two"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#zero"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingProgress"
+msgid "Loading meta {done}/{total} ..."
+msgstr "正在加载元数据 {done}/{total} ..."
+
+# translated-by: unnamed
+msgctxt "meta:loader.loading"
+msgid "Loading …"
+msgstr "正在加载…"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.kind"
+msgid "Marker"
+msgstr "标记"
+
+# translated-by: unnamed
+msgctxt "meta:view.matrix"
+msgid "Matrix"
+msgstr "矩阵"
+
+# translated-by: unnamed
+msgctxt "meta:design.matrixColumns"
+msgid "Matrix columns"
+msgstr "矩阵列"
+
+# translated-by: unnamed
+msgctxt "meta:card.maximize"
+msgid "Maximize"
+msgstr "最大化"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memLimit"
+msgid "Mem limit"
+msgstr "内存上限"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memRes"
+msgid "Mem res."
+msgstr "内存预留"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.message"
+msgid "Message"
+msgstr "消息"
+
+# translated-by: unnamed
+msgctxt "meta:card.minimize"
+msgid "Minimize"
+msgstr "最小化"
+
+# translated-by: unnamed
+msgctxt "meta:card.modes"
+msgid "Modes"
+msgstr "模式"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontMono"
+msgid "Mono"
+msgstr "等宽"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.network"
+msgid "Network"
+msgstr "网络"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.newer"
+msgid "Newer"
+msgstr "较新"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.latest"
+msgid "Newest"
+msgstr "最新"
+
+#, python-brace-format
+msgctxt "meta:loader.next#one"
+msgid "Next refresh in {n} second"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.next#few"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.next#many"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#other"
+msgid "Next refresh in {n} seconds"
+msgstr "{n} 秒后下次刷新"
+
+#, python-brace-format
+msgctxt "meta:loader.next#two"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.next#zero"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:design.themeNight"
+msgid "Night"
+msgstr "夜间"
+
+# translated-by: unnamed
+msgctxt "meta:tests.note.noSort"
+msgid "No INFINITO_DISCOVERY_SORT: mount the core checkout's default.env (INFINITO_ENV_FILE) to sort by the deploy order."
+msgstr "没有 INFINITO_DISCOVERY_SORT：请挂载 core 检出目录中的 default.env（INFINITO_ENV_FILE），以便按部署顺序排序。"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refused404"
+msgid "No branch lines: {message}. A 404 here is either a branch that does not exist or a path the server proxy does not carry; the fork network above is complete either way."
+msgstr "没有分支线：{message}。这里的 404 要么是分支不存在，要么是服务器代理不转发该路径；无论哪种情况，上方的分叉网络都是完整的。"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.noCases"
+msgid "No case was found in this file."
+msgstr "在此文件中未找到任何用例。"
+
+# translated-by: unnamed
+msgctxt "meta:feed.noMirror"
+msgid "No local mirror, so there is no source list to read from."
+msgstr "没有本地镜像，因此没有可读取的来源列表。"
+
+# translated-by: unnamed
+msgctxt "meta:commits.noMirror"
+msgid "No local mirror, so there is nothing to read commits from."
+msgstr "没有本地镜像，因此无从读取提交。"
+
+# translated-by: unnamed
+msgctxt "meta:commits.noSource"
+msgid "No source ticked. Pick a branch in the sources menu below."
+msgstr "未勾选任何来源。请在下方的来源菜单中选择一个分支。"
+
+# translated-by: unnamed
+msgctxt "meta:feed.noSource"
+msgid "No source ticked. Pick a repository in the sources menu below."
+msgstr "未勾选任何来源。请在下方的来源菜单中选择一个仓库。"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.noRun"
+msgid "None of the ticked branches has a workflow run."
+msgstr "勾选的分支都没有工作流运行。"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.none"
+msgid "Nothing has loaded yet."
+msgstr "尚未加载任何内容。"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.older"
+msgid "Older"
+msgstr "较旧"
+
+# translated-by: unnamed
+msgctxt "meta:design.branchesHelp"
+msgid "One request per repository. Turn it off to spend the hourly budget on the fork network alone."
+msgstr "每个仓库一次请求。关闭后，每小时的配额只用于分叉网络。"
+
+# translated-by: unnamed
+msgctxt "meta:todos.capped"
+msgid "Only the first of them are listed."
+msgstr "仅列出其中最前面的部分。"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.changes"
+msgid "Only what changed, now"
+msgstr "仅变更内容，立即"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.open"
+msgid "Open"
+msgstr "打开"
+
+# translated-by: unnamed
+msgctxt "meta:token.step1"
+msgid "Open Settings, Developer settings, Personal access tokens, Fine-grained tokens, then Generate new token."
+msgstr "依次打开 Settings、Developer settings、Personal access tokens、Fine-grained tokens，然后点击 Generate new token。"
+
+# translated-by: unnamed
+msgctxt "meta:tests.viewer.open"
+msgid "Open in a new tab"
+msgstr "在新标签页中打开"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.openFirst"
+msgid "Open the matrix once to list its columns."
+msgstr "先打开一次矩阵，才能列出它的列。"
+
+# translated-by: unnamed
+msgctxt "meta:token.persist"
+msgid "Or persist it in .env"
+msgstr "或将其持久保存在 .env 中"
+
+# translated-by: unnamed
+msgctxt "meta:tests.order"
+msgid "Order"
+msgstr "顺序"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.overview"
+msgid "Overview"
+msgstr "概览"
+
+# translated-by: unnamed
+msgctxt "meta:resources.pids"
+msgid "PIDs"
+msgstr "进程数"
+
+msgctxt "meta:feed.pulls.number"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:updates.column.pull"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:view.pulls"
+msgid "PR"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.page"
+msgid "Page {page} of {pages}"
+msgstr "第 {page} 页，共 {pages} 页"
+
+# translated-by: unnamed
+msgctxt "meta:fork.parents"
+msgid "Parents"
+msgstr "父提交"
+
+# translated-by: unnamed
+msgctxt "meta:token.paste"
+msgid "Paste it into the field"
+msgstr "将其粘贴到输入框中"
+
+# translated-by: unnamed
+msgctxt "meta:legend.pending"
+msgid "Pending ⏳ (auto-expanding)"
+msgstr "等待中 ⏳（自动展开）"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.performance"
+msgid "Performance"
+msgstr "性能"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.version"
+msgid "Pinned"
+msgstr "固定版本"
+
+msgctxt "meta:tests.kind.playwright"
+msgid "Playwright"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.playwright"
+msgid "Playwright suite of this run"
+msgstr "此运行的 Playwright 套件"
+
+# translated-by: unnamed
+msgctxt "meta:card.provides"
+msgid "Provides"
+msgstr "提供"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.title"
+msgid "Pull requests"
+msgstr "拉取请求"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.persistHow"
+msgid "Put the token into the {env} file of the server that hosts this page, beside {port}:"
+msgstr "将令牌写入托管此页面的服务器的 {env} 文件中，放在 {port} 旁边："
+
+msgctxt "meta:tests.language.python"
+msgid "Python"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:token.limitsLink"
+msgid "Rate limits"
+msgstr "速率限制"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenHelp"
+msgid "Read-only, public scope. Kept in this browser, never put in the URL."
+msgstr "只读，公开范围。保存在此浏览器中，绝不写入 URL。"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.reading"
+msgid "Reading every meta/*.yml …"
+msgstr "正在读取所有 meta/*.yml …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.reading"
+msgid "Reading every role’s meta/csp.yml…"
+msgstr "正在读取每个角色的 meta/csp.yml …"
+
+# translated-by: unnamed
+msgctxt "meta:tests.reading"
+msgid "Reading every role’s test suite…"
+msgstr "正在读取每个角色的测试套件…"
+
+# translated-by: unnamed
+msgctxt "meta:commits.reading"
+msgid "Reading the mirror …"
+msgstr "正在读取镜像 …"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.boot"
+msgid "Reading the roles and their meta"
+msgstr "正在读取角色及其元数据"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.reading"
+msgid "Reading the suite…"
+msgstr "正在读取套件…"
+
+# translated-by: unnamed
+msgctxt "meta:todos.reading"
+msgid "Reading what the repository still owes itself…"
+msgstr "正在读取仓库仍欠自己的事项 …"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.reading"
+msgid "Reading {repo} …"
+msgstr "正在读取 {repo} …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.reason"
+msgid "Reason"
+msgstr "原因"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.ref"
+msgid "Ref"
+msgstr "引用"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.regression"
+msgid "Regression"
+msgstr "回归"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.title"
+msgid "Reload"
+msgstr "重新加载"
+
+# translated-by: unnamed
+msgctxt "meta:graph.reload"
+msgid "Reload Graph"
+msgstr "重新加载图"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.page"
+msgid "Reload the page"
+msgstr "重新加载页面"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.remove"
+msgid "Remove this column"
+msgstr "移除此列"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.report"
+msgid "Report"
+msgstr "报告"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.repository"
+msgid "Repository"
+msgstr "仓库"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.repository"
+msgid "Repository"
+msgstr "仓库"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.repository"
+msgid "Repository"
+msgstr "仓库"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repository"
+msgid "Repository"
+msgstr "仓库"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.repository"
+msgid "Repository"
+msgstr "仓库"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.repository"
+msgid "Repository"
+msgstr "仓库"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.step3"
+msgid "Repository access: {scope}."
+msgstr "Repository access：{scope}。"
+
+# translated-by: unnamed
+msgctxt "meta:token.step2"
+msgid "Resource owner: your own account. Expiration: any date, the tree needs nothing long lived."
+msgstr "Resource owner：你自己的账户。Expiration：任意日期，这棵树不需要长期有效的令牌。"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.ressources"
+msgid "Ressources"
+msgstr "资源"
+
+# translated-by: unnamed
+msgctxt "meta:resources.title"
+msgid "Ressources"
+msgstr "资源"
+
+# translated-by: unnamed
+msgctxt "meta:design.resources"
+msgid "Ressources in the role card"
+msgstr "角色卡片中的资源"
+
+# translated-by: unnamed
+msgctxt "meta:card.restore"
+msgid "Restore"
+msgstr "还原"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.result"
+msgid "Result"
+msgstr "结果"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.role"
+msgid "Role"
+msgstr "角色"
+
+# translated-by: unnamed
+msgctxt "meta:filter.role"
+msgid "Role"
+msgstr "角色"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.role"
+msgid "Role"
+msgstr "角色"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-deps"
+msgid "Role Dependencies"
+msgstr "角色依赖"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-dependents"
+msgid "Role Dependents"
+msgstr "依赖此角色的角色"
+
+# translated-by: unnamed
+msgctxt "meta:design.roleNames"
+msgid "Role names"
+msgstr "角色名称"
+
+# translated-by: unnamed
+msgctxt "meta:view.roles"
+msgid "Roles"
+msgstr "角色"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.rolesWith"
+msgid "Roles · {view}"
+msgstr "角色 · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:bond.help"
+msgid "Row to column above, column to row below. A bond of 0 is the page, 1 is its opposite. Hover crosses the pair in yellow, a click locks it in violet until the next click. Read only; run the infinito bond CLI to edit."
+msgstr "上方为行到列，下方为列到行。关联值 0 表示本页，1 表示其反面。悬停时以黄色交叉标出这一对，点击则以紫色锁定，直到下一次点击。只读；如需编辑，请运行 infinito bond CLI。"
+
+msgctxt "meta:tests.language.ruby"
+msgid "Ruby"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.run"
+msgid "Run"
+msgstr "运行"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.run"
+msgid "Run"
+msgstr "运行"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.run"
+msgid "Run #{number}"
+msgstr "运行 #{number}"
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#few"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#many"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#one"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#other"
+msgid "Run {run} reported on {n} of them."
+msgstr "运行 {run} 报告了其中的 {n} 个。"
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#two"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#zero"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:edges.run-after"
+msgid "Run-after flow"
+msgstr "run-after 流程"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSans"
+msgid "Sans"
+msgstr "无衬线"
+
+# translated-by: unnamed
+msgctxt "meta:status.scanning"
+msgid "Scanning roles ..."
+msgstr "正在扫描角色 ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.scanningAt"
+msgid "Scanning roles at {date} ..."
+msgstr "正在扫描 {date} 时的角色 ..."
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.search"
+msgid "Search"
+msgstr "搜索"
+
+# translated-by: unnamed
+msgctxt "meta:filter.searchRole"
+msgid "Search Role"
+msgstr "搜索角色"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.search"
+msgid "Search the visible columns …"
+msgstr "搜索可见列 …"
+
+# translated-by: unnamed
+msgctxt "meta:graph.seconds"
+msgid "Seconds"
+msgstr "秒"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.secretScanning"
+msgid "Secret scanning"
+msgstr "机密扫描"
+
+# translated-by: unnamed
+msgctxt "meta:view.security"
+msgid "Security"
+msgstr "安全"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.securityWith"
+msgid "Security · {view}"
+msgstr "安全 · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:legend.selected"
+msgid "Selected"
+msgstr "已选中"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSerif"
+msgid "Serif"
+msgstr "衬线"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.service"
+msgid "Service"
+msgstr "服务"
+
+# translated-by: unnamed
+msgctxt "meta:card.services"
+msgid "Services"
+msgstr "服务"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.severity"
+msgid "Severity"
+msgstr "严重程度"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.shared"
+msgid "Shared harness"
+msgstr "共享测试框架"
+
+# translated-by: unnamed
+msgctxt "meta:edges.visible"
+msgid "Show connection lines"
+msgstr "显示连接线"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbolsTitle"
+msgid "Show role names as symbols"
+msgstr "以符号显示角色名称"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.textTitle"
+msgid "Show role names as text"
+msgstr "以文本显示角色名称"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.pick"
+msgid "Show this run's tests"
+msgstr "显示此运行的测试"
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#one"
+msgid "Showing the {n} row gated {gate}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#few"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#many"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#other"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "显示闸门为 {gate} 的 {n} 行。"
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#two"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#zero"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.column.since"
+msgid "Since"
+msgstr "起始"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.skip"
+msgid "Skip gates"
+msgstr "跳过闸门"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortAsc"
+msgid "Sort ascending"
+msgstr "升序排列"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortDesc"
+msgid "Sort descending"
+msgstr "降序排列"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sortBy"
+msgid "Sort rows by"
+msgstr "行排序依据"
+
+# translated-by: unnamed
+msgctxt "meta:bottom.source"
+msgid "Source"
+msgstr "源代码"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.source"
+msgid "Source"
+msgstr "来源"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.source"
+msgid "Source"
+msgstr "来源"
+
+# translated-by: unnamed
+msgctxt "meta:range.sources"
+msgid "Sources"
+msgstr "来源"
+
+msgctxt "meta:tests.card.spec"
+msgid "Spec"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.start"
+msgid "Start node"
+msgstr "起始节点"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.started"
+msgid "Started"
+msgstr "开始时间"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.state"
+msgid "State"
+msgstr "状态"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.state"
+msgid "State"
+msgstr "状态"
+
+# translated-by: unnamed
+msgctxt "meta:resources.storage"
+msgid "Storage"
+msgstr "存储"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.subject"
+msgid "Subject"
+msgstr "主题"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.summary"
+msgid "Summary"
+msgstr "摘要"
+
+# translated-by: unnamed
+msgctxt "meta:card.tags"
+msgid "Tags"
+msgstr "标签"
+
+# translated-by: unnamed
+msgctxt "meta:design.tags"
+msgid "Tags on the timeline"
+msgstr "时间线上的标签"
+
+# translated-by: unnamed
+msgctxt "meta:view.tests"
+msgid "Tests"
+msgstr "测试"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.testsWith"
+msgid "Tests · {view}"
+msgstr "测试 · {view}"
+
+#, python-brace-format
+msgctxt "meta:loader.paused#one"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} second"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.paused#few"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.paused#many"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#other"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "为节省 GitHub 额度，已跳过上次刷新；{n} 秒后重试"
+
+#, python-brace-format
+msgctxt "meta:loader.paused#two"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.paused#zero"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.actions.longest"
+msgid "The longest run shown took {duration} ({run})."
+msgstr "所示最长的运行耗时 {duration}（{run}）。"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "镜像没有响应：{message}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "镜像没有响应：{message}"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.unit"
+msgid "The repository’s own suites at this run"
+msgstr "此运行中仓库自有的测试套件"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.failed"
+msgid "The runs could not be read: {message}"
+msgstr "无法读取运行：{message}"
+
+#, python-brace-format
+msgctxt "meta:tests.ci.drift"
+msgid "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.failed"
+msgid "The snapshot {name} could not be read: {message}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:range.to"
+msgid "The state every view reads"
+msgstr "所有视图读取的状态"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.noTree"
+msgid "The tests tree is not served at {path}."
+msgstr "测试目录树未在 {path} 提供。"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.defaultTitle"
+msgid "The twelve default columns"
+msgstr "十二个默认列"
+
+# translated-by: unnamed
+msgctxt "meta:design.theme"
+msgid "Theme"
+msgstr "主题"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenOwned"
+msgid "This instance carries its own token, so requests go through the server and the limit is 5000 an hour. Nothing to enter here."
+msgstr "此实例自带令牌，请求经由服务器发出，上限为每小时 5000 次。此处无需填写。"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.withheld"
+msgid "This server does not lend its token for Dependabot, code scanning and secret scanning alerts, because every visitor would see them; each count links to GitHub instead. A private instance can set {flag}."
+msgstr "此服务器不会借出自己的令牌用于 Dependabot、代码扫描和机密扫描警报，因为每位访问者都会看到它们；每个计数改为链接到 GitHub。私有实例可以设置 {flag}。"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.view"
+msgid "This tab, now"
+msgstr "当前标签页，立即"
+
+# translated-by: unnamed
+msgctxt "meta:view.forks"
+msgid "Timeline"
+msgstr "时间线"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.timeout"
+msgid "Timeout"
+msgstr "超时"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.subject"
+msgid "Title"
+msgstr "标题"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.title"
+msgid "Title"
+msgstr "标题"
+
+# translated-by: unnamed
+msgctxt "meta:view.todos"
+msgid "Todos"
+msgstr "待办"
+
+# translated-by: unnamed
+msgctxt "meta:forks.token"
+msgid "Token"
+msgstr "令牌"
+
+# translated-by: unnamed
+msgctxt "meta:filter.typeToFilter"
+msgid "Type to filter…"
+msgstr "输入以筛选…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldAll"
+msgid "Unfold all {n} ({rare} rare)"
+msgstr "全部展开 {n} 个（{rare} 个少见）"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#one"
+msgid "Unfold into {n} common column"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#few"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#many"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#other"
+msgid "Unfold into {n} common columns"
+msgstr "展开为 {n} 个常用列"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#two"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#zero"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#one"
+msgid "Unfold {id} into its {n} common key"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#few"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#many"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#other"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "将 {id} 展开为其 {n} 个常用键"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#two"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#zero"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.unit"
+msgid "Unit"
+msgstr "单元"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.updated"
+msgid "Updated"
+msgstr "更新时间"
+
+# translated-by: unnamed
+msgctxt "meta:view.updates"
+msgid "Updates"
+msgstr "更新"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.variant"
+msgid "Variant"
+msgstr "变体"
+
+# translated-by: unnamed
+msgctxt "meta:variants.off"
+msgid "Variant aware: off"
+msgstr "变体感知：关"
+
+# translated-by: unnamed
+msgctxt "meta:variants.on"
+msgid "Variant aware: on"
+msgstr "变体感知：开"
+
+# translated-by: unnamed
+msgctxt "meta:card.video"
+msgid "Video"
+msgstr "视频"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.video"
+msgid "Video"
+msgstr "视频"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.warnings"
+msgid "Warnings of this run"
+msgstr "此运行的警告"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.warnings"
+msgid "Warnings: {done} of {total} jobs"
+msgstr "警告：{total} 个作业中的 {done} 个"
+
+# translated-by: unnamed
+msgctxt "meta:card.watchOnSite"
+msgid "Watch on site"
+msgstr "在网站上观看"
+
+# translated-by: unnamed
+msgctxt "meta:card.weight"
+msgid "Weight"
+msgstr "权重"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.where"
+msgid "Where"
+msgstr "位置"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.where"
+msgid "Where"
+msgstr "位置"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.why"
+msgid "Why"
+msgstr "原因"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.workflow"
+msgid "Workflow"
+msgstr "工作流"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.title"
+msgid "Workflow runs"
+msgstr "工作流运行"
+
+# translated-by: unnamed
+msgctxt "meta:design.zoom"
+msgid "Zoom"
+msgstr "缩放"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.skipped"
+msgid "a skip gate is off here; the test runs in another variant"
+msgstr "某个跳过闸门在此处关闭；该测试在另一个变体中运行"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.never"
+msgid "a skip gate is off in every variant, so this test never runs"
+msgstr "某个跳过闸门在所有变体中都关闭，因此该测试从不运行"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.all"
+msgid "all"
+msgstr "全部"
+
+# translated-by: unnamed
+msgctxt "meta:filter.all"
+msgid "all"
+msgstr "全部"
+
+# translated-by: unnamed
+msgctxt "meta:range.all"
+msgid "all"
+msgstr "全部"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.all"
+msgid "all"
+msgstr "全部"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.all"
+msgid "all"
+msgstr "全部"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.always"
+msgid "always maybe"
+msgstr "始终可能"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.proxy"
+msgid "and start it with {make}. The container then writes an nginx snippet that attaches the {header} header to a {path} proxy, so the browser calls its own origin and never receives the token. This field disappears and every visitor shares the one budget of 5000 an hour."
+msgstr "然后用 {make} 启动。容器随后会写入一段 nginx 配置，为 {path} 代理附加 {header} 请求头，这样浏览器只调用自身的源，永远不会拿到令牌。此输入框随之消失，所有访问者共享每小时 5000 次的同一额度。"
+
+# translated-by: unnamed
+msgctxt "meta:legend.appDep"
+msgid "app dep"
+msgstr "应用依赖"
+
+# translated-by: unnamed
+msgctxt "meta:tests.base"
+msgid "base"
+msgstr "基础"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.behind"
+msgid "behind"
+msgstr "落后"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.cases"
+msgid "cases"
+msgstr "用例"
+
+msgctxt "meta:tests.ci.pick.base"
+msgid "compared with"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constant"
+msgid "constant"
+msgstr "常量"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.critical"
+msgid "critical"
+msgstr "严重"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.current"
+msgid "current"
+msgstr "已是最新"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.error"
+msgid "error"
+msgstr "错误"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.failure"
+msgid "error"
+msgstr "错误"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.runs"
+msgid "every skip gate is on"
+msgstr "所有跳过闸门均已开启"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#one"
+msgid "every {n} minute"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#few"
+msgid "every {n} minutes"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#many"
+msgid "every {n} minutes"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#other"
+msgid "every {n} minutes"
+msgstr "每 {n} 分钟"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#two"
+msgid "every {n} minutes"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#zero"
+msgid "every {n} minutes"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#one"
+msgid "every {n} second"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#few"
+msgid "every {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#many"
+msgid "every {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#other"
+msgid "every {n} seconds"
+msgstr "每 {n} 秒"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#two"
+msgid "every {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#zero"
+msgid "every {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.failed"
+msgid "failed"
+msgstr "失败"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.failed"
+msgid "failed"
+msgstr "失败"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.failed"
+msgid "failed: {message}"
+msgstr "失败：{message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.file"
+msgid "file"
+msgstr "文件"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.folder"
+msgid "folder"
+msgstr "目录"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.high"
+msgid "high"
+msgstr "高"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.host"
+msgid "host"
+msgstr "主机"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.itsParent"
+msgid "its parent"
+msgstr "其父级"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.language"
+msgid "language"
+msgstr "语言"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.low"
+msgid "low"
+msgstr "低"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.unknown"
+msgid "maybe in this variant"
+msgstr "在此变体中可能"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.medium"
+msgid "medium"
+msgstr "中"
+
+# translated-by: unnamed
+msgctxt "meta:resources.toggleTitle"
+msgid "mem, storage and pids are summed over the services, cpu is the maximum. Click to break them down per service."
+msgstr "内存、存储和进程数为各服务之和，CPU 取最大值。点击可按服务分别查看。"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.off"
+msgid "never"
+msgstr "从不"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.never"
+msgid "never"
+msgstr "从不"
+
+# translated-by: unnamed
+msgctxt "meta:common.no"
+msgid "no"
+msgstr "否"
+
+msgctxt "meta:tests.ci.none"
+msgid "no CI row deploys this role at this variant"
+msgstr ""
+
+msgctxt "meta:tests.ci.state.hole"
+msgid "no CI row runs it"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.refused"
+msgid "no access"
+msgstr "无权访问"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.none"
+msgid "no run"
+msgstr "无运行"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.always"
+msgid "no variant settles this gate, so the test is never certain"
+msgstr "没有变体能确定这个闸门，因此该测试从不确定"
+
+# translated-by: unnamed
+msgctxt "meta:forks.leaves"
+msgid "none of them are forked again, so this is the whole network."
+msgstr "它们都没有再被分叉，这就是完整的网络。"
+
+msgctxt "meta:tests.ci.shape"
+msgid "not a variant_split snapshot: it lacks sweeps or rounds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.undiscovered"
+msgid "not discovered"
+msgstr "未发现"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.notInArtifact"
+msgid "not in the artifact"
+msgstr "不在工件中"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.absent"
+msgid "not in this run"
+msgstr "不在此运行中"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.skipped"
+msgid "not in this variant"
+msgstr "不在此变体中"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.note"
+msgid "note"
+msgstr "提示"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.notice"
+msgid "notice"
+msgstr "提示"
+
+msgctxt "meta:tests.ci.state.maybe"
+msgid "only behind a gate the deployed closure settles"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.optional"
+msgid "optional"
+msgstr "可选"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenPlaceholder"
+msgid "optional, raises 60/h to 5000/h"
+msgstr "可选，将 60/h 提升到 5000/h"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repositoryPlaceholder"
+msgid "owner/name"
+msgstr "所有者/名称"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.passed"
+msgid "passed"
+msgstr "通过"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:card.providedBy"
+msgid "provided by {provider}"
+msgstr "由 {provider} 提供"
+
+msgctxt "meta:tests.ci.state.lost"
+msgid "ran in the compared snapshot, runs less here"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.rank"
+msgid "rank"
+msgstr "排名"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.hint"
+msgid "right-click for reload options"
+msgstr "右键单击查看重新加载选项"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.role"
+msgid "role"
+msgstr "角色"
+
+# translated-by: unnamed
+msgctxt "meta:legend.roleDep"
+msgid "role dep"
+msgstr "角色依赖"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.name"
+msgid "role name ▲"
+msgstr "角色名称 ▲"
+
+# translated-by: unnamed
+msgctxt "meta:fork.root"
+msgid "root"
+msgstr "根"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.run"
+msgid "run"
+msgstr "运行"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.run"
+msgid "run"
+msgstr "运行"
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#one"
+msgid "run_after flow: {n} role, {edges} ordering edges"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#few"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#many"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#other"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "run_after 流程：{n} 个角色，{edges} 条排序边"
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#two"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#zero"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.running"
+msgid "running"
+msgstr "运行中"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.runs"
+msgid "runs"
+msgstr "运行"
+
+msgctxt "meta:tests.ci.state.covered"
+msgid "runs in a CI row"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.scheme"
+msgid "scheme"
+msgstr "协议"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.skipped"
+msgid "skipped"
+msgstr "已跳过"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.artifactFailed"
+msgid "the artifact could not be read: {message}"
+msgstr "无法读取工件：{message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.unknown"
+msgid "this variant leaves the gate open; another one settles it"
+msgstr "此变体未确定该闸门；另一个变体会确定它"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.server"
+msgid "through the server's token"
+msgstr "使用服务器的令牌"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.none"
+msgid "unauthenticated"
+msgstr "未认证"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.unknown"
+msgid "unknown"
+msgstr "未知"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.floating"
+msgid "unpinned"
+msgstr "未固定"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.unknown"
+msgid "unrated"
+msgstr "未评级"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.variant"
+msgid "variant"
+msgstr "变体"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.warning"
+msgid "warning"
+msgstr "警告"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.warning"
+msgid "warning"
+msgstr "警告"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.wildcard"
+msgid "wildcard"
+msgstr "通配符"
+
+# translated-by: unnamed
+msgctxt "meta:feed.anError"
+msgid "with an error"
+msgstr "出现错误"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.token"
+msgid "with your token"
+msgstr "使用你的令牌"
+
+# translated-by: unnamed
+msgctxt "meta:security.state.withheld"
+msgid "withheld"
+msgstr "未提供"
+
+# translated-by: unnamed
+msgctxt "meta:common.yes"
+msgid "yes"
+msgstr "是"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisZoomed"
+msgid "{axis}, the window of the loaded commits and tags. Fork lines older than it are clamped to the left edge."
+msgstr "{axis}，即已加载提交和标签的时间窗口。早于该窗口的分叉线会被压到左边缘。"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisWhole"
+msgid "{axis}. Open a repository to draw its commit lanes and merges; the axis then narrows to that history."
+msgstr "{axis}。打开一个仓库即可绘制其提交通道与合并；坐标轴随后会收窄到该历史。"
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#one"
+msgid "{commits} commits across {n} ref, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#one"
+msgid "{commits} commits across {n} ref."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#few"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#many"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#other"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{n} 个引用中共 {commits} 个提交，由于这些引用共享历史，已由 {rows} 行合并而成。"
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#two"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#zero"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#few"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#many"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#other"
+msgid "{commits} commits across {n} refs."
+msgstr "{n} 个引用中共 {commits} 个提交。"
+
+#, python-brace-format
+msgctxt "meta:commits.note#two"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#zero"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.bar"
+msgid "{consumer} -> {provider} via {service}"
+msgstr "{consumer} -> {provider} 经由 {service}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missingTitle"
+msgid "{date} predates the current schema: {files} is missing there. The views that read from it are greyed out, because they would otherwise show the working copy under an old date."
+msgstr "{date} 早于当前的结构：那时缺少 {files}。读取它的视图已置灰，否则它们会在旧日期下显示工作副本。"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:views.missing"
+msgid "{files} does not exist at the chosen date. This view reads from it, so it would show the working copy rather than that state."
+msgstr "在所选日期 {files} 不存在。此视图从中读取数据，因此它将显示工作副本而非当时的状态。"
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#few"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#many"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#one"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#other"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{n} 行中有 {filled} 行有值"
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#two"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#zero"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#few"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#many"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#other"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "此时间窗口内 {total} 个中的 {inside} 个，涉及 {n} 个仓库。"
+
+#, python-brace-format
+msgctxt "meta:feed.note#two"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#zero"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#one"
+msgid "{inside} of {total} in this window, across {n} repository."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.undeclared"
+msgid "{key} is not declared"
+msgstr "{key} 未声明"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.variable"
+msgid "{key} reads a role variable"
+msgstr "{key} 读取了角色变量"
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#one"
+msgid "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#few"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#many"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#other"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{roles} 个角色中共 {n} 次 CLI 运行。每一行表示该变体部署后对角色的 files/test/test.sh 的一次运行。CLI 测试不声明 <NAME>_SERVICE_ENABLED 标志，因此没有服务会将其关闭；env 列列出了角色实际声明的内容。"
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#two"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#zero"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#few"
+msgid "{n} are left after the filters."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#many"
+msgid "{n} are left after the filters."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#other"
+msgid "{n} are left after the filters."
+msgstr "筛选后剩余 {n} 个。"
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#two"
+msgid "{n} are left after the filters."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#zero"
+msgid "{n} are left after the filters."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#one"
+msgid "{n} bond across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#few"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#many"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#other"
+msgid "{n} bonds across {roles} roles."
+msgstr "{roles} 个角色之间共 {n} 条关联。"
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#two"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#zero"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#one"
+msgid "{n} direct fork of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#few"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#many"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#other"
+msgid "{n} direct forks of {repo}."
+msgstr "{repo} 有 {n} 个直接分叉。"
+
+#, python-brace-format
+msgctxt "meta:forks.direct#two"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#zero"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#one"
+msgid "{n} exception to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#few"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#many"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#other"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "默认策略的 {n} 项例外，由 {roles} 个角色声明。"
+
+#, python-brace-format
+msgctxt "meta:csp.note#two"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#zero"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#one"
+msgid "{n} file with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#few"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#many"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#other"
+msgid "{n} files with {cases} cases."
+msgstr "{n} 个文件，共 {cases} 个用例。"
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#two"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#zero"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#one"
+msgid "{n} is left after the filters."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.more"
+msgid "{n} more, type to narrow"
+msgstr "还有 {n} 个，输入以缩小范围"
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#few"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#many"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#other"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "其中 {n} 个又被分叉；打开一个即可深入浏览。"
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#two"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#zero"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#one"
+msgid "{n} of them is forked again; open it to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#few"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#many"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#one"
+msgid "{n} of {all} columns."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#other"
+msgid "{n} of {all} columns."
+msgstr "{all} 列中的 {n} 列。"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#two"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#zero"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#one"
+msgid "{n} of {total} pinned images has a newer tag of its own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#few"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#many"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#other"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "{total} 个固定镜像中有 {n} 个存在同一形式的更新标签。"
+
+#, python-brace-format
+msgctxt "meta:updates.note#two"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#zero"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#few"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#many"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#one"
+msgid "{n} of {total} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#other"
+msgid "{n} of {total} rows"
+msgstr "{total} 行中的 {n} 行"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#two"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#zero"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#one"
+msgid "{n} open item across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#few"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#many"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#other"
+msgid "{n} open items across {files} files."
+msgstr "{files} 个文件中共 {n} 个未完成条目。"
+
+#, python-brace-format
+msgctxt "meta:todos.note#two"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#zero"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#one"
+msgid "{n} row"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#few"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#many"
+msgid "{n} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#other"
+msgid "{n} rows"
+msgstr "{n} 行"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#two"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#zero"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#few"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#many"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#one"
+msgid "{n} running"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#other"
+msgid "{n} running"
+msgstr "{n} 个运行中"
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#two"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#zero"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#one"
+msgid "{n} service"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#few"
+msgid "{n} services"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#many"
+msgid "{n} services"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#other"
+msgid "{n} services"
+msgstr "{n} 个服务"
+
+#, python-brace-format
+msgctxt "meta:resources.services#two"
+msgid "{n} services"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#zero"
+msgid "{n} services"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#one"
+msgid "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#few"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#many"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#other"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{roles} 个角色中共 {n} 次测试运行。{runs} 个会运行。{never} 个从不运行，因为某个闸门在所有变体中都关闭；{skipped} 个仅在自身变体中被跳过。{always} 个从不确定，因为没有变体能确定其闸门；{unknown} 个仅在自身变体中未确定。每一行表示一个变体中的一个测试。"
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#two"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#zero"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#one"
+msgid "{n} test runs less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#few"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#many"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#other"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#two"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#zero"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#one"
+msgid "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#few"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#many"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#other"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{roles} 个角色的 {n} 个变体。关联只在变体启用它的地方计入，因此每一行显示该变体所部署的内容。"
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#two"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#zero"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#few"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#many"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#other"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "{n} 个仓库中有 {open} 个未解决的发现。它们反映的是当前状态，因此时间窗口不适用。"
+
+#, python-brace-format
+msgctxt "meta:security.note#two"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#zero"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#one"
+msgid "{open} open findings in {n} repository. They are the current state, so the time window does not apply."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.missing"
+msgid "{path} is not in the role's meta files"
+msgstr "{path} 不在该角色的元数据文件中"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.closure"
+msgid "{path} settles on the deployed closure"
+msgstr "{path} 由部署闭包决定"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.noCategories"
+msgid "{path}/categories.yml is missing or has no roles mapping. Mount the infinito repository meta/ directory (INFINITO_META_DIR in .env) and recreate the stack with make up."
+msgstr "{path}/categories.yml 缺失或没有 roles 映射。请挂载 infinito 仓库的 meta/ 目录（.env 中的 INFINITO_META_DIR），然后用 make up 重新创建堆栈。"
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#one"
+msgid "{placed} of {n} tag placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#few"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#many"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#other"
+msgid "{placed} of {n} tags placed."
+msgstr "已放置 {n} 个标签中的 {placed} 个。"
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#two"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#zero"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#one"
+msgid "{ran} of {n} line ran in run #{number}; the others are dimmed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#few"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#many"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#other"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "运行 #{number} 中 {n} 行里有 {ran} 行已运行；其余行已变暗。"
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#two"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#zero"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.quota"
+msgid "{remaining} of {limit} requests left this hour, {scope}."
+msgstr "本小时剩余 {remaining}/{limit} 次请求，{scope}。"
+
+#, python-brace-format
+msgctxt "meta:warnings.run#one"
+msgid "{repo} {run}: {done} of {n} job read."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.run#few"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.run#many"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#other"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}：已读取 {n} 个作业中的 {done} 个。"
+
+#, python-brace-format
+msgctxt "meta:warnings.run#two"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.run#zero"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.commitIn"
+msgid "{sha} in {repo}"
+msgstr "{repo} 中的 {sha}"
+
+#, python-brace-format
+msgctxt "meta:range.missing#one"
+msgid "⚠ {n} file missing"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:range.missing#few"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:range.missing#many"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#other"
+msgid "⚠ {n} files missing"
+msgstr "⚠ 缺少 {n} 个文件"
+
+#, python-brace-format
+msgctxt "meta:range.missing#two"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:range.missing#zero"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.never"
+msgid "⛔ never, in no variant"
+msgstr "⛔ 从不，任何变体中都不运行"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.runs"
+msgid "✅ runs"
+msgstr "✅ 运行"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.always"
+msgid "❓ always maybe, never certain"
+msgstr "❓ 始终可能，从不确定"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.unknown"
+msgid "❔ maybe in this variant"
+msgstr "❔ 在此变体中可能运行"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.skipped"
+msgid "➖ not in this variant"
+msgstr "➖ 不在此变体中"
+
+# translated-by: unnamed
+msgctxt "meta:graph.flow"
+msgid "➡ Global run-after flow"
+msgstr "➡ 全局 run-after 流程"
+
+# translated-by: unnamed
+msgctxt "meta:token.title"
+msgid "🔑 GitHub token"
+msgstr "🔑 GitHub 令牌"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbols"
+msgid "🔡 Symbols"
+msgstr "🔡 符号"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.text"
+msgid "🔤 Text"
+msgstr "🔤 文本"
+
+# translated-by: unnamed
+msgctxt "meta:variants.button"
+msgid "🧬 Variants"
+msgstr "🧬 变体"
+

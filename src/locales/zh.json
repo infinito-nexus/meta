@@ -28,6 +28,11 @@
   "csp.reading": "正在读取每个角色的 meta/csp.yml …",
   "csp.progress": "CSP：{total} 个角色中的 {done} 个",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "默认策略的 {n} 项例外，由 {roles} 个角色声明。"
   },
   "todos.column.kind": "标记",
@@ -42,6 +47,11 @@
   "todos.failed": "镜像没有响应：{message}",
   "todos.capped": "仅列出其中最前面的部分。",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} 个文件中共 {n} 个未完成条目。"
   },
   "updates.column.state": "状态",
@@ -59,6 +69,11 @@
   "updates.failed": "镜像没有响应：{message}",
   "updates.asked": "查询于 {date}。",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} 个固定镜像中有 {n} 个存在同一形式的更新标签。"
   },
   "panel.filter": "筛选",
@@ -144,6 +159,11 @@
   "status.scanning": "正在扫描角色 ...",
   "status.scanningAt": "正在扫描 {date} 时的角色 ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "正在加载 {n} 个角色的元数据 ..."
   },
   "status.loadingProgress": "正在加载元数据 {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "没有本地镜像，因此无从读取提交。",
   "commits.noSource": "未勾选任何来源。请在下方的来源菜单中选择一个分支。",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} 个引用中共 {commits} 个提交。"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} 个引用中共 {commits} 个提交，由于这些引用共享历史，已由 {rows} 行合并而成。"
   },
   "commits.column.date": "日期",
@@ -179,15 +209,30 @@
   "feed.noSource": "未勾选任何来源。请在下方的来源菜单中选择一个仓库。",
   "feed.noMirror": "没有本地镜像，因此没有可读取的来源列表。",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "此时间窗口内 {total} 个中的 {inside} 个，涉及 {n} 个仓库。"
   },
   "feed.failed": "GitHub 返回 {status}。",
   "feed.anError": "出现错误",
   "loader.loading": "正在加载…",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "{n} 秒后下次刷新"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "为节省 GitHub 额度，已跳过上次刷新；{n} 秒后重试"
   },
   "loader.menu.hint": "右键单击查看重新加载选项",
@@ -196,9 +241,19 @@
   "loader.menu.all": "全部运行，立即",
   "loader.menu.interval": "自动再次询问",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "每 {n} 秒"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "每 {n} 分钟"
   },
   "loader.menu.off": "从不",
@@ -207,6 +262,11 @@
   "loader.menu.page": "重新加载页面",
   "loader.overview.title": "加载",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} 个运行中"
   },
   "loader.overview.none": "尚未加载任何内容。",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "分支",
   "feed.filter.clear": "清除筛选",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "筛选后剩余 {n} 个。"
   },
   "security.source.advisories": "安全公告",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "警告",
   "warnings.level.notice": "提示",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} 次运行中共有 {failure} 个错误、{warning} 个警告、{notice} 个提示。"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}：已读取 {n} 个作业中的 {done} 个。"
   },
   "warnings.noRun": "勾选的分支都没有工作流运行。",
@@ -279,6 +354,11 @@
   "security.state.refused": "无权访问",
   "security.state.failed": "失败",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} 个仓库中有 {open} 个未解决的发现。它们反映的是当前状态，因此时间窗口不适用。"
   },
   "security.withheld": "此服务器不会借出自己的令牌用于 Dependabot、代码扫描和机密扫描警报，因为每位访问者都会看到它们；每个计数改为链接到 GitHub。私有实例可以设置 {flag}。",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "GitHub 本小时的请求额度已用完，因此无法绘制分支线。上方的分叉网络是完整的。请在筛选面板中添加令牌，或在外观面板中关闭分支线，把额度只用于网络。",
   "fork.refusedOther": "GitHub 对提交历史返回了 {status}，因此无法绘制分支线。上方的分叉网络是完整的。",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "已放置 {n} 个标签中的 {placed} 个。"
   },
   "fork.tagsOrphaned": "标签不带日期，其余每个标签都需一次请求，而本小时剩余的额度不会花在这上面。",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}。打开一个仓库即可绘制其提交通道与合并；坐标轴随后会收窄到该历史。",
   "forks.reading": "正在读取 {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} 有 {n} 个直接分叉。"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "其中 {n} 个又被分叉；打开一个即可深入浏览。"
   },
   "forks.leaves": "它们都没有再被分叉，这就是完整的网络。",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "升序排列",
   "matrix.sortDesc": "降序排列",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "展开为 {n} 个常用列"
   },
   "matrix.unfoldAll": "全部展开 {n} 个（{rare} 个少见）",
@@ -347,19 +447,44 @@
   "matrix.constant": "常量",
   "matrix.constantTitle": "所有角色在此处的值都相同",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} 行"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} 行中的 {n} 行"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} 列中的 {n} 列。"
   },
   "matrix.noteHelp": "点击列标题排序，按住 Shift 点击可按多列排序；拖动标题可移动列，拖动其边缘可调宽；点击值可查看全文，点击角色可固定其卡片。",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "将 {id} 展开为其 {n} 个常用键"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} 行中有 {filled} 行有值"
   },
   "matrix.columnMenu": "列菜单",
@@ -402,12 +527,27 @@
   "resources.title": "资源",
   "resources.toggleTitle": "内存、存储和进程数为各服务之和，CPU 取最大值。点击可按服务分别查看。",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} 个服务"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} 个角色的 {n} 个变体。关联只在变体启用它的地方计入，因此每一行显示该变体所部署的内容。"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} 个角色之间共 {n} 条关联。"
   },
   "bond.title": "关联矩阵",
@@ -437,9 +577,19 @@
   "tests.code.run": "运行",
   "tests.code.reading": "正在读取套件…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} 个文件，共 {cases} 个用例。"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "运行 {run} 报告了其中的 {n} 个。"
   },
   "tests.code.noCases": "在此文件中未找到任何用例。",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "在此变体中可能",
   "tests.note.noSort": "没有 INFINITO_DISCOVERY_SORT：请挂载 core 检出目录中的 default.env（INFINITO_ENV_FILE），以便按部署顺序排序。",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "此处根据 INFINITO_DISCOVERY_SORT 从 {n} 个已发现的行推导出 CI 顺序。并列时按角色名称排序：该规则的最后一个键是 core 每次运行随机抽取的一次性值，无法复现。"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "显示闸门为 {gate} 的 {n} 行。"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} 个角色中共 {n} 次 CLI 运行。每一行表示该变体部署后对角色的 files/test/test.sh 的一次运行。CLI 测试不声明 <NAME>_SERVICE_ENABLED 标志，因此没有服务会将其关闭；env 列列出了角色实际声明的内容。"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} 个角色中共 {n} 次测试运行。{runs} 个会运行。{never} 个从不运行，因为某个闸门在所有变体中都关闭；{skipped} 个仅在自身变体中被跳过。{always} 个从不确定，因为没有变体能确定其闸门；{unknown} 个仅在自身变体中未确定。每一行表示一个变体中的一个测试。"
   },
   "tests.card.skip": "跳过闸门",
@@ -484,6 +654,11 @@
   "tests.run.none": "无运行",
   "tests.run.failed": "无法读取运行：{message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "运行 #{number} 中 {n} 行里有 {ran} 行已运行；其余行已变暗。"
   },
   "tests.run.absent": "不在此运行中",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "在新标签页中打开",
   "filter.all": "全部",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after 流程：{n} 个角色，{edges} 条排序边"
   },
   "views.missing": "在所选日期 {files} 不存在。此视图从中读取数据，因此它将显示工作副本而非当时的状态。",
@@ -527,6 +717,11 @@
   "view.testsWith": "测试 · {view}",
   "range.all": "全部",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ 缺少 {n} 个文件"
   },
   "range.missingTitle": "{date} 早于当前的结构：那时缺少 {files}。读取它的视图已置灰，否则它们会在旧日期下显示工作副本。"

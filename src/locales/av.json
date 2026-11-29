@@ -28,7 +28,11 @@
   "csp.reading": "Киналго рольалъул meta/csp.yml цӀалулеб буго…",
   "csp.progress": "CSP: {total} рольалдаса {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} исключение асосияб политикаялъе, {roles} рольалъ загьир гьабураб.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} исключение асосияб политикаялъе, {roles} рольалъ загьир гьабурал."
   },
   "todos.column.kind": "Тамгъа",
@@ -43,7 +47,11 @@
   "todos.failed": "Магӏданалъ жаваб кьечӀо: {message}",
   "todos.capped": "Гьезул тӀоцересел гурони рихьизарурел гьечӀо.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} рагьараб предмет {files} файлалда.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} рагьарал предметал {files} файлалда."
   },
   "updates.column.state": "ХӀал",
@@ -61,7 +69,11 @@
   "updates.failed": "Магӏданалъ жаваб кьечӀо: {message}",
   "updates.asked": "{date} гьикъана.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} чӏезабураб суратазул {n}-ялъ жиндирго куцалъул цӀияб тег буго.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} чӏезабураб суратазул {n}-ялъ жиндирго куцалъул цӀияб тег буго."
   },
   "panel.filter": "Фильтр",
@@ -147,7 +159,11 @@
   "status.scanning": "Рольал ралагьулел руго ...",
   "status.scanningAt": "{date} заманалда рольал ралагьулел руго ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} рольалъул meta босулеб буго ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} рольазул meta босулеб буго ..."
   },
   "status.loadingProgress": "meta босулеб буго {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "БакӀалъулаб гӀусгу гьечӀо, гьединлъидал коммитал цӀализе бакӀ гьечӀо.",
   "commits.noSource": "Цониги гӀин бищичӀо. Гъоркьехун гӀиназул менюялдаса гаркӀ бище.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} ref-алда {commits} коммит.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} ref-азда {commits} коммит."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} ref-алда {commits} коммит, {rows} мухьалдаса цолъизабураб, ref-азул тарих цого бугелъул.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} ref-азда {commits} коммит, {rows} мухьалдаса цолъизабураб, ref-азул тарих цого бугелъул."
   },
   "commits.column.date": "Тарих",
@@ -185,18 +209,30 @@
   "feed.noSource": "Цониги гӀин бищичӀо. Гъоркьехун гӀиназул менюялдаса репозиторий бище.",
   "feed.noMirror": "БакӀалъулаб гӀусгу гьечӀо, гьединлъидал цӀализе гӀиназул сияхӀ гьечӀо.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "Гьаб рагьдада {total}-ялдаса {inside}, {n} репозиториялда.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "Гьаб рагьдада {total}-ялдаса {inside}, {n} репозиториязда."
   },
   "feed.failed": "GitHub-ица {status} абун жаваб кьуна.",
   "feed.anError": "гъалатӀгун",
   "loader.loading": "ТӀад рачӀунеб буго …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Хадусеб цӀидизаби {n} секундалда хадуб",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Хадусеб цӀидизаби {n} секундалда хадуб"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub-алъул тӀалабал цӀунизе ахирисеб цӀидизаби рехана; хадусеб хӀаракат {n} секундалда хадуб",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub-алъул тӀалабал цӀунизе ахирисеб цӀидизаби рехана; хадусеб хӀаракат {n} секундалда хадуб"
   },
   "loader.menu.hint": "цӀидасан босизе параметрал — кваранаб кнопкаялъ клик",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Киналго байбихьизаби, гьанже",
   "loader.menu.interval": "Автоматикияв цӀидасан гьикъе",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "щибаб {n} секундалда",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "щибаб {n} секундалда"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "щибаб {n} минуталда",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "щибаб {n} минуталда"
   },
   "loader.menu.off": "киданиги",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Гьумер цӀидасан босе",
   "loader.overview.title": "ТӀад рачӀунеб буго",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} унеб буго",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} унеб буго"
   },
   "loader.overview.none": "Жеги щибниги тӀад рачӀун гьечӀо.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "ГаркӀ",
   "feed.filter.clear": "Фильтрал бацӀцӀад гьаре",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Фильтраздаса хадуб {n} хутӀана.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Фильтраздаса хадуб {n} хутӀана."
   },
   "security.source.advisories": "Малъа-хъваял",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "хӀадурлъи",
   "warnings.level.notice": "бицин",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} байбихьизабиялда: {failure} гъалатӀ, {warning} хӀадурлъи, {notice} бицин.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} байбихьизабиязда: {failure} гъалатӀ, {warning} хӀадурлъи, {notice} бицин."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} хӀалтӀуялдаса {done} цӀалана.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} хӀалтӀабазда гьоркьоса {done} цӀалана."
   },
   "warnings.noRun": "ТӀаса рищарал гаркӀаздаса киназдаго гьечӀо workflow байбихьизаби.",
@@ -294,7 +354,11 @@
   "security.state.refused": "нух гьечӀо",
   "security.state.failed": "ккечӀо",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} репозиториялда {open} рагьараб масъала. Гьел гьанжесеб хӀал буго, гьединлъидал заманалъул рагь гьезие бахъунаро.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} репозиториязда {open} рагьараб масъала. Гьел гьанжесеб хӀал буго, гьединлъидал заманалъул рагь гьезие бахъунаро."
   },
   "security.withheld": "Гьаб сервералъ жиндирго токен Dependabot, кодалъул хал гьаби ва сирназул хал гьабиялъул лъазабаязе кьоларо, щивав вачӀаразда гьел рихьизе рукӀинал; гьелдаса хисун, щибаб рикӀкӀен GitHub-алде ина. Хасаб экземпляралъ {flag} лъезе бегьула.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Гьаб сагӀаталъе GitHub-алда тӀалабал лъугӀана, гьединлъидал гаркӀазул мухьал рахъизе кӀвечӀо. ТӀасан бугеб форказул сеть тӀубараб буго. Фильтралъул панелалда токен жубай, яги лимит сеталъе гурони харж гьабизе суратиялъул панелалда гаркӀазул мухьал тӀаге.",
   "fork.refusedOther": "Коммиталъул тарихазе GitHub-ица {status} абун жаваб кьуна, гьединлъидал гаркӀазул мухьал рахъизе кӀвечӀо. ТӀасан бугеб форказул сеть тӀубараб буго.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} тегалдаса {placed} лъуна.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} тегалдаса {placed} лъуна."
   },
   "fork.tagsOrphaned": "Тегалъул тарих гьечӀо, гьединлъидал хутӀарабазул щивас цо тӀалаб къваригӀинаан, сагӀаталъул хутӀараб квота гьелъие харж гьабуларо.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Коммиталъул мухьалги цолъиялги рахъизе репозиторий рагье; хадуб гӀуцӀ гьеб тарихалде гӀурччина.",
   "forks.reading": "{repo} цӀалулеб буго …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo}-алъул {n} битӀараб форк.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo}-алъул {n} битӀараб форк."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Гьездаса {n} цӀидасан форк гьабураб буго; гӀеменаб инилъе гьеб рагье.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Гьездаса {n} цӀидасан форк гьарурал руго; гӀеменаб инилъе цояб рагье."
   },
   "forks.leaves": "гьездаса цониги цӀидасан форк гьабичӀо, гьединлъидал гьаб тӀолабго сеть буго.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "ГьоркьтӀасан тартиб гьабе",
   "matrix.sortDesc": "ТӀасанкӀо тартиб гьабе",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} цадахъаб колонкаялде рагье",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} цадахъал колонкабазде рагье"
   },
   "matrix.unfoldAll": "Киналго {n} рагье ({rare} къанагӀатал)",
@@ -367,24 +447,44 @@
   "matrix.constant": "хисулареб",
   "matrix.constantTitle": "Гьаниб щибаб рольалъул кьимат цого буго",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} мухь",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} мухь"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} мухьалдаса {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} мухьалдаса {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} колонкаялдаса {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} колонкаялдаса {n}."
   },
   "matrix.noteHelp": "Тартиб гьабизе бетӀер ткве, цоялдаса цӀикӀкӀун рахъалъ тартиб гьабизе shift-гун ткве; бахъизе гьеб цӀай, гӀарзаб гьабизе рагӀал цӀай; кьимат тӀолабго цӀализе гьелда ткве, карточка чӀезабизе рольалда ткве.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} {n} цадахъаб кьулиялде рагье",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} {n} цадахъал кьулиязде рагье"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} мухьалдаса {filled}-ялъул кьимат буго",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} мухьалдаса {filled}-ялъул кьимат буго"
   },
   "matrix.columnMenu": "Колонкаялъул меню",
@@ -427,15 +527,27 @@
   "resources.title": "Ресурсал",
   "resources.toggleTitle": "mem, storage ва pids хъулухъазда рекъон жубала, cpu — бищунго кӀудияб. Хъулухъазда рекъон бикьизе ткве.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} хъулухъ",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} хъулухъ"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} рольалъул {n} вариант. Бухьен варианталъ гьеб ракӀарабщинаб бакӀалда гурони рикӀкӀунаро, гьединлъидал мухьалъ гьеб варианталъ щиб лъезабулебали бихьизабула.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} рольалъул {n} вариант. Бухьен варианталъ гьеб ракӀарабщинаб бакӀалда гурони рикӀкӀунаро, гьединлъидал мухьалъ гьеб варианталъ щиб лъезабулебали бихьизабула."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} рольалъул гьоркьоб {n} бухьен.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} рольалъул гьоркьоб {n} бухьен."
   },
   "bond.title": "Бухьеназул матрица",
@@ -451,7 +563,7 @@
   "tests.kind.unit": "Юнит",
   "tests.kind.integration": "Интеграция",
   "tests.kind.external": "КъватӀисеб",
-  "tests.kind.lint": "Линт",
+  "tests.kind.lint": "Lint",
   "tests.kind.performance": "ХӀалтӀул къуват",
   "tests.kind.regression": "Регрессия",
   "tests.language.python": "Python",
@@ -465,11 +577,19 @@
   "tests.code.run": "байбихьизаби",
   "tests.code.reading": "Тестазул гӀуцӀи цӀалулеб буго…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} файл, {cases} хӀужагун.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} файл, {cases} хӀужабигун."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} байбихьизабиялъ гьезда гьоркьоса {n} бихьизабуна.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} байбихьизабиялъ гьезда гьоркьоса {n} бихьизабуна."
   },
   "tests.code.noCases": "Гьаб файлалда хӀужа батичӀо.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "гьаб вариантлъуб бегьула",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT гьечӀо: лъезабиялъул тартибалда рекъон тартиб гьабизе core-алъул default.env (INFINITO_ENV_FILE) бухьинабе.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI тартиб гьаниб {n} батараб мухьалдаса INFINITO_DISCOVERY_SORT-алда рекъон гьабураб. Цого бугони рольалъул цӀаралде тӀадбуссуна: гьеб спецификациялъул ахирисеб кьули — core-ица щибаб байбихьизабиялъ бищулеб nonce буго, гьеб щивасги тӀадбуссинабизе кӀоларо.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI тартиб гьаниб {n} батарал мухьаздаса INFINITO_DISCOVERY_SORT-алда рекъон гьабураб. Цого бугони рольалъул цӀаралде тӀадбуссуна: гьеб спецификациялъул ахирисеб кьули — core-ица щибаб байбихьизабиялъ бищулеб nonce буго, гьеб щивасги тӀадбуссинабизе кӀоларо."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} шарталъул {n} мухь бихьизабулеб буго.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} шарталъул {n} мухь бихьизабулел руго."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} рольалда {n} CLI байбихьизаби. Цо мухь — гьеб вариант лъезабун хадуб рольалъул files/test/test.sh цо нухалъ байбихьизаби буго. CLI тесталъ <NAME>_SERVICE_ENABLED флагал лъазабуларо, гьединлъидал цониги хъулухъалъ гьел тӀагӀинаруларо; env колонкаялъ рольалъ щиб лъазабулебали бихьизабула.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} рольалда {n} CLI байбихьизабиял. Цо мухь — гьеб вариант лъезабун хадуб рольалъул files/test/test.sh цо нухалъ байбихьизаби буго. CLI тесталъ <NAME>_SERVICE_ENABLED флагал лъазабуларо, гьединлъидал цониги хъулухъалъ гьел тӀагӀинаруларо; env колонкаялъ рольалъ щиб лъазабулебали бихьизабула."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} рольалда {n} тест байбихьизаби. {runs} хӀалтӀула. {never} киданиги хӀалтӀуларо, шарт щибаб вариантлъуб тӀагӀараб бугелъул, {skipped} жидерго вариантлъуб гурони рехуларо. {always} киданиги битӀараб гуро, цониги варианталъ гьезул шарт тӀубазабуларелъул, {unknown} жидерго вариантлъуб гурони рагьараб гуро. Мухь — цо вариантлъуб цо тест буго.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} рольалда {n} тест байбихьизабиял. {runs} хӀалтӀула. {never} киданиги хӀалтӀуларо, шарт щибаб вариантлъуб тӀагӀараб бугелъул, {skipped} жидерго вариантлъуб гурони рехуларо. {always} киданиги битӀараб гуро, цониги варианталъ гьезул шарт тӀубазабуларелъул, {unknown} жидерго вариантлъуб гурони рагьараб гуро. Мухь — цо вариантлъуб цо тест буго."
   },
   "tests.card.skip": "Рехизе шартал",
@@ -518,7 +654,11 @@
   "tests.run.none": "байбихьизаби гьечӀо",
   "tests.run.failed": "Байбихьизабиял цӀализе кӀвечӀо: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{n} мухьалдаса {ran} байбихьизаби #{number}-алда хӀалтӀана; цогидал бецӀлъизарун руго.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{n} мухьаздаса {ran} байбихьизаби #{number}-алда хӀалтӀана; цогидал бецӀлъизарун руго."
   },
   "tests.run.absent": "гьаб байбихьизабиялда гуреб",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "ЦӀияб вкладкаялда рагьа",
   "filter.all": "киналго",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after хьвадей: {n} роль, {edges} тартибалъул рагъал",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after хьвадей: {n} роль, {edges} тартибалъул рагъал"
   },
   "views.missing": "Бищараб тарихалда {files} гьечӀо. Гьаб сураталъ гьелдаса цӀалула, гьединлъидал гьелъ гьеб хӀалалъул бакӀалда хӀалтӀулеб копия бихьизабилаан.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Тестал · {view}",
   "range.all": "киналго",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} файл гьечӀо",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} файл гьечӀо"
   },
   "range.missingTitle": "{date} гьанжесеб схемаялдаса цебе буго: гьенив {files} гьечӀо. Гьелдаса цӀалулел суратал чӀегӀеризарурал руго, гьединго гьечӀони гьез херав тарихалда гъоркь хӀалтӀулеб копия бихьизабилаан."

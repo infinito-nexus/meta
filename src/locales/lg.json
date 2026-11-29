@@ -28,7 +28,11 @@
   "csp.reading": "Okusoma meta/csp.yml ya buli mulimu…",
   "csp.progress": "CSP: {done} ku mirimu {total}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} ekiggyiddwako ku mateeka aga bulijjo, ekyalangirirwa emirimu {roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} ebiggyiddwako ku mateeka aga bulijjo, ebyalangirirwa emirimu {roles}."
   },
   "todos.column.kind": "Akabonero",
@@ -43,7 +47,11 @@
   "todos.failed": "Endabirwamu teyaddamu: {message}",
   "todos.capped": "Ebisooka byokka bye biwandiikiddwa.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Ekintu {n} ekiggule mu fayiro {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Ebintu {n} ebiggule mu fayiro {files}."
   },
   "updates.column.state": "Embeera",
@@ -61,7 +69,11 @@
   "updates.failed": "Endabirwamu teyaddamu: {message}",
   "updates.asked": "Kyabuuziddwa ku {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} ku bifaananyi {total} ebinywezeddwa birina tag empya ey'ekika kyabyo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ku bifaananyi {total} ebinywezeddwa birina tag empya ey'ekika kyabyo."
   },
   "panel.filter": "Ekisengejja",
@@ -147,7 +159,11 @@
   "status.scanning": "Emirimu gikeberebwa ...",
   "status.scanningAt": "Emirimu gikeberebwa ku {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ntikka meta y'omulimu {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ntikka meta y'emirimu {n} ..."
   },
   "status.loadingProgress": "Ntikka meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Tewali kkoppi ya mu kitundu, kale tewali we tuyinza kusoma nkyukakyuka.",
   "commits.noSource": "Tewali nsibuko elondeddwa. Londa ettabi mu menyu y'ensibuko wansi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Enkyukakyuka {commits} mu ref {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Enkyukakyuka {commits} mu refs {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Enkyukakyuka {commits} mu ref {n}, zigattiddwa okuva mu nnyiriri {rows} kubanga refs zigabana ebyafaayo.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Enkyukakyuka {commits} mu refs {n}, zigattiddwa okuva mu nnyiriri {rows} kubanga refs zigabana ebyafaayo."
   },
   "commits.column.date": "Olunaku",
@@ -185,18 +209,30 @@
   "feed.noSource": "Tewali nsibuko elondeddwa. Londa tterekero mu menyu y'ensibuko wansi.",
   "feed.noMirror": "Tewali kkoppi ya mu kitundu, kale tewali lukalala lwa nsibuko lwa kusoma.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ku {total} mu kiseera kino, mu tterekero {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ku {total} mu kiseera kino, mu materekero {n}."
   },
   "feed.failed": "GitHub yaddamu {status}.",
   "feed.anError": "n'ensobi",
   "loader.loading": "Ntikka …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Okuzza obuggya okuddako mu katikitiki {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Okuzza obuggya okuddako mu butikitiki {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Okuzza obuggya okuwedde kwabuukiddwa okukekkereza omugatte gwa GitHub; okugezaako okuddako mu katikitiki {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Okuzza obuggya okuwedde kwabuukiddwa okukekkereza omugatte gwa GitHub; okugezaako okuddako mu butikitiki {n}"
   },
   "loader.menu.hint": "nyiga ku ddyo okufuna engeri z'okuddamu okutikka",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Emirundi gyonna, kati",
   "loader.menu.interval": "Ddamu okubuuza ku bwakyo",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "buli katikitiki {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "buli butikitiki {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "buli ddakiika {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "buli ddakiika {n}"
   },
   "loader.menu.off": "tekikola",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Ddamu otikke olupapula",
   "loader.overview.title": "Ntikka",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} kikola",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} bikola"
   },
   "loader.overview.none": "Tewali kintu kyali kitikkiddwa.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Ettabi",
   "feed.filter.clear": "Ggyawo ebisengejja",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} gusigaddewo oluvannyuma lw'okusengejja.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} gisigaddewo oluvannyuma lw'okusengejja."
   },
   "security.source.advisories": "Amagezi",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "okulabula",
   "warnings.level.notice": "ekiwandiiko",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Ku mulundi {n}: ensobi {failure}, okulabula {warning}, ebiwandiiko {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Ku milundi {n}: ensobi {failure}, okulabula {warning}, ebiwandiiko {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} ku mulimu {n} gusomeddwa.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} ku mirimu {n} gisomeddwa."
   },
   "warnings.noRun": "Tewali ttabi eriteekeddwako akabonero eririna omulundi gw'enkola y'emirimu.",
@@ -294,7 +354,11 @@
   "security.state.refused": "tewali kuyingira",
   "security.state.failed": "kulemye",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Ebizuuliddwa {open} ebiggule mu tterekero {n}. Bye biri kati, kale ekiseera tekikola ku byo.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Ebizuuliddwa {open} ebiggule mu materekero {n}. Bye biri kati, kale ekiseera tekikola ku byo."
   },
   "security.withheld": "Seeva eno tewola tokeni yaayo ku bimanyiso bya Dependabot, okwekenneenya koodi n'okwekenneenya ebyama, kubanga buli mugenyi yandibirabye; mu kifo ky'ekyo buli muwendo gukwataganya ne GitHub. Enkola ey'obwannannyini esobola okuteekawo {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub eweddeko okusaba kw'essaawa eno, kale tewali nnyiriri za matabi zaasobodde kukubibwa. Omukutu gwa fork waggulu mujjuvu. Yongerako tokeni mu kitundu ky'ekisengejja, oba ggyako ennyiriri z'amatabi mu kitundu ky'endabika okukozesa omugatte ku mukutu gwokka.",
   "fork.refusedOther": "GitHub yaddamu {status} ku byafaayo by'enkyukakyuka, kale tewali nnyiriri za matabi zaasobodde kukubibwa. Omukutu gwa fork waggulu mujjuvu.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} ku ttagi {n} eteekeddwawo.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ku ttagi {n} ziteekeddwawo."
   },
   "fork.tagsOrphaned": "Ttagi terina lunaku, kale buli esigaddeyo yandisabye okusaba okumu, era omugatte gw'essaawa ogusigaddeyo tegukozesebwa ku ekyo.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Ggulawo tterekero okukuba emikutu gy'enkyukakyuka n'okugatta kwayo; olunyiriri olwo lukendeera ku byafaayo ebyo.",
   "forks.reading": "Nsoma {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork {n} ey'obutereevu eya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Fork {n} ez'obutereevu eza {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} ku zo ekoleddwa fork nate; gigulewo ogende wansi.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ku zo zikoleddwa fork nate; ggulawo emu ogende wansi."
   },
   "forks.leaves": "tewali ku zo ekoleddwa fork nate, kale guno gwe mukutu gwonna.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Sengeka okuva wansi okudda waggulu",
   "matrix.sortDesc": "Sengeka okuva waggulu okudda wansi",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Yanjuluza mu mpagi {n} eya bulijjo",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Yanjuluza mu mpagi {n} eza bulijjo"
   },
   "matrix.unfoldAll": "Yanjuluza zonna {n} ({rare} ezitatera)",
@@ -367,24 +447,44 @@
   "matrix.constant": "tekikyuka",
   "matrix.constantTitle": "Buli mulimu gulina omuwendo gwe gumu wano",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "olunyiriri {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "ennyiriri {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ku nnyiriri {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ku nnyiriri {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ku mpagi {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ku mpagi {all}."
   },
   "matrix.noteHelp": "Nyiga ku mutwe okusengeka, nyiga ne shift okusengeka okusinziira ku bisukka kimu; guwalule okugujjulula, walula olukugiro lwagwo okugugaziya; nyiga ku muwendo okugusoma gwonna, nyiga ku mulimu okunyweza kaadi yaagwo.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Yanjuluza {id} mu kisumuluzo kyakyo {n} ekya bulijjo",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Yanjuluza {id} mu bisumuluzo byakyo {n} ebya bulijjo"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Ennyiriri {filled} ku {n} zirina omuwendo",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Ennyiriri {filled} ku {n} zirina omuwendo"
   },
   "matrix.columnMenu": "Menyu y'empagi",
@@ -427,15 +527,27 @@
   "resources.title": "Ebikozesebwa",
   "resources.toggleTitle": "memore, okutereka ne pids bigattibwa ku mpeereza zonna, cpu ye esinga obunene. Nyiga okubyawulamu buli mpeereza.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "empeereza {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "empeereza {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Ekika {n} eky'emirimu {roles}. Enkolagana ebalibwa wokka ekika w'ekigikkiriza, kale olunyiriri lulaga ekika ekyo kye kiteekawo.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Ebika {n} eby'emirimu {roles}. Enkolagana ebalibwa wokka ekika w'ekigikkiriza, kale olunyiriri lulaga ekika ekyo kye kiteekawo."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Enkolagana {n} mu mirimu {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Enkolagana {n} mu mirimu {roles}."
   },
   "bond.title": "Ekipande ky'enkolagana",
@@ -465,11 +577,19 @@
   "tests.code.run": "omulundi",
   "tests.code.reading": "Nsoma okugezesa…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Fayiro {n} erina kesi {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Fayiro {n} zirina kesi {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Omulundi {run} gwategeeza ku {n} ku zo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Omulundi {run} gwategeeza ku {n} ku zo."
   },
   "tests.code.noCases": "Tewali kesi esangiddwa mu fayiro eno.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "oboolyawo mu kika kino",
   "tests.note.noSort": "Tewali INFINITO_DISCOVERY_SORT: teekako default.env ey'ekkoppi ya core (INFINITO_ENV_FILE) okusengeka okusinziira ku nsengeka y'okuteekawo.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Ensengeka ya CI wano eggyiddwa mu lunyiriri {n} olwazuulibwa, okusinziira ku INFINITO_DISCOVERY_SORT. Ebyenkanankana biddayo ku linnya ly'omulimu: ekisumuluzo ekisembayo mu spec eyo kiba nonce core gy'erondawo buli mulundi, eteyinza kuddibwamu.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Ensengeka ya CI wano eggyiddwa mu nnyiriri {n} ezaazuulibwa, okusinziira ku INFINITO_DISCOVERY_SORT. Ebyenkanankana biddayo ku linnya ly'omulimu: ekisumuluzo ekisembayo mu spec eyo kiba nonce core gy'erondawo buli mulundi, eteyinza kuddibwamu."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ndaga olunyiriri {n} olulina omulyango {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ndaga ennyiriri {n} ezirina omulyango {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Omulundi {n} ogwa CLI mu mirimu {roles}. Olunyiriri lumu gwe mulundi gumu ogwa files/test/test.sh ey'omulimu oluvannyuma lw'ekika ekyo okuteekebwawo. Okugezesa kwa CLI tekulangirira bendera za <NAME>_SERVICE_ENABLED, kale tewali mpeereza egiggyako; empagi ya env eraga omulimu bye gulangirira.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Emirundi {n} egya CLI mu mirimu {roles}. Olunyiriri lumu gwe mulundi gumu ogwa files/test/test.sh ey'omulimu oluvannyuma lw'ekika ekyo okuteekebwawo. Okugezesa kwa CLI tekulangirira bendera za <NAME>_SERVICE_ENABLED, kale tewali mpeereza egiggyako; empagi ya env eraga omulimu bye gulangirira."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Omulundi {n} ogw'okugezesa mu mirimu {roles}. {runs} bikola. {never} tebikola n'akatono kubanga omulyango guggaddwa mu buli kika, {skipped} bibuukibwa mu kika kyabyo kyokka. {always} tebikakasibwa kubanga tewali kika kisalawo mulyango gwabyo, {unknown} biguddwawo mu kika kyabyo kyokka. Olunyiriri lumu kwe kugezesa kumu mu kika kimu.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Emirundi {n} egy'okugezesa mu mirimu {roles}. {runs} bikola. {never} tebikola n'akatono kubanga omulyango guggaddwa mu buli kika, {skipped} bibuukibwa mu kika kyabyo kyokka. {always} tebikakasibwa kubanga tewali kika kisalawo mulyango gwabyo, {unknown} biguddwawo mu kika kyabyo kyokka. Olunyiriri lumu kwe kugezesa kumu mu kika kimu."
   },
   "tests.card.skip": "Emiryango gya skip",
@@ -518,7 +654,11 @@
   "tests.run.none": "tewali mulundi",
   "tests.run.failed": "Tekisobose kusoma mirundi: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Olunyiriri {ran} ku {n} lwakola mu mulundi #{number}; endala zikendeezeddwa ekitangaala.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Ennyiriri {ran} ku {n} zakola mu mulundi #{number}; endala zikendeezeddwa ekitangaala."
   },
   "tests.run.absent": "tekiri mu mulundi guno",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Ggulawo mu ndaba empya",
   "filter.all": "byonna",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "Entambula ya run_after: omulimu {n}, ebiyunga by'ensengeka {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "Entambula ya run_after: emirimu {n}, ebiyunga by'ensengeka {edges}"
   },
   "views.missing": "{files} teriiwo ku lunaku olulondeddwa. Endaba eno esoma okuva mu kyo, kale yandirazze kkoppi ekolerwako mu kifo ky'embeera eyo.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Okugezesa · {view}",
   "range.all": "byonna",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ fayiro {n} ebulawo",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ fayiro {n} zibulawo"
   },
   "range.missingTitle": "{date} kya dda okusinga enteekateeka ya kaakano: {files} ebulawo eyo. Endaba ezisoma okuva mu kyo zizikiziddwa, kubanga zandirazze kkoppi ekolerwako wansi w'olunaku olukadde."

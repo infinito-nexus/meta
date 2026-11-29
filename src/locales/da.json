@@ -28,7 +28,11 @@
   "csp.reading": "Læser hver rolles meta/csp.yml …",
   "csp.progress": "CSP: {done} af {total} roller",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} undtagelse fra standardpolitikken, erklæret af {roles} roller.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} undtagelser fra standardpolitikken, erklæret af {roles} roller."
   },
   "todos.column.kind": "Markør",
@@ -43,7 +47,11 @@
   "todos.failed": "Spejlet svarede ikke: {message}",
   "todos.capped": "Kun de første af dem er vist.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} åben post på tværs af {files} filer.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} åbne poster på tværs af {files} filer."
   },
   "updates.column.state": "Status",
@@ -61,7 +69,11 @@
   "updates.failed": "Spejlet svarede ikke: {message}",
   "updates.asked": "Spurgt {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} af {total} fastlåste images har et nyere tag i sin egen form.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} af {total} fastlåste images har et nyere tag i deres egen form."
   },
   "panel.filter": "Filter",
@@ -147,7 +159,11 @@
   "status.scanning": "Scanner roller ...",
   "status.scanningAt": "Scanner roller pr. {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Indlæser meta for {n} rolle ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Indlæser meta for {n} roller ..."
   },
   "status.loadingProgress": "Indlæser meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Intet lokalt spejl, så der er intet at læse commits fra.",
   "commits.noSource": "Ingen kilde valgt. Vælg en gren i kildemenuen nedenfor.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commits på tværs af {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commits på tværs af {n} refs."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commits på tværs af {n} ref, flettet fra {rows} rækker, fordi refs deler historik.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commits på tværs af {n} refs, flettet fra {rows} rækker, fordi refs deler historik."
   },
   "commits.column.date": "Dato",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ingen kilde valgt. Vælg et repository i kildemenuen nedenfor.",
   "feed.noMirror": "Intet lokalt spejl, så der er ingen kildeliste at læse fra.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} af {total} i dette vindue, på tværs af {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} af {total} i dette vindue, på tværs af {n} repositories."
   },
   "feed.failed": "GitHub svarede {status}.",
   "feed.anError": "med en fejl",
   "loader.loading": "Indlæser …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Næste opdatering om {n} sekund",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Næste opdatering om {n} sekunder"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Den seneste opdatering blev sprunget over for at spare på GitHub-kvoten; næste forsøg om {n} sekund",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Den seneste opdatering blev sprunget over for at spare på GitHub-kvoten; næste forsøg om {n} sekunder"
   },
   "loader.menu.hint": "højreklik for genindlæsningsvalg",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Hver kørsel, nu",
   "loader.menu.interval": "Spørg igen automatisk",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "hvert {n}. sekund",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "hvert {n}. sekund"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "hvert {n}. minut",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "hvert {n}. minut"
   },
   "loader.menu.off": "aldrig",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Genindlæs siden",
   "loader.overview.title": "Indlæser",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} kører",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} kører"
   },
   "loader.overview.none": "Intet er indlæst endnu.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Gren",
   "feed.filter.clear": "Ryd filtrene",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} er tilbage efter filtrene.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} er tilbage efter filtrene."
   },
   "security.source.advisories": "Sikkerhedsmeddelelser",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "advarsel",
   "warnings.level.notice": "bemærkning",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "På tværs af {n} kørsel: {failure} fejl, {warning} advarsler, {notice} bemærkninger.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "På tværs af {n} kørsler: {failure} fejl, {warning} advarsler, {notice} bemærkninger."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} af {n} job læst.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} af {n} job læst."
   },
   "warnings.noRun": "Ingen af de markerede grene har en workflow-kørsel.",
@@ -294,7 +354,11 @@
   "security.state.refused": "ingen adgang",
   "security.state.failed": "mislykkedes",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} åbne fund i {n} repository. De er den aktuelle status, så tidsvinduet gælder ikke.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} åbne fund i {n} repositories. De er den aktuelle status, så tidsvinduet gælder ikke."
   },
   "security.withheld": "Denne server låner ikke sit token ud til advarsler fra Dependabot, kodescanning og hemmelighedsscanning, fordi alle besøgende ville se dem; hvert tal linker i stedet til GitHub. En privat instans kan sætte {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub har ikke flere forespørgsler denne time, så ingen grenlinjer kunne tegnes. Fork-netværket ovenfor er komplet. Tilføj et token i filterpanelet, eller slå grenlinjerne fra i udseendepanelet for kun at bruge budgettet på netværket.",
   "fork.refusedOther": "GitHub svarede {status} for commit-historikken, så ingen grenlinjer kunne tegnes. Fork-netværket ovenfor er komplet.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} af {n} tag placeret.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} af {n} tags placeret."
   },
   "fork.tagsOrphaned": "Et tag har ingen dato, så resten ville hver især koste en forespørgsel, som timens resterende kvote ikke bruges på.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Åbn et repository for at tegne dets commit-baner og merges; aksen indsnævres så til den historik.",
   "forks.reading": "Læser {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} direkte fork af {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} direkte forks af {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} af dem er forket igen; åbn den for at gå dybere.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} af dem er forket igen; åbn én for at gå dybere."
   },
   "forks.leaves": "ingen af dem er forket igen, så dette er hele netværket.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Sortér stigende",
   "matrix.sortDesc": "Sortér faldende",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Fold ud i {n} almindelig kolonne",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Fold ud i {n} almindelige kolonner"
   },
   "matrix.unfoldAll": "Fold alle {n} ud ({rare} sjældne)",
@@ -367,24 +447,44 @@
   "matrix.constant": "konstant",
   "matrix.constantTitle": "Alle roller har samme værdi her",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} række",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} rækker"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} af {total} rækker",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} af {total} rækker"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} af {all} kolonner.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} af {all} kolonner."
   },
   "matrix.noteHelp": "Klik på en overskrift for at sortere, shift-klik for at sortere efter flere; træk den for at flytte den, træk i kanten for at gøre den bredere; klik på en værdi for at læse den helt, klik på en rolle for at fastgøre dens kort.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Fold {id} ud i dens {n} almindelige nøgle",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Fold {id} ud i dens {n} almindelige nøgler"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} af {n} rækker har en værdi",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} af {n} rækker har en værdi"
   },
   "matrix.columnMenu": "Kolonnemenu",
@@ -427,15 +527,27 @@
   "resources.title": "Ressourcer",
   "resources.toggleTitle": "hukommelse, lager og pid'er summeres over tjenesterne, cpu er maksimum. Klik for at opdele dem pr. tjeneste.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} tjeneste",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} tjenester"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variant af {roles} roller. Et bånd tæller kun, hvor varianten aktiverer det, så en række viser, hvad den variant udruller.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} varianter af {roles} roller. Et bånd tæller kun, hvor varianten aktiverer det, så en række viser, hvad den variant udruller."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} bånd på tværs af {roles} roller.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} bånd på tværs af {roles} roller."
   },
   "bond.title": "Båndmatrix",
@@ -465,11 +577,19 @@
   "tests.code.run": "kørsel",
   "tests.code.reading": "Læser suiten…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fil med {cases} tilfælde.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} filer med {cases} tilfælde."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Kørsel {run} rapporterede om {n} af dem.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Kørsel {run} rapporterede om {n} af dem."
   },
   "tests.code.noCases": "Der blev ikke fundet noget tilfælde i denne fil.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "måske i denne variant",
   "tests.note.noSort": "Ingen INFINITO_DISCOVERY_SORT: montér core-checkoutets default.env (INFINITO_ENV_FILE) for at sortere efter udrulningsrækkefølgen.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI-rækkefølge udledt her fra {n} fundet række efter INFINITO_DISCOVERY_SORT. Ved lighed bruges rollenavnet: den sidste nøgle i den specifikation er en nonce, som core trækker pr. kørsel, og som intet kan genskabe.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI-rækkefølge udledt her fra {n} fundne rækker efter INFINITO_DISCOVERY_SORT. Ved lighed bruges rollenavnet: den sidste nøgle i den specifikation er en nonce, som core trækker pr. kørsel, og som intet kan genskabe."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Viser {n} række med betingelsen {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Viser de {n} rækker med betingelsen {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-kørsel på tværs af {roles} roller. Én række er én kørsel af rollens files/test/test.sh, efter at den variant er udrullet. CLI-tests erklærer ingen <NAME>_SERVICE_ENABLED-flag, så ingen tjeneste slår dem fra; env-kolonnen viser, hvad rollen faktisk erklærer.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-kørsler på tværs af {roles} roller. Én række er én kørsel af rollens files/test/test.sh, efter at den variant er udrullet. CLI-tests erklærer ingen <NAME>_SERVICE_ENABLED-flag, så ingen tjeneste slår dem fra; env-kolonnen viser, hvad rollen faktisk erklærer."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} testkørsel på tværs af {roles} roller. {runs} kører. {never} kører aldrig, fordi en betingelse er slået fra i alle varianter, {skipped} springes kun over i deres egen variant. {always} er aldrig sikre, fordi ingen variant afgør deres betingelse, {unknown} er kun åbne i deres egen variant. En række er én test i én variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} testkørsler på tværs af {roles} roller. {runs} kører. {never} kører aldrig, fordi en betingelse er slået fra i alle varianter, {skipped} springes kun over i deres egen variant. {always} er aldrig sikre, fordi ingen variant afgør deres betingelse, {unknown} er kun åbne i deres egen variant. En række er én test i én variant."
   },
   "tests.card.skip": "Skip-betingelser",
@@ -518,7 +654,11 @@
   "tests.run.none": "ingen kørsel",
   "tests.run.failed": "Kunne ikke læse kørslerne: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} af {n} række kørte i kørsel #{number}; de øvrige er nedtonet.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} af {n} rækker kørte i kørsel #{number}; de øvrige er nedtonet."
   },
   "tests.run.absent": "ikke i denne kørsel",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Åbn i en ny fane",
   "filter.all": "alle",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after-forløb: {n} rolle, {edges} rækkefølgekanter",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after-forløb: {n} roller, {edges} rækkefølgekanter"
   },
   "views.missing": "{files} findes ikke på den valgte dato. Denne visning læser derfra, så den ville vise arbejdskopien i stedet for den tilstand.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Tests · {view}",
   "range.all": "alle",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fil mangler",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} filer mangler"
   },
   "range.missingTitle": "{date} er ældre end det nuværende skema: {files} mangler der. Visningerne, der læser derfra, er gråtonede, fordi de ellers ville vise arbejdskopien under en gammel dato."

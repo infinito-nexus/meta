@@ -28,7 +28,11 @@
   "csp.reading": "Ezali kotánga meta/csp.yml ya mokumba mokomoko …",
   "csp.progress": "CSP: {done} na {total} mikumba",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Bokeseni {n} na mobeko ya ebandeli, mikumba {roles} elobi yango.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Bokeseni {n} na mobeko ya ebandeli, mikumba {roles} elobi yango."
   },
   "todos.column.kind": "Elembo",
@@ -43,7 +47,11 @@
   "todos.failed": "Talatala eyanoli te: {message}",
   "todos.capped": "Kaka ya liboso nde etangami.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Eloko {n} efungwami na bafisye {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Biloko {n} efungwami na bafisye {files}."
   },
   "updates.column.state": "Ezalela",
@@ -61,7 +69,11 @@
   "updates.failed": "Talatala eyanoli te: {message}",
   "updates.asked": "Etunami na {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} kati na bilili {total} oyo ekangami ezali na tag ya sika ya lolenge na yango.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} kati na bilili {total} oyo ekangami ezali na tag ya sika ya lolenge na yango."
   },
   "panel.filter": "Kopona",
@@ -147,7 +159,11 @@
   "status.scanning": "Ezali kotala mikumba ...",
   "status.scanningAt": "Ezali kotala mikumba na {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ezali kozwa meta ya mokumba {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ezali kozwa meta ya mikumba {n} ..."
   },
   "status.loadingProgress": "Ezali kozwa meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Talatala ya esika ezali te, yango wana eloko te ya kotánga bakomiti.",
   "commits.noSource": "Liziba moko te eponami. Pona etámbe na menu ya maziba awa na nse.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Bakomiti {commits} na ref {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Bakomiti {commits} na barefs {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Bakomiti {commits} na ref {n}, esangisami uta na milɔngɔ {rows} mpo barefs bakabolaka lisolo.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Bakomiti {commits} na barefs {n}, esangisami uta na milɔngɔ {rows} mpo barefs bakabolaka lisolo."
   },
   "commits.column.date": "Mokolo",
@@ -185,18 +209,30 @@
   "feed.noSource": "Liziba moko te eponami. Pona ebombelo na menu ya maziba awa na nse.",
   "feed.noMirror": "Talatala ya esika ezali te, yango wana liste ya maziba ezali te.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} na kati ya {total} na lininisa oyo, na ebombelo {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} na kati ya {total} na lininisa oyo, na bibombelo {n}."
   },
   "feed.failed": "GitHub ezongisi {status}.",
   "feed.anError": "na libunga",
   "loader.loading": "Ezali kozwa …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Bozongisi sika oyo ekolanda na sima ya sekondi {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Bozongisi sika oyo ekolanda na sima ya basekondi {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Bozongisi sika ya nsuka esalemaki te mpo na kobatela ndelo ya GitHub; komeka oyo ekolanda na sima ya sekondi {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Bozongisi sika ya nsuka esalemaki te mpo na kobatela ndelo ya GitHub; komeka oyo ekolanda na sima ya basekondi {n}"
   },
   "loader.menu.hint": "fina na ngambo ya mobali mpo na maponi ya kozongisa",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Botamboli nyonso, sikoyo",
   "loader.menu.interval": "Kotuna lisusu na yango moko",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "mbala na mbala sima ya sekondi {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "mbala na mbala sima ya basekondi {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "mbala na mbala sima ya miniti {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "mbala na mbala sima ya baminiti {n}"
   },
   "loader.menu.off": "soki moke te",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Kozongisa lokasa",
   "loader.overview.title": "Ezali kozwa",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ezali kotambola",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ezali kotambola"
   },
   "loader.overview.none": "Eloko moko te ezwami naino.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Etámbe",
   "feed.filter.clear": "Longola bopɔni",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Botamboli {n} etikali nsima ya bopɔni.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Botamboli {n} etikali nsima ya bopɔni."
   },
   "security.source.advisories": "Toli",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "likebisi",
   "warnings.level.notice": "maloba",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Na botamboli {n}: mabunga {failure}, makebisi {warning}, maloba {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Na botamboli {n}: mabunga {failure}, makebisi {warning}, maloba {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} na mosala {n} etángami.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} na misala {n} etángami."
   },
   "warnings.noRun": "Etámbe moko te oyo eponami ezali na botamboli ya mosala.",
@@ -294,7 +354,11 @@
   "security.state.refused": "nzela ezali te",
   "security.state.failed": "ekweyi",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Makambo {open} oyo esilisami naino te na ebombelo {n}. Ezali lolenge ya sikoyo, yango wana lininisa ya ntango etali yango te.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Makambo {open} oyo esilisami naino te na bibombelo {n}. Ezali lolenge ya sikoyo, yango wana lininisa ya ntango etali yango te."
   },
   "security.withheld": "Seva oyo edefisaka elembo na yango ya bokɔti te mpo na mayebisi ya Dependabot, ya botali ya kode mpe ya botali ya makambo ya sekele, mpo moto nyonso oyo akotala akomona yango; na esika na yango, motango mokomoko ememaka na GitHub. Seva ya moto moko akoki kotya {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Masɛngi ya GitHub esili mpo na ngonga oyo, yango wana milɔngɔ ya bitámbe ekoki kobendama te. Monyɔlɔ ya fork awa na likoló ezali mobimba. Bakisá elembo ya bokɔti na etando ya kopona, to kufisa milɔngɔ ya bitámbe na etando ya bolɛngɛli mpo na kosalela ndelo kaka na monyɔlɔ.",
   "fork.refusedOther": "GitHub ezongisi {status} mpo na masolo ya bakomiti, yango wana milɔngɔ ya bitámbe ekoki kobendama te. Monyɔlɔ ya fork awa na likoló ezali mobimba.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} na kati ya etiketi {n} etyami.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} na kati ya baetiketi {n} etyami."
   },
   "fork.tagsOrphaned": "Etiketi ezali na mokolo te, yango wana oyo etikali moko na moko ekosɛnga bosɛngi oyo ndelo ya ngonga oyo etikali esalelamaka te.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Fungolá ebombelo mpo na kobenda banzela ya bakomiti mpe bosangisi na yango; mokɔ́lɔ ekokómisa moke tii na lisolo wana.",
   "forks.reading": "Ezali kotánga {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork {n} ya semba ya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Bafork {n} ya semba ya {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} kati na yango ezali fork lisusu; fungolá yango mpo na kokɔta mozindo.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} kati na yango ezali fork lisusu; fungolá moko mpo na kokɔta mozindo."
   },
   "forks.leaves": "moko te kati na yango ezali fork lisusu, yango wana oyo ezali monyɔlɔ mobimba.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Kobongisa uta moke tii monene",
   "matrix.sortDesc": "Kobongisa uta monene tii moke",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Kofungola na likonzí {n} ya bato nyonso",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Kofungola na makonzí {n} ya bato nyonso"
   },
   "matrix.unfoldAll": "Kofungola nyonso {n} ({rare} ya mbala moke)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ebongwanaka te",
   "matrix.constantTitle": "Mokumba nyonso ezali na motuya moko awa",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "Molɔngɔ {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "Milɔngɔ {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} na kati ya milɔngɔ {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} na kati ya milɔngɔ {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} na kati ya makonzí {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} na kati ya makonzí {all}."
   },
   "matrix.noteHelp": "Finá motó mpo na kobongisa, shift-finá mpo na kobongisa na koleka moko; benda yango mpo na kotambwisa yango, benda nsɔngɛ na yango mpo na kofungola yango; finá motuya mpo na kotánga yango mobimba, finá mokumba mpo na kokanga kalati na yango.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Kofungola {id} na fungola {n} ya bato nyonso",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Kofungola {id} na bafungola {n} ya bato nyonso"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} na kati ya molɔngɔ {n} ezali na motuya",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} na kati ya milɔngɔ {n} ezali na motuya"
   },
   "matrix.columnMenu": "Menu ya likonzí",
@@ -427,15 +527,27 @@
   "resources.title": "Bomengo",
   "resources.toggleTitle": "mem, ebombelo mpe pids esangisamaka na basɛrvisi nyonso, cpu ezali oyo eleki monene. Finá mpo na kokabola yango na sɛrvisi moko na moko.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "Sɛrvisi {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "Basɛrvisi {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Lolenge {n} ya mikumba {roles}. Bokangami etángamaka kaka esika lolenge epelisi yango, yango wana molɔngɔ elakisaka oyo lolenge wana etyaka.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Ndenge {n} ya mikumba {roles}. Bokangami etángamaka kaka esika lolenge epelisi yango, yango wana molɔngɔ elakisaka oyo lolenge wana etyaka."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Bokangami {n} na mikumba {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Mikangano {n} na mikumba {roles}."
   },
   "bond.title": "Matrisi ya bokangami",
@@ -465,11 +577,19 @@
   "tests.code.run": "botamboli",
   "tests.code.reading": "Ezali kotánga mimekano…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Fisyé {n} na mimekano {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Bafisyé {n} na mimekano {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Botamboli {run} elobelaki {n} kati na yango.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Botamboli {run} elobelaki {n} kati na yango."
   },
   "tests.code.noCases": "Momekano moko te emonanaki na fisyé oyo.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "mbala mosusu na lolenge oyo",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ezali te: kangisá default.env ya checkout ya core (INFINITO_ENV_FILE) mpo na kobongisa na molɔngɔ ya botyi.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Molɔngɔ ya CI ebimi awa uta na molɔngɔ {n} oyo emonani, na INFINITO_DISCOVERY_SORT. Soki bakokani, nkombo ya mokumba nde ekataka: fungola ya nsuka ya elimboli wana ezali nonce oyo core ebendaka na botamboli nyonso, oyo eloko moko te ekoki kosala lisusu.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Molɔngɔ ya CI ebimi awa uta na milɔngɔ {n} oyo emonani, na INFINITO_DISCOVERY_SORT. Soki bakokani, nkombo ya mokumba nde ekataka: fungola ya nsuka ya elimboli wana ezali nonce oyo core ebendaka na botamboli nyonso, oyo eloko moko te ekoki kosala lisusu."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ezali kolakisa molɔngɔ {n} na ekuke {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ezali kolakisa milɔngɔ {n} na ekuke {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Botamboli {n} ya CLI na mikumba {roles}. Molɔngɔ moko ezali botamboli moko ya files/test/test.sh ya mokumba sima lolenge wana etyami. Mimekano ya CLI eyebisaka bandele <NAME>_SERVICE_ENABLED te, yango wana sɛrvisi moko te ekufisaka moko; likonzí env elakisaka oyo mokumba eyebisaka.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Botamboli {n} ya CLI na mikumba {roles}. Molɔngɔ moko ezali botamboli moko ya files/test/test.sh ya mokumba sima lolenge wana etyami. Mimekano ya CLI eyebisaka bandele <NAME>_SERVICE_ENABLED te, yango wana sɛrvisi moko te ekufisaka moko; likonzí env elakisaka oyo mokumba eyebisaka."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Botamboli {n} ya momekano na mikumba {roles}. {runs} etambolaka. {never} etambolaka soki moke te mpo ekuke ekufi na lolenge nyonso, {skipped} epimbwamaka kaka na lolenge na yango moko. {always} ezali ntango nyonso ya solo te mpo lolenge moko te ekataka ekuke na yango, {unknown} ezali polele kaka na lolenge na yango moko. Molɔngɔ moko ezali momekano moko na lolenge moko.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Botamboli {n} ya mimekano na mikumba {roles}. {runs} etambolaka. {never} etambolaka soki moke te mpo ekuke ekufi na lolenge nyonso, {skipped} epimbwamaka kaka na lolenge na yango moko. {always} ezali ntango nyonso ya solo te mpo lolenge moko te ekataka ekuke na yango, {unknown} ezali polele kaka na lolenge na yango moko. Molɔngɔ moko ezali momekano moko na lolenge moko."
   },
   "tests.card.skip": "Bikuke ya kopimbwa",
@@ -518,7 +654,11 @@
   "tests.run.none": "botamboli ezali te",
   "tests.run.failed": "Ekoki kotánga batamboli te: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Molɔngɔ {ran} na kati ya {n} etambolaki na botamboli #{number}; misusu ezali na mwinda moke.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Milɔngɔ {ran} na kati ya {n} etambolaki na botamboli #{number}; misusu ezali na mwinda moke."
   },
   "tests.run.absent": "na botamboli oyo te",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Kofungola na onglet ya sika",
   "filter.all": "nyonso",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "botiami ya run_after: mokumba {n}, mikangano {edges} ya molɔngɔ",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "botiami ya run_after: mikumba {n}, mikangano {edges} ya molɔngɔ"
   },
   "views.missing": "{files} ezali te na mokolo oyo eponami. Etalelo oyo etángaka kati na yango, yango wana ekolakisa kopi ya mosala na esika ya ezalela wana.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Mimekano · {view}",
   "range.all": "nyonso",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ Fisyé {n} ezangi",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ Bafisyé {n} ezangi"
   },
   "range.missingTitle": "{date} eleki liboso ya bolɛngɛli ya sika: {files} ezangi kuna. Mitalelo oyo etángaka kati na yango ezali na langi ya putulu, mpo soki te ekolakisa kopi ya mosala na nse ya mokolo ya kala."

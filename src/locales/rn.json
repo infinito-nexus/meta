@@ -28,7 +28,11 @@
   "csp.reading": "Turiko turasoma meta/csp.yml y'umurimo umwumwe…",
   "csp.progress": "CSP: {done} ku mirimo {total}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Ikidasanzwe {n} ku ngingo isanzwe, catangajwe n'imirimo {roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Ibidasanzwe {n} ku ngingo isanzwe, vyatangajwe n'imirimo {roles}."
   },
   "todos.column.kind": "Ikimenyetso",
@@ -43,7 +47,11 @@
   "todos.failed": "Icirore nticishuye: {message}",
   "todos.capped": "Hatanzwe gusa ivya mbere.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Ikintu {n} kidakozwe mu madosiye {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Ibintu {n} bidakozwe mu madosiye {files}."
   },
   "updates.column.state": "Imimerere",
@@ -61,7 +69,11 @@
   "updates.failed": "Icirore nticishuye: {message}",
   "updates.asked": "Vyabajijwe ku {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} mu masanamu {total} yafashwe afise tag nshasha y'ishusho ryayo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} mu masanamu {total} yafashwe afise tag nshasha y'ishusho ryayo."
   },
   "panel.filter": "Akayunguruzo",
@@ -147,7 +159,11 @@
   "status.scanning": "Imirimo irasuzumwa ...",
   "status.scanningAt": "Imirimo yo ku wa {date} irasuzumwa ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Meta y'umurimo {n} iriko irapakirwa ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Meta y'imirimo {n} iriko irapakirwa ..."
   },
   "status.loadingProgress": "Meta iriko irapakirwa {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Nta kopi yo hafi, rero nta ho gusoma amahinduka.",
   "commits.noSource": "Nta soko ryatowe. Hitamwo ishami muri menu y'amasoko iri hepfo.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Amahinduka {commits} kuri ref {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Amahinduka {commits} kuri refs {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Amahinduka {commits} kuri ref {n}, yahurijwe hamwe avuye ku mirongo {rows} kuko refs zisangiye kahise.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Amahinduka {commits} kuri refs {n}, yahurijwe hamwe avuye ku mirongo {rows} kuko refs zisangiye kahise."
   },
   "commits.column.date": "Itariki",
@@ -185,18 +209,30 @@
   "feed.noSource": "Nta soko ryatowe. Hitamwo ububiko muri menu y'amasoko iri hepfo.",
   "feed.noMirror": "Nta kopi yo hafi, rero nta rutonde rw'amasoko rwo gusoma.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} kuri {total} muri iki kiringo, mu bubiko {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} kuri {total} muri iki kiringo, mu bubiko {n}."
   },
   "feed.failed": "GitHub yishuye {status}.",
   "feed.anError": "n'ikosa",
   "loader.loading": "Birapakirwa …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Isubiramwo rikurikira mu segonda {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Isubiramwo rikurikira mu masegonda {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Isubiramwo riheruka ryasimbuwe kugira hazigamwe igipimo ca GitHub; ikigeragezo gikurikira mu segonda {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Isubiramwo riheruka ryasimbuwe kugira hazigamwe igipimo ca GitHub; ikigeragezo gikurikira mu masegonda {n}"
   },
   "loader.menu.hint": "fyonda iburyo kugira ubone uburyo bwo gusubira gupakira",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ikorwa ryose, ubu",
   "loader.menu.interval": "Subira ubaze mu buryo bwikora",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "uko haciye segonda {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "uko haciye amasegonda {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "uko haciye umunota {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "uko haciye iminota {n}"
   },
   "loader.menu.off": "nta na rimwe",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Subira upakire urupapuro",
   "loader.overview.title": "Birapakirwa",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} iriko irakorwa",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ziriko zirakorwa"
   },
   "loader.overview.none": "Nta kintu na kimwe carapakirwa.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Ishami",
   "feed.filter.clear": "Kuraho utuyunguruzo",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Hasigaye {n} inyuma yo kuyungurura.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Hasigaye {n} inyuma yo kuyungurura."
   },
   "security.source.advisories": "Impanuro",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "imburi",
   "warnings.level.notice": "icitonderwa",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Mu ikorwa {n}: amakosa {failure}, imburi {warning}, ibitonderwa {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Mu makorwa {n}: amakosa {failure}, imburi {warning}, ibitonderwa {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} kuri {n} murimo yasomwe.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} kuri {n} mirimo yasomwe."
   },
   "warnings.noRun": "Nta shami ryatoranijwe rifise ikorwa ry'urukurikirane rw'ibikorwa.",
@@ -294,7 +354,11 @@
   "security.state.refused": "nta ruhusha",
   "security.state.failed": "vyananiranye",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Ivyatowe {open} bitaratunganywa mu bubiko {n}. Ni ko ibintu vyifashe ubu, rero ikiringo nticikora.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Ivyatowe {open} bitaratunganywa mu bubiko {n}. Ni ko ibintu vyifashe ubu, rero ikiringo nticikora."
   },
   "security.withheld": "Iyi seriveri ntitanga tokeni yayo ku menyesha rya Dependabot, gusuzuma kode no gusuzuma amabanga, kuko umugenzi wese yobibona; ahubwo igiharuro cose kiguhereza kuri GitHub. Instanse yiwawe ishobora gushiraho {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub yaheze ubusabe bw'iyi saha, rero nta mirongo y'amashami yashoboye gushushanywa. Urusobe rwa fork ruri hejuru rurunganye. Ongeramwo tokeni mu gice c'akayunguruzo, canke uzimye imirongo y'amashami mu gice c'isura kugira ingengo ikoreshwe ku rusobe gusa.",
   "fork.refusedOther": "GitHub yishuye {status} ku kahise k'amahinduka, rero nta mirongo y'amashami yashoboye gushushanywa. Urusobe rwa fork ruri hejuru rurunganye.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Ikirango {placed} kuri {n} cashizwe ahabwo.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Ibirango {placed} kuri {n} vyashizwe ahabwo."
   },
   "fork.tagsOrphaned": "Ikirango nta tariki gifise, rero ibisigaye kimwe kimwe vyotwara ubusabe, kandi igipimo gisigaye c'isaha ntigikoreshwa kuri ivyo.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Ugurure ububiko kugira ushushanye inzira z'amahinduka n'ihuriro ryayo; umurongo uca ugabanuka ugashika kuri ako kahise.",
   "forks.reading": "Ndiko ndasoma {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork {n} itaziguye ya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Fork {n} zitaziguye za {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} muri zo yongeye gukorwa fork; yugurure kugira ugende kure.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} muri zo zongeye gukorwa fork; ugurure imwe kugira ugende kure."
   },
   "forks.leaves": "nta na imwe muri zo yongeye gukorwa fork, rero uru ni urusobe rwose.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Tondeka uduza",
   "matrix.sortDesc": "Tondeka umanura",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Rambura mu nkingi {n} isanzwe",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Rambura mu nkingi {n} zisanzwe"
   },
   "matrix.unfoldAll": "Rambura zose {n} ({rare} zidasanzwe)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ntihinduka",
   "matrix.constantTitle": "Umurimo wose ufise agaciro kamwe ng'aha",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "umurongo {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "imirongo {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ku mirongo {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ku mirongo {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ku nkingi {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ku nkingi {all}."
   },
   "matrix.noteHelp": "Kanda ku mutwe kugira utondeke, kanda na shift kugira utondeke ukurikije ibirenze kimwe; uwukwege kugira uwimure, kwega inkengera yawo kugira uwagure; kanda ku gaciro kugira ugasome kose, kanda ku murimo kugira ufatishe agakarita kawo.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Rambura {id} mu rufunguzo rwayo {n} rusanzwe",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Rambura {id} mu mfunguzo zayo {n} zisanzwe"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Imirongo {filled} kuri {n} ifise agaciro",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Imirongo {filled} kuri {n} ifise agaciro"
   },
   "matrix.columnMenu": "Menu y'inkingi",
@@ -427,15 +527,27 @@
   "resources.title": "Amikoro",
   "resources.toggleTitle": "memwari, ahabikwa na pids biteranirizwa hamwe kuri serivisi zose, cpu ni iyo hejuru cane. Kanda kugira ubigabanye kuri buri serivisi.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "serivisi {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "serivisi {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Ubwoko {n} bw'imirimo {roles}. Isano iharurwa aho ubwoko buyemereye gusa, rero umurongo werekana ivyo ubwo bwoko bushiraho.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Amoko {n} y'imirimo {roles}. Isano iharurwa aho ubwoko buyemereye gusa, rero umurongo werekana ivyo ubwo bwoko bushiraho."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Isano {n} mu mirimo {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Amasano {n} mu mirimo {roles}."
   },
   "bond.title": "Imbonerahamwe y'amasano",
@@ -465,11 +577,19 @@
   "tests.code.run": "ikorwa",
   "tests.code.reading": "Gusoma ibigeragezo…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Idosiye {n} rifise ingero {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Amadosiye {n} afise ingero {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Ikorwa {run} ryatanze raporo kuri {n} muri yo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Ikorwa {run} ryatanze raporo kuri {n} muri yo."
   },
   "tests.code.noCases": "Nta ngero yabonetse muri iri dosiye.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "birashoboka muri ubu bwoko",
   "tests.note.noSort": "Nta INFINITO_DISCOVERY_SORT: shiramwo default.env ya kopi ya core (INFINITO_ENV_FILE) kugira utondeke ukurikije urutonde rwo gushiraho.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Urutonde rwa CI rukuwe ng'aha ku murongo {n} wabonetse, ukurikije INFINITO_DISCOVERY_SORT. Ivyingana bisubira ku izina ry'umurimo: urufunguzo rwa nyuma rw'iyo spec ni nonce core itora kuri buri kukorwa, ata co gishobora kuyisubiramwo.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Urutonde rwa CI rukuwe ng'aha ku mirongo {n} yabonetse, ukurikije INFINITO_DISCOVERY_SORT. Ivyingana bisubira ku izina ry'umurimo: urufunguzo rwa nyuma rw'iyo spec ni nonce core itora kuri buri kukorwa, ata co gishobora kuyisubiramwo."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Herekanwa umurongo {n} ufise irembo {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Herekanwa imirongo {n} ifise irembo {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Ikorwa {n} rya CLI mu mirimo {roles}. Umurongo umwe ni ikorwa rimwe rya files/test/test.sh y'umurimo inyuma y'aho ubwo bwoko bushiriweho. Ibigeragezo vya CLI ntibimenyesha ibendera <NAME>_SERVICE_ENABLED, rero nta serivisi iyizimya; inkingi ya env yerekana ivyo umurimo umenyesha.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Amakorwa {n} ya CLI mu mirimo {roles}. Umurongo umwe ni ikorwa rimwe rya files/test/test.sh y'umurimo inyuma y'aho ubwo bwoko bushiriweho. Ibigeragezo vya CLI ntibimenyesha ibendera <NAME>_SERVICE_ENABLED, rero nta serivisi iyizimya; inkingi ya env yerekana ivyo umurimo umenyesha."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Ikorwa {n} ry'ikigeragezo mu mirimo {roles}. {runs} birakora. {never} ntibikorwa na rimwe kuko irembo rizimye mu bwoko bwose, {skipped} birasimbwa mu bwoko bwavyo gusa. {always} nta na rimwe vyizewe kuko nta bwoko bwemeza irembo ryavyo, {unknown} biruguruye mu bwoko bwavyo gusa. Umurongo umwe ni ikigeragezo kimwe mu bwoko bumwe.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Amakorwa {n} y'ibigeragezo mu mirimo {roles}. {runs} birakora. {never} ntibikorwa na rimwe kuko irembo rizimye mu bwoko bwose, {skipped} birasimbwa mu bwoko bwavyo gusa. {always} nta na rimwe vyizewe kuko nta bwoko bwemeza irembo ryavyo, {unknown} biruguruye mu bwoko bwavyo gusa. Umurongo umwe ni ikigeragezo kimwe mu bwoko bumwe."
   },
   "tests.card.skip": "Amarembo ya skip",
@@ -518,7 +654,11 @@
   "tests.run.none": "nta korwa rihari",
   "tests.run.failed": "Ntivyashobotse gusoma amakorwa: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Umurongo {ran} kuri {n} warakozwe mw'ikorwa #{number}; iyindi yagabanirijwe umuco.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Imirongo {ran} kuri {n} yarakozwe mw'ikorwa #{number}; iyindi yagabanirijwe umuco."
   },
   "tests.run.absent": "si muri iri korwa",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Ugurura mu rupapuro rushasha",
   "filter.all": "vyose",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "Inzira ya run_after: umurimo {n}, imihuza y'urutonde {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "Inzira ya run_after: imirimo {n}, imihuza y'urutonde {edges}"
   },
   "views.missing": "{files} ntiriho ku itariki yatowe. Iyi shusho isoma muri ryo, rero yokwerekana kopi y'akazi aho kwerekana iyo mimerere.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Ibigeragezo · {view}",
   "range.all": "vyose",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ dosiye {n} irabuze",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ amadosiye {n} arabuze"
   },
   "range.missingTitle": "{date} ni iya kera kuruta imiterere y'ubu: {files} irabuze aho. Amashusho asoma muri ryo yashizwe ibara ry'ivu, kuko ubundi yokwerekana kopi y'akazi munsi y'itariki ya kera."

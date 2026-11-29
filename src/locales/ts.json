@@ -28,7 +28,11 @@
   "csp.reading": "Ku hlayiwa meta/csp.yml ya ntirho wun'wana ni wun'wana…",
   "csp.progress": "CSP: {done} eka mintirho {total}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Xihlawulekisi {n} eka pholisi ya ntolovelo, lexi tivisiweke hi mintirho {roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Swihlawulekisi {n} eka pholisi ya ntolovelo, leswi tivisiweke hi mintirho {roles}."
   },
   "todos.column.kind": "Mfungho",
@@ -43,7 +47,11 @@
   "todos.failed": "Xivoni a xi hlamulanga: {message}",
   "todos.capped": "Ku tsariwe ntsena swo sungula.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Xilo {n} lexi pfulekeke eka tifayili {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Swilo {n} leswi pfulekeke eka tifayili {files}."
   },
   "updates.column.state": "Xiyimo",
@@ -61,7 +69,11 @@
   "updates.failed": "Xivoni a xi hlamulanga: {message}",
   "updates.asked": "Ku vutisiwile hi {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} eka swifaniso swa {total} leswi bohiweke swi na tag leyintshwa ya xivumbeko xa swona.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} eka swifaniso swa {total} leswi bohiweke swi na tag leyintshwa ya xivumbeko xa swona."
   },
   "panel.filter": "Sefa",
@@ -147,7 +159,11 @@
   "status.scanning": "Ku kambisisa mintirho ...",
   "status.scanningAt": "Ku kambisisa mintirho hi {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ku layicha meta ya ntirho wa {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ku layicha meta ya mintirho ya {n} ..."
   },
   "status.loadingProgress": "Ku layicha meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "A ku na xivoni xa laha kaya, kutani a ku na laha ku nga hlayiwaka ti-commit kona.",
   "commits.noSource": "A ku na xihlovo lexi hlawuriweke. Hlawula rhavi eka menyu wa swihlovo laha hansi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Ti-commit ta {commits} eka ref ya {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Ti-commit ta {commits} eka ti-ref ta {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Ti-commit ta {commits} eka ref ya {n}, ti hlanganisiwile ku suka eka mintila ya {rows} hikuva ti-ref ti avelana matimu.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Ti-commit ta {commits} eka ti-ref ta {n}, ti hlanganisiwile ku suka eka mintila ya {rows} hikuva ti-ref ti avelana matimu."
   },
   "commits.column.date": "Siku",
@@ -185,18 +209,30 @@
   "feed.noSource": "A ku na xihlovo lexi hlawuriweke. Hlawula vuhlayiselo eka menyu wa swihlovo laha hansi.",
   "feed.noMirror": "A ku na xivoni xa laha kaya, kutani a ku na nxaxamelo wa swihlovo wo hlaya.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} eka {total} eka fasitere leri, eka vuhlayiselo bya {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} eka {total} eka fasitere leri, eka swihlayiselo swa {n}."
   },
   "feed.failed": "GitHub yi hlamurile {status}.",
   "feed.anError": "hi xihoxo",
   "loader.loading": "Ku layicha …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Ku pfuxeta loku landzelaka endzhaku ka sekoni ya {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Ku pfuxeta loku landzelaka endzhaku ka tisekoni ta {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Ku pfuxeta ko hetelela ku tluriwile ku hlayisa mpimo wa GitHub; ku ringeta loku landzelaka endzhaku ka sekoni ya {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Ku pfuxeta ko hetelela ku tluriwile ku hlayisa mpimo wa GitHub; ku ringeta loku landzelaka endzhaku ka tisekoni ta {n}"
   },
   "loader.menu.hint": "tsindzela hi le xinene ku kuma swihlawulekisi swa ku layicha nakambe",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ku tirha hinkwako, sweswi",
   "loader.menu.interval": "Vutisa nakambe hi ku tiendlekela",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sekoni yin'wana na yin'wana ya {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "tisekoni tin'wana na tin'wana ta {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "minete yin'wana na yin'wana ya {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "timinete tin'wana na tin'wana ta {n}"
   },
   "loader.menu.off": "nikatsongo",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Layicha tluka nakambe",
   "loader.overview.title": "Ku layicha",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ka ha tirha",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ka ha tirha"
   },
   "loader.overview.none": "Ku hava lexi layichiweke ku fikela sweswi.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Rhavi",
   "feed.filter.clear": "Susa tisefa",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Ku sale {n} endzhaku ka ku sefa.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Ku sale {n} endzhaku ka ku sefa."
   },
   "security.source.advisories": "Switsundzuxo",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "xilemukiso",
   "warnings.level.notice": "xiyeleliso",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Eka ku tirha ka {n}: swihoxo {failure}, swilemukiso {warning}, swiyeleliso {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Eka ku tirha ka {n}: swihoxo {failure}, swilemukiso {warning}, swiyeleliso {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} eka ntirho wa {n} wu hlayiwile.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} eka mintirho ya {n} yi hlayiwile."
   },
   "warnings.noRun": "Ku hava rhavi leri hlawuriweke leri nga na ku tirha ka workflow.",
@@ -294,7 +354,11 @@
   "security.state.refused": "a ku na mfikelelo",
   "security.state.failed": "swi tsandzekile",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Leswi kumiweke swa {open} leswi pfulekeke eka vuhlayiselo bya {n}. I xiyimo xa sweswi, kutani fasitere ra nkarhi a ri tirhi.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Leswi kumiweke swa {open} leswi pfulekeke eka swihlayiselo swa {n}. I xiyimo xa sweswi, kutani fasitere ra nkarhi a ri tirhi."
   },
   "security.withheld": "Seva leyi a yi lombisi thokheni ya yona eka switsundzuxo swa Dependabot, swa ku kambela khodi na swa ku kambela swihundla, hikuva un'wana na un'wana la endzeleke a a ta swi vona; ematshan'weni ya sweswo nhlayo yin'wana na yin'wana yi hlanganisa na GitHub. Xikombiso xa xihundla xi nga veka {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub yi heleriwe hi swikombelo eka awara leyi, kutani a ku kotekanga ku dirowa tilayini ta marhavi. Netiweke ya ti-fork laha henhla yi helerile. Engetela thokheni eka phanele ya ku sefa, kumbe u tima tilayini ta marhavi eka phanele ya xivumbeko leswaku bajete yi tirhisiwa eka netiweke ntsena.",
   "fork.refusedOther": "GitHub yi hlamurile {status} eka matimu ya ti-commit, kutani a ku kotekanga ku dirowa tilayini ta marhavi. Netiweke ya ti-fork laha henhla yi helerile.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} eka tag ya {n} yi vekiwile.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} eka ti-tag ta {n} ti vekiwile."
   },
   "fork.tagsOrphaned": "Tag a yi na siku, kutani leti seleke yin'wana na yin'wana yi nga lava xikombelo lexi mpimo lowu saleke wa awara wu nga tirhisiwiki eka xona.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Pfula vuhlayiselo ku dirowa tindlela ta ti-commit na ku hlanganisiwa ka byona; kutani xivandla xi komisiwa ku ya eka matimu wolawo.",
   "forks.reading": "Ku hlaya {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork ya {n} ya kongoma ya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Ti-fork ta {n} ta kongoma ta {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} eka tona yi fork-iwile nakambe; yi pfule ku ya ekulenyana.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} eka tona ti fork-iwile nakambe; pfula yin'we ku ya ekulenyana."
   },
   "forks.leaves": "a ku na na yin'we eka tona leyi fork-iweke nakambe, kutani leyi i netiweke hinkwayo.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Hlela hi ku tlakuka",
   "matrix.sortDesc": "Hlela hi ku rhelela",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Pfula ku va kholomu ya {n} ya ntolovelo",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Pfula ku va tikholomu ta {n} ta ntolovelo"
   },
   "matrix.unfoldAll": "Pfula hinkwato ta {n} ({rare} leti nga talangiki)",
@@ -367,24 +447,44 @@
   "matrix.constant": "a yi cinci",
   "matrix.constantTitle": "Ntirho wun'wana na wun'wana wu na nkoka lowu fanaka laha",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "Ntila wa {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "Mintila ya {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} eka mintila ya {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} eka mintila ya {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} eka tikholomu ta {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} eka tikholomu ta {all}."
   },
   "matrix.noteHelp": "Tlilika nhloko ku hlela, shift-tlilika ku hlela hi leswi tlulaka xin'we; yi koka ku yi rhurhisa, koka makumu ya yona ku yi anamisa; tlilika nkoka ku wu hlaya hinkwawo, tlilika ntirho ku namarheta khadi ra wona.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Pfula {id} ku va xilotlelo xa yona xa {n} xa ntolovelo",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Pfula {id} ku va swilotlelo swa yona swa {n} swa ntolovelo"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} eka mintila ya {n} yi na nkoka",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} eka mintila ya {n} yi na nkoka"
   },
   "matrix.columnMenu": "Menyu wa kholomu",
@@ -427,15 +527,27 @@
   "resources.title": "Switirhisiwa",
   "resources.toggleTitle": "vutsundzuki, vuhlayiselo na ti-pid swi hlanganisiwa eka vukorhokeri hinkwabyo, cpu i ya le henhla ngopfu. Tlilika ku swi avanyisa hi vukorhokeri byin'wana na byin'wana.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "Vukorhokeri bya {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "Vukorhokeri bya {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Muxaka wa {n} wa mintirho ya {roles}. Vuxaka byi hlayiwa ntsena laha muxaka wu byi pfulaka kona, kutani ntila wu kombisa leswi muxaka wolowo wu swi vekaka.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Mixaka ya {n} ya mintirho ya {roles}. Vuxaka byi hlayiwa ntsena laha muxaka wu byi pfulaka kona, kutani ntila wu kombisa leswi muxaka wolowo wu swi vekaka."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Vuxaka bya {n} eka mintirho ya {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Vuxaka bya {n} eka mintirho ya {roles}."
   },
   "bond.title": "Tafula ra vuxaka",
@@ -465,11 +577,19 @@
   "tests.code.run": "ku tirha",
   "tests.code.reading": "Ku hlaya swikambelo…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Fayili ra {n} ni timhaka ta {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Tifayili ta {n} ni timhaka ta {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Ku tirha {run} ku vikile hi {n} ya tona.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Ku tirha {run} ku vikile hi {n} ya tona."
   },
   "tests.code.noCases": "A ku na mhaka leyi kumiweke eka fayili leri.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "kumbexana eka muxaka lowu",
   "tests.note.noSort": "A ku na INFINITO_DISCOVERY_SORT: hlanganisa default.env ya checkout ya core (INFINITO_ENV_FILE) ku hlela hi ntlhandlamano wa ku veka.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Ntlhandlamano wa CI wu kumiwa laha eka ntila wa {n} lowu kumiweke, hi INFINITO_DISCOVERY_SORT. Loko swi ringana swi tlhelela eka vito ra ntirho: xilotlelo xo hetelela xa nhlamuselo wolowo i nonce leyi core yi yi hlawulaka eka ku tirha kun'wana na kun'wana, leyi ku nga riki na nchumu lowu nga yi endlaka nakambe.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Ntlhandlamano wa CI wu kumiwa laha eka mintila ya {n} leyi kumiweke, hi INFINITO_DISCOVERY_SORT. Loko swi ringana swi tlhelela eka vito ra ntirho: xilotlelo xo hetelela xa nhlamuselo wolowo i nonce leyi core yi yi hlawulaka eka ku tirha kun'wana na kun'wana, leyi ku nga riki na nchumu lowu nga yi endlaka nakambe."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ku kombisa ntila wa {n} lowu nga na nyangwa ya {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ku kombisa mintila ya {n} leyi nga na nyangwa ya {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Ku tirha ka CLI ka {n} eka mintirho ya {roles}. Ntila wun'we i ku tirha kun'we ka files/test/test.sh ya ntirho endzhaku ka loko muxaka wolowo wu vekiwile. Swikambelo swa CLI a swi tivisi tifulegi ta <NAME>_SERVICE_ENABLED, kutani a ku na vukorhokeri lebyi byi timaka; kholomu ya env yi xaxameta leswi ntirho wu swi tivisaka.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Ku tirha ka CLI ka {n} eka mintirho ya {roles}. Ntila wun'we i ku tirha kun'we ka files/test/test.sh ya ntirho endzhaku ka loko muxaka wolowo wu vekiwile. Swikambelo swa CLI a swi tivisi tifulegi ta <NAME>_SERVICE_ENABLED, kutani a ku na vukorhokeri lebyi swi timaka; kholomu ya env yi xaxameta leswi ntirho wu swi tivisaka."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Ku tirha ka xikambelo ka {n} eka mintirho ya {roles}. {runs} swa tirha. {never} a swi tirhi nikatsongo hikuva nyangwa yi timiwile eka muxaka wun'wana na wun'wana, {skipped} swi tluriwa ntsena eka muxaka wa swona. {always} a swi tiyisekisiwi nikatsongo hikuva a ku na muxaka lowu tiyisisaka nyangwa ya swona, {unknown} swi pfulekile ntsena eka muxaka wa swona. Ntila wun'we i xikambelo xin'we eka muxaka wun'we.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Ku tirha ka swikambelo ka {n} eka mintirho ya {roles}. {runs} swa tirha. {never} a swi tirhi nikatsongo hikuva nyangwa yi timiwile eka muxaka wun'wana na wun'wana, {skipped} swi tluriwa ntsena eka muxaka wa swona. {always} a swi tiyisekisiwi nikatsongo hikuva a ku na muxaka lowu tiyisisaka nyangwa ya swona, {unknown} swi pfulekile ntsena eka muxaka wa swona. Ntila wun'we i xikambelo xin'we eka muxaka wun'we."
   },
   "tests.card.skip": "Tinyangwa to tlula",
@@ -518,7 +654,11 @@
   "tests.run.none": "a ku na ku tirha",
   "tests.run.failed": "A swi kotekanga ku hlaya ku tirha: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} eka ntila wa {n} wu tirhile eka ku tirha #{number}; leyin'wana yi hunguteriwile ku vonakala.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} eka mintila ya {n} yi tirhile eka ku tirha #{number}; leyin'wana yi hunguteriwile ku vonakala."
   },
   "tests.run.absent": "a hi eka ku tirha loku",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Pfula eka thebe leyintshwa",
   "filter.all": "hinkwaswo",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "ku khuluka ka run_after: ntirho wa {n}, mahlelo ya ntlhandlamano ya {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "ku khuluka ka run_after: mintirho ya {n}, mahlelo ya ntlhandlamano ya {edges}"
   },
   "views.missing": "{files} a yi kona hi siku leri hlawuriweke. Xivono lexi xi hlaya eka yona, kutani xi ta kombisa kopi ya ntirho ematshan'wini ya xiyimo xexo.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Swikambelo · {view}",
   "range.all": "hinkwaswo",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ fayili ya {n} yi pfumaleka",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ tifayili ta {n} ti pfumaleka"
   },
   "range.missingTitle": "{date} yi rhangela xikimi xa sweswi: {files} a yi kona kwalaho. Swivono leswi hlayaka eka yona swi endliwe mpunga, hikuva a swi ta kombisa kopi ya ntirho ehansi ka siku ra khale."

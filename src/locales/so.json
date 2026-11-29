@@ -28,7 +28,11 @@
   "csp.reading": "Waxaa la akhrinayaa meta/csp.yml door kasta…",
   "csp.progress": "CSP: {done} ka mid ah {total} door",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} ka reebis siyaasadda caadiga ah, waxaa ku dhawaaqay {roles} door.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} ka reebis siyaasadda caadiga ah, waxaa ku dhawaaqay {roles} door."
   },
   "todos.column.kind": "Calaamad",
@@ -43,7 +47,11 @@
   "todos.failed": "Muraayaddu ma jawaabin: {message}",
   "todos.capped": "Waxaa la taxay kuwa ugu horreeya oo kaliya.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} walax furan oo ku jira {files} feyl.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} walxood oo furan oo ku jira {files} feyl."
   },
   "updates.column.state": "Xaalad",
@@ -61,7 +69,11 @@
   "updates.failed": "Muraayaddu ma jawaabin: {message}",
   "updates.asked": "La weydiiyey {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} ka mid ah {total} sawir oo la dhejiyey waxay leeyihiin tag ka cusub oo qaabkooda ah.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ka mid ah {total} sawir oo la dhejiyey waxay leeyihiin tag ka cusub oo qaabkooda ah."
   },
   "panel.filter": "Sifee",
@@ -147,7 +159,11 @@
   "status.scanning": "Doorarka waa la baarayaa ...",
   "status.scanningAt": "Doorarka waa la baarayaa {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Waxaa la soo rarayaa meta-da {n} door ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Waxaa la soo rarayaa meta-da {n} door ..."
   },
   "status.loadingProgress": "Waxaa la soo rarayaa meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Ma jirto muraayad maxalli ah, sidaa darteed meel laga akhriyo gudbinnada ma jirto.",
   "commits.noSource": "Il lama calaamadin. Ka dooro laan liiska ilaha ee hoose.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} gudbin oo ku jira {n} tixraac.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} gudbin oo ku jira {n} tixraac."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} gudbin oo ku jira {n} tixraac, laga soo mideeyay {rows} saf maxaa yeelay tixraacyadu waxay wadaagaan taariikh.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} gudbin oo ku jira {n} tixraac, laga soo mideeyay {rows} saf maxaa yeelay tixraacyadu waxay wadaagaan taariikh."
   },
   "commits.column.date": "Taariikh",
@@ -185,18 +209,30 @@
   "feed.noSource": "Il lama calaamadin. Ka dooro kayd liiska ilaha ee hoose.",
   "feed.noMirror": "Ma jirto muraayad maxalli ah, sidaa darteed ma jiro liis ilo ah oo la akhriyo.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ka mid ah {total} daaqaddan gudaheeda, {n} kayd.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ka mid ah {total} daaqaddan gudaheeda, {n} kayd."
   },
   "feed.failed": "GitHub wuxuu ku jawaabay {status}.",
   "feed.anError": "khalad",
   "loader.loading": "Waxaa la soo rarayaa …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Cusboonaysiinta xigta {n} ilbiriqsi kadib",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Cusboonaysiinta xigta {n} ilbiriqsi kadib"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Cusboonaysiintii ugu dambeysay waa laga booday si loo badbaadiyo qoondada GitHub; isku dayga xiga {n} ilbiriqsi kadib",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Cusboonaysiintii ugu dambeysay waa laga booday si loo badbaadiyo qoondada GitHub; isku dayga xiga {n} ilbiriqsi kadib"
   },
   "loader.menu.hint": "midig-guji si aad u hesho doorashooyinka dib u soo rarka",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Dhammaan socodsiinta, hadda",
   "loader.menu.interval": "Si toos ah mar kale u weydii",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "{n} ilbiriqsi kasta",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} ilbiriqsi kasta"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "{n} daqiiqo kasta",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} daqiiqo kasta"
   },
   "loader.menu.off": "marna",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Dib u soo rar bogga",
   "loader.overview.title": "Soo raridda",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} socda",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} socda"
   },
   "loader.overview.none": "Weli waxba lama soo rarin.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Laan",
   "feed.filter.clear": "Tirtir sifeeyayaasha",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} ayaa haray sifeynta kadib.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} ayaa haray sifeynta kadib."
   },
   "security.source.advisories": "Ogeysiisyada",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "digniin",
   "warnings.level.notice": "xusuusin",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Socodsiin {n} guud ahaan: {failure} khalad, {warning} digniin, {notice} xusuusin.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Socodsiimo {n} guud ahaan: {failure} khalad, {warning} digniin, {notice} xusuusin."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} ka mid ah {n} shaqo ayaa la akhriyay.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} ka mid ah {n} shaqo ayaa la akhriyay."
   },
   "warnings.noRun": "Laamaha la calaamadeeyay midna ma laha socodsiin hawleed.",
@@ -294,7 +354,11 @@
   "security.state.refused": "gelitaan ma leh",
   "security.state.failed": "fashilmay",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} natiijo oo furan oo ku jira {n} kayd. Waa xaaladda hadda, sidaa darteed daaqadda waqtigu ma khuseyso.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} natiijo oo furan oo ku jira {n} kayd. Waa xaaladda hadda, sidaa darteed daaqadda waqtigu ma khuseyso."
   },
   "security.withheld": "Server-kani ma amaahiyo token-kiisa digniinaha Dependabot, baaritaanka koodhka iyo baaritaanka sirta, maxaa yeelay booqde kasta ayaa arki lahaa; tiro kastaa beddelkeeda waxay ku xiran tahay GitHub. Nuskhad gaar ah ayaa dejin karta {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub codsiyadii saacaddan way ka dhammaadeen, sidaa darteed xariiq laan ah lama sawiri karin. Shabakadda fork-yada ee sare way dhammaystiran tahay. Token ku dar guddiga sifaynta, ama xariiqyada laamaha ka dami guddiga naqshadda si miisaaniyadda loogu isticmaalo shabakadda oo keliya.",
   "fork.refusedOther": "GitHub wuxuu ku jawaabay {status} taariikhda gudbinnada, sidaa darteed xariiq laan ah lama sawiri karin. Shabakadda fork-yada ee sare way dhammaystiran tahay.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} ka mid ah {n} summad ayaa la dhigay.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ka mid ah {n} summadood ayaa la dhigay."
   },
   "fork.tagsOrphaned": "Summaddu taariikh ma leh, sidaa darteed mid kasta oo inta kale ah waxay qaadan lahayd codsi aan qoondada saacadda ee hadhay lagu bixin.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Fur kayd si aad u sawirto waddooyinka gudbinnadiisa iyo isku darkiisa; dhidibku markaas wuxuu ku koobmaa taariikhdaas.",
   "forks.reading": "Waxaa la akhrinayaa {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork toos ah oo {repo} ah.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork toos ah oo {repo} ah."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} ka mid ah ayaa mar kale la fork-gareeyay; fur si aad hoos ugu socoto.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ka mid ah ayaa mar kale la fork-gareeyay; fur mid si aad hoos ugu socoto."
   },
   "forks.leaves": "midkoodna mar kale lama fork-gareyn, sidaa darteed tani waa shabakadda oo dhan.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "U kala sooc kor u kac",
   "matrix.sortDesc": "U kala sooc hoos u dhac",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "U kala fur {n} tiir oo caam ah",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "U kala fur {n} tiir oo caam ah"
   },
   "matrix.unfoldAll": "Kala fur dhammaan {n} ({rare} dhif ah)",
@@ -367,24 +447,44 @@
   "matrix.constant": "joogto",
   "matrix.constantTitle": "Door kasta wuxuu halkan ku sidaa qiime isku mid ah",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} saf",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} saf"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ka mid ah {total} saf",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ka mid ah {total} saf"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ka mid ah {all} tiir.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ka mid ah {all} tiir."
   },
   "matrix.noteHelp": "Guji cinwaan si aad u kala soocdo, shift-guji si aad ugu kala soocdo wax ka badan hal; jiid si aad u guurto, jiid geeskiisa si aad u ballaadhiso; guji qiime si aad dhammaan u akhriso, guji door si aad kaadhkiisa u dhejiso.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "U kala fur {id} {n} furihiisa caamka ah",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "U kala fur {id} {n}-da furayaashiisa caamka ah"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} ka mid ah {n} saf ayaa qiime sita",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} ka mid ah {n} saf ayaa qiime sita"
   },
   "matrix.columnMenu": "Liiska tiirka",
@@ -427,15 +527,27 @@
   "resources.title": "Kheyraad",
   "resources.toggleTitle": "xusuusta, kaydinta iyo pid-yada waa la isku daraa adeegyada oo dhan, cpu waa inta ugu badan. Guji si loogu kala qaybiyo adeeg kasta.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} adeeg",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} adeeg"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} nooc oo ah {roles} door. Xidhiidh wuxuu tirsan yahay oo keliya halka noocu ka shido, sidaa darteed saf wuxuu muujiyaa waxa noocaasi dejiyo.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} nooc oo ah {roles} door. Xidhiidh wuxuu tirsan yahay oo keliya halka noocu ka shido, sidaa darteed saf wuxuu muujiyaa waxa noocaasi dejiyo."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} xidhiidh oo u dhexeeya {roles} door.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} xidhiidh oo u dhexeeya {roles} door."
   },
   "bond.title": "Shaxda xidhiidhada",
@@ -465,11 +577,19 @@
   "tests.code.run": "socodsiin",
   "tests.code.reading": "Waxaa la akhrinayaa tijaabooyinka…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fayl oo leh {cases} tusaale.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fayl oo leh {cases} tusaale."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Socodsiinta {run} waxay ka warbixisay {n} ka mid ah.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Socodsiinta {run} waxay ka warbixisay {n} ka mid ah."
   },
   "tests.code.noCases": "Faylkan wax tusaale ah lagama helin.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "laga yaabee noocan",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ma jiro: ku xidh default.env ee checkout-ka core (INFINITO_ENV_FILE) si loogu kala sooco kala horreynta dejinta.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Kala horreynta CI halkan waxaa laga soo saaray {n} saf oo la helay, iyadoo la raacayo INFINITO_DISCOVERY_SORT. Barbarro waxaa lagu kala saaraa magaca doorka: furaha ugu dambeeya ee qeexiddaas waa nonce uu core ku soo saaro socodsiin kasta, oo aan waxba dib u soo saari karin.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Kala horreynta CI halkan waxaa laga soo saaray {n} saf oo la helay, iyadoo la raacayo INFINITO_DISCOVERY_SORT. Barbarro waxaa lagu kala saaraa magaca doorka: furaha ugu dambeeya ee qeexiddaas waa nonce uu core ku soo saaro socodsiin kasta, oo aan waxba dib u soo saari karin."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Waxaa la muujinayaa {n} saf oo leh shuruudda {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Waxaa la muujinayaa {n}-da saf oo leh shuruudda {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} socodsiin CLI ah oo ku jira {roles} door. Saf waa hal socodsiin oo ah files/test/test.sh ee doorka kadib markii noocaas la dejiyay. Tijaabooyinka CLI ma caddeeyaan calan <NAME>_SERVICE_ENABLED ah, sidaa darteed adeeg ma demiyo; tiirka env wuxuu taxaa waxa doorku caddeeyo.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} socodsiin CLI ah oo ku jira {roles} door. Saf waa hal socodsiin oo ah files/test/test.sh ee doorka kadib markii noocaas la dejiyay. Tijaabooyinka CLI ma caddeeyaan calan <NAME>_SERVICE_ENABLED ah, sidaa darteed adeeg ma demiyo; tiirka env wuxuu taxaa waxa doorku caddeeyo."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} socodsiin tijaabo ah oo ku jira {roles} door. {runs} way socdaan. {never} marna ma socdaan maxaa yeelay shuruud ayaa ku dansan nooc kasta, {skipped} waxaa laga booday oo keliya noocooda. {always} marna lama hubo maxaa yeelay nooc ma jiro oo go'aamiya shuruuddooda, {unknown} waxay furan yihiin oo keliya noocooda. Saf waa hal tijaabo oo ku jirta hal nooc.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} socodsiin tijaabo ah oo ku jira {roles} door. {runs} way socdaan. {never} marna ma socdaan maxaa yeelay shuruud ayaa ku dansan nooc kasta, {skipped} waxaa laga booday oo keliya noocooda. {always} marna lama hubo maxaa yeelay nooc ma jiro oo go'aamiya shuruuddooda, {unknown} waxay furan yihiin oo keliya noocooda. Saf waa hal tijaabo oo ku jirta hal nooc."
   },
   "tests.card.skip": "Shuruudaha ka-boodidda",
@@ -518,7 +654,11 @@
   "tests.run.none": "socodsiin ma jiro",
   "tests.run.failed": "Socodsiinnada lama akhrin karin: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} ka mid ah {n} saf ayaa ku socday socodsiinta #{number}; kuwa kale waa la iftiin yareeyay.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ka mid ah {n} saf ayaa ku socday socodsiinta #{number}; kuwa kale waa la iftiin yareeyay."
   },
   "tests.run.absent": "kuma jiro socodsiintan",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Ku fur tab cusub",
   "filter.all": "dhammaan",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "socodka run_after: {n} door, {edges} xariiq kala horreyn",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "socodka run_after: {n} door, {edges} xariiq kala horreyn"
   },
   "views.missing": "{files} kama jiro taariikhda la doortay. Muuqaalkani isaga ayuu ka akhriyaa, sidaa darteed wuxuu muujin lahaa nuqulka shaqada halkii xaaladdaas.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Tijaabooyin · {view}",
   "range.all": "dhammaan",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fayl ayaa maqan",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fayl ayaa maqan"
   },
   "range.missingTitle": "{date} waa ka hor qaabka hadda: {files} halkaas kama jiro. Muuqaallada ka akhriya waa la cawlaaday, maxaa yeelay haddii kale waxay muujin lahaayeen nuqulka shaqada iyagoo hoos yimaada taariikh hore."

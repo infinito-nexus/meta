@@ -28,7 +28,11 @@
   "csp.reading": "ናይ ነፍሲ ወከፍ ግደ meta/csp.yml ይንበብ ኣሎ…",
   "csp.progress": "CSP: ካብ {total} ግደታት {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "ካብቲ ነባሪ ፖሊሲ {n} ፍልይ ዝበለ፡ {roles} ግደታት ኣፍሊጠንኦ።",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "ካብቲ ነባሪ ፖሊሲ {n} ፍልይ ዝበሉ፡ {roles} ግደታት ኣፍሊጠንኦም።"
   },
   "todos.column.kind": "ምልክት",
@@ -43,7 +47,11 @@
   "todos.failed": "እቲ መስትያት ኣይመለሰን: {message}",
   "todos.capped": "ካባታቶም እቶም ቀዳሞት ጥራይ ተዘርዚሮም።",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "ኣብ {files} ፋይላት {n} ክፉት ነጥቢ።",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "ኣብ {files} ፋይላት {n} ክፉታት ነጥብታት።"
   },
   "updates.column.state": "ኩነታት",
@@ -61,7 +69,11 @@
   "updates.failed": "እቲ መስትያት ኣይመለሰን: {message}",
   "updates.asked": "ኣብ {date} ተሓቲቱ።",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "ካብ {total} ዝተሸከሉ ምስልታት {n} ናይ ገዛእ ርእሶም ቅርጺ ሓድሽ መለለዪ ኣለዎም።",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "ካብ {total} ዝተሸከሉ ምስልታት {n} ናይ ገዛእ ርእሶም ቅርጺ ሓድሽ መለለዪ ኣለዎም።"
   },
   "panel.filter": "መጻረዪ",
@@ -147,7 +159,11 @@
   "status.scanning": "ግደታት ይድህሰሱ ኣለዉ ...",
   "status.scanningAt": "ግደታት ብ {date} ይድህሰሱ ኣለዉ ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "ሜታ ናይ {n} ግደ ይጽዓን ኣሎ ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "ሜታ ናይ {n} ግደታት ይጽዓን ኣሎ ..."
   },
   "status.loadingProgress": "ሜታ ይጽዓን ኣሎ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "ከባቢያዊ መስትያት የለን፣ ስለዚ ኮሚታት ዝንበበሉ ቦታ የለን።",
   "commits.noSource": "ዝተመልከተ ምንጪ የለን። ካብቲ ኣብ ታሕቲ ዘሎ ዝርዝር ምንጭታት ጨንፈር ምረጽ።",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} ኮሚታት ኣብ {n} ሪፍ።",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} ኮሚታት ኣብ {n} ሪፋት።"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} ኮሚታት ኣብ {n} ሪፍ፣ ሪፋት ታሪኽ ስለ ዝካፈሉ ካብ {rows} መስመራት ዝተጸንበሩ።",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} ኮሚታት ኣብ {n} ሪፋት፣ ሪፋት ታሪኽ ስለ ዝካፈሉ ካብ {rows} መስመራት ዝተጸንበሩ።"
   },
   "commits.column.date": "ዕለት",
@@ -185,18 +209,30 @@
   "feed.noSource": "ዝተመልከተ ምንጪ የለን። ካብቲ ኣብ ታሕቲ ዘሎ ዝርዝር ምንጭታት መኽዘን ምረጽ።",
   "feed.noMirror": "ከባቢያዊ መስትያት የለን፣ ስለዚ ዝንበብ ዝርዝር ምንጭታት የለን።",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "ኣብዚ መስኮት ካብ {total} {inside}፣ ኣብ {n} መኽዘን።",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "ኣብዚ መስኮት ካብ {total} {inside}፣ ኣብ {n} መኽዘናት።"
   },
   "feed.failed": "GitHub {status} መሊሱ።",
   "feed.anError": "ምስ ጌጋ",
   "loader.loading": "ይጽዓን ኣሎ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "ዝቕጽል ምሕዳስ ድሕሪ {n} ካልኢት",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "ዝቕጽል ምሕዳስ ድሕሪ {n} ካልኢታት"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "ናይ GitHub ኮታ ንምዕቃብ እቲ ዝሓለፈ ምሕዳስ ተሰጊሩ፤ ዝቕጽል ፈተነ ድሕሪ {n} ካልኢት",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "ናይ GitHub ኮታ ንምዕቃብ እቲ ዝሓለፈ ምሕዳስ ተሰጊሩ፤ ዝቕጽል ፈተነ ድሕሪ {n} ካልኢታት"
   },
   "loader.menu.hint": "ንኣማራጺታት ዳግማይ ምጽዓን የማናይ ጠውቕ ግበሩ",
@@ -205,11 +241,19 @@
   "loader.menu.all": "ኩሉ ምስራሕ፣ ሕጂ",
   "loader.menu.interval": "ብኣውቶማቲክ እንደገና ሕተት",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ኣብ ነፍሲ ወከፍ {n} ካልኢት",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ኣብ ነፍሲ ወከፍ {n} ካልኢታት"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ኣብ ነፍሲ ወከፍ {n} ደቒቕ",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ኣብ ነፍሲ ወከፍ {n} ደቓይቕ"
   },
   "loader.menu.off": "ፈጺሙ",
@@ -218,7 +262,11 @@
   "loader.menu.page": "ገጽ ዳግማይ ጽዓን",
   "loader.overview.title": "ምጽዓን",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ይሰርሕ ኣሎ",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ይሰርሑ ኣለዉ"
   },
   "loader.overview.none": "ክሳብ ሕጂ ዝተጻዕነ የለን።",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "ጨንፈር",
   "feed.filter.clear": "መጻረዪታት ኣልግስ",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "ድሕሪ መጻረዪታት {n} ተሪፉ።",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "ድሕሪ መጻረዪታት {n} ተሪፎም።"
   },
   "security.source.advisories": "ምኽርታት",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "መጠንቀቕታ",
   "warnings.level.notice": "መዘኻኸሪ",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "ኣብ {n} ምስራሕ: {failure} ጌጋታት፡ {warning} መጠንቀቕታታት፡ {notice} መዘኻኸርታት።",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "ኣብ {n} ምስራሓት: {failure} ጌጋታት፡ {warning} መጠንቀቕታታት፡ {notice} መዘኻኸርታት።"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: ካብ {n} ስራሕ {done} ተነቢቡ።",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: ካብ {n} ስራሓት {done} ተነቢቦም።"
   },
   "warnings.noRun": "ካብቶም ምልክት ዝተገብረሎም ጨናፍር ሓደ እኳ ናይ ዎርክፍሎው ምስራሕ የብሉን።",
@@ -294,7 +354,11 @@
   "security.state.refused": "መእተዊ የለን",
   "security.state.failed": "ፈሺሉ",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "ኣብ {n} መኽዘን {open} ክፉታት ርኽበታት። እዚኣቶም ናይ ሕጂ ኩነታት ስለ ዝኾኑ፣ እቲ መስኮት ግዜ ኣይምልከቶምን።",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "ኣብ {n} መኽዘናት {open} ክፉታት ርኽበታት። እዚኣቶም ናይ ሕጂ ኩነታት ስለ ዝኾኑ፣ እቲ መስኮት ግዜ ኣይምልከቶምን።"
   },
   "security.withheld": "እዚ ሰርቨር ንመጠንቀቕታታት Dependabot፣ ምርመራ ኮድን ምርመራ ምስጢራትን ቶከኑ ኣይልቕሕን፣ ምኽንያቱ ነፍሲ ወከፍ በጻሒ ምረኣዮም፤ ኣብ ክንዳኡ ነፍሲ ወከፍ ቑጽሪ ናብ GitHub ይተኣሳሰር። ውልቃዊ ኣብነት {flag} ከቐምጥ ይኽእል።",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ነዛ ሰዓት ሕቶታት ተወዲእዎ፣ ስለዚ መስመራት ጨናፍር ክስኣሉ ኣይከኣሉን። እቲ ኣብ ላዕሊ ዘሎ መርበብ ፎርካት ምሉእ እዩ። ኣብ ሰሌዳ መጻረዪ ቶከን ወስኽ፣ ወይ በጀት ንመርበብ ጥራይ ንምጥቃም ኣብ ሰሌዳ ቅዲ መስመራት ጨናፍር ኣጥፍእ።",
   "fork.refusedOther": "GitHub ንታሪኽ ኮሚታት {status} መሊሱ፣ ስለዚ መስመራት ጨናፍር ክስኣሉ ኣይከኣሉን። እቲ ኣብ ላዕሊ ዘሎ መርበብ ፎርካት ምሉእ እዩ።",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "ካብ {n} ታግ {placed} ተቐሚጡ።",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "ካብ {n} ታጋት {placed} ተቐሚጦም።"
   },
   "fork.tagsOrphaned": "ታግ ዕለት የብሉን፣ ስለዚ እቶም ዝተረፉ ነፍሲ ወከፍ ሕቶ ምወሰዱ፣ እቲ ዝተረፈ ናይ ሰዓት ኮታ ድማ ኣብኡ ኣይጥቀመሉን።",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}። መሕለፊ ኮሚታትን ምጽንባራትን ናይ ሓደ መኽዘን ንምስኣል ክፈቶ፤ ሽዑ እቲ መስመር ናብቲ ታሪኽ ይጸብብ።",
   "forks.reading": "{repo} ይንበብ ኣሎ …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} ቀጥታዊ ፎርክ ናይ {repo}።",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} ቀጥታዊ ፎርካት ናይ {repo}።"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "ካብኣቶም {n} ከም ብሓድሽ ተፎርኪዑ ኣሎ፤ ንዝያዳ ምዕማቕ ክፈቶ።",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "ካብኣቶም {n} ከም ብሓድሽ ተፎርኪዖም ኣለዉ፤ ንዝያዳ ምዕማቕ ሓደ ክፈት።"
   },
   "forks.leaves": "ሓደ ካብኣቶም እውን ከም ብሓድሽ ኣይተፎርከዐን፣ ስለዚ እዚ ምሉእ መርበብ እዩ።",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "ብወሳኺ ስርዕ",
   "matrix.sortDesc": "ብጎዳሊ ስርዕ",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "ናብ {n} ልሙድ ዓምዲ ዘርግሕ",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "ናብ {n} ልሙዳት ዓምድታት ዘርግሕ"
   },
   "matrix.unfoldAll": "ኩሎም {n} ዘርግሕ ({rare} ሳሕቲ)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ቀዋሚ",
   "matrix.constantTitle": "ኣብዚ ነፍሲ ወከፍ ግደ ሓደ ዓይነት ዋጋ ኣለዎ",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} መስመር",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} መስመራት"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "ካብ {total} መስመራት {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "ካብ {total} መስመራት {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "ካብ {all} ዓምድታት {n}።",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "ካብ {all} ዓምድታት {n}።"
   },
   "matrix.noteHelp": "ንምስራዕ ኣርእስቲ ጠውቕ፣ ብልዕሊ ሓደ ንምስራዕ Shift ሒዝካ ጠውቕ፤ ንምንቅስቓስ ስሐቦ፣ ንምስፋሕ ወሰኑ ስሐብ፤ ምሉኡ ንምንባብ ዋጋ ጠውቕ፣ ካርዱ ንምትኻል ግደ ጠውቕ።",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} ናብ {n} ልሙድ መፍትሕ ዘርግሕ",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ናብ {n} ልሙዳት መፍትሓት ዘርግሕ"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "ካብ {n} መስመር {filled} ዋጋ ኣለዎም",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "ካብ {n} መስመራት {filled} ዋጋ ኣለዎም"
   },
   "matrix.columnMenu": "ዝርዝር ዓምዲ",
@@ -427,15 +527,27 @@
   "resources.title": "ጸጋታት",
   "resources.toggleTitle": "mem፣ መኽዘን ሓበሬታን pidsን ኣብ ኩሎም ኣገልግሎታት ይድመሩ፣ cpu እቲ ዝለዓለ እዩ። ብነፍሲ ወከፍ ኣገልግሎት ንምፍልላይ ጠውቕ።",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ኣገልግሎት",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ኣገልግሎታት"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} ዓይነት ናይ {roles} ግደታት። ርክብ ኣብቲ ዓይነት ዘንቀሳቕሶ ቦታ ጥራይ ይቑጸር፣ ስለዚ መስመር እቲ ዓይነት እንታይ ከም ዝዝርግሕ የርኢ።",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} ዓይነታት ናይ {roles} ግደታት። ርክብ ኣብቲ ዓይነት ዘንቀሳቕሶ ቦታ ጥራይ ይቑጸር፣ ስለዚ መስመር እቲ ዓይነት እንታይ ከም ዝዝርግሕ የርኢ።"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "ኣብ {roles} ግደታት {n} ርክብ።",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "ኣብ {roles} ግደታት {n} ርክባት።"
   },
   "bond.title": "ማትሪክስ ርክባት",
@@ -465,11 +577,19 @@
   "tests.code.run": "ምስራሕ",
   "tests.code.reading": "ስብስብ ፈተናታት ይንበብ ኣሎ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} ኣብነታት ዘለዎ {n} ፋይል።",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} ኣብነታት ዘለዎም {n} ፋይላት።"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "ምስራሕ {run} ካባታቶም {n} ጸብጺቡ።",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "ምስራሕ {run} ካባታቶም {n} ጸብጺቡ።"
   },
   "tests.code.noCases": "ኣብዚ ፋይል እዚ ሓደ ኣብነት እኳ ኣይተረኽበን።",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ኣብዚ ዓይነት ምናልባት",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT የለን: ብስርዓት ምዝርጋሕ ንምስራዕ default.env ናይ core checkout (INFINITO_ENV_FILE) ኣእቱ።",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "ስርዓት CI ኣብዚ ካብ {n} ዝተረኽበ መስመር ብ INFINITO_DISCOVERY_SORT ዝወጸ እዩ። ማዕርነት ብስም ግደ ይፍታሕ: እቲ ናይቲ ስፐክ ናይ መወዳእታ መፍትሕ core ኣብ ነፍሲ ወከፍ ምስራሕ ዝሐርዮ nonce እዩ፣ ዝኾነ ነገር ክደግሞ ዘይክእል።",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "ስርዓት CI ኣብዚ ካብ {n} ዝተረኽቡ መስመራት ብ INFINITO_DISCOVERY_SORT ዝወጸ እዩ። ማዕርነት ብስም ግደ ይፍታሕ: እቲ ናይቲ ስፐክ ናይ መወዳእታ መፍትሕ core ኣብ ነፍሲ ወከፍ ምስራሕ ዝሐርዮ nonce እዩ፣ ዝኾነ ነገር ክደግሞ ዘይክእል።"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "እቲ ብኩነት {gate} ዝተሓጽረ {n} መስመር ይርአ ኣሎ።",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "እቶም ብኩነት {gate} ዝተሓጽሩ {n} መስመራት ይርኣዩ ኣለዉ።"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "ኣብ {roles} ግደታት {n} ምስራሕ CLI። ሓደ መስመር ሓደ ምስራሕ ናይ files/test/test.sh ናይቲ ግደ ድሕሪ እቲ ዓይነት ምዝርጋሑ እዩ። ፈተናታት CLI ዝኾነ ባንዴራ <NAME>_SERVICE_ENABLED ኣይገልጹን፣ ስለዚ ዝኾነ ኣገልግሎት ኣየጥፍኦምን፤ ዓምዲ env እቲ ግደ ዝገልጾ ይዝርዝር።",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "ኣብ {roles} ግደታት {n} ምስራሓት CLI። ሓደ መስመር ሓደ ምስራሕ ናይ files/test/test.sh ናይቲ ግደ ድሕሪ እቲ ዓይነት ምዝርጋሑ እዩ። ፈተናታት CLI ዝኾነ ባንዴራ <NAME>_SERVICE_ENABLED ኣይገልጹን፣ ስለዚ ዝኾነ ኣገልግሎት ኣየጥፍኦምን፤ ዓምዲ env እቲ ግደ ዝገልጾ ይዝርዝር።"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "ኣብ {roles} ግደታት {n} ምስራሕ ፈተና። {runs} ይሰርሑ። {never} ኩነት ኣብ ነፍሲ ወከፍ ዓይነት ስለ ዝጠፍአ ፈጺሞም ኣይሰርሑን፣ {skipped} ኣብ ናይ ገዛእ ርእሶም ዓይነት ጥራይ ይሕለፉ። {always} ዝኾነ ዓይነት ኩነቶም ስለ ዘይውስኖ ፈጺሞም ርግጸኛታት ኣይኮኑን፣ {unknown} ኣብ ናይ ገዛእ ርእሶም ዓይነት ጥራይ ክፉታት እዮም። ሓደ መስመር ሓደ ፈተና ኣብ ሓደ ዓይነት እዩ።",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "ኣብ {roles} ግደታት {n} ምስራሓት ፈተና። {runs} ይሰርሑ። {never} ኩነት ኣብ ነፍሲ ወከፍ ዓይነት ስለ ዝጠፍአ ፈጺሞም ኣይሰርሑን፣ {skipped} ኣብ ናይ ገዛእ ርእሶም ዓይነት ጥራይ ይሕለፉ። {always} ዝኾነ ዓይነት ኩነቶም ስለ ዘይውስኖ ፈጺሞም ርግጸኛታት ኣይኮኑን፣ {unknown} ኣብ ናይ ገዛእ ርእሶም ዓይነት ጥራይ ክፉታት እዮም። ሓደ መስመር ሓደ ፈተና ኣብ ሓደ ዓይነት እዩ።"
   },
   "tests.card.skip": "ኩነታት ምሕላፍ",
@@ -518,7 +654,11 @@
   "tests.run.none": "ምስራሕ የለን",
   "tests.run.failed": "እቶም ምስራሓት ክንበቡ ኣይከኣሉን: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "ኣብ ምስራሕ #{number} ካብ {n} መስመር {ran} ሰሪሑ፤ እቶም ካልኦት ደብዚዞም ኣለዉ።",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "ኣብ ምስራሕ #{number} ካብ {n} መስመራት {ran} ሰሪሖም፤ እቶም ካልኦት ደብዚዞም ኣለዉ።"
   },
   "tests.run.absent": "ኣብዚ ምስራሕ ኣይኮነን",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "ኣብ ሓድሽ ታብ ክፈት",
   "filter.all": "ኩሉ",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "ውሕዘት run_after: {n} ግደ፣ {edges} መላግቦታት ስርዓት",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "ውሕዘት run_after: {n} ግደታት፣ {edges} መላግቦታት ስርዓት"
   },
   "views.missing": "{files} ብዝተመርጸ ዕለት የለን። እዚ ርእይቶ ካብኡ የንብብ፣ ስለዚ ኣብ ክንዲ እቲ ኩነታት እቲ ናይ ስራሕ ቅዳሕ ምረኣየ።",
@@ -565,7 +717,11 @@
   "view.testsWith": "ፈተናታት · {view}",
   "range.all": "ኩሉ",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ፋይል የለን",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ፋይላት የለዉን"
   },
   "range.missingTitle": "{date} ቅድሚ እቲ ህሉው ስኬማ እዩ: ኣብኡ {files} የለን። ካብኡ ዘንብቡ ርእይቶታት ሃሰስ ተገይሮም ኣለዉ፣ ከመይሲ እንተዘይኮይኑ ነቲ ናይ ስራሕ ቅዳሕ ኣብ ትሕቲ ኣረጊት ዕለት ምረኣዩ።"

@@ -28,6 +28,7 @@
   "csp.reading": "O lenn meta/csp.yml pep roll…",
   "csp.progress": "CSP: {done} eus {total} roll",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} nemedenn d'ar reolenn dre ziouer, disklêriet gant {roles} roll.",
     "two": "{n} nemedenn d'ar reolenn dre ziouer, disklêriet gant {roles} roll.",
     "few": "{n} nemedenn d'ar reolenn dre ziouer, disklêriet gant {roles} roll.",
@@ -46,6 +47,7 @@
   "todos.failed": "N'en deus ket respontet ar melezour: {message}",
   "todos.capped": "N'eo listennet nemet ar re gentañ anezho.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} elfenn digor e {files} restr.",
     "two": "{n} elfenn digor e {files} restr.",
     "few": "{n} elfenn digor e {files} restr.",
@@ -67,6 +69,7 @@
   "updates.failed": "N'en deus ket respontet ar melezour: {message}",
   "updates.asked": "Goulennet d'an {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} diwar {total} skeudenn spilhennet he deus ur skritell nevesoc'h eus he stumm dezhi.",
     "two": "{n} diwar {total} skeudenn spilhennet he deus ur skritell nevesoc'h eus he stumm dezhi.",
     "few": "{n} diwar {total} skeudenn spilhennet he deus ur skritell nevesoc'h eus he stumm dezhi.",
@@ -156,6 +159,7 @@
   "status.scanning": "O furchal ar rolloù ...",
   "status.scanningAt": "O furchal ar rolloù d'an {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "O kargañ meta {n} rol ...",
     "two": "O kargañ meta {n} rol ...",
     "few": "O kargañ meta {n} rol ...",
@@ -169,6 +173,7 @@
   "commits.noMirror": "Melezour lec'hel ebet, neuze n'eus netra da lenn commitoù diwarnañ.",
   "commits.noSource": "Mammenn ebet merket. Dibabit ur skourr e lañser ar mammennoù a-is.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commit war {n} daveenn.",
     "two": "{commits} commit war {n} daveenn.",
     "few": "{commits} commit war {n} daveenn.",
@@ -176,6 +181,7 @@
     "other": "{commits} commit war {n} daveenn."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commit war {n} daveenn, kendeuzet diwar {rows} linenn peogwir e rann an daveennoù an hevelep istor.",
     "two": "{commits} commit war {n} daveenn, kendeuzet diwar {rows} linenn peogwir e rann an daveennoù an hevelep istor.",
     "few": "{commits} commit war {n} daveenn, kendeuzet diwar {rows} linenn peogwir e rann an daveennoù an hevelep istor.",
@@ -203,6 +209,7 @@
   "feed.noSource": "Mammenn ebet merket. Dibabit ur c'havlec'h e lañser ar mammennoù a-is.",
   "feed.noMirror": "Melezour lec'hel ebet, neuze n'eus roll mammennoù ebet da lenn.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} diwar {total} er prenestr-mañ, war {n} kavlec'h.",
     "two": "{inside} diwar {total} er prenestr-mañ, war {n} kavlec'h.",
     "few": "{inside} diwar {total} er prenestr-mañ, war {n} kavlec'h.",
@@ -213,6 +220,7 @@
   "feed.anError": "gant ur fazi",
   "loader.loading": "O kargañ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Freskadenn da-heul a-benn {n} eilenn",
     "two": "Freskadenn da-heul a-benn {n} eilenn",
     "few": "Freskadenn da-heul a-benn {n} eilenn",
@@ -220,6 +228,7 @@
     "other": "Freskadenn da-heul a-benn {n} eilenn"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Lammet eo bet ar freskadenn ziwezhañ evit espern kota GitHub; klask da-heul a-benn {n} eilenn",
     "two": "Lammet eo bet ar freskadenn ziwezhañ evit espern kota GitHub; klask da-heul a-benn {n} eilenn",
     "few": "Lammet eo bet ar freskadenn ziwezhañ evit espern kota GitHub; klask da-heul a-benn {n} eilenn",
@@ -232,6 +241,7 @@
   "loader.menu.all": "Pep erounezadur, bremañ",
   "loader.menu.interval": "Goulenn en-dro ent emgefreek",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "bep {n} eilenn",
     "two": "bep {n} eilenn",
     "few": "bep {n} eilenn",
@@ -239,6 +249,7 @@
     "other": "bep {n} eilenn"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "bep {n} munutenn",
     "two": "bep {n} munutenn",
     "few": "bep {n} munutenn",
@@ -251,6 +262,7 @@
   "loader.menu.page": "Adkargañ ar bajenn",
   "loader.overview.title": "O kargañ",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} o vont en-dro",
     "two": "{n} o vont en-dro",
     "few": "{n} o vont en-dro",
@@ -286,6 +298,7 @@
   "feed.filter.branch": "Skourr",
   "feed.filter.clear": "Skarzhañ ar siloù",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Chom a ra {n} goude ar siloù.",
     "two": "Chom a ra {n} goude ar siloù.",
     "few": "Chom a ra {n} goude ar siloù.",
@@ -312,6 +325,7 @@
   "warnings.level.warning": "kemenn-diwall",
   "warnings.level.notice": "notenn",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Dre {n} erounezadur: {failure} fazi, {warning} kemenn-diwall, {notice} notenn.",
     "two": "Dre {n} erounezadur: {failure} fazi, {warning} kemenn-diwall, {notice} notenn.",
     "few": "Dre {n} erounezadur: {failure} fazi, {warning} kemenn-diwall, {notice} notenn.",
@@ -319,6 +333,7 @@
     "other": "Dre {n} erounezadur: {failure} fazi, {warning} kemenn-diwall, {notice} notenn."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: lennet {done} war {n} labour.",
     "two": "{repo} {run}: lennet {done} war {n} labour.",
     "few": "{repo} {run}: lennet {done} war {n} labour.",
@@ -339,6 +354,7 @@
   "security.state.refused": "moned ebet",
   "security.state.failed": "c'hwitet",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} kavadenn digor e {n} kavlec'h. Ar stad a-vremañ int, neuze ne sell ket ar prenestr amzer outo.",
     "two": "{open} kavadenn digor e {n} kavlec'h. Ar stad a-vremañ int, neuze ne sell ket ar prenestr amzer outo.",
     "few": "{open} kavadenn digor e {n} kavlec'h. Ar stad a-vremañ int, neuze ne sell ket ar prenestr amzer outo.",
@@ -371,6 +387,7 @@
   "fork.refusedExhausted": "N'en deus ket GitHub goulennoù ken evit an eur-mañ, neuze n'eus bet tresset linenn skourr ebet. Klok eo rouedad ar forkoù a-us. Ouzhpennit ur jedouer er banell sil, pe diweredekait linennoù ar skourroù er banell neuz evit dispign ar budjed war ar rouedad hepken.",
   "fork.refusedOther": "Respontet en deus GitHub {status} evit istorioù ar commitoù, neuze n'eus bet tresset linenn skourr ebet. Klok eo rouedad ar forkoù a-us.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} diwar {n} tikedenn lakaet.",
     "two": "{placed} diwar {n} tikedenn lakaet.",
     "few": "{placed} diwar {n} tikedenn lakaet.",
@@ -383,6 +400,7 @@
   "fork.axisWhole": "{axis}. Digorit ur c'havlec'h evit tresañ e hentoù commitoù hag e gendeuzadennoù; neuze e strizh an ahel d'an istor-se.",
   "forks.reading": "O lenn {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork eeun eus {repo}.",
     "two": "{n} fork eeun eus {repo}.",
     "few": "{n} fork eeun eus {repo}.",
@@ -390,6 +408,7 @@
     "other": "{n} fork eeun eus {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} anezho a zo forket en-dro; digorit anezhañ evit mont donoc'h.",
     "two": "{n} anezho a zo forket en-dro; digorit unan evit mont donoc'h.",
     "few": "{n} anezho a zo forket en-dro; digorit unan evit mont donoc'h.",
@@ -412,6 +431,7 @@
   "matrix.sortAsc": "Rummañ war-gresk",
   "matrix.sortDesc": "Rummañ war-zigresk",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Dispakañ e {n} bann boutin",
     "two": "Dispakañ e {n} bann boutin",
     "few": "Dispakañ e {n} bann boutin",
@@ -427,6 +447,7 @@
   "matrix.constant": "digemm",
   "matrix.constantTitle": "An hevelep talvoud en deus pep rol amañ",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} linenn",
     "two": "{n} linenn",
     "few": "{n} linenn",
@@ -434,6 +455,7 @@
     "other": "{n} linenn"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} diwar {total} linenn",
     "two": "{n} diwar {total} linenn",
     "few": "{n} diwar {total} linenn",
@@ -441,6 +463,7 @@
     "other": "{n} diwar {total} linenn"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} diwar {all} bann.",
     "two": "{n} diwar {all} bann.",
     "few": "{n} diwar {all} bann.",
@@ -449,6 +472,7 @@
   },
   "matrix.noteHelp": "Klikit war un talbenn evit rummañ, pennlizherenn+klik evit rummañ hervez meur a hini; riklit anezhañ evit e zilec'hiañ, riklit e vevenn evit e ledanaat; klikit war un talvoud evit e lenn penn-da-benn, klikit war ur rol evit spilhennañ e gartenn.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Dispakañ {id} en e {n} alc'hwez boutin",
     "two": "Dispakañ {id} en e {n} alc'hwez boutin",
     "few": "Dispakañ {id} en e {n} alc'hwez boutin",
@@ -456,6 +480,7 @@
     "other": "Dispakañ {id} en e {n} alc'hwez boutin"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} diwar {n} linenn o deus un talvoud",
     "two": "{filled} diwar {n} linenn o deus un talvoud",
     "few": "{filled} diwar {n} linenn o deus un talvoud",
@@ -502,6 +527,7 @@
   "resources.title": "Danvezioù",
   "resources.toggleTitle": "mem, stokañ ha pids a vez sammet war ar servijoù, cpu eo ar muiañ. Klikit evit o dispartiañ dre servij.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} servij",
     "two": "{n} servij",
     "few": "{n} servij",
@@ -509,6 +535,7 @@
     "other": "{n} servij"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} adstumm eus {roles} rol. Un ere na gont nemet el lec'h ma vez gweredekaet gant an adstumm, neuze ul linenn a ziskouez ar pezh a vez lakaet e pleustr gant an adstumm-se.",
     "two": "{n} adstumm eus {roles} rol. Un ere na gont nemet el lec'h ma vez gweredekaet gant an adstumm, neuze ul linenn a ziskouez ar pezh a vez lakaet e pleustr gant an adstumm-se.",
     "few": "{n} adstumm eus {roles} rol. Un ere na gont nemet el lec'h ma vez gweredekaet gant an adstumm, neuze ul linenn a ziskouez ar pezh a vez lakaet e pleustr gant an adstumm-se.",
@@ -516,6 +543,7 @@
     "other": "{n} adstumm eus {roles} rol. Un ere na gont nemet el lec'h ma vez gweredekaet gant an adstumm, neuze ul linenn a ziskouez ar pezh a vez lakaet e pleustr gant an adstumm-se."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} ere etre {roles} rol.",
     "two": "{n} ere etre {roles} rol.",
     "few": "{n} ere etre {roles} rol.",
@@ -549,6 +577,7 @@
   "tests.code.run": "erounezadur",
   "tests.code.reading": "O lenn an heuliad…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} restr gant {cases} degouezh.",
     "two": "{n} restr gant {cases} degouezh.",
     "few": "{n} restr gant {cases} degouezh.",
@@ -556,6 +585,7 @@
     "other": "{n} restr gant {cases} degouezh."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "An erounezadur {run} en deus danevellet war {n} anezho.",
     "two": "An erounezadur {run} en deus danevellet war {n} anezho.",
     "few": "An erounezadur {run} en deus danevellet war {n} anezho.",
@@ -572,6 +602,7 @@
   "tests.gates.unknown": "marteze en adstumm-mañ",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ebet: staliit default.env checkout core (INFINITO_ENV_FILE) evit rummañ hervez urzh al lakaat e pleustr.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Urzh CI tennet amañ eus {n} linenn dizoloet, dre INFINITO_DISCOVERY_SORT. Pa vez par, anv ar rol a ziviz: alc'hwez diwezhañ ar spec-se a zo un nonce a vez tennet gant core e pep erounezadur, ha netra ne c'hall e adober.",
     "two": "Urzh CI tennet amañ eus {n} linenn dizoloet, dre INFINITO_DISCOVERY_SORT. Pa vez par, anv ar rol a ziviz: alc'hwez diwezhañ ar spec-se a zo un nonce a vez tennet gant core e pep erounezadur, ha netra ne c'hall e adober.",
     "few": "Urzh CI tennet amañ eus {n} linenn dizoloet, dre INFINITO_DISCOVERY_SORT. Pa vez par, anv ar rol a ziviz: alc'hwez diwezhañ ar spec-se a zo un nonce a vez tennet gant core e pep erounezadur, ha netra ne c'hall e adober.",
@@ -579,6 +610,7 @@
     "other": "Urzh CI tennet amañ eus {n} linenn dizoloet, dre INFINITO_DISCOVERY_SORT. Pa vez par, anv ar rol a ziviz: alc'hwez diwezhañ ar spec-se a zo un nonce a vez tennet gant core e pep erounezadur, ha netra ne c'hall e adober."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "O tiskouez an {n} linenn gant an dor {gate}.",
     "two": "O tiskouez an {n} linenn gant an dor {gate}.",
     "few": "O tiskouez an {n} linenn gant an dor {gate}.",
@@ -586,6 +618,7 @@
     "other": "O tiskouez an {n} linenn gant an dor {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} erounezadur CLI war {roles} rol. Ul linenn a zo un erounezadur eus files/test/test.sh ar rol goude ma'z eo bet lakaet an adstumm-se e pleustr. Ne ziskleir an amprouennoù CLI banniel <NAME>_SERVICE_ENABLED ebet, neuze servij ebet ne ziweredeka anezho; ar bann env a rolla ar pezh a ziskleir ar rol e gwirionez.",
     "two": "{n} erounezadur CLI war {roles} rol. Ul linenn a zo un erounezadur eus files/test/test.sh ar rol goude ma'z eo bet lakaet an adstumm-se e pleustr. Ne ziskleir an amprouennoù CLI banniel <NAME>_SERVICE_ENABLED ebet, neuze servij ebet ne ziweredeka anezho; ar bann env a rolla ar pezh a ziskleir ar rol e gwirionez.",
     "few": "{n} erounezadur CLI war {roles} rol. Ul linenn a zo un erounezadur eus files/test/test.sh ar rol goude ma'z eo bet lakaet an adstumm-se e pleustr. Ne ziskleir an amprouennoù CLI banniel <NAME>_SERVICE_ENABLED ebet, neuze servij ebet ne ziweredeka anezho; ar bann env a rolla ar pezh a ziskleir ar rol e gwirionez.",
@@ -593,6 +626,7 @@
     "other": "{n} erounezadur CLI war {roles} rol. Ul linenn a zo un erounezadur eus files/test/test.sh ar rol goude ma'z eo bet lakaet an adstumm-se e pleustr. Ne ziskleir an amprouennoù CLI banniel <NAME>_SERVICE_ENABLED ebet, neuze servij ebet ne ziweredeka anezho; ar bann env a rolla ar pezh a ziskleir ar rol e gwirionez."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} erounezadur amprouenn war {roles} rol. {runs} a ya en-dro. {never} ne ya morse en-dro peogwir eo diweredekaet un dor e pep adstumm, {skipped} a vez lammet en o adstumm dezho hepken. {always} n'int morse sur peogwir adstumm ebet ne ziviz o dor, {unknown} a zo digor en o adstumm dezho hepken. Ul linenn a zo un amprouenn en un adstumm.",
     "two": "{n} erounezadur amprouenn war {roles} rol. {runs} a ya en-dro. {never} ne ya morse en-dro peogwir eo diweredekaet un dor e pep adstumm, {skipped} a vez lammet en o adstumm dezho hepken. {always} n'int morse sur peogwir adstumm ebet ne ziviz o dor, {unknown} a zo digor en o adstumm dezho hepken. Ul linenn a zo un amprouenn en un adstumm.",
     "few": "{n} erounezadur amprouenn war {roles} rol. {runs} a ya en-dro. {never} ne ya morse en-dro peogwir eo diweredekaet un dor e pep adstumm, {skipped} a vez lammet en o adstumm dezho hepken. {always} n'int morse sur peogwir adstumm ebet ne ziviz o dor, {unknown} a zo digor en o adstumm dezho hepken. Ul linenn a zo un amprouenn en un adstumm.",
@@ -620,6 +654,7 @@
   "tests.run.none": "erounezadur ebet",
   "tests.run.failed": "N'haller ket lenn an erounezadurioù: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} diwar {n} linenn a zo aet en-dro en erounezadur #{number}; teñvalaet eo ar re all.",
     "two": "{ran} diwar {n} linenn a zo aet en-dro en erounezadur #{number}; teñvalaet eo ar re all.",
     "few": "{ran} diwar {n} linenn a zo aet en-dro en erounezadur #{number}; teñvalaet eo ar re all.",
@@ -643,6 +678,7 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
@@ -650,6 +686,7 @@
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
     "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
@@ -668,6 +705,7 @@
   "tests.viewer.open": "Digeriñ en un ivinell nevez",
   "filter.all": "an holl",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "lanv run_after: {n} rol, {edges} liamm urzh",
     "two": "lanv run_after: {n} rol, {edges} liamm urzh",
     "few": "lanv run_after: {n} rol, {edges} liamm urzh",
@@ -679,6 +717,7 @@
   "view.testsWith": "Amprouennoù · {view}",
   "range.all": "an holl",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} restr a vank",
     "two": "⚠ {n} restr a vank",
     "few": "⚠ {n} restr a vank",

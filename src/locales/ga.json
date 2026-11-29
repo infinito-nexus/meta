@@ -28,6 +28,7 @@
   "csp.reading": "Ag léamh meta/csp.yml gach róil…",
   "csp.progress": "CSP: {done} as {total} ról",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} eisceacht ón mbeartas réamhshocraithe, dearbhaithe ag {roles} ról.",
     "two": "{n} eisceacht ón mbeartas réamhshocraithe, dearbhaithe ag {roles} ról.",
     "few": "{n} eisceacht ón mbeartas réamhshocraithe, dearbhaithe ag {roles} ról.",
@@ -46,6 +47,7 @@
   "todos.failed": "Níor fhreagair an scáthán: {message}",
   "todos.capped": "Níl liostaithe ach na cinn is túisce.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} mhír oscailte i {files} comhad.",
     "two": "{n} mhír oscailte i {files} comhad.",
     "few": "{n} mhír oscailte i {files} comhad.",
@@ -67,6 +69,7 @@
   "updates.failed": "Níor fhreagair an scáthán: {message}",
   "updates.asked": "Fiafraithe ar {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Tá clib níos nuaí dá cruth féin ag {n} as {total} íomhá phionnáilte.",
     "two": "Tá clib níos nuaí dá cruth féin ag {n} as {total} íomhá phionnáilte.",
     "few": "Tá clib níos nuaí dá cruth féin ag {n} as {total} íomhá phionnáilte.",
@@ -156,6 +159,7 @@
   "status.scanning": "Róil á scanadh ...",
   "status.scanningAt": "Róil á scanadh ag {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Meiteashonraí {n} ról á lódáil ...",
     "two": "Meiteashonraí {n} ról á lódáil ...",
     "few": "Meiteashonraí {n} ról á lódáil ...",
@@ -169,6 +173,7 @@
   "commits.noMirror": "Níl scáthán áitiúil ann, mar sin níl aon áit le tiomantais a léamh uaidh.",
   "commits.noSource": "Níl foinse ar bith roghnaithe. Roghnaigh brainse sa roghchlár foinsí thíos.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} tiomantas thar {n} tagairt.",
     "two": "{commits} tiomantas thar {n} thagairt.",
     "few": "{commits} tiomantas thar {n} thagairt.",
@@ -176,6 +181,7 @@
     "other": "{commits} tiomantas thar {n} tagairt."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} tiomantas thar {n} tagairt, cumasctha ó {rows} ró mar go roinneann na tagairtí stair.",
     "two": "{commits} tiomantas thar {n} thagairt, cumasctha ó {rows} ró mar go roinneann na tagairtí stair.",
     "few": "{commits} tiomantas thar {n} thagairt, cumasctha ó {rows} ró mar go roinneann na tagairtí stair.",
@@ -203,6 +209,7 @@
   "feed.noSource": "Níl foinse ar bith roghnaithe. Roghnaigh stóras sa roghchlár foinsí thíos.",
   "feed.noMirror": "Níl scáthán áitiúil ann, mar sin níl liosta foinsí le léamh.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} as {total} san fhuinneog seo, thar {n} stóras.",
     "two": "{inside} as {total} san fhuinneog seo, thar {n} stóras.",
     "few": "{inside} as {total} san fhuinneog seo, thar {n} stóras.",
@@ -213,6 +220,7 @@
   "feed.anError": "le hearráid",
   "loader.loading": "Á lódáil …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "An chéad athnuachan eile i gceann {n} soicind",
     "two": "An chéad athnuachan eile i gceann {n} shoicind",
     "few": "An chéad athnuachan eile i gceann {n} shoicind",
@@ -220,6 +228,7 @@
     "other": "An chéad athnuachan eile i gceann {n} soicind"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Scipeáladh an athnuachan dheireanach chun cuóta GitHub a spáráil; an chéad iarracht eile i gceann {n} soicind",
     "two": "Scipeáladh an athnuachan dheireanach chun cuóta GitHub a spáráil; an chéad iarracht eile i gceann {n} shoicind",
     "few": "Scipeáladh an athnuachan dheireanach chun cuóta GitHub a spáráil; an chéad iarracht eile i gceann {n} shoicind",
@@ -232,6 +241,7 @@
   "loader.menu.all": "Gach rith, anois",
   "loader.menu.interval": "Fiafraigh arís go huathoibríoch",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "gach {n} soicind",
     "two": "gach {n} shoicind",
     "few": "gach {n} shoicind",
@@ -239,6 +249,7 @@
     "other": "gach {n} soicind"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "gach {n} nóiméad",
     "two": "gach {n} nóiméad",
     "few": "gach {n} nóiméad",
@@ -251,6 +262,7 @@
   "loader.menu.page": "Athlódáil an leathanach",
   "loader.overview.title": "Á lódáil",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ar siúl",
     "two": "{n} ar siúl",
     "few": "{n} ar siúl",
@@ -286,6 +298,7 @@
   "feed.filter.branch": "Brainse",
   "feed.filter.clear": "Glan na scagairí",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Tá {n} fágtha tar éis na scagairí.",
     "two": "Tá {n} fágtha tar éis na scagairí.",
     "few": "Tá {n} fágtha tar éis na scagairí.",
@@ -312,6 +325,7 @@
   "warnings.level.warning": "rabhadh",
   "warnings.level.notice": "nóta",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Thar {n} rith: {failure} earráid, {warning} rabhadh, {notice} nóta.",
     "two": "Thar {n} rith: {failure} earráid, {warning} rabhadh, {notice} nóta.",
     "few": "Thar {n} rith: {failure} earráid, {warning} rabhadh, {notice} nóta.",
@@ -319,6 +333,7 @@
     "other": "Thar {n} rith: {failure} earráid, {warning} rabhadh, {notice} nóta."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: léadh {done} as {n} jab.",
     "two": "{repo} {run}: léadh {done} as {n} jab.",
     "few": "{repo} {run}: léadh {done} as {n} jab.",
@@ -339,6 +354,7 @@
   "security.state.refused": "gan rochtain",
   "security.state.failed": "theip air",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} toradh oscailte i {n} stóras. Is é seo an staid reatha, mar sin ní bhaineann an fhuinneog ama leo.",
     "two": "{open} toradh oscailte i {n} stóras. Is é seo an staid reatha, mar sin ní bhaineann an fhuinneog ama leo.",
     "few": "{open} toradh oscailte i {n} stóras. Is é seo an staid reatha, mar sin ní bhaineann an fhuinneog ama leo.",
@@ -371,6 +387,7 @@
   "fork.refusedExhausted": "Tá GitHub as iarratais don uair seo, mar sin níorbh fhéidir línte brainse a tharraingt. Tá líonra na bhforc thuas iomlán. Cuir comhartha leis sa phainéal scagaire, nó múch na línte brainse sa phainéal dearaidh chun an buiséad a chaitheamh ar an líonra amháin.",
   "fork.refusedOther": "D'fhreagair GitHub {status} do stair na dtiomantas, mar sin níorbh fhéidir línte brainse a tharraingt. Tá líonra na bhforc thuas iomlán.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Cuireadh {placed} as {n} chlib.",
     "two": "Cuireadh {placed} as {n} chlib.",
     "few": "Cuireadh {placed} as {n} chlib.",
@@ -383,6 +400,7 @@
   "fork.axisWhole": "{axis}. Oscail stóras chun a lánaí tiomantas agus a chumaisc a tharraingt; cúngaíonn an ais ansin go dtí an stair sin.",
   "forks.reading": "{repo} á léamh …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fhorc díreach de {repo}.",
     "two": "{n} fhorc dhíreacha de {repo}.",
     "few": "{n} fhorc dhíreacha de {repo}.",
@@ -390,6 +408,7 @@
     "other": "{n} forc dhíreacha de {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Tá {n} acu forcáilte arís; oscail é chun dul níos doimhne.",
     "two": "Tá {n} acu forcáilte arís; oscail ceann acu chun dul níos doimhne.",
     "few": "Tá {n} acu forcáilte arís; oscail ceann acu chun dul níos doimhne.",
@@ -412,6 +431,7 @@
   "matrix.sortAsc": "Sórtáil in ord ardaitheach",
   "matrix.sortDesc": "Sórtáil in ord íslitheach",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Leathnaigh go {n} cholún coiteann",
     "two": "Leathnaigh go {n} cholún choiteanna",
     "few": "Leathnaigh go {n} cholún choiteanna",
@@ -427,6 +447,7 @@
   "matrix.constant": "tairiseach",
   "matrix.constantTitle": "Tá an luach céanna ag gach ról anseo",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ró",
     "two": "{n} ró",
     "few": "{n} ró",
@@ -434,6 +455,7 @@
     "other": "{n} ró"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} as {total} ró",
     "two": "{n} as {total} ró",
     "few": "{n} as {total} ró",
@@ -441,6 +463,7 @@
     "other": "{n} as {total} ró"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} as {all} colún.",
     "two": "{n} as {all} colún.",
     "few": "{n} as {all} colún.",
@@ -449,6 +472,7 @@
   },
   "matrix.noteHelp": "Cliceáil ceannteideal chun sórtáil, shift-chliceáil chun sórtáil de réir níos mó ná ceann amháin; tarraing é chun é a bhogadh, tarraing a imeall chun é a leathnú; cliceáil luach chun é ar fad a léamh, cliceáil ról chun a chárta a phionnáil.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Leathnaigh {id} go dtí a {n} eochair choiteann",
     "two": "Leathnaigh {id} go dtí a {n} eochair choiteanna",
     "few": "Leathnaigh {id} go dtí a {n} eochair choiteanna",
@@ -456,6 +480,7 @@
     "other": "Leathnaigh {id} go dtí a {n} eochair choiteanna"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Tá luach ag {filled} as {n} ró",
     "two": "Tá luach ag {filled} as {n} ró",
     "few": "Tá luach ag {filled} as {n} ró",
@@ -494,7 +519,7 @@
   "card.homepage": "Leathanach baile",
   "card.watchOnSite": "Féach ar an suíomh",
   "card.video": "Físeán",
-  "resources.cpu": "LAP",
+  "resources.cpu": "CPU",
   "resources.memRes": "Cuimhne áirithe",
   "resources.memLimit": "Teorainn chuimhne",
   "resources.storage": "Stóráil",
@@ -502,6 +527,7 @@
   "resources.title": "Acmhainní",
   "resources.toggleTitle": "Suimítear cuimhne, stóráil agus PIDanna thar na seirbhísí, is é an t-uasmhéid atá sa LAP. Cliceáil chun iad a mhiondealú de réir seirbhíse.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} seirbhís",
     "two": "{n} sheirbhís",
     "few": "{n} sheirbhís",
@@ -509,6 +535,7 @@
     "other": "{n} seirbhís"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} mhalairt de {roles} ról. Ní áirítear nasc ach sa chás go gcumasaíonn an mhalairt é, mar sin taispeánann ró an méid a imlonnaíonn an mhalairt sin.",
     "two": "{n} mhalairt de {roles} ról. Ní áirítear nasc ach sa chás go gcumasaíonn an mhalairt é, mar sin taispeánann ró an méid a imlonnaíonn an mhalairt sin.",
     "few": "{n} mhalairt de {roles} ról. Ní áirítear nasc ach sa chás go gcumasaíonn an mhalairt é, mar sin taispeánann ró an méid a imlonnaíonn an mhalairt sin.",
@@ -516,6 +543,7 @@
     "other": "{n} malairt de {roles} ról. Ní áirítear nasc ach sa chás go gcumasaíonn an mhalairt é, mar sin taispeánann ró an méid a imlonnaíonn an mhalairt sin."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} nasc thar {roles} ról.",
     "two": "{n} nasc thar {roles} ról.",
     "few": "{n} nasc thar {roles} ról.",
@@ -549,6 +577,7 @@
   "tests.code.run": "rith",
   "tests.code.reading": "An tsraith á léamh…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} chomhad le {cases} cás.",
     "two": "{n} chomhad le {cases} cás.",
     "few": "{n} chomhad le {cases} cás.",
@@ -556,6 +585,7 @@
     "other": "{n} comhad le {cases} cás."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Thuairiscigh rith {run} ar {n} díobh.",
     "two": "Thuairiscigh rith {run} ar {n} díobh.",
     "few": "Thuairiscigh rith {run} ar {n} díobh.",
@@ -572,6 +602,7 @@
   "tests.gates.unknown": "b'fhéidir sa mhalairt seo",
   "tests.note.noSort": "Níl INFINITO_DISCOVERY_SORT ann: feistigh default.env de sheiceáil amach core (INFINITO_ENV_FILE) chun sórtáil de réir an oird imlonnaithe.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Ord CI díorthaithe anseo ó {n} ró aimsithe, de réir INFINITO_DISCOVERY_SORT. Réitítear comhionannais le hainm an róil: is nonce í an eochair dheireanach den tsonraíocht sin a tharraingíonn core in aghaidh an reatha, rud nach féidir le haon rud a atáirgeadh.",
     "two": "Ord CI díorthaithe anseo ó {n} ró aimsithe, de réir INFINITO_DISCOVERY_SORT. Réitítear comhionannais le hainm an róil: is nonce í an eochair dheireanach den tsonraíocht sin a tharraingíonn core in aghaidh an reatha, rud nach féidir le haon rud a atáirgeadh.",
     "few": "Ord CI díorthaithe anseo ó {n} ró aimsithe, de réir INFINITO_DISCOVERY_SORT. Réitítear comhionannais le hainm an róil: is nonce í an eochair dheireanach den tsonraíocht sin a tharraingíonn core in aghaidh an reatha, rud nach féidir le haon rud a atáirgeadh.",
@@ -579,6 +610,7 @@
     "other": "Ord CI díorthaithe anseo ó {n} ró aimsithe, de réir INFINITO_DISCOVERY_SORT. Réitítear comhionannais le hainm an róil: is nonce í an eochair dheireanach den tsonraíocht sin a tharraingíonn core in aghaidh an reatha, rud nach féidir le haon rud a atáirgeadh."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ag taispeáint an {n} ró le geata {gate}.",
     "two": "Ag taispeáint an {n} ró le geata {gate}.",
     "few": "Ag taispeáint na {n} ró le geata {gate}.",
@@ -586,6 +618,7 @@
     "other": "Ag taispeáint na {n} ró le geata {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} rith CLI thar {roles} ról. Is ionann ró amháin agus rith amháin de files/test/test.sh an róil tar éis don mhalairt sin imlonnú. Ní fhógraíonn tástálacha CLI bratacha <NAME>_SERVICE_ENABLED, mar sin ní mhúchann seirbhís ar bith iad; liostaíonn an colún env a bhfógraíonn an ról.",
     "two": "{n} rith CLI thar {roles} ról. Is ionann ró amháin agus rith amháin de files/test/test.sh an róil tar éis don mhalairt sin imlonnú. Ní fhógraíonn tástálacha CLI bratacha <NAME>_SERVICE_ENABLED, mar sin ní mhúchann seirbhís ar bith iad; liostaíonn an colún env a bhfógraíonn an ról.",
     "few": "{n} rith CLI thar {roles} ról. Is ionann ró amháin agus rith amháin de files/test/test.sh an róil tar éis don mhalairt sin imlonnú. Ní fhógraíonn tástálacha CLI bratacha <NAME>_SERVICE_ENABLED, mar sin ní mhúchann seirbhís ar bith iad; liostaíonn an colún env a bhfógraíonn an ról.",
@@ -593,6 +626,7 @@
     "other": "{n} rith CLI thar {roles} ról. Is ionann ró amháin agus rith amháin de files/test/test.sh an róil tar éis don mhalairt sin imlonnú. Ní fhógraíonn tástálacha CLI bratacha <NAME>_SERVICE_ENABLED, mar sin ní mhúchann seirbhís ar bith iad; liostaíonn an colún env a bhfógraíonn an ról."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} rith tástála thar {roles} ról. Ritheann: {runs}. Ní ritheann riamh toisc go bhfuil geata as i ngach malairt: {never}; scipeáilte ina malairt féin amháin: {skipped}. Ní cinnte riamh toisc nach socraíonn malairt ar bith a ngeata: {always}; oscailte ina malairt féin amháin: {unknown}. Is ionann ró agus tástáil amháin i malairt amháin.",
     "two": "{n} rith tástála thar {roles} ról. Ritheann: {runs}. Ní ritheann riamh toisc go bhfuil geata as i ngach malairt: {never}; scipeáilte ina malairt féin amháin: {skipped}. Ní cinnte riamh toisc nach socraíonn malairt ar bith a ngeata: {always}; oscailte ina malairt féin amháin: {unknown}. Is ionann ró agus tástáil amháin i malairt amháin.",
     "few": "{n} rith tástála thar {roles} ról. Ritheann: {runs}. Ní ritheann riamh toisc go bhfuil geata as i ngach malairt: {never}; scipeáilte ina malairt féin amháin: {skipped}. Ní cinnte riamh toisc nach socraíonn malairt ar bith a ngeata: {always}; oscailte ina malairt féin amháin: {unknown}. Is ionann ró agus tástáil amháin i malairt amháin.",
@@ -620,6 +654,7 @@
   "tests.run.none": "gan rith",
   "tests.run.failed": "Níorbh fhéidir na rití a léamh: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Ritheadh {ran} as {n} ró i rith #{number}; tá an chuid eile maolaithe.",
     "two": "Ritheadh {ran} as {n} ró i rith #{number}; tá an chuid eile maolaithe.",
     "few": "Ritheadh {ran} as {n} ró i rith #{number}; tá an chuid eile maolaithe.",
@@ -643,6 +678,7 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
@@ -650,6 +686,7 @@
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
     "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
@@ -668,6 +705,7 @@
   "tests.viewer.open": "Oscail i gcluaisín nua",
   "filter.all": "gach ceann",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "sreabhadh run_after: {n} ról, {edges} imeall oird",
     "two": "sreabhadh run_after: {n} ról, {edges} imeall oird",
     "few": "sreabhadh run_after: {n} ról, {edges} imeall oird",
@@ -679,6 +717,7 @@
   "view.testsWith": "Tástálacha · {view}",
   "range.all": "gach ceann",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} chomhad ar iarraidh",
     "two": "⚠ {n} chomhad ar iarraidh",
     "few": "⚠ {n} chomhad ar iarraidh",

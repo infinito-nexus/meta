@@ -28,7 +28,11 @@
   "csp.reading": "Kutanga meta/csp.yml wa mwingilo ne mwingilo …",
   "csp.progress": "CSP: {done} pa {total} mingilo",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Kishile {n} ku mbila ya kibangidilo, mingilo {roles} yasapula.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Bishile {n} ku mbila ya kibangidilo, mingilo {roles} yasapula."
   },
   "todos.column.kind": "Kilombolwa",
@@ -43,7 +47,11 @@
   "todos.failed": "Kimweneno kekyalondolwelepo: {message}",
   "todos.capped": "Bya kubangila bitupu byo bitelwe.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Kintu {n} kishile mu mafwele {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Bintu {n} bishile mu mafwele {files}."
   },
   "updates.column.state": "Muswelo",
@@ -61,7 +69,11 @@
   "updates.failed": "Kimweneno kekyalondolwelepo: {message}",
   "updates.asked": "Kyaipangulwa pa {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} mu bifwatulo {total} bikwatyibwe bidi na tag kipya kya muswelo wabo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} mu bifwatulo {total} bikwatyibwe bidi na tag kipya kya muswelo wabo."
   },
   "panel.filter": "Kisenselo",
@@ -147,7 +159,11 @@
   "status.scanning": "Kutala mingilo ...",
   "status.scanningAt": "Kutala mingilo pa {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Kuleta meta ya mwingilo {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Kuleta meta ya mingilo {n} ..."
   },
   "status.loadingProgress": "Kuleta meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Kekudipo kimweneno kya pano, penepo kekudipo kya kutangila'mo makomiti.",
   "commits.noSource": "Kekudipo nshiji itongwe. Tonga musampi mu menu ya nshiji munshi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Makomiti {commits} mu referansi {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Makomiti {commits} mu referansi {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Makomiti {commits} mu referansi {n}, abungibwe kufuma ku milongo {rows} mwanda referansi yabapanga bishima bya kala bimo.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Makomiti {commits} mu referansi {n}, abungibwe kufuma ku milongo {rows} mwanda referansi yabapanga bishima bya kala bimo."
   },
   "commits.column.date": "Difuku",
@@ -185,18 +209,30 @@
   "feed.noSource": "Kekudipo nshiji itongwe. Tonga kilamino mu menu ya nshiji munshi.",
   "feed.noMirror": "Kekudipo kimweneno kya pano, penepo kekudipo mulongo wa nshiji wa kutanga.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} pa {total} mu uno fenetele, mu kilamino {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} pa {total} mu uno fenetele, mu bilamino {n}."
   },
   "feed.failed": "GitHub yalondolola {status}.",
   "feed.anError": "na kilubo",
   "loader.loading": "Kuleta …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Kuleta monka kukwabo mu sekunda {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Kuleta monka kukwabo mu bisekunda {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Kuleta monka kwa mfulo kwapitwa mwanda wa kulama bipangulwa bya GitHub; kweseka kukwabo mu sekunda {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Kuleta monka kwa mfulo kwapitwa mwanda wa kulama bipangulwa bya GitHub; kweseka kukwabo mu bisekunda {n}"
   },
   "loader.menu.hint": "kanda ku lulyo mwanda wa kutonga muswelo wa kuleta monka",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Kwendeja konso, pano",
   "loader.menu.interval": "Kwipangula monka abe bunka",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "pa sekunda {n} yonso",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "pa bisekunda {n} byonso"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "pa minite {n} yonso",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "pa baminite {n} bonso"
   },
   "loader.menu.off": "nansha dimo",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Leta monka paje",
   "loader.overview.title": "Kuleta",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ukidi kwendeja",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} bikidi kwendeja"
   },
   "loader.overview.none": "Kintu nansha kimo kekyaletwapo.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Musampi",
   "feed.filter.clear": "Katula bisenselo",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Kwendeja {n} kushele panyuma pa bisenselo.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Kwendeja {n} kushele panyuma pa bisenselo."
   },
   "security.source.advisories": "Malombolo",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "kidyumu",
   "warnings.level.notice": "kiyukija",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Mu kwendeja {n}: bilubo {failure}, bidyumu {warning}, biyukija {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Mu kwendeja {n}: bilubo {failure}, bidyumu {warning}, biyukija {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} pa mwingilo {n} watangwa.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} pa mingilo {n} yatangwa."
   },
   "warnings.noRun": "Kutupu musampi wa yisungwile udi na kwendeja kwa mwendelo wa mwingilo.",
@@ -294,7 +354,11 @@
   "security.state.refused": "kutupu kutwela",
   "security.state.failed": "kwakankalwa",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Bintu {open} bikisambilwe mu kilamino {n}. I mwikadilo wa pano, o mwanda kitatyi kekitalwapo.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Bintu {open} bikisambilwe mu bilamino {n}. I mwikadilo wa pano, o mwanda kitatyi kekitalwapo."
   },
   "security.withheld": "Seva uno keusomwenapo tokeni yandi ku makanya a Dependabot, a kutala kode ne a kutala bya mfyamo, mwanda muntu yense ukatala wadi ukamona'o; ku kifuko, bubalo bonso bulonda ku GitHub. Seva wa bunka ubwanya kutūla {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ibapwa bipangulwa mu ino ola, penepo kekudipo milongo ya misampi yafundilwe. Buluñani bwa mafoko bwa peulu i bupwidile. Bweja tokeni mu paneli ya kisenselo, nansha jimya milongo ya misampi mu paneli ya mpangilo pa kwingidija bipangulwa ku buluñani bunka.",
   "fork.refusedOther": "GitHub yalondolola {status} pa bishima bya makomiti, penepo kekudipo milongo ya misampi yafundilwe. Buluñani bwa mafoko bwa peulu i bupwidile.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Tagi {placed} pa {n} ibabikwa.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Matagi {placed} pa {n} abikwa."
   },
   "fork.tagsOrphaned": "Tagi keidipo na difuku, penepo mikwabo yonso yadi ya kufutyija kwipangula kumo kumo, kadi bipangulwa bishele bya ola kebingidijibwangapo mu uno mwanda.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Shitula kilamino pa kufunda miseba ya makomiti ne kubungakana kwayo; mulongo mukatampe upwa kukepa kufika ku bino bishima.",
   "forks.reading": "Kutanga {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Foko {n} ya tuto ya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Mafoko {n} a tuto a {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} mu ayo yafokwa monka; ishitule pa kwenda mu bundu.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} mu ayo afokwa monka; shitula umo pa kwenda mu bundu."
   },
   "forks.leaves": "kekudipo nansha umo mu ayo wafokwa monka, penepo buno bo buluñani bonso.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Longa na kutamba ku kinini",
   "matrix.sortDesc": "Longa na kutamba ku kikatampe",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Tambulula ikale kolone {n} idi bunji",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Tambulula ikale makolone {n} adi bunji"
   },
   "matrix.unfoldAll": "Tambulula onso {n} ({rare} keadipo bunji)",
@@ -367,24 +447,44 @@
   "matrix.constant": "keishintulukangapo",
   "matrix.constantTitle": "Mwingilo onso udi na buleme bumo pano",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "mulongo {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "milongo {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} pa milongo {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} pa milongo {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} pa makolone {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} pa makolone {all}."
   },
   "matrix.noteHelp": "Kanda mutwe pa kulonga, shift-kanda pa kulonga kupita'po umo; ukoke pa kuusuntula, koka mukalo wao pa kuutamija; kanda buleme pa kubutanga bonso, kanda mwingilo pa kukwata kalata kao.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Tambulula {id} ikale kishiko {n} kyayo kidi bunji",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Tambulula {id} ikale bishiko {n} byayo bidi bunji"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} pa milongo {n} idi na buleme",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} pa milongo {n} idi na buleme"
   },
   "matrix.columnMenu": "Menu ya kolone",
@@ -427,15 +527,27 @@
   "resources.title": "Bupeta",
   "resources.toggleTitle": "mem, kulama ne pids byabungibwe mu bukwashi bonso, cpu i buleme bukatampe. Kanda pa kubyabanya ku bukwashi bumo bumo.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "bukwashi {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "bukwashi {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Musango {n} wa mingilo {roles}. Kikwatañano kibalwa enka po musango ukiswidile, penepo mulongo umwesha kyo uno musango utūla.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Misango {n} ya mingilo {roles}. Kikwatañano kibalwa enka po musango ukiswidile, penepo mulongo umwesha kyo uno musango utūla."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Kikwatañano {n} mu mingilo {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Bikwatañano {n} mu mingilo {roles}."
   },
   "bond.title": "Matrise ya bikwatañano",
@@ -465,11 +577,19 @@
   "tests.code.run": "kwendeja",
   "tests.code.reading": "Kutanga matompo…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Kilembwa {n} na myanda {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Bilembwa {n} na myanda {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Kwendeja {run} kwasapwile pa {n} pa yabo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Kwendeja {run} kwasapwile pa {n} pa yabo."
   },
   "tests.code.noCases": "Kekwatanwepo mwanda mu kino kilembwa.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "padi mu uno musango",
   "tests.note.noSort": "Kekudipo INFINITO_DISCOVERY_SORT: kwatakanya default.env ya core checkout (INFINITO_ENV_FILE) pa kulonga kulondela bulondani bwa kutūla.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Bulondani bwa CI bwatambile pano ku mulongo {n} watanwe, na INFINITO_DISCOVERY_SORT. Bulinganwe bujokela ku dijina dya mwingilo: kishiko kya mfulo kya kino kitabijo i nonce yo core ikoka pa kwendeja konso, kekudipo kintu kikokeja monka.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Bulondani bwa CI bwatambile pano ku milongo {n} yatanwe, na INFINITO_DISCOVERY_SORT. Bulinganwe bujokela ku dijina dya mwingilo: kishiko kya mfulo kya kino kitabijo i nonce yo core ikoka pa kwendeja konso, kekudipo kintu kikokeja monka."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Kumwesha mulongo {n} udi na kibelo {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Kumwesha milongo {n} idi na kibelo {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Kwendeja kwa CLI {n} mu mingilo {roles}. Mulongo umo i kwendeja kumo kwa files/test/test.sh ya mwingilo kupwa kwa uno musango kutūlwa. Matompo a CLI kaasambangapo bendela ya <NAME>_SERVICE_ENABLED, penepo kekudipo bukwashi buajimya; kolone ya env ilonga byo mwingilo usamba binebine.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Myendejo ya CLI {n} mu mingilo {roles}. Mulongo umo i kwendeja kumo kwa files/test/test.sh ya mwingilo kupwa kwa uno musango kutūlwa. Matompo a CLI kaasambangapo bendela ya <NAME>_SERVICE_ENABLED, penepo kekudipo bukwashi buajimya; kolone ya env ilonga byo mwingilo usamba binebine."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Tompo {n} lyendejibwe mu mingilo {roles}. {runs} ayenda. {never} keendangapo nansha dimo mwanda kibelo kijimibwe mu misango yonso, {skipped} alekwa enka mu musango wabo. {always} keadipo a binebine nansha dimo mwanda kekudipo musango upwanya kibelo kyabo, {unknown} ashitulwe enka mu musango wabo. Mulongo i tompo dimo mu musango umo.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Matompo {n} endejibwe mu mingilo {roles}. {runs} ayenda. {never} keendangapo nansha dimo mwanda kibelo kijimibwe mu misango yonso, {skipped} alekwa enka mu musango wabo. {always} keadipo a binebine nansha dimo mwanda kekudipo musango upwanya kibelo kyabo, {unknown} ashitulwe enka mu musango wabo. Mulongo i tompo dimo mu musango umo."
   },
   "tests.card.skip": "Bibelo bya kuleka",
@@ -518,7 +654,11 @@
   "tests.run.none": "kekudi kwendeja",
   "tests.run.failed": "Kwendeja kekwatangilwepo: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Mulongo {ran} pa {n} waendejibwe mu kwendeja #{number}; mikwabo idi na mwinya mutyetye.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Milongo {ran} pa {n} yaendejibwe mu kwendeja #{number}; mikwabo idi na mwinya mutyetye."
   },
   "tests.run.absent": "ke mu kuno kwendeja",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Shitula mu kipapwa kipya",
   "filter.all": "byonso",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "mwendelo wa run_after: mwingilo {n}, mikalo ya bulondani {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "mwendelo wa run_after: mingilo {n}, mikalo ya bulondani {edges}"
   },
   "views.missing": "{files} kaidipo pa difuku ditongwe. Kino kimweneko kitanga'mo, penepo kyadi kya kumwesha kopi ya mwingilo pa kifulo kya uno muswelo.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Matompo · {view}",
   "range.all": "byonso",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ fisye {n} kaidipo",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ mafisye {n} kaadipo"
   },
   "range.missingTitle": "{date} i kumeso kwa kitabijo kya pano: {files} kaidipo'po. Bimweneko bitanga'mo byajimijibwe mweka, mwanda shi ke amo byadi bya kumwesha kopi ya mwingilo munshi mwa difuku dya kala."

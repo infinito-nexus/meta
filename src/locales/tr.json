@@ -28,7 +28,11 @@
   "csp.reading": "Her rolün meta/csp.yml dosyası okunuyor …",
   "csp.progress": "CSP: {total} rolün {done} tanesi",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Varsayılan politikaya {n} istisna, {roles} rol tarafından bildirildi.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Varsayılan politikaya {n} istisna, {roles} rol tarafından bildirildi."
   },
   "todos.column.kind": "İşaret",
@@ -43,7 +47,11 @@
   "todos.failed": "Yansı yanıt vermedi: {message}",
   "todos.capped": "Yalnızca ilk olanlar listelendi.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} dosyada {n} açık öğe.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} dosyada {n} açık öğe."
   },
   "updates.column.state": "Durum",
@@ -61,7 +69,11 @@
   "updates.failed": "Yansı yanıt vermedi: {message}",
   "updates.asked": "{date} tarihinde soruldu.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} sabitlenmiş imajdan {n} tanesinin kendi biçiminde daha yeni bir etiketi var.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} sabitlenmiş imajdan {n} tanesinin kendi biçiminde daha yeni bir etiketi var."
   },
   "panel.filter": "Filtre",
@@ -147,7 +159,11 @@
   "status.scanning": "Roller taranıyor ...",
   "status.scanningAt": "Roller {date} tarihinde taranıyor ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} rolün metası yükleniyor ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} rolün metası yükleniyor ..."
   },
   "status.loadingProgress": "Meta yükleniyor {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Yerel yansı yok, bu yüzden commit'lerin okunabileceği bir yer yok.",
   "commits.noSource": "İşaretli kaynak yok. Aşağıdaki kaynaklar menüsünden bir dal seçin.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} ref genelinde {commits} commit.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} ref genelinde {commits} commit."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} ref genelinde {commits} commit; ref'ler geçmişi paylaştığı için {rows} satırdan birleştirildi.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} ref genelinde {commits} commit; ref'ler geçmişi paylaştığı için {rows} satırdan birleştirildi."
   },
   "commits.column.date": "Tarih",
@@ -185,18 +209,30 @@
   "feed.noSource": "İşaretli kaynak yok. Aşağıdaki kaynaklar menüsünden bir depo seçin.",
   "feed.noMirror": "Yerel yansı yok, bu yüzden okunabilecek bir kaynak listesi yok.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "Bu pencerede {total} içinden {inside}, {n} depo genelinde.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "Bu pencerede {total} içinden {inside}, {n} depo genelinde."
   },
   "feed.failed": "GitHub {status} yanıtını verdi.",
   "feed.anError": "bir hatayla",
   "loader.loading": "Yükleniyor …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Sonraki yenileme {n} saniye içinde",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Sonraki yenileme {n} saniye içinde"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub kotasını korumak için son yenileme atlandı; sonraki deneme {n} saniye içinde",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub kotasını korumak için son yenileme atlandı; sonraki deneme {n} saniye içinde"
   },
   "loader.menu.hint": "yeniden yükleme seçenekleri için sağ tıklayın",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Tüm çalıştırmalar, şimdi",
   "loader.menu.interval": "Otomatik olarak yeniden sor",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "her {n} saniyede",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "her {n} saniyede"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "her {n} dakikada",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "her {n} dakikada"
   },
   "loader.menu.off": "asla",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Sayfayı yeniden yükle",
   "loader.overview.title": "Yükleniyor",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} çalışıyor",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} çalışıyor"
   },
   "loader.overview.none": "Henüz hiçbir şey yüklenmedi.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Dal",
   "feed.filter.clear": "Filtreleri temizle",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Filtrelerden sonra {n} çalıştırma kaldı.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Filtrelerden sonra {n} çalıştırma kaldı."
   },
   "security.source.advisories": "Güvenlik bildirimleri",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "uyarı",
   "warnings.level.notice": "bildirim",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} çalıştırma boyunca: {failure} hata, {warning} uyarı, {notice} bildirim.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} çalıştırma boyunca: {failure} hata, {warning} uyarı, {notice} bildirim."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} işten {done} tanesi okundu.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} işten {done} tanesi okundu."
   },
   "warnings.noRun": "İşaretlenen dalların hiçbirinde iş akışı çalıştırması yok.",
@@ -294,7 +354,11 @@
   "security.state.refused": "erişim yok",
   "security.state.failed": "başarısız",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} depoda {open} açık bulgu. Bunlar güncel durumu gösterir, bu yüzden zaman penceresi uygulanmaz.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} depoda {open} açık bulgu. Bunlar güncel durumu gösterir, bu yüzden zaman penceresi uygulanmaz."
   },
   "security.withheld": "Bu sunucu Dependabot, kod taraması ve gizli bilgi taraması uyarıları için kendi token'ını ödünç vermez, çünkü her ziyaretçi bunları görürdü; bunun yerine her sayı GitHub'a bağlantı verir. Özel bir örnek {flag} ayarlayabilir.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub'ın bu saatlik istekleri tükendi, bu yüzden dal çizgisi çizilemedi. Yukarıdaki fork ağı eksiksizdir. Filtre panelinde bir token ekleyin ya da bütçeyi yalnızca ağa harcamak için tasarım panelinde dal çizgilerini kapatın.",
   "fork.refusedOther": "GitHub commit geçmişleri için {status} yanıtını verdi, bu yüzden dal çizgisi çizilemedi. Yukarıdaki fork ağı eksiksizdir.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} etiketten {placed} tanesi yerleştirildi.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} etiketten {placed} tanesi yerleştirildi."
   },
   "fork.tagsOrphaned": "Bir etiketin tarihi yoktur, bu yüzden geri kalanların her biri, saatin kalan kotasının harcanmadığı birer istek gerektirirdi.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Commit şeritlerini ve birleştirmelerini çizmek için bir depo açın; eksen ardından o geçmişe daralır.",
   "forks.reading": "{repo} okunuyor …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} deposunun {n} doğrudan fork'u.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} deposunun {n} doğrudan fork'u."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Bunlardan {n} tanesi yeniden fork'lanmış; daha derine inmek için onu açın.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Bunlardan {n} tanesi yeniden fork'lanmış; daha derine inmek için birini açın."
   },
   "forks.leaves": "hiçbiri yeniden fork'lanmamış, yani tüm ağ bu.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Artan sırala",
   "matrix.sortDesc": "Azalan sırala",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} ortak sütuna aç",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} ortak sütuna aç"
   },
   "matrix.unfoldAll": "Tüm {n} sütunu aç ({rare} nadir)",
@@ -367,24 +447,44 @@
   "matrix.constant": "sabit",
   "matrix.constantTitle": "Her rol burada aynı değeri taşır",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} satır",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} satır"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} satırdan {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} satırdan {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} sütundan {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} sütundan {n}."
   },
   "matrix.noteHelp": "Sıralamak için bir başlığa tıklayın, birden fazlasına göre sıralamak için shift ile tıklayın; taşımak için sürükleyin, genişletmek için kenarını sürükleyin; tamamını okumak için bir değere, kartını sabitlemek için bir role tıklayın.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} sütununu {n} ortak anahtarına aç",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} sütununu {n} ortak anahtarına aç"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} satırdan {filled} tanesi bir değer taşıyor",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} satırdan {filled} tanesi bir değer taşıyor"
   },
   "matrix.columnMenu": "Sütun menüsü",
@@ -427,15 +527,27 @@
   "resources.title": "Kaynaklar",
   "resources.toggleTitle": "bellek, depolama ve pid'ler hizmetler üzerinden toplanır, cpu en yüksek değerdir. Hizmet başına ayırmak için tıklayın.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} hizmet",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} hizmet"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} rolün {n} varyantı. Bir bağ yalnızca varyantın onu etkinleştirdiği yerde sayılır, bu yüzden bir satır o varyantın neyi dağıttığını gösterir.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} rolün {n} varyantı. Bir bağ yalnızca varyantın onu etkinleştirdiği yerde sayılır, bu yüzden bir satır o varyantın neyi dağıttığını gösterir."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} rol genelinde {n} bağ.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} rol genelinde {n} bağ."
   },
   "bond.title": "Bağ matrisi",
@@ -465,11 +577,19 @@
   "tests.code.run": "çalıştırma",
   "tests.code.reading": "Takım okunuyor…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} durumlu {n} dosya.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} durumlu {n} dosya."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} çalıştırması bunların {n} tanesini bildirdi.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} çalıştırması bunların {n} tanesini bildirdi."
   },
   "tests.code.noCases": "Bu dosyada hiçbir durum bulunamadı.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "bu varyantta belki",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT yok: dağıtım sırasına göre sıralamak için core çalışma kopyasının default.env dosyasını (INFINITO_ENV_FILE) bağlayın.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI sırası burada {n} keşfedilen satırdan INFINITO_DISCOVERY_SORT'a göre türetildi. Eşitlikler rol adına göre çözülür: o belirtimin son anahtarı, core'un her çalıştırmada çektiği ve hiçbir şeyin yeniden üretemeyeceği bir nonce'tır.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI sırası burada {n} keşfedilen satırdan INFINITO_DISCOVERY_SORT'a göre türetildi. Eşitlikler rol adına göre çözülür: o belirtimin son anahtarı, core'un her çalıştırmada çektiği ve hiçbir şeyin yeniden üretemeyeceği bir nonce'tır."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} kapılı {n} satır gösteriliyor.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} kapılı {n} satır gösteriliyor."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} rol genelinde {n} CLI çalıştırması. Bir satır, o varyant dağıtıldıktan sonra rolün files/test/test.sh betiğinin bir çalıştırmasıdır. CLI testleri <NAME>_SERVICE_ENABLED bayrağı tanımlamaz, bu yüzden hiçbir hizmet onları kapatmaz; env sütunu rolün gerçekten tanımladıklarını listeler.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} rol genelinde {n} CLI çalıştırması. Bir satır, o varyant dağıtıldıktan sonra rolün files/test/test.sh betiğinin bir çalıştırmasıdır. CLI testleri <NAME>_SERVICE_ENABLED bayrağı tanımlamaz, bu yüzden hiçbir hizmet onları kapatmaz; env sütunu rolün gerçekten tanımladıklarını listeler."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} rol genelinde {n} test çalıştırması. {runs} çalışır. {never} hiç çalışmaz çünkü bir kapı her varyantta devre dışı, {skipped} yalnızca kendi varyantlarında atlanır. {always} asla kesin değil çünkü hiçbir varyant kapılarını belirlemiyor, {unknown} yalnızca kendi varyantlarında açık. Bir satır, bir varyanttaki bir testtir.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} rol genelinde {n} test çalıştırması. {runs} çalışır. {never} hiç çalışmaz çünkü bir kapı her varyantta devre dışı, {skipped} yalnızca kendi varyantlarında atlanır. {always} asla kesin değil çünkü hiçbir varyant kapılarını belirlemiyor, {unknown} yalnızca kendi varyantlarında açık. Bir satır, bir varyanttaki bir testtir."
   },
   "tests.card.skip": "Atlama kapıları",
@@ -518,7 +654,11 @@
   "tests.run.none": "çalıştırma yok",
   "tests.run.failed": "Çalıştırmalar okunamadı: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "#{number} numaralı çalıştırmada {n} satırdan {ran} tanesi çalıştı; diğerleri soluklaştırıldı.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "#{number} numaralı çalıştırmada {n} satırdan {ran} tanesi çalıştı; diğerleri soluklaştırıldı."
   },
   "tests.run.absent": "bu çalıştırmada değil",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Yeni sekmede aç",
   "filter.all": "tümü",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after akışı: {n} rol, {edges} sıralama kenarı",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after akışı: {n} rol, {edges} sıralama kenarı"
   },
   "views.missing": "{files} seçilen tarihte mevcut değil. Bu görünüm ondan okur, bu yüzden o durum yerine çalışma kopyasını gösterirdi.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Testler · {view}",
   "range.all": "tümü",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} dosya eksik",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} dosya eksik"
   },
   "range.missingTitle": "{date} mevcut şemadan daha eski: {files} orada eksik. Ondan okuyan görünümler griye çevrildi, çünkü aksi hâlde eski bir tarih altında çalışma kopyasını gösterirlerdi."

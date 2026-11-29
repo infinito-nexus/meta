@@ -28,7 +28,11 @@
   "csp.reading": "Чтетсѧ meta/csp.yml всѧкагѡ чина …",
   "csp.progress": "CSP: {done} ѿ {total} чинѡвъ",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} изъѧтїе ѿ оуставленїѧ ѡбщагѡ, ѿ {roles} чинѡвъ возвѣщено.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} изъѧтїй ѿ оуставленїѧ ѡбщагѡ, ѿ {roles} чинѡвъ возвѣщено."
   },
   "todos.column.kind": "Знаменїе",
@@ -43,7 +47,11 @@
   "todos.failed": "Зерцало не ѿвѣща: {message}",
   "todos.capped": "Пе́рвые токмѡ исчислѧютсѧ.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} дѣло ѿверсто въ {files} книгахъ.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} дѣлъ ѿверсто въ {files} книгахъ."
   },
   "updates.column.state": "Состоѧнїе",
@@ -61,7 +69,11 @@
   "updates.failed": "Зерцало не ѿвѣща: {message}",
   "updates.asked": "Вопрошено {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} ѿ {total} оутвержденныхъ ѡбразѡвъ имать новѣйшїй тегъ своегѡ ѡбраза.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ѿ {total} оутвержденныхъ ѡбразѡвъ имꙋтъ новѣйшїй тегъ своегѡ ѡбраза."
   },
   "panel.filter": "Отборъ",
@@ -147,7 +159,11 @@
   "status.scanning": "Чины испытꙋютсѧ ...",
   "status.scanningAt": "Чины испытꙋютсѧ на {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Мета {n} чина загрꙋжаетсѧ ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Мета {n} чинѡвъ загрꙋжаетсѧ ..."
   },
   "status.loadingProgress": "Мета загрꙋжаетсѧ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Нѣсть мѣстнагѡ зерцала, тѣмже не ѿкꙋдꙋ чести вклады.",
   "commits.noSource": "Ни єдинъ источникъ избранъ. Избери вѣтвь въ мѣню источникѡвъ ниже.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} вкладѡвъ чрезъ {n} оуказанїе.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} вкладѡвъ чрезъ {n} оуказанїй."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} вкладѡвъ чрезъ {n} оуказанїе, соединеныхъ ѿ {rows} рѧдѡвъ, понеже оуказанїѧ имꙋтъ ѡбщꙋю повѣсть.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} вкладѡвъ чрезъ {n} оуказанїй, соединеныхъ ѿ {rows} рѧдѡвъ, понеже оуказанїѧ имꙋтъ ѡбщꙋю повѣсть."
   },
   "commits.column.date": "Число",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ни єдинъ источникъ избранъ. Избери хранилище въ мѣню источникѡвъ ниже.",
   "feed.noMirror": "Нѣсть мѣстнагѡ зерцала, тѣмже нѣсть списка источникѡвъ ко чтенїю.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ѿ {total} въ семъ ѡкнѣ, чрезъ {n} хранилище.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ѿ {total} въ семъ ѡкнѣ, чрезъ {n} хранилищъ."
   },
   "feed.failed": "GitHub ѿвѣща {status}.",
   "feed.anError": "съ погрѣшенїемъ",
   "loader.loading": "Прїемлетсѧ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Слѣдꙋющее ѡбновленїе чрезъ {n} мгновенїе",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Слѣдꙋющее ѡбновленїе чрезъ {n} мгновенїй"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Послѣднее ѡбновленїе пропꙋщено, да сохранитсѧ мѣра прошенїй GitHub; слѣдꙋющее покꙋшенїе чрезъ {n} мгновенїе",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Послѣднее ѡбновленїе пропꙋщено, да сохранитсѧ мѣра прошенїй GitHub; слѣдꙋющее покꙋшенїе чрезъ {n} мгновенїй"
   },
   "loader.menu.hint": "десноє нажатїе — ꙋставы паки прочтенїѧ",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Всѧко совершенїе, нынѣ",
   "loader.menu.interval": "Самодвижнѡ паки вопрошати",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "всѧкѡ {n} мгновенїе",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "всѧкѡ {n} мгновенїй"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "всѧкѡ {n} минꙋтꙋ",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "всѧкѡ {n} минꙋтъ"
   },
   "loader.menu.off": "никогдаже",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Паки прочести листъ",
   "loader.overview.title": "Прїемлетсѧ",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} совершаетсѧ",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} совершаютсѧ"
   },
   "loader.overview.none": "Ничтоже ещё прїѧто бысть.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Вѣтвь",
   "feed.filter.clear": "Ѡчистити отборы",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "По отборѣхъ ѡстасѧ {n}.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "По отборѣхъ ѡсташасѧ {n}."
   },
   "security.source.advisories": "Совѣти",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "предварѧнїе",
   "warnings.level.notice": "примѣчанїе",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Въ {n} совершенїи: {failure} погрѣшенїй, {warning} предварѧнїй, {notice} примѣчанїй.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Въ {n} совершенїихъ: {failure} погрѣшенїй, {warning} предварѧнїй, {notice} примѣчанїй."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: прочтесѧ {done} ѿ {n} дѣла.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: прочтошасѧ {done} ѿ {n} дѣлъ."
   },
   "warnings.noRun": "Ни едина ѿ назнаменанныхъ вѣтвей не имать совершенїѧ дѣлотеченїѧ.",
@@ -294,7 +354,11 @@
   "security.state.refused": "безъ вхожденїѧ",
   "security.state.failed": "не совершисѧ",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} ѿверзтыхъ ѡбрѣтенїй въ {n} хранилищи. Сїѧ сꙋть нынѣшнее состоѧнїе, тѣмже ѡкно времене не прилагаетсѧ.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} ѿверзтыхъ ѡбрѣтенїй въ {n} хранилищахъ. Сїѧ сꙋть нынѣшнее состоѧнїе, тѣмже ѡкно времене не прилагаетсѧ."
   },
   "security.withheld": "Сей слꙋжитель не даетъ своеѧ печати на вѣщанїѧ Dependabot, испытанїѧ кѡда и испытанїѧ таинъ, понеже всѧкъ посѣтитель видѣлъ бы ѧ̑; всѧко же число ведетъ ко GitHub. Особый ѡбразъ можетъ уставити {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ѡскꙋдѣ прошенїй на сей часъ, тѣмже черты вѣтвей не начертаны. Сѣть ѿраслей выше совершенна. Приложи печать въ дщицѣ отбора, или оугаси черты вѣтвей въ дщицѣ оукрашенїѧ, да имѣнїе издержитсѧ на сѣть точїю.",
   "fork.refusedOther": "GitHub ѿвѣща {status} ѡ повѣстехъ вкладѡвъ, тѣмже черты вѣтвей не начертаны. Сѣть ѿраслей выше совершенна.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} ѿ {n} знака поставлено.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ѿ {n} знаковъ поставлено."
   },
   "fork.tagsOrphaned": "Знакъ не имать дне, тѣмже прочїи кійждо стоилъ бы прошенїѧ, на неже ѡстатокъ часа не издерживаетсѧ.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Ѿверзи хранилище, да начертаеши стези вкладѡвъ и соединенїѧ єгѡ; тогда ѡсь сꙋжаетсѧ до тоѧ повѣсти.",
   "forks.reading": "Чтетсѧ {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} прѧмаѧ ѿрасль {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} прѧмыхъ ѿраслей {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} ѿ нихъ паки раздѣлисѧ; ѿверзи ю, да внидеши глꙋбже.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ѿ нихъ паки раздѣлишасѧ; ѿверзи єдинꙋ, да внидеши глꙋбже."
   },
   "forks.leaves": "ни єдина ѿ нихъ паки не раздѣлисѧ, тѣмже сїѧ єсть всѧ сѣть.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Оустроити восходѧще",
   "matrix.sortDesc": "Оустроити нисходѧще",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Развити во {n} ѡбщїй столпъ",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Развити во {n} ѡбщихъ столпѡвъ"
   },
   "matrix.unfoldAll": "Развити всѧ {n} ({rare} рѣдкихъ)",
@@ -367,24 +447,44 @@
   "matrix.constant": "непремѣнное",
   "matrix.constantTitle": "Кійждо чинъ имать здѣ тожде значенїе",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} рѧдъ",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} рѧдѡвъ"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ѿ {total} рѧдѡвъ",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ѿ {total} рѧдѡвъ"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ѿ {all} столпѡвъ.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ѿ {all} столпѡвъ."
   },
   "matrix.noteHelp": "Коснисѧ главы, да оустроиши, съ shift коснисѧ, да оустроиши по многимъ; влецы ю, да преставиши, влецы край єѧ, да расшириши; коснисѧ значенїѧ, да прочтеши всё, коснисѧ чина, да прикрѣпиши хартїю єгѡ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Развити {id} во {n} ѡбщїй ключь",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Развити {id} во {n} ѡбщихъ ключей"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} ѿ {n} рѧда имать значенїе",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} ѿ {n} рѧдѡвъ имꙋтъ значенїе"
   },
   "matrix.columnMenu": "Мѣню столпа",
@@ -427,15 +527,27 @@
   "resources.title": "Средства",
   "resources.toggleTitle": "Памѧть, скровище и PID слагаютсѧ по слꙋжбамъ, CPU єсть наибольшее. Коснисѧ, да раздѣлиши по слꙋжбамъ.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} слꙋжба",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} слꙋжбъ"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} извѣдъ ѿ {roles} чинѡвъ. Союзъ счисленъ точїю идѣже извѣдъ дозволѧетъ єгѡ, тѣмже рѧдъ ꙗвлѧетъ, что оный извѣдъ поставлѧетъ.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} извѣдѡвъ ѿ {roles} чинѡвъ. Союзъ счисленъ точїю идѣже извѣдъ дозволѧетъ єгѡ, тѣмже рѧдъ ꙗвлѧетъ, что оный извѣдъ поставлѧетъ."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} союзъ чрезъ {roles} чинѡвъ.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} союзѡвъ чрезъ {roles} чинѡвъ."
   },
   "bond.title": "Матрица союзѡвъ",
@@ -465,11 +577,19 @@
   "tests.code.run": "совершенїе",
   "tests.code.reading": "Чтетсѧ сонмъ искꙋшенїй…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} свитокъ съ {cases} случаи.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} свиткѡвъ съ {cases} случаи."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Совершенїе {run} возвѣсти ѡ {n} ѿ нихъ.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Совершенїе {run} возвѣсти ѡ {n} ѿ нихъ."
   },
   "tests.code.noCases": "Ни единъ случай не ѡбрѣтесѧ въ семъ свиткѣ.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "можетъ быти въ семъ извѣдѣ",
   "tests.note.noSort": "Нѣсть INFINITO_DISCOVERY_SORT: прикрѣпи default.env ѿ списка core (INFINITO_ENV_FILE), да оустроиши по порѧдкꙋ поставленїѧ.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Порѧдокъ CI здѣ изведенъ ѿ {n} ѡбрѣтеннагѡ рѧда по INFINITO_DISCOVERY_SORT. Равнїи рѣшаютсѧ по имени чина: послѣднїй ключь тогѡ оустава єсть nonce, єгоже core извлачитъ на всѧкое совершенїе, и ничтоже можетъ єгѡ паки сотворити.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Порѧдокъ CI здѣ изведенъ ѿ {n} ѡбрѣтенныхъ рѧдѡвъ по INFINITO_DISCOVERY_SORT. Равнїи рѣшаютсѧ по имени чина: послѣднїй ключь тогѡ оустава єсть nonce, єгоже core извлачитъ на всѧкое совершенїе, и ничтоже можетъ єгѡ паки сотворити."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Показꙋетсѧ {n} рѧдъ со враты {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Показꙋютсѧ {n} рѧдѡвъ со враты {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} совершенїе CLI чрезъ {roles} чинѡвъ. Єдинъ рѧдъ єсть єдино совершенїе files/test/test.sh чина по поставленїи тогѡ извѣда. Искꙋшенїѧ CLI не возвѣщаютъ знаменъ <NAME>_SERVICE_ENABLED, тѣмже ни єдина слꙋжба ихъ не оугашаетъ; столпъ env исчислѧетъ, єже чинъ возвѣщаетъ.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} совершенїй CLI чрезъ {roles} чинѡвъ. Єдинъ рѧдъ єсть єдино совершенїе files/test/test.sh чина по поставленїи тогѡ извѣда. Искꙋшенїѧ CLI не возвѣщаютъ знаменъ <NAME>_SERVICE_ENABLED, тѣмже ни єдина слꙋжба ихъ не оугашаетъ; столпъ env исчислѧетъ, єже чинъ возвѣщаетъ."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} совершенїе искꙋшенїѧ чрезъ {roles} чинѡвъ. Совершаетсѧ: {runs}. Никогдаже совершаетсѧ, понеже врата оугашена во всѧкомъ извѣдѣ: {never}; пропꙋщено точїю въ своемъ извѣдѣ: {skipped}. Никогдаже извѣстно, понеже ни єдинъ извѣдъ вратъ не ѡпредѣлѧетъ: {always}; ѿверзто точїю въ своемъ извѣдѣ: {unknown}. Рѧдъ єсть єдино искꙋшенїе во єдиномъ извѣдѣ.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} совершенїй искꙋшенїй чрезъ {roles} чинѡвъ. Совершаетсѧ: {runs}. Никогдаже совершаетсѧ, понеже врата оугашена во всѧкомъ извѣдѣ: {never}; пропꙋщено точїю въ своемъ извѣдѣ: {skipped}. Никогдаже извѣстно, понеже ни єдинъ извѣдъ вратъ не ѡпредѣлѧетъ: {always}; ѿверзто точїю въ своемъ извѣдѣ: {unknown}. Рѧдъ єсть єдино искꙋшенїе во єдиномъ извѣдѣ."
   },
   "tests.card.skip": "Врата пропꙋщенїѧ",
@@ -518,7 +654,11 @@
   "tests.run.none": "нѣсть совершенїѧ",
   "tests.run.failed": "Не возмогохомъ прочести совершенїй: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} ѿ {n} рѧда совершисѧ въ совершенїи #{number}; прочїи помрачены сꙋть.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ѿ {n} рѧдѡвъ совершишасѧ въ совершенїи #{number}; прочїи помрачены сꙋть."
   },
   "tests.run.absent": "не въ семъ совершенїи",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Ѿверзти въ новѣмъ зрѣлищи",
   "filter.all": "вси",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "теченїе run_after: {n} чинъ, {edges} реберъ порѧдка",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "теченїе run_after: {n} чинѡвъ, {edges} реберъ порѧдка"
   },
   "views.missing": "{files} не бѣ въ избранный день. Сїе зрѣнїе чтетъ ѿ негѡ, тѣмже ꙗвило бы дѣлательный списокъ вмѣстѡ тогѡ состоѧнїѧ.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Искꙋшенїѧ · {view}",
   "range.all": "вси",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} хартїѧ недостаетъ",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} хартїй недостаетъ"
   },
   "range.missingTitle": "{date} предварѧетъ нынѣшнее начертанїе: {files} тамѡ недостаетъ. Зрѣнїѧ, чтꙋщаѧ ѿ негѡ, ѡсѣнены сꙋть, понеже инакѡ ꙗвили бы дѣлательный списокъ подъ ветхимъ днемъ."

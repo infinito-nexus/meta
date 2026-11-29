@@ -28,7 +28,11 @@
   "csp.reading": "Gaukara ta ta edia meta/csp.yml duahia noho…",
   "csp.progress": "CSP: {total} gaukara amo {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} idau gauna taravatu badana dekenai, {roles} gaukara ese idia gwauraia.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} idau gauna taravatu badana dekenai, {roles} gaukara ese idia gwauraia."
   },
   "todos.column.kind": "Toa",
@@ -43,7 +47,11 @@
   "todos.failed": "Galasi ese ia haere lasi: {message}",
   "todos.capped": "Guna gaudia sibona idia hahedinaraia.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} gau kehoa {files} fail lalonai.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} gau kehoa {files} fail lalonai."
   },
   "updates.column.state": "Noho dalana",
@@ -61,7 +69,11 @@
   "updates.failed": "Galasi ese ia haere lasi: {message}",
   "updates.asked": "{date} ai idia henanadaia.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Laulau {total} idia gigia amo {n} be tag matamata ena toana sibona ia abia.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "Laulau {total} idia gigia amo {n} be tag matamata ena toana sibona ia abia."
   },
   "panel.filter": "Filta",
@@ -147,7 +159,11 @@
   "status.scanning": "Gaukara idia itaia noho ...",
   "status.scanningAt": "Gaukara idia itaia noho {date} ai ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Gaukara {n} ena meta abia noho ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Gaukara {n} edia meta abia noho ..."
   },
   "status.loadingProgress": "Meta abia noho {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Gabu inai ena kopi lasi, unai dainai komiti duahia gabuna lasi.",
   "commits.noSource": "Vara gabuna ta lasi idia abia hidi. Henunai vara gabudia ena menu dekenai rigina ta abia hidi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Komiti {commits} refa {n} ai.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Komiti {commits} refa {n} ai."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Komiti {commits} refa {n} ai, laini {rows} amo idia hegogo badina refa ese sivarai guna tamona idia abia.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Komiti {commits} refa {n} ai, laini {rows} amo idia hegogo badina refa ese sivarai guna tamona idia abia."
   },
   "commits.column.date": "Dina",
@@ -185,18 +209,30 @@
   "feed.noSource": "Vara gabuna ta lasi idia abia hidi. Henunai vara gabudia ena menu dekenai stoa ta abia hidi.",
   "feed.noMirror": "Gabu inai ena kopi lasi, unai dainai vara gabudia edia lista lasi ba duahia.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} {total} amo inai windo lalonai, stoa {n} ai.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} {total} amo inai windo lalonai, stoa {n} ai."
   },
   "feed.failed": "GitHub ia haere {status}.",
   "feed.anError": "kerere ida",
   "loader.loading": "Abia noho …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Lou abia gabena be sekon {n} murinai",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Lou abia gabena be sekon {n} murinai"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Lou abia gabena be idia rakatania, GitHub ena noinoi idia orea lasi totona; tohotohoa gabena be sekon {n} murinai",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Lou abia gabena be idia rakatania, GitHub ena noinoi idia orea lasi totona; tohotohoa gabena be sekon {n} murinai"
   },
   "loader.menu.hint": "kahana idiba kliki, lou abia gabena totona",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Heau ibounai, harihari",
   "loader.menu.interval": "Ia sibona ese lou noinoi",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sekon {n} ta ta",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "sekon {n} ta ta"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "minit {n} ta ta",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "minit {n} ta ta"
   },
   "loader.menu.off": "lasi mo",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Pej lou abia",
   "loader.overview.title": "Abia noho",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} gaukara noho",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} gaukara noho"
   },
   "loader.overview.none": "Gau ta be abia lasi.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Rigina",
   "feed.filter.clear": "Filta idia kokia",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Filta murinai {n} ia noho.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Filta murinai {n} idia noho."
   },
   "security.source.advisories": "Sisiba",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "hadibaia hereva",
   "warnings.level.notice": "hadibaia",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Heau {n} lalonai: kerere {failure}, hadibaia herevadia {warning}, hadibaia {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Heau {n} lalodiai: kerere {failure}, hadibaia herevadia {warning}, hadibaia {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: gaukara {n} amo {done} idia duahia.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: gaukara {n} amo {done} idia duahia."
   },
   "warnings.noRun": "Abia hidi rigina ta be gaukara dalana heau ia lasi.",
@@ -294,7 +354,11 @@
   "security.state.refused": "vareai dalana lasi",
   "security.state.failed": "ia dika",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Davaria kehoa {open} stoa {n} ai. Idia be hari noho dalana, unai dainai nega windo be idia ia hanaia lasi.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Davaria kehoa {open} stoa {n} ai. Idia be hari noho dalana, unai dainai nega windo be idia ia hanaia lasi."
   },
   "security.withheld": "Inai server be ena tokeni ia henia lasi Dependabot, kodi tahua bona hunia gaudia tahua hamaoro totona, badina vadivadi taudia ibounai be do idia itaia; to namba ta ta ibounai be GitHub dekenai ia hetoa. Instans hunia ta be {flag} ia atoa diba.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ena noinoi be inai hora ai idia ore, unai dainai rigina laina ta lasi idia torea. Atai ena fok netiwek be ia hegeregere. Filta kahana ai tokeni atoa, o toana kahana ai rigina laina koua, noinoi be netiwek sibona totona.",
   "fork.refusedOther": "GitHub ia haere {status} komiti edia sivarai guna totona, unai dainai rigina laina ta lasi idia torea. Atai ena fok netiwek be ia hegeregere.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Tag {placed} {n} amo idia atoa.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Tag {placed} {n} amo idia atoa."
   },
   "fork.tagsOrphaned": "Tag ta be dina lasi, unai dainai ma haida ta ta ese noinoi ta ena davana ia karaia, bona hora ena noinoi idia orea lasi be unai totona lasi.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Stoa ta kehoa ena komiti dala bona hegogo torea totona; bena laina bada be unai sivarai guna dekenai ia maragi.",
   "forks.reading": "{repo} ia duahia noho …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} ena fok korikori {n}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} ena fok korikori {n}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Idia huanai {n} be lou idia fok; ia kehoa lalona lao totona.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Idia huanai {n} be lou idia fok; ta kehoa lalona lao totona."
   },
   "forks.leaves": "idia ta be lou idia fok lasi, unai dainai inai be netiwek ibounai.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Maragi amo bada ela bona",
   "matrix.sortDesc": "Bada amo maragi ela bona",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Kolum {n} hegeregere dekenai hahedinaraia",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Kolum {n} hegeregere dekenai hahedinaraia"
   },
   "matrix.unfoldAll": "Ibounai {n} hahedinaraia ({rare} idia davaria momo lasi)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ia idau lasi",
   "matrix.constantTitle": "Iniseni gaukara ibounai be davana tamona",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "laini {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "laini {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "laini {total} amo {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "laini {total} amo {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "kolum {all} amo {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "kolum {all} amo {n}."
   },
   "matrix.noteHelp": "Kwarana ta kilik hegeregerea totona, shift-kilik ta ia hereaia hegeregerea totona; veria ia hanaia totona, isena veria ia habadaia totona; davana kilik ibounai duahia totona, gaukara kilik ena kadi dogoatao totona.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} ena ki {n} hegeregere dekenai hahedinaraia",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ena ki {n} hegeregere dekenai hahedinaraia"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Laini {n} amo {filled} be davana idia abia",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Laini {n} amo {filled} be davana idia abia"
   },
   "matrix.columnMenu": "Kolum menu",
@@ -427,15 +527,27 @@
   "resources.title": "Kohu",
   "resources.toggleTitle": "mem, atoa gabuna bona pids be durua ibounai amo idia hegogo, cpu be bada herea. Kilik durua ta ta ai idia parara totona.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "durua {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "durua {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Idauna {n}, gaukara {roles} amo. Qatu ta be idauna ese ia ahuna gabuna ai sibona ia duahia, unai dainai laini ta ese unai idauna ese ia atoa gauna ia hahedinaraia.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Idauna {n}, gaukara {roles} amo. Qatu ta be idauna ese ia ahuna gabuna ai sibona ia duahia, unai dainai laini ta ese unai idauna ese ia atoa gauna ia hahedinaraia."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Qatu {n}, gaukara {roles} ai.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Qatu {n}, gaukara {roles} ai."
   },
   "bond.title": "Qatu matriks",
@@ -465,11 +577,19 @@
   "tests.code.run": "heau",
   "tests.code.reading": "Hetoho idia duahia noho…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Faila {n}, kara {cases} ida.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Faila {n}, kara {cases} ida."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Heau {run} ese edia {n} ia gwauraia hedinarai.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Heau {run} ese edia {n} ia gwauraia hedinarai."
   },
   "tests.code.noCases": "Inai faila lalonai kara ta ia davaria lasi.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ena be inai idauna ai",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT lasi: core checkout ena default.env atoa (INFINITO_ENV_FILE) atoa laini ia hegeregerea totona.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI laini be iniseni laini {n} idia davaria amo idia karaia, INFINITO_DISCOVERY_SORT amo. Hegeregere idia be gaukara ladana dekenai idia lou: unai spek ena ki gabena be nonce, core ese heau ta ta ai ia abia, bona gau ta ese ia lou karaia diba lasi.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI laini be iniseni laini {n} idia davaria amo idia karaia, INFINITO_DISCOVERY_SORT amo. Hegeregere idia be gaukara ladana dekenai idia lou: unai spek ena ki gabena be nonce, core ese heau ta ta ai ia abia, bona gau ta ese ia lou karaia diba lasi."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Laini {n} iduara {gate} ida idia hahedinaraia.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Laini {n} iduara {gate} ida idia hahedinaraia."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "CLI heau {n}, gaukara {roles} ai. Laini ta be gaukara ena files/test/test.sh ena heau ta, unai idauna idia atoa murinai. CLI hetoho ese <NAME>_SERVICE_ENABLED flag ta lasi idia gwauraia, unai dainai durua ta ese idia ia koua lasi; env kolum ese gaukara ese momokani ia gwauraia gaudia ia hahedinaraia.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "CLI heau {n}, gaukara {roles} ai. Laini ta be gaukara ena files/test/test.sh ena heau ta, unai idauna idia atoa murinai. CLI hetoho ese <NAME>_SERVICE_ENABLED flag ta lasi idia gwauraia, unai dainai durua ta ese idia ia koua lasi; env kolum ese gaukara ese momokani ia gwauraia gaudia ia hahedinaraia."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Hetoho heau {n}, gaukara {roles} ai. {runs} idia heau. {never} be lasi mo idia heau badina iduara ta be idauna ibounai ai idia koua, {skipped} be edia idauna sibona ai idia hanaia. {always} be momokani lasi badina idauna ta ese edia iduara ia hamomokania lasi, {unknown} be edia idauna sibona ai idia kehoa. Laini ta be hetoho ta, idauna ta lalonai.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Hetoho heau {n}, gaukara {roles} ai. {runs} idia heau. {never} be lasi mo idia heau badina iduara ta be idauna ibounai ai idia koua, {skipped} be edia idauna sibona ai idia hanaia. {always} be momokani lasi badina idauna ta ese edia iduara ia hamomokania lasi, {unknown} be edia idauna sibona ai idia kehoa. Laini ta be hetoho ta, idauna ta lalonai."
   },
   "tests.card.skip": "Hanaia iduara",
@@ -518,7 +654,11 @@
   "tests.run.none": "heau lasi",
   "tests.run.failed": "Heau idia duahia diba lasi: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Heau #{number} ai, laini {ran} {n} amo idia heau; ma haida idia hamaragia.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Heau #{number} ai, laini {ran} {n} amo idia heau; ma haida idia hamaragia."
   },
   "tests.run.absent": "inai heau ai lasi",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Hahedinaraia matamata ai kehoa",
   "filter.all": "ibounai",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after dalana: gaukara {n}, laini isena {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after dalana: gaukara {n}, laini isena {edges}"
   },
   "views.missing": "{files} be dina idia abia hidi ai ia noho lasi. Inai hahedinaraia ese unai amo ia duahia, unai dainai gaukara kopi ia hahedinaraia, unai noho dalana lasi.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Hetoho · {view}",
   "range.all": "ibounai",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ fail {n} ia boio",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ fail {n} idia boio"
   },
   "range.missingTitle": "{date} be hari ena skima guna: {files} unuseni ia boio. Unai amo idia duahia hahedinaraia be idia koua, badina lasi neganai dina guna ta henunai gaukara kopi do idia hahedinaraia."

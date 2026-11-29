@@ -1,0 +1,3315 @@
+# Odia translations for infinito-nexus.
+# Copyright (C) 2026 Kevin Veen-Birkenbach
+# This file is distributed under the licence of the repository that holds it.
+# Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>, 2026.
+# https://infinito.nexus
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: infinito-nexus VERSION\n"
+"Report-Msgid-Bugs-To: contact@infinito.nexus\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Language: or\n"
+"Language-Team: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+# translated-by: unnamed
+msgctxt "meta:security.refused"
+msgid "\"no access\" means no token, a token without read permission for that alert type, or the feature is off for that repository."
+msgstr "\"ପ୍ରବେଶ ନାହିଁ\" ର ଅର୍ଥ ଟୋକେନ୍ ନାହିଁ, ସେହି ସତର୍କତା ପ୍ରକାର ପଢ଼ିବା ଅନୁମତି ନଥିବା ଟୋକେନ୍, କିମ୍ବା ସେହି ରିପୋଜିଟୋରି ପାଇଁ ବୈଶିଷ୍ଟ୍ୟଟି ବନ୍ଦ ଅଛି।"
+
+# translated-by: unnamed
+msgctxt "meta:token.classic"
+msgid "A classic token works as well: create one with no scope ticked at all. An empty scope still reads public data at the authenticated rate."
+msgstr "ଏକ କ୍ଲାସିକ୍ ଟୋକେନ୍ ମଧ୍ୟ କାମ କରେ: କୌଣସି ପରିସର ଚୟନ ନକରି ଗୋଟିଏ ତିଆରି କରନ୍ତୁ। ଖାଲି ପରିସର ମଧ୍ୟ ପ୍ରମାଣିତ ହାରରେ ସାର୍ବଜନୀନ ତଥ୍ୟ ପଢ଼େ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.capped"
+msgid "A source showing {n} findings may hold more; GitHub lists the rest."
+msgstr "{n}ଟି ଫଳାଫଳ ଦେଖାଉଥିବା ଉତ୍ସରେ ଅଧିକ ଥାଇପାରେ; ବାକିଗୁଡ଼ିକ GitHub ତାଲିକାଭୁକ୍ତ କରେ।"
+
+# translated-by: unnamed
+msgctxt "meta:fork.tagsOrphaned"
+msgid "A tag carries no date, so the rest would each cost a request that the hour's remaining quota is not spent on."
+msgstr "ଟ୍ୟାଗର କୌଣସି ତାରିଖ ନଥାଏ, ତେଣୁ ବାକିଗୁଡ଼ିକ ପ୍ରତ୍ୟେକ ପାଇଁ ଗୋଟିଏ ଅନୁରୋଧ ଲାଗନ୍ତା, ଯାହା ପାଇଁ ଘଣ୍ଟାର ବାକି କୋଟା ଖର୍ଚ୍ଚ କରାଯାଏ ନାହିଁ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#one"
+msgid "Across {n} run: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "{n}ଟି ଚାଳନାରେ: {failure} ତ୍ରୁଟି, {warning} ଚେତାବନୀ, {notice} ସୂଚନା।"
+
+#, python-brace-format
+msgctxt "meta:warnings.note#few"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.note#many"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#other"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "{n}ଟି ଚାଳନାରେ: {failure} ତ୍ରୁଟି, {warning} ଚେତାବନୀ, {notice} ସୂଚନା।"
+
+#, python-brace-format
+msgctxt "meta:warnings.note#two"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.note#zero"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:view.actions"
+msgid "Actions"
+msgstr "କାର୍ଯ୍ୟ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.label"
+msgid "Actions run"
+msgstr "କାର୍ଯ୍ୟ ଚାଳନା"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.addColumn"
+msgid "Add a column …"
+msgstr "ଏକ ସ୍ତମ୍ଭ ଯୋଡ଼ନ୍ତୁ …"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexityTitle"
+msgid "Adds the complexity columns and orders the rows heaviest first."
+msgstr "ଜଟିଳତା ସ୍ତମ୍ଭ ଯୋଡ଼େ ଏବଂ ସବୁଠାରୁ ଭାରୀ ଧାଡ଼ିକୁ ପ୍ରଥମେ ରଖି ସଜାଏ।"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.advisories"
+msgid "Advisories"
+msgstr "ପରାମର୍ଶ"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.alert"
+msgid "Alert"
+msgstr "ସତର୍କତା"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependencies"
+msgid "Application Dependencies"
+msgstr "ଆପ୍ଲିକେସନ୍ ନିର୍ଭରତା"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependents"
+msgid "Application Dependents"
+msgstr "ଆପ୍ଲିକେସନ୍ ଉପରେ ନିର୍ଭରଶୀଳ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifact"
+msgid "Artifact {name}"
+msgstr "ଆର୍ଟିଫାକ୍ଟ {name}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifacts"
+msgid "Artifacts of run #{number}: {done} of {total}"
+msgstr "ଚାଳନା #{number} ର ଆର୍ଟିଫାକ୍ଟ: {total} ମଧ୍ୟରୁ {done}"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.interval"
+msgid "Ask again automatically"
+msgstr "ସ୍ୱୟଂଚାଳିତ ଭାବେ ପୁଣି ପଚାରନ୍ତୁ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.asked"
+msgid "Asked at {date}."
+msgstr "{date}ରେ ପଚରାଗଲା।"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.everything"
+msgid "Asking GitHub for every run"
+msgstr "GitHub ରୁ ପ୍ରତ୍ୟେକ ଚାଳନା ମଗାଯାଉଛି"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.changes"
+msgid "Asking GitHub what changed"
+msgstr "GitHub କୁ କ'ଣ ବଦଳିଛି ପଚରାଯାଉଛି"
+
+# translated-by: unnamed
+msgctxt "meta:feed.asking"
+msgid "Asking GitHub …"
+msgstr "GitHub କୁ ପଚରାଯାଉଛି …"
+
+# translated-by: unnamed
+msgctxt "meta:updates.reading"
+msgid "Asking every registry what it has newer…"
+msgstr "ପ୍ରତ୍ୟେକ ରେଜିଷ୍ଟ୍ରିକୁ କ'ଣ ନୂଆ ଅଛି ପଚରାଯାଉଛି…"
+
+# translated-by: unnamed
+msgctxt "meta:card.author"
+msgid "Author"
+msgstr "ଲେଖକ"
+
+# translated-by: unnamed
+msgctxt "meta:filter.author"
+msgid "Author"
+msgstr "ଲେଖକ"
+
+# translated-by: unnamed
+msgctxt "meta:design.languageAuto"
+msgid "Automatic (browser)"
+msgstr "ସ୍ୱୟଂଚାଳିତ (ବ୍ରାଉଜର)"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axis"
+msgid "Axis: {from} to {to}"
+msgstr "ଅକ୍ଷ: {from} ରୁ {to}"
+
+# translated-by: unnamed
+msgctxt "meta:design.opacity"
+msgid "Background transparency"
+msgstr "ପୃଷ୍ଠଭୂମି ସ୍ୱଚ୍ଛତା"
+
+# translated-by: unnamed
+msgctxt "meta:view.bond"
+msgid "Bond"
+msgstr "ବନ୍ଧନ"
+
+# translated-by: unnamed
+msgctxt "meta:bond.title"
+msgid "Bond matrix"
+msgstr "ବନ୍ଧନ ମାଟ୍ରିକ୍ସ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.branch"
+msgid "Branch"
+msgstr "ବ୍ରାଞ୍ଚ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.branch"
+msgid "Branch gates"
+msgstr "ବ୍ରାଞ୍ଚ ଗେଟ୍"
+
+# translated-by: unnamed
+msgctxt "meta:design.branches"
+msgid "Branch lines in the fork plot"
+msgstr "ଫର୍କ ଚିତ୍ରରେ ବ୍ରାଞ୍ଚ ରେଖା"
+
+msgctxt "meta:tests.axis.ci"
+msgid "CI"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:view.warnings"
+msgid "CI Warnings"
+msgstr "CI ଚେତାବନୀ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.ci"
+msgid "CI chunk order"
+msgstr "CI ଖଣ୍ଡ କ୍ରମ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.undeployed"
+msgid "CI discovery does not deploy this role and variant"
+msgstr "CI ଆବିଷ୍କାର ଏହି ଭୂମିକା ଓ ଭାରିଆଣ୍ଟକୁ ନିୟୋଜନ କରେ ନାହିଁ"
+
+msgctxt "meta:tests.ci.state.excluded"
+msgid "CI discovery leaves the role out"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#one"
+msgid "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "ଆବିଷ୍କୃତ {n}ଟି ଧାଡ଼ିରୁ INFINITO_DISCOVERY_SORT ଅନୁସାରେ ଏଠାରେ ନିର୍ଣ୍ଣୟ କରାଯାଇଥିବା CI କ୍ରମ। ସମାନ ହେଲେ ଭୂମିକା ନାମ ବ୍ୟବହାର ହୁଏ: ସେହି ସ୍ପେକର ଶେଷ କି ହେଉଛି ଏକ nonce ଯାହା core ପ୍ରତି ଚାଳନାରେ ବାଛେ, ଯାହାକୁ କିଛି ବି ପୁନଃ ସୃଷ୍ଟି କରିପାରିବ ନାହିଁ।"
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#few"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#many"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#other"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "ଆବିଷ୍କୃତ {n}ଟି ଧାଡ଼ିରୁ INFINITO_DISCOVERY_SORT ଅନୁସାରେ ଏଠାରେ ନିର୍ଣ୍ଣୟ କରାଯାଇଥିବା CI କ୍ରମ। ସମାନ ହେଲେ ଭୂମିକା ନାମ ବ୍ୟବହାର ହୁଏ: ସେହି ସ୍ପେକର ଶେଷ କି ହେଉଛି ଏକ nonce ଯାହା core ପ୍ରତି ଚାଳନାରେ ବାଛେ, ଯାହାକୁ କିଛି ବି ପୁନଃ ସୃଷ୍ଟି କରିପାରିବ ନାହିଁ।"
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#two"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#zero"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.rank"
+msgid "CI rank"
+msgstr "CI ସ୍ଥାନ"
+
+msgctxt "meta:tests.card.ci"
+msgid "CI rows"
+msgstr ""
+
+msgctxt "meta:tests.ci.pick.branch"
+msgid "CI snapshot"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#one"
+msgid "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#few"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#many"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#other"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#two"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#zero"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.progress"
+msgid "CSP: {done} of {total} roles"
+msgstr "CSP: {total} ଭୂମିକା ମଧ୍ୟରୁ {done}"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.clear"
+msgid "Clear the filters"
+msgstr "ଫିଲ୍ଟର ହଟାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.noteHelp"
+msgid "Click a heading to sort, shift-click to sort by more than one; drag it to move it, drag its edge to widen it; click a value to read all of it, click a role to pin its card."
+msgstr "ସଜାଇବାକୁ ଏକ ଶୀର୍ଷକରେ କ୍ଲିକ୍ କରନ୍ତୁ, ଏକରୁ ଅଧିକ ଅନୁସାରେ ସଜାଇବାକୁ shift-କ୍ଲିକ୍; ଘୁଞ୍ଚାଇବାକୁ ଏହାକୁ ଟାଣନ୍ତୁ, ଚଉଡ଼ା କରିବାକୁ ଏହାର ଧାର ଟାଣନ୍ତୁ; ସମ୍ପୂର୍ଣ୍ଣ ପଢ଼ିବାକୁ ଏକ ମୂଲ୍ୟରେ କ୍ଲିକ୍ କରନ୍ତୁ, କାର୍ଡ ପିନ୍ କରିବାକୁ ଏକ ଭୂମିକାରେ କ୍ଲିକ୍ କରନ୍ତୁ।"
+
+# translated-by: unnamed
+msgctxt "meta:forks.lazy"
+msgid "Click a repository to show its branches beneath it on the same time axis."
+msgstr "ଏକ ରିପୋଜିଟୋରିର ବ୍ରାଞ୍ଚକୁ ସେହି ସମୟ ଅକ୍ଷରେ ତା' ତଳେ ଦେଖାଇବାକୁ ଏହା ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ।"
+
+# translated-by: unnamed
+msgctxt "meta:card.close"
+msgid "Close"
+msgstr "ବନ୍ଦ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.codeScanning"
+msgid "Code scanning"
+msgstr "କୋଡ୍ ସ୍କାନିଂ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.columnMenu"
+msgid "Column menu"
+msgstr "ସ୍ତମ୍ଭ ମେନୁ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.columnsButton"
+msgid "Columns {shown}/{all} ▾"
+msgstr "ସ୍ତମ୍ଭ {shown}/{all} ▾"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.comfort"
+msgid "Comfort"
+msgstr "ଆରାମଦାୟକ"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.commit"
+msgid "Commit"
+msgstr "କମିଟ୍"
+
+# translated-by: unnamed
+msgctxt "meta:view.commits"
+msgid "Commits"
+msgstr "କମିଟ୍"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.compact"
+msgid "Compact"
+msgstr "ସଂକ୍ଷିପ୍ତ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexity"
+msgid "Complexity"
+msgstr "ଜଟିଳତା"
+
+# translated-by: unnamed
+msgctxt "meta:view.graph"
+msgid "Cosmos"
+msgstr "କସ୍ମସ୍"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.failed"
+msgid "Could not read the test suites: {message}"
+msgstr "ପରୀକ୍ଷା ସୁଟ୍ ପଢ଼ିହେଲା ନାହିଁ: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.createLink"
+msgid "Create a token"
+msgstr "ଟୋକେନ୍ ତିଆରି କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:token.create"
+msgid "Create one"
+msgstr "ଗୋଟିଏ ତିଆରି କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:filter.data"
+msgid "Data"
+msgstr "ତଥ୍ୟ"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.date"
+msgid "Date"
+msgstr "ତାରିଖ"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeDay"
+msgid "Day"
+msgstr "ଦିନ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.default"
+msgid "Default"
+msgstr "ଡିଫଲ୍ଟ"
+
+msgctxt "meta:security.source.dependabot"
+msgid "Dependabot"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:filter.mode"
+msgid "Deploy mode"
+msgstr "ନିୟୋଜନ ମୋଡ୍"
+
+# translated-by: unnamed
+msgctxt "meta:panel.design"
+msgid "Design"
+msgstr "ଡିଜାଇନ୍"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.directive"
+msgid "Directive"
+msgstr "ନିର୍ଦ୍ଦେଶ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.csvTitle"
+msgid "Download the rows and columns shown, in their order"
+msgstr "ଦେଖାଯାଉଥିବା ଧାଡ଼ି ଓ ସ୍ତମ୍ଭକୁ ସେମାନଙ୍କ କ୍ରମରେ ଡାଉନଲୋଡ୍ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.loadingArtifact"
+msgid "Downloading the artifact …"
+msgstr "ଆର୍ଟିଫାକ୍ଟ ଡାଉନଲୋଡ୍ ହେଉଛି …"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.dragToWiden"
+msgid "Drag to widen"
+msgstr "ଚଉଡ଼ା କରିବାକୁ ଟାଣନ୍ତୁ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.view"
+msgid "Drawing {view}"
+msgstr "{view} ଅଙ୍କନ ହେଉଛି"
+
+# translated-by: unnamed
+msgctxt "meta:forks.forget"
+msgid "Drop the cache and the token"
+msgstr "କ୍ୟାସେ ଓ ଟୋକେନ୍ ହଟାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.duration"
+msgid "Duration"
+msgstr "ଅବଧି"
+
+# translated-by: unnamed
+msgctxt "meta:edges.title"
+msgid "Edges"
+msgstr "ସଂଯୋଗ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.ended"
+msgid "Ended"
+msgstr "ସମାପ୍ତ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.flags"
+msgid "Env flags"
+msgstr "Env ଫ୍ଲାଗ୍"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.event"
+msgid "Event"
+msgstr "ଘଟଣା"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constantTitle"
+msgid "Every role carries the same value here"
+msgstr "ପ୍ରତ୍ୟେକ ଭୂମିକାର ଏଠାରେ ସମାନ ମୂଲ୍ୟ ଅଛି"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.all"
+msgid "Every run, now"
+msgstr "ପ୍ରତ୍ୟେକ ଚାଳନା, ଏବେ"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.kind"
+msgid "Exception"
+msgstr "ବ୍ୟତିକ୍ରମ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.external"
+msgid "External"
+msgstr "ବାହ୍ୟ"
+
+# translated-by: unnamed
+msgctxt "meta:panel.filter"
+msgid "Filter"
+msgstr "ଫିଲ୍ଟର"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.filterColumns"
+msgid "Filter columns …"
+msgstr "ସ୍ତମ୍ଭ ଫିଲ୍ଟର କରନ୍ତୁ …"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.foldInto"
+msgid "Fold into {parent}"
+msgstr "{parent} ରେ ଗୁଡ଼ାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeSystem"
+msgid "Follow the system"
+msgstr "ସିଷ୍ଟମ୍ ଅନୁସରଣ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:design.font"
+msgid "Font"
+msgstr "ଫଣ୍ଟ"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSize"
+msgid "Font size"
+msgstr "ଅକ୍ଷର ଆକାର"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.cache"
+msgid "Forget the cached GitHub answers"
+msgstr "କ୍ୟାଶ୍ ହୋଇଥିବା GitHub ଉତ୍ତରଗୁଡ଼ିକ ଭୁଲିଯାଆନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:design.tagsHelp"
+msgid "Free from the local mirror. Without it a tag carries no date, so each one outside the fetched commits costs its own request."
+msgstr "ସ୍ଥାନୀୟ ମିରରରୁ ମାଗଣା। ଏହା ବିନା ଟ୍ୟାଗର କୌଣସି ତାରିଖ ନଥାଏ, ତେଣୁ ଆଣିଥିବା କମିଟ୍ ବାହାରେ ଥିବା ପ୍ରତ୍ୟେକ ଟ୍ୟାଗ ପାଇଁ ନିଜର ଅନୁରୋଧ ଲାଗେ।"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.galaxy"
+msgid "Galaxy"
+msgstr "ଛାୟାପଥ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gate"
+msgid "Gate"
+msgstr "ଗେଟ୍"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.step5"
+msgid "Generate, then copy the {token} value. GitHub shows it exactly once."
+msgstr "Generate ଦବାନ୍ତୁ, ତା'ପରେ {token} ମୂଲ୍ୟ କପି କରନ୍ତୁ। GitHub ଏହାକୁ କେବଳ ଥରେ ଦେଖାଏ।"
+
+# translated-by: unnamed
+msgctxt "meta:view.alerts"
+msgid "GitHub Alerts"
+msgstr "GitHub ସତର୍କତା"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refusedOther"
+msgid "GitHub answered {status} for the commit histories, so no branch lines could be drawn. The fork network above is complete."
+msgstr "କମିଟ୍ ଇତିହାସ ପାଇଁ GitHub {status} ଉତ୍ତର ଦେଲା, ତେଣୁ କୌଣସି ବ୍ରାଞ୍ଚ ରେଖା ଅଙ୍କାଯାଇପାରିଲା ନାହିଁ। ଉପରେ ଥିବା ଫର୍କ ନେଟୱର୍କ ସମ୍ପୂର୍ଣ୍ଣ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.failed"
+msgid "GitHub answered {status}."
+msgstr "GitHub {status} ଉତ୍ତର ଦେଲା।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.answered"
+msgid "GitHub answered {status}: {message}"
+msgstr "GitHub {status} ଉତ୍ତର ଦେଲା: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.intro"
+msgid "GitHub answers 60 requests an hour to an address that sends no token. A full fork tree costs around 32, so the second visit runs dry. A token lifts the ceiling to 5000 an hour."
+msgstr "ଟୋକେନ୍ ପଠାଉନଥିବା ଠିକଣାକୁ GitHub ଘଣ୍ଟାକୁ 60ଟି ଅନୁରୋଧର ଉତ୍ତର ଦିଏ। ଏକ ସମ୍ପୂର୍ଣ୍ଣ ଫର୍କ ଗଛ ପାଇଁ ପ୍ରାୟ 32ଟି ଲାଗେ, ତେଣୁ ଦ୍ୱିତୀୟ ଥର ଆସିବା ବେଳକୁ ସୀମା ସରିଯାଏ। ଏକ ଟୋକେନ୍ ସୀମାକୁ ଘଣ୍ଟାକୁ 5000 କୁ ବଢ଼ାଏ।"
+
+# translated-by: unnamed
+msgctxt "meta:fork.refusedExhausted"
+msgid "GitHub is out of requests for this hour, so no branch lines could be drawn. The fork network above is complete. Add a token in the filter panel, or turn the branch lines off in the design panel to spend the budget on the network alone."
+msgstr "ଏହି ଘଣ୍ଟା ପାଇଁ GitHub ର ଅନୁରୋଧ ସରିଯାଇଛି, ତେଣୁ କୌଣସି ବ୍ରାଞ୍ଚ ରେଖା ଅଙ୍କାଯାଇପାରିଲା ନାହିଁ। ଉପରେ ଥିବା ଫର୍କ ନେଟୱର୍କ ସମ୍ପୂର୍ଣ୍ଣ। ଫିଲ୍ଟର ପ୍ୟାନେଲରେ ଏକ ଟୋକେନ୍ ଯୋଡ଼ନ୍ତୁ, କିମ୍ବା ବଜେଟ୍ କେବଳ ନେଟୱର୍କରେ ଖର୍ଚ୍ଚ କରିବାକୁ ଡିଜାଇନ୍ ପ୍ୟାନେଲରେ ବ୍ରାଞ୍ଚ ରେଖା ବନ୍ଦ କରନ୍ତୁ।"
+
+# translated-by: unnamed
+msgctxt "meta:forks.exhausted"
+msgid "GitHub is out of requests for this hour. Add a token in the filter panel to raise the limit from 60 to 5000, or come back after the hour turns."
+msgstr "ଏହି ଘଣ୍ଟା ପାଇଁ GitHub ର ଅନୁରୋଧ ସରିଯାଇଛି। ସୀମାକୁ 60 ରୁ 5000 କୁ ବଢ଼ାଇବାକୁ ଫିଲ୍ଟର ପ୍ୟାନେଲରେ ଏକ ଟୋକେନ୍ ଯୋଡ଼ନ୍ତୁ, କିମ୍ବା ଘଣ୍ଟା ବଦଳିବା ପରେ ଫେରି ଆସନ୍ତୁ।"
+
+#, python-brace-format
+msgctxt "meta:loader.task.github"
+msgid "GitHub {path}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:card.homepage"
+msgid "Homepage"
+msgstr "ମୁଖ୍ୟ ପୃଷ୍ଠା"
+
+# translated-by: unnamed
+msgctxt "meta:range.from"
+msgid "How far back commits are pulled"
+msgstr "କମିଟ୍ କେତେ ପଛରୁ ଅଣାଯାଏ"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.image"
+msgid "Image"
+msgstr "ଇମେଜ"
+
+msgctxt "meta:tests.card.coverage"
+msgid "In CI"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.failed"
+msgid "Initialization failed: {message}"
+msgstr "ଆରମ୍ଭ ବିଫଳ: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.integration"
+msgid "Integration"
+msgstr "ଇଣ୍ଟିଗ୍ରେସନ୍"
+
+# translated-by: unnamed
+msgctxt "meta:legend.internal"
+msgid "Internal"
+msgstr "ଆଭ୍ୟନ୍ତରୀଣ"
+
+# translated-by: unnamed
+msgctxt "meta:graph.interval"
+msgid "Interval"
+msgstr "ବ୍ୟବଧାନ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.stays"
+msgid "It stays in this browser under the key {key} and travels only to {host}. It is never written into the address bar, so a link you share carries the view and not the credential. The button below the field erases it again together with the cache."
+msgstr "ଏହା ଏହି ବ୍ରାଉଜରରେ {key} କି ଅଧୀନରେ ରହେ ଏବଂ କେବଳ {host} କୁ ଯାଏ। ଏହା କେବେ ବି ଠିକଣା ବାରରେ ଲେଖାଯାଏ ନାହିଁ, ତେଣୁ ଆପଣ ବାଣ୍ଟୁଥିବା ଲିଙ୍କରେ ଦୃଶ୍ୟ ରହେ, ପରିଚୟପତ୍ର ନୁହେଁ। ଫିଲ୍ଡ ତଳେ ଥିବା ବଟନ୍ ଏହାକୁ କ୍ୟାସେ ସହ ପୁଣି ଲିଭାଇଦିଏ।"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.item"
+msgid "Item"
+msgstr "ଆଇଟମ୍"
+
+# translated-by: unnamed
+msgctxt "meta:view.items"
+msgid "Items"
+msgstr "ଆଇଟମ୍"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.itemsWith"
+msgid "Items · {view}"
+msgstr "ଆଇଟମ୍ · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.jsError"
+msgid "JS error: {message}"
+msgstr "JS ତ୍ରୁଟି: {message}"
+
+msgctxt "meta:tests.language.javascript"
+msgid "JavaScript"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.job"
+msgid "Job"
+msgstr "କାର୍ଯ୍ୟ"
+
+# translated-by: unnamed
+msgctxt "meta:design.language"
+msgid "Language"
+msgstr "ଭାଷା"
+
+# translated-by: unnamed
+msgctxt "meta:legend.leaf"
+msgid "Leaf"
+msgstr "ପତ୍ର"
+
+# translated-by: unnamed
+msgctxt "meta:token.step4"
+msgid "Leave every permission untouched. Public repository metadata needs none of them."
+msgstr "କୌଣସି ଅନୁମତି ଛୁଅନ୍ତୁ ନାହିଁ। ସାର୍ବଜନୀନ ରିପୋଜିଟୋରି ମେଟାଡାଟା ପାଇଁ ସେଗୁଡ଼ିକ ମଧ୍ୟରୁ କୌଣସିଟି ଦରକାର ନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.level"
+msgid "Level"
+msgstr "ସ୍ତର"
+
+# translated-by: unnamed
+msgctxt "meta:card.license"
+msgid "License"
+msgstr "ଲାଇସେନ୍ସ"
+
+# translated-by: unnamed
+msgctxt "meta:filter.lifecycle"
+msgid "Lifecycle"
+msgstr "ଜୀବନଚକ୍ର"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.retry"
+msgid "Load again"
+msgstr "ପୁଣି ଲୋଡ୍ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.title"
+msgid "Loading"
+msgstr "ଲୋଡ୍ ହେଉଛି"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#one"
+msgid "Loading meta of {n} role ..."
+msgstr "{n}ଟି ଭୂମିକାର ମେଟା ଲୋଡ୍ ହେଉଛି ..."
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#few"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#many"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#other"
+msgid "Loading meta of {n} roles ..."
+msgstr "{n}ଟି ଭୂମିକାର ମେଟା ଲୋଡ୍ ହେଉଛି ..."
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#two"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#zero"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingProgress"
+msgid "Loading meta {done}/{total} ..."
+msgstr "ମେଟା ଲୋଡ୍ ହେଉଛି {done}/{total} ..."
+
+# translated-by: unnamed
+msgctxt "meta:loader.loading"
+msgid "Loading …"
+msgstr "ଲୋଡ୍ ହେଉଛି …"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.kind"
+msgid "Marker"
+msgstr "ଚିହ୍ନ"
+
+# translated-by: unnamed
+msgctxt "meta:view.matrix"
+msgid "Matrix"
+msgstr "ମାଟ୍ରିକ୍ସ"
+
+# translated-by: unnamed
+msgctxt "meta:design.matrixColumns"
+msgid "Matrix columns"
+msgstr "ମାଟ୍ରିକ୍ସ ସ୍ତମ୍ଭ"
+
+# translated-by: unnamed
+msgctxt "meta:card.maximize"
+msgid "Maximize"
+msgstr "ବଡ଼ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memLimit"
+msgid "Mem limit"
+msgstr "ମେମୋରି ସୀମା"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memRes"
+msgid "Mem res."
+msgstr "ମେମୋରି ସଂରକ୍ଷିତ"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.message"
+msgid "Message"
+msgstr "ସନ୍ଦେଶ"
+
+# translated-by: unnamed
+msgctxt "meta:card.minimize"
+msgid "Minimize"
+msgstr "ଛୋଟ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:card.modes"
+msgid "Modes"
+msgstr "ମୋଡ୍"
+
+msgctxt "meta:design.fontMono"
+msgid "Mono"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.network"
+msgid "Network"
+msgstr "ନେଟୱର୍କ"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.newer"
+msgid "Newer"
+msgstr "ନୂଆ"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.latest"
+msgid "Newest"
+msgstr "ସର୍ବନୂତନ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#one"
+msgid "Next refresh in {n} second"
+msgstr "ପରବର୍ତ୍ତୀ ରିଫ୍ରେସ୍ {n} ସେକେଣ୍ଡରେ"
+
+#, python-brace-format
+msgctxt "meta:loader.next#few"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.next#many"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#other"
+msgid "Next refresh in {n} seconds"
+msgstr "ପରବର୍ତ୍ତୀ ରିଫ୍ରେସ୍ {n} ସେକେଣ୍ଡରେ"
+
+#, python-brace-format
+msgctxt "meta:loader.next#two"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.next#zero"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:design.themeNight"
+msgid "Night"
+msgstr "ରାତି"
+
+# translated-by: unnamed
+msgctxt "meta:tests.note.noSort"
+msgid "No INFINITO_DISCOVERY_SORT: mount the core checkout's default.env (INFINITO_ENV_FILE) to sort by the deploy order."
+msgstr "INFINITO_DISCOVERY_SORT ନାହିଁ: ନିୟୋଜନ କ୍ରମ ଅନୁସାରେ ସଜାଇବାକୁ core ଚେକଆଉଟର default.env (INFINITO_ENV_FILE) ମାଉଣ୍ଟ କରନ୍ତୁ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refused404"
+msgid "No branch lines: {message}. A 404 here is either a branch that does not exist or a path the server proxy does not carry; the fork network above is complete either way."
+msgstr "କୌଣସି ବ୍ରାଞ୍ଚ ରେଖା ନାହିଁ: {message}। ଏଠାରେ 404 ର ଅର୍ଥ ହୁଏତ ଏପରି ଏକ ବ୍ରାଞ୍ଚ ଯାହା ନାହିଁ, କିମ୍ବା ଏପରି ଏକ ପଥ ଯାହାକୁ ସର୍ଭର ପ୍ରକ୍ସି ବହନ କରେ ନାହିଁ; ଉପରେ ଥିବା ଫର୍କ ନେଟୱର୍କ ଯେକୌଣସି ପରିସ୍ଥିତିରେ ସମ୍ପୂର୍ଣ୍ଣ।"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.noCases"
+msgid "No case was found in this file."
+msgstr "ଏହି ଫାଇଲରେ କୌଣସି କେସ୍ ମିଳିଲା ନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:feed.noMirror"
+msgid "No local mirror, so there is no source list to read from."
+msgstr "କୌଣସି ସ୍ଥାନୀୟ ମିରର ନାହିଁ, ତେଣୁ ପଢ଼ିବା ପାଇଁ କୌଣସି ଉତ୍ସ ତାଲିକା ନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:commits.noMirror"
+msgid "No local mirror, so there is nothing to read commits from."
+msgstr "କୌଣସି ସ୍ଥାନୀୟ ମିରର ନାହିଁ, ତେଣୁ କମିଟ୍ ପଢ଼ିବା ପାଇଁ କିଛି ନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:commits.noSource"
+msgid "No source ticked. Pick a branch in the sources menu below."
+msgstr "କୌଣସି ଉତ୍ସ ଚୟନ ହୋଇନାହିଁ। ତଳେ ଥିବା ଉତ୍ସ ମେନୁରୁ ଏକ ବ୍ରାଞ୍ଚ ବାଛନ୍ତୁ।"
+
+# translated-by: unnamed
+msgctxt "meta:feed.noSource"
+msgid "No source ticked. Pick a repository in the sources menu below."
+msgstr "କୌଣସି ଉତ୍ସ ଚୟନ ହୋଇନାହିଁ। ତଳେ ଥିବା ଉତ୍ସ ମେନୁରୁ ଏକ ରିପୋଜିଟୋରି ବାଛନ୍ତୁ।"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.noRun"
+msgid "None of the ticked branches has a workflow run."
+msgstr "ଚିହ୍ନିତ ଶାଖାଗୁଡ଼ିକ ମଧ୍ୟରୁ କାହାରି ୱାର୍କଫ୍ଲୋ ଚାଳନା ନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.none"
+msgid "Nothing has loaded yet."
+msgstr "ଏପର୍ଯ୍ୟନ୍ତ କିଛି ଲୋଡ୍ ହୋଇନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.older"
+msgid "Older"
+msgstr "ପୁରୁଣା"
+
+# translated-by: unnamed
+msgctxt "meta:design.branchesHelp"
+msgid "One request per repository. Turn it off to spend the hourly budget on the fork network alone."
+msgstr "ପ୍ରତି ରିପୋଜିଟୋରି ପାଇଁ ଗୋଟିଏ ଅନୁରୋଧ। ଘଣ୍ଟାର ସୀମା କେବଳ ଫର୍କ ନେଟୱର୍କରେ ଖର୍ଚ୍ଚ କରିବାକୁ ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ।"
+
+# translated-by: unnamed
+msgctxt "meta:todos.capped"
+msgid "Only the first of them are listed."
+msgstr "କେବଳ ପ୍ରଥମଗୁଡ଼ିକ ତାଲିକାଭୁକ୍ତ।"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.changes"
+msgid "Only what changed, now"
+msgstr "କେବଳ ଯାହା ବଦଳିଛି, ଏବେ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.open"
+msgid "Open"
+msgstr "ଖୋଲନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:token.step1"
+msgid "Open Settings, Developer settings, Personal access tokens, Fine-grained tokens, then Generate new token."
+msgstr "Settings, Developer settings, Personal access tokens, Fine-grained tokens ଖୋଲନ୍ତୁ, ତା'ପରେ Generate new token।"
+
+# translated-by: unnamed
+msgctxt "meta:tests.viewer.open"
+msgid "Open in a new tab"
+msgstr "ନୂଆ ଟ୍ୟାବରେ ଖୋଲନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.openFirst"
+msgid "Open the matrix once to list its columns."
+msgstr "ସ୍ତମ୍ଭଗୁଡ଼ିକର ତାଲିକା ପାଇଁ ମାଟ୍ରିକ୍ସକୁ ଥରେ ଖୋଲନ୍ତୁ।"
+
+# translated-by: unnamed
+msgctxt "meta:token.persist"
+msgid "Or persist it in .env"
+msgstr "କିମ୍ବା .env ରେ ସ୍ଥାୟୀ ଭାବେ ରଖନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.order"
+msgid "Order"
+msgstr "କ୍ରମ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.overview"
+msgid "Overview"
+msgstr "ସାରାଂଶ"
+
+# translated-by: unnamed
+msgctxt "meta:resources.pids"
+msgid "PIDs"
+msgstr "PID"
+
+msgctxt "meta:feed.pulls.number"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:updates.column.pull"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:view.pulls"
+msgid "PR"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.page"
+msgid "Page {page} of {pages}"
+msgstr "ପୃଷ୍ଠା {page} / {pages}"
+
+# translated-by: unnamed
+msgctxt "meta:fork.parents"
+msgid "Parents"
+msgstr "ପ୍ୟାରେଣ୍ଟ"
+
+# translated-by: unnamed
+msgctxt "meta:token.paste"
+msgid "Paste it into the field"
+msgstr "ଏହାକୁ ଫିଲ୍ଡରେ ପେଷ୍ଟ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:legend.pending"
+msgid "Pending ⏳ (auto-expanding)"
+msgstr "ବାକି ⏳ (ସ୍ୱୟଂ ବିସ୍ତାର)"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.performance"
+msgid "Performance"
+msgstr "କାର୍ଯ୍ୟଦକ୍ଷତା"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.version"
+msgid "Pinned"
+msgstr "ପିନ୍ କରାଯାଇଥିବା"
+
+msgctxt "meta:tests.kind.playwright"
+msgid "Playwright"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.playwright"
+msgid "Playwright suite of this run"
+msgstr "ଏହି ଚାଳନାର Playwright ସୁଟ୍"
+
+# translated-by: unnamed
+msgctxt "meta:card.provides"
+msgid "Provides"
+msgstr "ପ୍ରଦାନ କରେ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.title"
+msgid "Pull requests"
+msgstr "ପୁଲ୍ ଅନୁରୋଧ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.persistHow"
+msgid "Put the token into the {env} file of the server that hosts this page, beside {port}:"
+msgstr "ଏହି ପୃଷ୍ଠା ହୋଷ୍ଟ କରୁଥିବା ସର୍ଭରର {env} ଫାଇଲରେ, {port} ପାଖରେ ଟୋକେନ୍ ରଖନ୍ତୁ:"
+
+msgctxt "meta:tests.language.python"
+msgid "Python"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:token.limitsLink"
+msgid "Rate limits"
+msgstr "ହାର ସୀମା"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenHelp"
+msgid "Read-only, public scope. Kept in this browser, never put in the URL."
+msgstr "କେବଳ ପଢ଼ିବା, ସାର୍ବଜନୀନ ପରିସର। ଏହି ବ୍ରାଉଜରରେ ରଖାଯାଏ, କେବେ ବି URL ରେ ରଖାଯାଏ ନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.reading"
+msgid "Reading every meta/*.yml …"
+msgstr "ପ୍ରତ୍ୟେକ meta/*.yml ପଢ଼ାଯାଉଛି …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.reading"
+msgid "Reading every role’s meta/csp.yml…"
+msgstr "ପ୍ରତ୍ୟେକ ଭୂମିକାର meta/csp.yml ପଢ଼ାଯାଉଛି…"
+
+# translated-by: unnamed
+msgctxt "meta:tests.reading"
+msgid "Reading every role’s test suite…"
+msgstr "ପ୍ରତ୍ୟେକ ଭୂମିକାର ପରୀକ୍ଷା ସୁଟ୍ ପଢ଼ାଯାଉଛି…"
+
+# translated-by: unnamed
+msgctxt "meta:commits.reading"
+msgid "Reading the mirror …"
+msgstr "ମିରର ପଢ଼ାଯାଉଛି …"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.boot"
+msgid "Reading the roles and their meta"
+msgstr "ଭୂମିକା ଓ ସେମାନଙ୍କ ମେଟା ପଢ଼ାଯାଉଛି"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.reading"
+msgid "Reading the suite…"
+msgstr "ସୁଟ୍ ପଢ଼ାଯାଉଛି…"
+
+# translated-by: unnamed
+msgctxt "meta:todos.reading"
+msgid "Reading what the repository still owes itself…"
+msgstr "ରିପୋଜିଟୋରି ନିଜକୁ ଏବେ ବି ଯାହା ଦେବାକୁ ବାକି ଅଛି ତାହା ପଢ଼ାଯାଉଛି…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.reading"
+msgid "Reading {repo} …"
+msgstr "{repo} ପଢ଼ାଯାଉଛି …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.reason"
+msgid "Reason"
+msgstr "କାରଣ"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.ref"
+msgid "Ref"
+msgstr "ରେଫ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.regression"
+msgid "Regression"
+msgstr "ରିଗ୍ରେସନ୍"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.title"
+msgid "Reload"
+msgstr "ପୁଣି ଲୋଡ୍ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:graph.reload"
+msgid "Reload Graph"
+msgstr "ଗ୍ରାଫ୍ ପୁଣି ଲୋଡ୍ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.page"
+msgid "Reload the page"
+msgstr "ପୃଷ୍ଠା ପୁଣି ଲୋଡ୍ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.remove"
+msgid "Remove this column"
+msgstr "ଏହି ସ୍ତମ୍ଭ ହଟାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.report"
+msgid "Report"
+msgstr "ରିପୋର୍ଟ"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.repository"
+msgid "Repository"
+msgstr "ରିପୋଜିଟୋରି"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.repository"
+msgid "Repository"
+msgstr "ରିପୋଜିଟୋରି"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.repository"
+msgid "Repository"
+msgstr "ରିପୋଜିଟୋରି"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repository"
+msgid "Repository"
+msgstr "ରିପୋଜିଟୋରି"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.repository"
+msgid "Repository"
+msgstr "ରିପୋଜିଟୋରି"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.repository"
+msgid "Repository"
+msgstr "ରିପୋଜିଟୋରି"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.step3"
+msgid "Repository access: {scope}."
+msgstr "Repository access: {scope}।"
+
+# translated-by: unnamed
+msgctxt "meta:token.step2"
+msgid "Resource owner: your own account. Expiration: any date, the tree needs nothing long lived."
+msgstr "Resource owner: ଆପଣଙ୍କ ନିଜ ଆକାଉଣ୍ଟ। Expiration: ଯେକୌଣସି ତାରିଖ, ଗଛ ପାଇଁ ଦୀର୍ଘସ୍ଥାୟୀ କିଛି ଦରକାର ନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.ressources"
+msgid "Ressources"
+msgstr "ସମ୍ବଳ"
+
+# translated-by: unnamed
+msgctxt "meta:resources.title"
+msgid "Ressources"
+msgstr "ସମ୍ବଳ"
+
+# translated-by: unnamed
+msgctxt "meta:design.resources"
+msgid "Ressources in the role card"
+msgstr "ଭୂମିକା କାର୍ଡରେ ସମ୍ବଳ"
+
+# translated-by: unnamed
+msgctxt "meta:card.restore"
+msgid "Restore"
+msgstr "ପୁନଃସ୍ଥାପନ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.result"
+msgid "Result"
+msgstr "ଫଳାଫଳ"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.role"
+msgid "Role"
+msgstr "ଭୂମିକା"
+
+# translated-by: unnamed
+msgctxt "meta:filter.role"
+msgid "Role"
+msgstr "ଭୂମିକା"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.role"
+msgid "Role"
+msgstr "ଭୂମିକା"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-deps"
+msgid "Role Dependencies"
+msgstr "ଭୂମିକା ନିର୍ଭରତା"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-dependents"
+msgid "Role Dependents"
+msgstr "ଭୂମିକା ଉପରେ ନିର୍ଭରଶୀଳ"
+
+# translated-by: unnamed
+msgctxt "meta:design.roleNames"
+msgid "Role names"
+msgstr "ଭୂମିକା ନାମ"
+
+# translated-by: unnamed
+msgctxt "meta:view.roles"
+msgid "Roles"
+msgstr "ଭୂମିକା"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.rolesWith"
+msgid "Roles · {view}"
+msgstr "ଭୂମିକା · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:bond.help"
+msgid "Row to column above, column to row below. A bond of 0 is the page, 1 is its opposite. Hover crosses the pair in yellow, a click locks it in violet until the next click. Read only; run the infinito bond CLI to edit."
+msgstr "ଉପରେ ଧାଡ଼ିରୁ ସ୍ତମ୍ଭ, ତଳେ ସ୍ତମ୍ଭରୁ ଧାଡ଼ି। 0 ବନ୍ଧନ ହେଉଛି ପୃଷ୍ଠା, 1 ହେଉଛି ଏହାର ବିପରୀତ। ହୋଭର କଲେ ଯୋଡ଼ିଟି ହଳଦିଆରେ କ୍ରସ୍ ହୁଏ, ଏକ କ୍ଲିକ୍ ପରବର୍ତ୍ତୀ କ୍ଲିକ୍ ପର୍ଯ୍ୟନ୍ତ ଏହାକୁ ବାଇଗଣୀରେ ଲକ୍ କରେ। କେବଳ ପଢ଼ିବା; ସମ୍ପାଦନ ପାଇଁ infinito bond CLI ଚଲାନ୍ତୁ।"
+
+msgctxt "meta:tests.language.ruby"
+msgid "Ruby"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.run"
+msgid "Run"
+msgstr "ଚାଳନା"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.run"
+msgid "Run"
+msgstr "ଚାଳନା"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.run"
+msgid "Run #{number}"
+msgstr "ଚାଳନା #{number}"
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#few"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#many"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#one"
+msgid "Run {run} reported on {n} of them."
+msgstr "ଚାଳନା {run} ସେଥିମଧ୍ୟରୁ {n}ଟି ବିଷୟରେ ରିପୋର୍ଟ କଲା।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#other"
+msgid "Run {run} reported on {n} of them."
+msgstr "ଚାଳନା {run} ସେଥିମଧ୍ୟରୁ {n}ଟି ବିଷୟରେ ରିପୋର୍ଟ କଲା।"
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#two"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#zero"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:edges.run-after"
+msgid "Run-after flow"
+msgstr "ପରେ-ଚାଳନା ପ୍ରବାହ"
+
+msgctxt "meta:design.fontSans"
+msgid "Sans"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:status.scanning"
+msgid "Scanning roles ..."
+msgstr "ଭୂମିକା ସ୍କାନ୍ ହେଉଛି ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.scanningAt"
+msgid "Scanning roles at {date} ..."
+msgstr "{date} ରେ ଭୂମିକା ସ୍କାନ୍ ହେଉଛି ..."
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.search"
+msgid "Search"
+msgstr "ଖୋଜନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:filter.searchRole"
+msgid "Search Role"
+msgstr "ଭୂମିକା ଖୋଜନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.search"
+msgid "Search the visible columns …"
+msgstr "ଦୃଶ୍ୟମାନ ସ୍ତମ୍ଭରେ ଖୋଜନ୍ତୁ …"
+
+# translated-by: unnamed
+msgctxt "meta:graph.seconds"
+msgid "Seconds"
+msgstr "ସେକେଣ୍ଡ"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.secretScanning"
+msgid "Secret scanning"
+msgstr "ଗୁପ୍ତ ସ୍କାନିଂ"
+
+# translated-by: unnamed
+msgctxt "meta:view.security"
+msgid "Security"
+msgstr "ସୁରକ୍ଷା"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.securityWith"
+msgid "Security · {view}"
+msgstr "ସୁରକ୍ଷା · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:legend.selected"
+msgid "Selected"
+msgstr "ଚୟନିତ"
+
+msgctxt "meta:design.fontSerif"
+msgid "Serif"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.service"
+msgid "Service"
+msgstr "ସେବା"
+
+# translated-by: unnamed
+msgctxt "meta:card.services"
+msgid "Services"
+msgstr "ସେବା"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.severity"
+msgid "Severity"
+msgstr "ଗମ୍ଭୀରତା"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.shared"
+msgid "Shared harness"
+msgstr "ସହଭାଗୀ ପରୀକ୍ଷା ହାର୍ନେସ୍"
+
+# translated-by: unnamed
+msgctxt "meta:edges.visible"
+msgid "Show connection lines"
+msgstr "ସଂଯୋଗ ରେଖା ଦେଖାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbolsTitle"
+msgid "Show role names as symbols"
+msgstr "ଭୂମିକା ନାମକୁ ଚିହ୍ନ ଭାବେ ଦେଖାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.textTitle"
+msgid "Show role names as text"
+msgstr "ଭୂମିକା ନାମକୁ ପାଠ୍ୟ ଭାବେ ଦେଖାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.pick"
+msgid "Show this run's tests"
+msgstr "ଏହି ଚାଳନାର ପରୀକ୍ଷା ଦେଖାନ୍ତୁ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#one"
+msgid "Showing the {n} row gated {gate}."
+msgstr "{gate} ଗେଟ୍ ଥିବା {n}ଟି ଧାଡ଼ି ଦେଖାଯାଉଛି।"
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#few"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#many"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#other"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "{gate} ଗେଟ୍ ଥିବା {n}ଟି ଧାଡ଼ି ଦେଖାଯାଉଛି।"
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#two"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#zero"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.column.since"
+msgid "Since"
+msgstr "ଠାରୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.skip"
+msgid "Skip gates"
+msgstr "ସ୍କିପ୍ ଗେଟ୍"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortAsc"
+msgid "Sort ascending"
+msgstr "ଊର୍ଦ୍ଧ୍ୱକ୍ରମରେ ସଜାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortDesc"
+msgid "Sort descending"
+msgstr "ଅଧଃକ୍ରମରେ ସଜାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sortBy"
+msgid "Sort rows by"
+msgstr "ଧାଡ଼ି ସଜାନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:bottom.source"
+msgid "Source"
+msgstr "ଉତ୍ସ"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.source"
+msgid "Source"
+msgstr "ଉତ୍ସ"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.source"
+msgid "Source"
+msgstr "ଉତ୍ସ"
+
+# translated-by: unnamed
+msgctxt "meta:range.sources"
+msgid "Sources"
+msgstr "ଉତ୍ସ"
+
+msgctxt "meta:tests.card.spec"
+msgid "Spec"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.start"
+msgid "Start node"
+msgstr "ଆରମ୍ଭ ନୋଡ୍"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.started"
+msgid "Started"
+msgstr "ଆରମ୍ଭ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.state"
+msgid "State"
+msgstr "ସ୍ଥିତି"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.state"
+msgid "State"
+msgstr "ସ୍ଥିତି"
+
+# translated-by: unnamed
+msgctxt "meta:resources.storage"
+msgid "Storage"
+msgstr "ଷ୍ଟୋରେଜ୍"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.subject"
+msgid "Subject"
+msgstr "ବିଷୟ"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.summary"
+msgid "Summary"
+msgstr "ସାରାଂଶ"
+
+# translated-by: unnamed
+msgctxt "meta:card.tags"
+msgid "Tags"
+msgstr "ଟ୍ୟାଗ୍"
+
+# translated-by: unnamed
+msgctxt "meta:design.tags"
+msgid "Tags on the timeline"
+msgstr "ସମୟରେଖାରେ ଟ୍ୟାଗ୍"
+
+# translated-by: unnamed
+msgctxt "meta:view.tests"
+msgid "Tests"
+msgstr "ପରୀକ୍ଷା"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.testsWith"
+msgid "Tests · {view}"
+msgstr "ପରୀକ୍ଷା · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#one"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} second"
+msgstr "GitHub କୋଟା ବଞ୍ଚାଇବା ପାଇଁ ଶେଷ ରିଫ୍ରେସ୍ ଛାଡ଼ି ଦିଆଗଲା; ପରବର୍ତ୍ତୀ ଚେଷ୍ଟା {n} ସେକେଣ୍ଡରେ"
+
+#, python-brace-format
+msgctxt "meta:loader.paused#few"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.paused#many"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#other"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "GitHub କୋଟା ବଞ୍ଚାଇବା ପାଇଁ ଶେଷ ରିଫ୍ରେସ୍ ଛାଡ଼ି ଦିଆଗଲା; ପରବର୍ତ୍ତୀ ଚେଷ୍ଟା {n} ସେକେଣ୍ଡରେ"
+
+#, python-brace-format
+msgctxt "meta:loader.paused#two"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.paused#zero"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.actions.longest"
+msgid "The longest run shown took {duration} ({run})."
+msgstr "ଦେଖାଯାଇଥିବା ସବୁଠାରୁ ଲମ୍ବା ଚାଳନା {duration} ନେଇଥିଲା ({run})।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "ଦର୍ପଣ ଉତ୍ତର ଦେଲା ନାହିଁ: {message}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "ଦର୍ପଣ ଉତ୍ତର ଦେଲା ନାହିଁ: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.unit"
+msgid "The repository’s own suites at this run"
+msgstr "ଏହି ଚାଳନାରେ ରିପୋଜିଟୋରିର ନିଜସ୍ୱ ସୁଟ୍"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.failed"
+msgid "The runs could not be read: {message}"
+msgstr "ଚାଳନାଗୁଡ଼ିକ ପଢ଼ିହେଲା ନାହିଁ: {message}"
+
+#, python-brace-format
+msgctxt "meta:tests.ci.drift"
+msgid "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.failed"
+msgid "The snapshot {name} could not be read: {message}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:range.to"
+msgid "The state every view reads"
+msgstr "ପ୍ରତ୍ୟେକ ଦୃଶ୍ୟ ପଢ଼ୁଥିବା ଅବସ୍ଥା"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.noTree"
+msgid "The tests tree is not served at {path}."
+msgstr "ପରୀକ୍ଷା ଟ୍ରି {path} ରେ ପରିବେଷଣ ହେଉନାହିଁ।"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.defaultTitle"
+msgid "The twelve default columns"
+msgstr "ବାରଟି ଡିଫଲ୍ଟ ସ୍ତମ୍ଭ"
+
+# translated-by: unnamed
+msgctxt "meta:design.theme"
+msgid "Theme"
+msgstr "ଥିମ୍"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenOwned"
+msgid "This instance carries its own token, so requests go through the server and the limit is 5000 an hour. Nothing to enter here."
+msgstr "ଏହି ଇନଷ୍ଟାନ୍ସର ନିଜସ୍ୱ ଟୋକେନ୍ ଅଛି, ତେଣୁ ଅନୁରୋଧଗୁଡ଼ିକ ସର୍ଭର ଦେଇ ଯାଏ ଏବଂ ସୀମା ଘଣ୍ଟାକୁ 5000। ଏଠାରେ କିଛି ଦେବାକୁ ପଡ଼ିବ ନାହିଁ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.withheld"
+msgid "This server does not lend its token for Dependabot, code scanning and secret scanning alerts, because every visitor would see them; each count links to GitHub instead. A private instance can set {flag}."
+msgstr "ପ୍ରତ୍ୟେକ ଦର୍ଶକ ସେଗୁଡ଼ିକ ଦେଖିବେ ବୋଲି ଏହି ସର୍ଭର Dependabot, କୋଡ୍ ସ୍କାନିଂ ଏବଂ ଗୁପ୍ତ ସ୍କାନିଂ ସତର୍କତା ପାଇଁ ନିଜର ଟୋକେନ୍ ଦିଏ ନାହିଁ; ବଦଳରେ ପ୍ରତ୍ୟେକ ସଂଖ୍ୟା GitHub କୁ ଲିଙ୍କ କରେ। ଏକ ବ୍ୟକ୍ତିଗତ ଇନଷ୍ଟାନ୍ସ {flag} ସେଟ୍ କରିପାରେ।"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.view"
+msgid "This tab, now"
+msgstr "ଏହି ଦୃଶ୍ୟ, ଏବେ"
+
+# translated-by: unnamed
+msgctxt "meta:view.forks"
+msgid "Timeline"
+msgstr "ସମୟରେଖା"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.timeout"
+msgid "Timeout"
+msgstr "ସମୟସୀମା"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.subject"
+msgid "Title"
+msgstr "ଶୀର୍ଷକ"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.title"
+msgid "Title"
+msgstr "ଶୀର୍ଷକ"
+
+# translated-by: unnamed
+msgctxt "meta:view.todos"
+msgid "Todos"
+msgstr "କରିବାକୁ ଥିବା"
+
+# translated-by: unnamed
+msgctxt "meta:forks.token"
+msgid "Token"
+msgstr "ଟୋକେନ୍"
+
+# translated-by: unnamed
+msgctxt "meta:filter.typeToFilter"
+msgid "Type to filter…"
+msgstr "ଫିଲ୍ଟର କରିବାକୁ ଟାଇପ୍ କରନ୍ତୁ…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldAll"
+msgid "Unfold all {n} ({rare} rare)"
+msgstr "ସମସ୍ତ {n}ଟି ଖୋଲନ୍ତୁ ({rare}ଟି ବିରଳ)"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#one"
+msgid "Unfold into {n} common column"
+msgstr "{n}ଟି ସାଧାରଣ ସ୍ତମ୍ଭରେ ଖୋଲନ୍ତୁ"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#few"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#many"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#other"
+msgid "Unfold into {n} common columns"
+msgstr "{n}ଟି ସାଧାରଣ ସ୍ତମ୍ଭରେ ଖୋଲନ୍ତୁ"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#two"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#zero"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#one"
+msgid "Unfold {id} into its {n} common key"
+msgstr "{id} କୁ ଏହାର {n}ଟି ସାଧାରଣ କି'ରେ ଖୋଲନ୍ତୁ"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#few"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#many"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#other"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "{id} କୁ ଏହାର {n}ଟି ସାଧାରଣ କି'ରେ ଖୋଲନ୍ତୁ"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#two"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#zero"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.unit"
+msgid "Unit"
+msgstr "ୟୁନିଟ୍"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.updated"
+msgid "Updated"
+msgstr "ଅଦ୍ୟତନ"
+
+# translated-by: unnamed
+msgctxt "meta:view.updates"
+msgid "Updates"
+msgstr "ଅଦ୍ୟତନଗୁଡ଼ିକ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.variant"
+msgid "Variant"
+msgstr "ଭାରିଆଣ୍ଟ"
+
+# translated-by: unnamed
+msgctxt "meta:variants.off"
+msgid "Variant aware: off"
+msgstr "ଭାରିଆଣ୍ଟ ସଚେତନ: ବନ୍ଦ"
+
+# translated-by: unnamed
+msgctxt "meta:variants.on"
+msgid "Variant aware: on"
+msgstr "ଭାରିଆଣ୍ଟ ସଚେତନ: ଚାଲୁ"
+
+# translated-by: unnamed
+msgctxt "meta:card.video"
+msgid "Video"
+msgstr "ଭିଡିଓ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.video"
+msgid "Video"
+msgstr "ଭିଡିଓ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.warnings"
+msgid "Warnings of this run"
+msgstr "ଏହି ଚାଳନାର ଚେତାବନୀ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.warnings"
+msgid "Warnings: {done} of {total} jobs"
+msgstr "ଚେତାବନୀ: {total}ଟି କାର୍ଯ୍ୟରୁ {done}"
+
+# translated-by: unnamed
+msgctxt "meta:card.watchOnSite"
+msgid "Watch on site"
+msgstr "ସାଇଟରେ ଦେଖନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:card.weight"
+msgid "Weight"
+msgstr "ଓଜନ"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.where"
+msgid "Where"
+msgstr "କେଉଁଠି"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.where"
+msgid "Where"
+msgstr "କେଉଁଠି"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.why"
+msgid "Why"
+msgstr "କାହିଁକି"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.workflow"
+msgid "Workflow"
+msgstr "ୱର୍କଫ୍ଲୋ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.title"
+msgid "Workflow runs"
+msgstr "ୱର୍କଫ୍ଲୋ ଚାଳନା"
+
+# translated-by: unnamed
+msgctxt "meta:design.zoom"
+msgid "Zoom"
+msgstr "ଜୁମ୍"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.skipped"
+msgid "a skip gate is off here; the test runs in another variant"
+msgstr "ଏଠାରେ ଏକ ସ୍କିପ୍ ଗେଟ୍ ବନ୍ଦ; ପରୀକ୍ଷା ଅନ୍ୟ ଏକ ଭାରିଆଣ୍ଟରେ ଚାଲେ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.never"
+msgid "a skip gate is off in every variant, so this test never runs"
+msgstr "ପ୍ରତ୍ୟେକ ଭାରିଆଣ୍ଟରେ ଏକ ସ୍କିପ୍ ଗେଟ୍ ବନ୍ଦ, ତେଣୁ ଏହି ପରୀକ୍ଷା କେବେ ଚାଲେ ନାହିଁ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.all"
+msgid "all"
+msgstr "ସବୁ"
+
+# translated-by: unnamed
+msgctxt "meta:filter.all"
+msgid "all"
+msgstr "ସବୁ"
+
+# translated-by: unnamed
+msgctxt "meta:range.all"
+msgid "all"
+msgstr "ସବୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.all"
+msgid "all"
+msgstr "ସବୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.all"
+msgid "all"
+msgstr "ସବୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.always"
+msgid "always maybe"
+msgstr "ସର୍ବଦା ହୁଏତ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.proxy"
+msgid "and start it with {make}. The container then writes an nginx snippet that attaches the {header} header to a {path} proxy, so the browser calls its own origin and never receives the token. This field disappears and every visitor shares the one budget of 5000 an hour."
+msgstr "ଏବଂ {make} ସହ ଆରମ୍ଭ କରନ୍ତୁ। ତା'ପରେ କଣ୍ଟେନର ଏକ nginx ସ୍ନିପେଟ୍ ଲେଖେ ଯାହା {header} ହେଡରକୁ ଏକ {path} ପ୍ରକ୍ସିରେ ଯୋଡ଼େ, ତେଣୁ ବ୍ରାଉଜର ନିଜ ଅରିଜିନକୁ ଡାକେ ଏବଂ କେବେ ବି ଟୋକେନ୍ ପାଏ ନାହିଁ। ଏହି ଫିଲ୍ଡ ଲୁଚିଯାଏ ଏବଂ ପ୍ରତ୍ୟେକ ଦର୍ଶକ ଘଣ୍ଟାକୁ 5000ର ଗୋଟିଏ ବଜେଟ୍ ବାଣ୍ଟନ୍ତି।"
+
+# translated-by: unnamed
+msgctxt "meta:legend.appDep"
+msgid "app dep"
+msgstr "ଆପ୍ ନିର୍ଭରତା"
+
+# translated-by: unnamed
+msgctxt "meta:tests.base"
+msgid "base"
+msgstr "ଆଧାର"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.behind"
+msgid "behind"
+msgstr "ପଛରେ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.cases"
+msgid "cases"
+msgstr "କେସ୍"
+
+msgctxt "meta:tests.ci.pick.base"
+msgid "compared with"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constant"
+msgid "constant"
+msgstr "ସ୍ଥିର"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.critical"
+msgid "critical"
+msgstr "ଗୁରୁତର"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.current"
+msgid "current"
+msgstr "ବର୍ତ୍ତମାନ"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.error"
+msgid "error"
+msgstr "ତ୍ରୁଟି"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.failure"
+msgid "error"
+msgstr "ତ୍ରୁଟି"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.runs"
+msgid "every skip gate is on"
+msgstr "ପ୍ରତ୍ୟେକ ସ୍କିପ୍ ଗେଟ୍ ଚାଲୁ ଅଛି"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#one"
+msgid "every {n} minute"
+msgstr "ପ୍ରତି {n} ମିନିଟରେ"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#few"
+msgid "every {n} minutes"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#many"
+msgid "every {n} minutes"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#other"
+msgid "every {n} minutes"
+msgstr "ପ୍ରତି {n} ମିନିଟରେ"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#two"
+msgid "every {n} minutes"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#zero"
+msgid "every {n} minutes"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#one"
+msgid "every {n} second"
+msgstr "ପ୍ରତି {n} ସେକେଣ୍ଡରେ"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#few"
+msgid "every {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#many"
+msgid "every {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#other"
+msgid "every {n} seconds"
+msgstr "ପ୍ରତି {n} ସେକେଣ୍ଡରେ"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#two"
+msgid "every {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#zero"
+msgid "every {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.failed"
+msgid "failed"
+msgstr "ବିଫଳ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.failed"
+msgid "failed"
+msgstr "ବିଫଳ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.failed"
+msgid "failed: {message}"
+msgstr "ବିଫଳ: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.file"
+msgid "file"
+msgstr "ଫାଇଲ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.folder"
+msgid "folder"
+msgstr "ଫୋଲ୍ଡର"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.high"
+msgid "high"
+msgstr "ଉଚ୍ଚ"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.host"
+msgid "host"
+msgstr "ହୋଷ୍ଟ"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.itsParent"
+msgid "its parent"
+msgstr "ଏହାର ମୂଳ ସ୍ତମ୍ଭ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.language"
+msgid "language"
+msgstr "ଭାଷା"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.low"
+msgid "low"
+msgstr "ନିମ୍ନ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.unknown"
+msgid "maybe in this variant"
+msgstr "ଏହି ଭାରିଆଣ୍ଟରେ ହୁଏତ"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.medium"
+msgid "medium"
+msgstr "ମଧ୍ୟମ"
+
+# translated-by: unnamed
+msgctxt "meta:resources.toggleTitle"
+msgid "mem, storage and pids are summed over the services, cpu is the maximum. Click to break them down per service."
+msgstr "ମେମୋରି, ଷ୍ଟୋରେଜ୍ ଓ pid ସେବାଗୁଡ଼ିକ ଉପରେ ଯୋଗ କରାଯାଏ, cpu ସର୍ବାଧିକ। ସେବା ଅନୁସାରେ ଭାଗ କରିବାକୁ କ୍ଲିକ୍ କରନ୍ତୁ।"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.off"
+msgid "never"
+msgstr "କେବେ ନୁହେଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.never"
+msgid "never"
+msgstr "କେବେ ନୁହେଁ"
+
+# translated-by: unnamed
+msgctxt "meta:common.no"
+msgid "no"
+msgstr "ନା"
+
+msgctxt "meta:tests.ci.none"
+msgid "no CI row deploys this role at this variant"
+msgstr ""
+
+msgctxt "meta:tests.ci.state.hole"
+msgid "no CI row runs it"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.refused"
+msgid "no access"
+msgstr "ପ୍ରବେଶ ନାହିଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.none"
+msgid "no run"
+msgstr "କୌଣସି ଚାଳନା ନାହିଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.always"
+msgid "no variant settles this gate, so the test is never certain"
+msgstr "କୌଣସି ଭାରିଆଣ୍ଟ ଏହି ଗେଟ୍ ସ୍ଥିର କରେ ନାହିଁ, ତେଣୁ ପରୀକ୍ଷା କେବେ ନିଶ୍ଚିତ ନୁହେଁ"
+
+# translated-by: unnamed
+msgctxt "meta:forks.leaves"
+msgid "none of them are forked again, so this is the whole network."
+msgstr "ସେଗୁଡ଼ିକ ମଧ୍ୟରୁ କୌଣସିଟି ପୁଣି ଫର୍କ ହୋଇନାହିଁ, ତେଣୁ ଏହା ହିଁ ସମ୍ପୂର୍ଣ୍ଣ ନେଟୱର୍କ।"
+
+msgctxt "meta:tests.ci.shape"
+msgid "not a variant_split snapshot: it lacks sweeps or rounds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.undiscovered"
+msgid "not discovered"
+msgstr "ଆବିଷ୍କୃତ ନୁହେଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.notInArtifact"
+msgid "not in the artifact"
+msgstr "ଆର୍ଟିଫାକ୍ଟରେ ନାହିଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.absent"
+msgid "not in this run"
+msgstr "ଏହି ଚାଳନାରେ ନାହିଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.skipped"
+msgid "not in this variant"
+msgstr "ଏହି ଭାରିଆଣ୍ଟରେ ନୁହେଁ"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.note"
+msgid "note"
+msgstr "ଟିପ୍ପଣୀ"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.notice"
+msgid "notice"
+msgstr "ସୂଚନା"
+
+msgctxt "meta:tests.ci.state.maybe"
+msgid "only behind a gate the deployed closure settles"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.optional"
+msgid "optional"
+msgstr "ଇଚ୍ଛାଧୀନ"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenPlaceholder"
+msgid "optional, raises 60/h to 5000/h"
+msgstr "ଇଚ୍ଛାଧୀନ, 60/h କୁ 5000/h କୁ ବଢ଼ାଏ"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repositoryPlaceholder"
+msgid "owner/name"
+msgstr "ମାଲିକ/ନାମ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.passed"
+msgid "passed"
+msgstr "ଉତ୍ତୀର୍ଣ୍ଣ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:card.providedBy"
+msgid "provided by {provider}"
+msgstr "{provider} ଦ୍ୱାରା ପ୍ରଦତ୍ତ"
+
+msgctxt "meta:tests.ci.state.lost"
+msgid "ran in the compared snapshot, runs less here"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.rank"
+msgid "rank"
+msgstr "ସ୍ଥାନ"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.hint"
+msgid "right-click for reload options"
+msgstr "ପୁଣି ଲୋଡ୍ ବିକଳ୍ପ ପାଇଁ ଡାହାଣ-କ୍ଲିକ୍ କରନ୍ତୁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.role"
+msgid "role"
+msgstr "ଭୂମିକା"
+
+# translated-by: unnamed
+msgctxt "meta:legend.roleDep"
+msgid "role dep"
+msgstr "ଭୂମିକା ନିର୍ଭରତା"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.name"
+msgid "role name ▲"
+msgstr "ଭୂମିକା ନାମ ▲"
+
+# translated-by: unnamed
+msgctxt "meta:fork.root"
+msgid "root"
+msgstr "ମୂଳ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.run"
+msgid "run"
+msgstr "ଚାଳନା"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.run"
+msgid "run"
+msgstr "ଚାଳନା"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#one"
+msgid "run_after flow: {n} role, {edges} ordering edges"
+msgstr "run_after ପ୍ରବାହ: {n}ଟି ଭୂମିକା, {edges}ଟି କ୍ରମ ସଂଯୋଗ"
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#few"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#many"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#other"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "run_after ପ୍ରବାହ: {n}ଟି ଭୂମିକା, {edges}ଟି କ୍ରମ ସଂଯୋଗ"
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#two"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#zero"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.running"
+msgid "running"
+msgstr "ଚାଲୁଛି"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.runs"
+msgid "runs"
+msgstr "ଚାଲେ"
+
+msgctxt "meta:tests.ci.state.covered"
+msgid "runs in a CI row"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.scheme"
+msgid "scheme"
+msgstr "ସ୍କିମ୍"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.skipped"
+msgid "skipped"
+msgstr "ଛାଡ଼ି ଦିଆଗଲା"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.artifactFailed"
+msgid "the artifact could not be read: {message}"
+msgstr "ଆର୍ଟିଫାକ୍ଟ ପଢ଼ିହେଲା ନାହିଁ: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.unknown"
+msgid "this variant leaves the gate open; another one settles it"
+msgstr "ଏହି ଭାରିଆଣ୍ଟ ଗେଟ୍ ଖୋଲା ଛାଡ଼େ; ଅନ୍ୟ ଏକ ଏହାକୁ ସ୍ଥିର କରେ"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.server"
+msgid "through the server's token"
+msgstr "ସର୍ଭରର ଟୋକେନ୍ ମାଧ୍ୟମରେ"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.none"
+msgid "unauthenticated"
+msgstr "ପ୍ରମାଣୀକରଣ ବିନା"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.unknown"
+msgid "unknown"
+msgstr "ଅଜଣା"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.floating"
+msgid "unpinned"
+msgstr "ପିନ୍ ହୋଇନଥିବା"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.unknown"
+msgid "unrated"
+msgstr "ମୂଲ୍ୟାଙ୍କନ ହୋଇନାହିଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.variant"
+msgid "variant"
+msgstr "ଭାରିଆଣ୍ଟ"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.warning"
+msgid "warning"
+msgstr "ଚେତାବନୀ"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.warning"
+msgid "warning"
+msgstr "ଚେତାବନୀ"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.wildcard"
+msgid "wildcard"
+msgstr "ୱାଇଲ୍ଡକାର୍ଡ"
+
+# translated-by: unnamed
+msgctxt "meta:feed.anError"
+msgid "with an error"
+msgstr "ଏକ ତ୍ରୁଟି ସହ"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.token"
+msgid "with your token"
+msgstr "ଆପଣଙ୍କ ଟୋକେନ୍ ସହ"
+
+# translated-by: unnamed
+msgctxt "meta:security.state.withheld"
+msgid "withheld"
+msgstr "ଅଟକାଯାଇଛି"
+
+# translated-by: unnamed
+msgctxt "meta:common.yes"
+msgid "yes"
+msgstr "ହଁ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisZoomed"
+msgid "{axis}, the window of the loaded commits and tags. Fork lines older than it are clamped to the left edge."
+msgstr "{axis}, ଲୋଡ୍ ହୋଇଥିବା କମିଟ୍ ଓ ଟ୍ୟାଗର ୱିଣ୍ଡୋ। ଏହାଠାରୁ ପୁରୁଣା ଫର୍କ ରେଖାଗୁଡ଼ିକୁ ବାମ ଧାରରେ ଅଟକାଯାଏ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisWhole"
+msgid "{axis}. Open a repository to draw its commit lanes and merges; the axis then narrows to that history."
+msgstr "{axis}। ଏକ ରିପୋଜିଟୋରିର କମିଟ୍ ଲେନ୍ ଓ ମର୍ଜ ଅଙ୍କିବାକୁ ଏହାକୁ ଖୋଲନ୍ତୁ; ତା'ପରେ ଅକ୍ଷ ସେହି ଇତିହାସକୁ ସଙ୍କୁଚିତ ହୁଏ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#one"
+msgid "{commits} commits across {n} ref, merged from {rows} rows because the refs share history."
+msgstr "{n}ଟି ରେଫରେ {commits}ଟି କମିଟ୍, ରେଫଗୁଡ଼ିକ ଇତିହାସ ବାଣ୍ଟୁଥିବାରୁ {rows}ଟି ଧାଡ଼ିରୁ ମିଶାଯାଇଛି।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#one"
+msgid "{commits} commits across {n} ref."
+msgstr "{n}ଟି ରେଫରେ {commits}ଟି କମିଟ୍।"
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#few"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#many"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#other"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{n}ଟି ରେଫରେ {commits}ଟି କମିଟ୍, ରେଫଗୁଡ଼ିକ ଇତିହାସ ବାଣ୍ଟୁଥିବାରୁ {rows}ଟି ଧାଡ଼ିରୁ ମିଶାଯାଇଛି।"
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#two"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#zero"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#few"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#many"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#other"
+msgid "{commits} commits across {n} refs."
+msgstr "{n}ଟି ରେଫରେ {commits}ଟି କମିଟ୍।"
+
+#, python-brace-format
+msgctxt "meta:commits.note#two"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#zero"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.bar"
+msgid "{consumer} -> {provider} via {service}"
+msgstr "{consumer} -> {provider}, {service} ମାଧ୍ୟମରେ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missingTitle"
+msgid "{date} predates the current schema: {files} is missing there. The views that read from it are greyed out, because they would otherwise show the working copy under an old date."
+msgstr "{date} ବର୍ତ୍ତମାନର ସ୍କିମାଠାରୁ ପୁରୁଣା: ସେଠାରେ {files} ନାହିଁ। ସେଥିରୁ ପଢ଼ୁଥିବା ଦୃଶ୍ୟଗୁଡ଼ିକ ଧୂସର କରାଯାଇଛି, କାରଣ ନହେଲେ ସେଗୁଡ଼ିକ ପୁରୁଣା ତାରିଖରେ କାର୍ଯ୍ୟରତ କପି ଦେଖାନ୍ତେ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:views.missing"
+msgid "{files} does not exist at the chosen date. This view reads from it, so it would show the working copy rather than that state."
+msgstr "ବଛାଯାଇଥିବା ତାରିଖରେ {files} ନାହିଁ। ଏହି ଦୃଶ୍ୟ ସେଥିରୁ ପଢ଼େ, ତେଣୁ ଏହା ସେହି ଅବସ୍ଥା ବଦଳରେ କାର୍ଯ୍ୟରତ କପି ଦେଖାନ୍ତା।"
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#few"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#many"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#one"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{n}ଟି ଧାଡ଼ିରୁ {filled}ଟିରେ ମୂଲ୍ୟ ଅଛି"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#other"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{n}ଟି ଧାଡ଼ିରୁ {filled}ଟିରେ ମୂଲ୍ୟ ଅଛି"
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#two"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#zero"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#few"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#many"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#other"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "ଏହି ୱିଣ୍ଡୋରେ {total} ରୁ {inside}, {n}ଟି ରିପୋଜିଟୋରିରେ।"
+
+#, python-brace-format
+msgctxt "meta:feed.note#two"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#zero"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#one"
+msgid "{inside} of {total} in this window, across {n} repository."
+msgstr "ଏହି ୱିଣ୍ଡୋରେ {total} ରୁ {inside}, {n}ଟି ରିପୋଜିଟୋରିରେ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.undeclared"
+msgid "{key} is not declared"
+msgstr "{key} ଘୋଷିତ ହୋଇନାହିଁ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.variable"
+msgid "{key} reads a role variable"
+msgstr "{key} ଏକ ଭୂମିକା ଭେରିଏବଲ୍ ପଢ଼େ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#one"
+msgid "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{roles}ଟି ଭୂମିକାରେ {n}ଟି CLI ଚାଳନା। ଗୋଟିଏ ଧାଡ଼ି ହେଉଛି ସେହି ଭାରିଆଣ୍ଟ ନିୟୋଜିତ ହେବା ପରେ ଭୂମିକାର files/test/test.sh ର ଗୋଟିଏ ଚାଳନା। CLI ପରୀକ୍ଷା କୌଣସି <NAME>_SERVICE_ENABLED ଫ୍ଲାଗ୍ ଘୋଷଣା କରେ ନାହିଁ, ତେଣୁ କୌଣସି ସେବା ସେଗୁଡ଼ିକୁ ବନ୍ଦ କରେ ନାହିଁ; env ସ୍ତମ୍ଭ ଭୂମିକା ପ୍ରକୃତରେ ଯାହା ଘୋଷଣା କରେ ତାହା ତାଲିକାଭୁକ୍ତ କରେ।"
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#few"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#many"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#other"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{roles}ଟି ଭୂମିକାରେ {n}ଟି CLI ଚାଳନା। ଗୋଟିଏ ଧାଡ଼ି ହେଉଛି ସେହି ଭାରିଆଣ୍ଟ ନିୟୋଜିତ ହେବା ପରେ ଭୂମିକାର files/test/test.sh ର ଗୋଟିଏ ଚାଳନା। CLI ପରୀକ୍ଷା କୌଣସି <NAME>_SERVICE_ENABLED ଫ୍ଲାଗ୍ ଘୋଷଣା କରେ ନାହିଁ, ତେଣୁ କୌଣସି ସେବା ସେଗୁଡ଼ିକୁ ବନ୍ଦ କରେ ନାହିଁ; env ସ୍ତମ୍ଭ ଭୂମିକା ପ୍ରକୃତରେ ଯାହା ଘୋଷଣା କରେ ତାହା ତାଲିକାଭୁକ୍ତ କରେ।"
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#two"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#zero"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#few"
+msgid "{n} are left after the filters."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#many"
+msgid "{n} are left after the filters."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#other"
+msgid "{n} are left after the filters."
+msgstr "ଫିଲ୍ଟର ପରେ {n}ଟି ବାକି ଅଛି।"
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#two"
+msgid "{n} are left after the filters."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#zero"
+msgid "{n} are left after the filters."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#one"
+msgid "{n} bond across {roles} roles."
+msgstr "{roles}ଟି ଭୂମିକାରେ {n}ଟି ବନ୍ଧନ।"
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#few"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#many"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#other"
+msgid "{n} bonds across {roles} roles."
+msgstr "{roles}ଟି ଭୂମିକାରେ {n}ଟି ବନ୍ଧନ।"
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#two"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#zero"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#one"
+msgid "{n} direct fork of {repo}."
+msgstr "{repo} ର {n}ଟି ସିଧାସଳଖ ଫର୍କ।"
+
+#, python-brace-format
+msgctxt "meta:forks.direct#few"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#many"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#other"
+msgid "{n} direct forks of {repo}."
+msgstr "{repo} ର {n}ଟି ସିଧାସଳଖ ଫର୍କ।"
+
+#, python-brace-format
+msgctxt "meta:forks.direct#two"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#zero"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#one"
+msgid "{n} exception to the default policy, declared by {roles} roles."
+msgstr "ଡିଫଲ୍ଟ ନୀତିରେ {n} ବ୍ୟତିକ୍ରମ, {roles} ଭୂମିକା ଘୋଷଣା କରିଛନ୍ତି।"
+
+#, python-brace-format
+msgctxt "meta:csp.note#few"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#many"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#other"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "ଡିଫଲ୍ଟ ନୀତିରେ {n} ବ୍ୟତିକ୍ରମ, {roles} ଭୂମିକା ଘୋଷଣା କରିଛନ୍ତି।"
+
+#, python-brace-format
+msgctxt "meta:csp.note#two"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#zero"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#one"
+msgid "{n} file with {cases} cases."
+msgstr "{cases}ଟି କେସ୍ ସହିତ {n}ଟି ଫାଇଲ।"
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#few"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#many"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#other"
+msgid "{n} files with {cases} cases."
+msgstr "{cases}ଟି କେସ୍ ସହିତ {n}ଟି ଫାଇଲ।"
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#two"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#zero"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#one"
+msgid "{n} is left after the filters."
+msgstr "ଫିଲ୍ଟର ପରେ {n}ଟି ବାକି ଅଛି।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.more"
+msgid "{n} more, type to narrow"
+msgstr "ଆଉ {n}ଟି, ସଙ୍କୁଚିତ କରିବାକୁ ଟାଇପ୍ କରନ୍ତୁ"
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#few"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#many"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#other"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "ସେଗୁଡ଼ିକ ମଧ୍ୟରୁ {n}ଟି ପୁଣି ଫର୍କ ହୋଇଛି; ଆହୁରି ଗଭୀରକୁ ଯିବାକୁ ଗୋଟିଏ ଖୋଲନ୍ତୁ।"
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#two"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#zero"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#one"
+msgid "{n} of them is forked again; open it to walk deeper."
+msgstr "ସେଗୁଡ଼ିକ ମଧ୍ୟରୁ {n}ଟି ପୁଣି ଫର୍କ ହୋଇଛି; ଆହୁରି ଗଭୀରକୁ ଯିବାକୁ ଏହାକୁ ଖୋଲନ୍ତୁ।"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#few"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#many"
+msgid "{n} of {all} columns."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#one"
+msgid "{n} of {all} columns."
+msgstr "{all}ଟି ସ୍ତମ୍ଭରୁ {n}ଟି।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#other"
+msgid "{n} of {all} columns."
+msgstr "{all}ଟି ସ୍ତମ୍ଭରୁ {n}ଟି।"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#two"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#zero"
+msgid "{n} of {all} columns."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#one"
+msgid "{n} of {total} pinned images has a newer tag of its own shape."
+msgstr "{total}ଟି ପିନ୍ କରାଯାଇଥିବା ଇମେଜ ମଧ୍ୟରୁ {n}ଟିର ନିଜ ଆକାରର ନୂଆ ଟ୍ୟାଗ୍ ଅଛି।"
+
+#, python-brace-format
+msgctxt "meta:updates.note#few"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#many"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#other"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "{total}ଟି ପିନ୍ କରାଯାଇଥିବା ଇମେଜ ମଧ୍ୟରୁ {n}ଟିର ନିଜ ଆକାରର ନୂଆ ଟ୍ୟାଗ୍ ଅଛି।"
+
+#, python-brace-format
+msgctxt "meta:updates.note#two"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#zero"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#few"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#many"
+msgid "{n} of {total} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#one"
+msgid "{n} of {total} rows"
+msgstr "{total}ଟି ଧାଡ଼ିରୁ {n}ଟି"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#other"
+msgid "{n} of {total} rows"
+msgstr "{total}ଟି ଧାଡ଼ିରୁ {n}ଟି"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#two"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#zero"
+msgid "{n} of {total} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#one"
+msgid "{n} open item across {files} files."
+msgstr "{files} ଫାଇଲରେ {n} ଖୋଲା ଆଇଟମ୍।"
+
+#, python-brace-format
+msgctxt "meta:todos.note#few"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#many"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#other"
+msgid "{n} open items across {files} files."
+msgstr "{files} ଫାଇଲରେ {n} ଖୋଲା ଆଇଟମ୍।"
+
+#, python-brace-format
+msgctxt "meta:todos.note#two"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#zero"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#one"
+msgid "{n} row"
+msgstr "{n}ଟି ଧାଡ଼ି"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#few"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#many"
+msgid "{n} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#other"
+msgid "{n} rows"
+msgstr "{n}ଟି ଧାଡ଼ି"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#two"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#zero"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#few"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#many"
+msgid "{n} running"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#one"
+msgid "{n} running"
+msgstr "{n}ଟି ଚାଲୁଛି"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#other"
+msgid "{n} running"
+msgstr "{n}ଟି ଚାଲୁଛି"
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#two"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#zero"
+msgid "{n} running"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#one"
+msgid "{n} service"
+msgstr "{n}ଟି ସେବା"
+
+#, python-brace-format
+msgctxt "meta:resources.services#few"
+msgid "{n} services"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#many"
+msgid "{n} services"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#other"
+msgid "{n} services"
+msgstr "{n}ଟି ସେବା"
+
+#, python-brace-format
+msgctxt "meta:resources.services#two"
+msgid "{n} services"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#zero"
+msgid "{n} services"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#one"
+msgid "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{roles}ଟି ଭୂମିକାରେ {n}ଟି ପରୀକ୍ଷା ଚାଳନା। {runs}ଟି ଚାଲେ। ପ୍ରତ୍ୟେକ ଭାରିଆଣ୍ଟରେ ଗେଟ୍ ବନ୍ଦ ଥିବାରୁ {never}ଟି କେବେ ଚାଲେ ନାହିଁ, {skipped}ଟି କେବଳ ନିଜ ଭାରିଆଣ୍ଟରେ ଛାଡ଼ି ଦିଆଯାଏ। କୌଣସି ଭାରିଆଣ୍ଟ ସେମାନଙ୍କ ଗେଟ୍ ସ୍ଥିର କରୁନଥିବାରୁ {always}ଟି କେବେ ନିଶ୍ଚିତ ନୁହେଁ, {unknown}ଟି କେବଳ ନିଜ ଭାରିଆଣ୍ଟରେ ଖୋଲା। ଗୋଟିଏ ଧାଡ଼ି ହେଉଛି ଗୋଟିଏ ଭାରିଆଣ୍ଟରେ ଗୋଟିଏ ପରୀକ୍ଷା।"
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#few"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#many"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#other"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{roles}ଟି ଭୂମିକାରେ {n}ଟି ପରୀକ୍ଷା ଚାଳନା। {runs}ଟି ଚାଲେ। ପ୍ରତ୍ୟେକ ଭାରିଆଣ୍ଟରେ ଗେଟ୍ ବନ୍ଦ ଥିବାରୁ {never}ଟି କେବେ ଚାଲେ ନାହିଁ, {skipped}ଟି କେବଳ ନିଜ ଭାରିଆଣ୍ଟରେ ଛାଡ଼ି ଦିଆଯାଏ। କୌଣସି ଭାରିଆଣ୍ଟ ସେମାନଙ୍କ ଗେଟ୍ ସ୍ଥିର କରୁନଥିବାରୁ {always}ଟି କେବେ ନିଶ୍ଚିତ ନୁହେଁ, {unknown}ଟି କେବଳ ନିଜ ଭାରିଆଣ୍ଟରେ ଖୋଲା। ଗୋଟିଏ ଧାଡ଼ି ହେଉଛି ଗୋଟିଏ ଭାରିଆଣ୍ଟରେ ଗୋଟିଏ ପରୀକ୍ଷା।"
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#two"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#zero"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#one"
+msgid "{n} test runs less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#few"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#many"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#other"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#two"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#zero"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#one"
+msgid "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{roles}ଟି ଭୂମିକାର {n}ଟି ଭାରିଆଣ୍ଟ। ଭାରିଆଣ୍ଟ ସକ୍ଷମ କରିଥିବା ସ୍ଥାନରେ ହିଁ ବନ୍ଧନ ଗଣାଯାଏ, ତେଣୁ ଗୋଟିଏ ଧାଡ଼ି ସେହି ଭାରିଆଣ୍ଟ କ'ଣ ନିୟୋଜନ କରେ ତାହା ଦେଖାଏ।"
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#few"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#many"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#other"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{roles}ଟି ଭୂମିକାର {n}ଟି ଭାରିଆଣ୍ଟ। ଭାରିଆଣ୍ଟ ସକ୍ଷମ କରିଥିବା ସ୍ଥାନରେ ହିଁ ବନ୍ଧନ ଗଣାଯାଏ, ତେଣୁ ଗୋଟିଏ ଧାଡ଼ି ସେହି ଭାରିଆଣ୍ଟ କ'ଣ ନିୟୋଜନ କରେ ତାହା ଦେଖାଏ।"
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#two"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#zero"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#few"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#many"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#other"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "{n}ଟି ରିପୋଜିଟୋରିରେ {open}ଟି ଖୋଲା ଫଳାଫଳ। ଏଗୁଡ଼ିକ ବର୍ତ୍ତମାନର ଅବସ୍ଥା, ତେଣୁ ସମୟ ୱିଣ୍ଡୋ ଲାଗୁ ହୁଏ ନାହିଁ।"
+
+#, python-brace-format
+msgctxt "meta:security.note#two"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#zero"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#one"
+msgid "{open} open findings in {n} repository. They are the current state, so the time window does not apply."
+msgstr "{n}ଟି ରିପୋଜିଟୋରିରେ {open}ଟି ଖୋଲା ଫଳାଫଳ। ଏଗୁଡ଼ିକ ବର୍ତ୍ତମାନର ଅବସ୍ଥା, ତେଣୁ ସମୟ ୱିଣ୍ଡୋ ଲାଗୁ ହୁଏ ନାହିଁ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.missing"
+msgid "{path} is not in the role's meta files"
+msgstr "{path} ଭୂମିକାର ମେଟା ଫାଇଲରେ ନାହିଁ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.closure"
+msgid "{path} settles on the deployed closure"
+msgstr "{path} ନିୟୋଜିତ କ୍ଲୋଜରରେ ସ୍ଥିର ହୁଏ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.noCategories"
+msgid "{path}/categories.yml is missing or has no roles mapping. Mount the infinito repository meta/ directory (INFINITO_META_DIR in .env) and recreate the stack with make up."
+msgstr "{path}/categories.yml ନାହିଁ କିମ୍ବା ଏଥିରେ ଭୂମିକା ମ୍ୟାପିଂ ନାହିଁ। infinito ରିପୋଜିଟୋରିର meta/ ଡିରେକ୍ଟୋରି ମାଉଣ୍ଟ କରନ୍ତୁ (.env ରେ INFINITO_META_DIR) ଏବଂ make up ସହ ଷ୍ଟାକ୍ ପୁଣି ତିଆରି କରନ୍ତୁ।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#one"
+msgid "{placed} of {n} tag placed."
+msgstr "{n}ଟି ଟ୍ୟାଗରୁ {placed}ଟି ସ୍ଥାପିତ।"
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#few"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#many"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#other"
+msgid "{placed} of {n} tags placed."
+msgstr "{n}ଟି ଟ୍ୟାଗରୁ {placed}ଟି ସ୍ଥାପିତ।"
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#two"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#zero"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#one"
+msgid "{ran} of {n} line ran in run #{number}; the others are dimmed."
+msgstr "ଚାଳନା #{number} ରେ {n}ଟି ଧାଡ଼ିରୁ {ran}ଟି ଚାଲିଲା; ଅନ୍ୟଗୁଡ଼ିକ ଫିକା କରାଯାଇଛି।"
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#few"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#many"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#other"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "ଚାଳନା #{number} ରେ {n}ଟି ଧାଡ଼ିରୁ {ran}ଟି ଚାଲିଲା; ଅନ୍ୟଗୁଡ଼ିକ ଫିକା କରାଯାଇଛି।"
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#two"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#zero"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.quota"
+msgid "{remaining} of {limit} requests left this hour, {scope}."
+msgstr "ଏହି ଘଣ୍ଟାରେ {limit}ଟି ଅନୁରୋଧରୁ {remaining}ଟି ବାକି, {scope}।"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#one"
+msgid "{repo} {run}: {done} of {n} job read."
+msgstr "{repo} {run}: {n}ଟି କାର୍ଯ୍ୟରୁ {done}ଟି ପଢ଼ାଗଲା।"
+
+#, python-brace-format
+msgctxt "meta:warnings.run#few"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.run#many"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#other"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: {n}ଟି କାର୍ଯ୍ୟରୁ {done}ଟି ପଢ଼ାଗଲା।"
+
+#, python-brace-format
+msgctxt "meta:warnings.run#two"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.run#zero"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.commitIn"
+msgid "{sha} in {repo}"
+msgstr "{repo} ରେ {sha}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#one"
+msgid "⚠ {n} file missing"
+msgstr "⚠ {n}ଟି ଫାଇଲ ନାହିଁ"
+
+#, python-brace-format
+msgctxt "meta:range.missing#few"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:range.missing#many"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#other"
+msgid "⚠ {n} files missing"
+msgstr "⚠ {n}ଟି ଫାଇଲ ନାହିଁ"
+
+#, python-brace-format
+msgctxt "meta:range.missing#two"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:range.missing#zero"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.never"
+msgid "⛔ never, in no variant"
+msgstr "⛔ କେବେ ନୁହେଁ, କୌଣସି ଭାରିଆଣ୍ଟରେ ନୁହେଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.runs"
+msgid "✅ runs"
+msgstr "✅ ଚାଲେ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.always"
+msgid "❓ always maybe, never certain"
+msgstr "❓ ସର୍ବଦା ହୁଏତ, କେବେ ନିଶ୍ଚିତ ନୁହେଁ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.unknown"
+msgid "❔ maybe in this variant"
+msgstr "❔ ଏହି ଭାରିଆଣ୍ଟରେ ହୁଏତ"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.skipped"
+msgid "➖ not in this variant"
+msgstr "➖ ଏହି ଭାରିଆଣ୍ଟରେ ନୁହେଁ"
+
+# translated-by: unnamed
+msgctxt "meta:graph.flow"
+msgid "➡ Global run-after flow"
+msgstr "➡ ସାମଗ୍ରିକ ପରେ-ଚାଳନା ପ୍ରବାହ"
+
+# translated-by: unnamed
+msgctxt "meta:token.title"
+msgid "🔑 GitHub token"
+msgstr "🔑 GitHub ଟୋକେନ୍"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbols"
+msgid "🔡 Symbols"
+msgstr "🔡 ଚିହ୍ନ"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.text"
+msgid "🔤 Text"
+msgstr "🔤 ପାଠ୍ୟ"
+
+# translated-by: unnamed
+msgctxt "meta:variants.button"
+msgid "🧬 Variants"
+msgstr "🧬 ଭାରିଆଣ୍ଟ"
+

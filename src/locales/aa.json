@@ -28,7 +28,11 @@
   "csp.reading": "Kulli roolih meta/csp.yml takriye…",
   "csp.progress": "CSP: {total} roolik {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} istisnaa asaasi siyaasatal, {roles} roolitteh warsime.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} istisnaawa asaasi siyaasatal, {roles} roolitteh warsime."
   },
   "todos.column.kind": "Astá",
@@ -43,7 +47,11 @@
   "todos.failed": "Muraayá ma gacisinna: {message}",
   "todos.capped": "Naharsittem dibuk taybulle.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} fakimte caagid {files} failwak.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} fakimte caagiida {files} failwak."
   },
   "updates.column.state": "Xaalat",
@@ -61,7 +69,11 @@
   "updates.failed": "Muraayá ma gacisinna: {message}",
   "updates.asked": "{date} esserime.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} {total} xagissime suurat kee qusba tag lon.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} {total} xagissime suurat kee qusba tag lon."
   },
   "panel.filter": "Sirit",
@@ -147,7 +159,11 @@
   "status.scanning": "Roolitte akriya ...",
   "status.scanningAt": "Roolitte {date} akriya ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} roolih meta culsa ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} roolitteh meta culsa ..."
   },
   "status.loadingProgress": "Meta culsa {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Baaxô mirror mali, tokkel kommitooli akriyam asal mali.",
   "commits.noSource": "Asal doorimte mali. Gaddal tan asalih menyuuk farqi doorit.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} kommit {n} refal.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} kommit {n} refooli addal."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} kommit {n} refal, {rows} saffik yaskumeh, refooli inki taarikh fanat lon.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} kommit {n} refooli addal, {rows} saffik yaskumeh, refooli inki taarikh fanat lon."
   },
   "commits.column.date": "Taarikh",
@@ -185,18 +209,30 @@
   "feed.noSource": "Asal doorimte mali. Gaddal tan asalih menyuuk makzan doorit.",
   "feed.noMirror": "Baaxô mirror mali, tokkel akriyam asalih liiste mali.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{total} addak {inside} ah fenesteral, {n} makzanal.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{total} addak {inside} ah fenesteral, {n} makzanooli addal."
   },
   "feed.failed": "GitHub {status} yeceeh.",
   "feed.anError": "galat luk",
   "loader.loading": "Oobisaanam …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Tan qusbinsa {n} sekond lakal",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Tan qusbinsa {n} sekondooli lakal"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Elle raqte qusbinsa GitHub esserooli dooba duudak hawwentem; tan maxco {n} sekond lakal",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Elle raqte qusbinsa GitHub esserooli dooba duudak hawwentem; tan maxco {n} sekondooli lakal"
   },
   "loader.menu.hint": "qusbinsa doorittoh midgaa kliik ab",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Gexo kulli, away",
   "loader.menu.interval": "Isi-isik qusbah esser",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "kulli {n} sekond",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "kulli {n} sekondooli"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "kulli {n} daqiiqa",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "kulli {n} daqiiqooli"
   },
   "loader.menu.off": "abadan",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Tah qangal qusbah fak",
   "loader.overview.title": "Oobisaanam",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} gexak yan",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} gexak yan"
   },
   "loader.overview.none": "Kaadu tu ma oobisimta.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Farqi",
   "feed.filter.clear": "Siritte cab",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Sirittek lakal {n} raaqe.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Sirittek lakal {n} raaqen."
   },
   "security.source.advisories": "Amaanih kassishooli",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "kassis",
   "warnings.level.notice": "xiinisso",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} gexo addal: {failure} galat, {warning} kassis, {notice} xiinisso.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} gexooli addal: {failure} galat, {warning} kassis, {notice} xiinisso."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} taamak {done} akriyimte.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} taamoolik {done} akriyimte."
   },
   "warnings.noRun": "Doorimte farqittek tiya taamoh yangayyi gexo mali.",
@@ -294,7 +354,11 @@
   "security.state.refused": "culma mali",
   "security.state.failed": "waytek",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} fakte kassis {n} makzanal. Tah xaagu xaalat kinni, tokkel fenesterih wakti ma tammayta.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} fakte kassis {n} makzanooli addal. Tah xaagu xaalat kinni, tokkel fenesterih wakti ma tammayta."
   },
   "security.withheld": "Ah sarvar isi tookan Dependabot, koodih ubullo kee sirrih ubullo kassishoolih ma yacee, marak inkih ubulele wayta; tokkel lowwo inkih GitHub fan gexxa. Qellisime instanse {flag} haa duude.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ah saaqatal esserooli wayte, tokkel farqih xarriqooli ma xarriqimtaay. Gubal tan forkih network gide. Siritih paneelal tookan ossis, hinnay suuratih paneelal farqih xarriqooli yiqsis, miizaan networkih bicii taamitto.",
   "fork.refusedOther": "GitHub kommitih taarikhoolih {status} yeceeh, tokkel farqih xarriqooli ma xarriqimtaay. Gubal tan forkih network gide.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} astootik {placed} hayime.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} astootik {placed} hayimen."
   },
   "fork.tagsOrphaned": "Astooti taarikh mali, tokkel raqte kulli isi essero faxxa, saaqatih raqte miizaan woo fan ma taamitta.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Kommitih gitooli kee yaskumeenim xarriqsittoh makzan fak; tohuk lakal axis woo taarikhah dabbiqta.",
   "forks.reading": "{repo} akriya …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} {n} tokkel tan fork.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} {n} tokkel tan forkooli."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Kaa addak {n} qagitak forkime; baxxa fan gexxoh fak.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Kaa addak {n} qagitak forkimen; baxxa fan gexxoh inki fak."
   },
   "forks.leaves": "kaa addak inki qagitak ma forkimin, tokkel ah network inkih kinni.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Gubal fan tartibis",
   "matrix.sortDesc": "Gaddal fan tartibis",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} ummattah tan caamudul fidis",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} ummattah tan caamudoolil fidis"
   },
   "matrix.unfoldAll": "{n} ummaan fidis ({rare} dagooyu)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ma rarimta",
   "matrix.constantTitle": "Ahat roole kulli inki qimma le",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} saffi",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} saffooli"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} saffik {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} saffooli addak {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} caamudik {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} caamudooli addak {n}."
   },
   "matrix.noteHelp": "Tartibittoh ummuxxa kilik ab, inkik tabbaxxa tartibittoh shift-kilik ab; dirrisittoh jiiddis, ballaqsittoh isi qiddi jiiddis; inkih akriyittoh qimma kilik ab, isi kaarta xiqsittoh roole kilik ab.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} isi {n} ummattah tan furtal fidis",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} isi {n} ummattah tan furtoolil fidis"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} saffik {filled} qimma le",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} saffooli addak {filled} qimma lon"
   },
   "matrix.columnMenu": "Caamudih menyu",
@@ -427,15 +527,27 @@
   "resources.title": "Maddooli",
   "resources.toggleTitle": "mem, kaydi kee pids hidmoolil yaskumen, cpu kaxxa tan kinni. Hidma kulli fanah fantittoh kilik ab.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} hidma",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} hidmooli"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} roolitteh {n} variyant. Rabti variyant fayxisem bicii lowwa, tokkel saffi woo variyant deploy abtam uybulle.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} roolitteh {n} variyantooli. Rabti variyant fayxisem bicii lowwa, tokkel saffi woo variyant deploy abtam uybulle."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} roolitte fanat {n} rabti.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} roolitte fanat {n} rabtooli."
   },
   "bond.title": "Rabtih matriks",
@@ -465,11 +577,19 @@
   "tests.code.run": "gexo",
   "tests.code.reading": "Tajribooli akriya…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fayl {cases} kaasooli luk.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} faylitte {cases} kaasooli luk."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Gexo {run} keenik {n} warise.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Gexo {run} keenik {n} warise."
   },
   "tests.code.noCases": "Ah fayl addal kaas magerrimtinna.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ah variyantil tekkek",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT mali: deployh tartibil tartibittoh core checkout default.env (INFINITO_ENV_FILE) culus.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI tartib ahat {n} gufte saffik yewqe, INFINITO_DISCOVERY_SORT luk. Inkittek roolih migaq xiqsa: woo spekih ellecaboh furta core gexo kulli yewqe nonce kinni, tu qagitak aba duda mali.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI tartib ahat {n} gufte saffoolik yewqe, INFINITO_DISCOVERY_SORT luk. Inkittek roolih migaq xiqsa: woo spekih ellecaboh furta core gexo kulli yewqe nonce kinni, tu qagitak aba duda mali."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} afuuf luk tan {n} saffi uybulle.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} afuuf luk tan {n} saffooli uybulle."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} roolitteh {n} CLI gexo. Saffi woo variyant deploy tekke lakal roolih files/test/test.sh inki gexo kinni. CLI tajribooli <NAME>_SERVICE_ENABLED alaamat ma baxxaqsan, tokkel hidma inki ma yiqsisa; env caamud roole diggah baxxaqsem liistisa.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} roolitteh {n} CLI gexooli. Saffi woo variyant deploy tekke lakal roolih files/test/test.sh inki gexo kinni. CLI tajribooli <NAME>_SERVICE_ENABLED alaamat ma baxxaqsan, tokkel hidma inki ma yiqsisa; env caamud roole diggah baxxaqsem liistisa."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} roolitteh {n} tajribah gexo. {runs} gexxa. {never} abadan ma gexxa, afuuf variyant kulli addal alifte kaxxam, {skipped} isi variyantil bicii sukkumta. {always} abadan diggah hinna, variyant inki isi afuuf ma xiqsa kaxxam, {unknown} isi variyantil bicii fakte. Saffi inki variyantil inki tajriba kinni.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} roolitteh {n} tajribah gexooli. {runs} gexxa. {never} abadan ma gexxa, afuuf variyant kulli addal alifte kaxxam, {skipped} isi variyantil bicii sukkumta. {always} abadan diggah hinna, variyant inki isi afuuf ma xiqsa kaxxam, {unknown} isi variyantil bicii fakte. Saffi inki variyantil inki tajriba kinni."
   },
   "tests.card.skip": "Sukkumoh afuufooli",
@@ -518,7 +654,11 @@
   "tests.run.none": "gexo maleh",
   "tests.run.failed": "Gexooli akriyam ma dudin: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{n} saffi addak {ran} gexo #{number}l gexe; raaqe saffooli dooqisen.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{n} saffooli addak {ran} gexo #{number}l gexen; raaqe saffooli dooqisen."
   },
   "tests.run.absent": "ah gexol hinna",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Qusbah uble addal fak",
   "filter.all": "ummaan",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after yangayyi: {n} roole, {edges} tartibih qiddooli",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after yangayyi: {n} roolitte, {edges} tartibih qiddooli"
   },
   "views.missing": "{files} doorimte taarikhal mali. Ah ubul tohuk akriya, tokkel woo xaalat hinnay taamah koopi uybulleyyo.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Tajribooli · {view}",
   "range.all": "ummaan",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fayl mali",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} faylooli mali"
   },
   "range.missingTitle": "{date} ta wakti schemak nummah: {files} tohut mali. Tohuk akriyah tan ubulooli bunnaa-ceelo lon, tohuk ma lakal madaqa taarikhil taamah koopi uybulleenimih."

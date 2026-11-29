@@ -28,7 +28,11 @@
   "csp.reading": "Rol kalu meta/csp.yml karanjin…",
   "csp.progress": "CSP: {total} rolwa-be {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Kebancewa {n} siyasa asal-be, rol {roles} kaɗəgəna.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Kebancewa {n} siyasa asal-be, rol {roles} kaɗəgəna."
   },
   "todos.column.kind": "Alama",
@@ -43,7 +47,11 @@
   "todos.failed": "Madubi jawab cinzə: {message}",
   "todos.capped": "Awo kurugu sadə ruwuna.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Awo {n} bulturo fayil {files}-la.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Awo {n} bulturo fayil {files}-la."
   },
   "updates.column.state": "Hali",
@@ -61,7 +69,11 @@
   "updates.failed": "Madubi jawab cinzə: {message}",
   "updates.asked": "{date}-ro tambuna.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} suura {total} kəlannadə laa tag sabuwa sura nandə-ro mbeji.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} suura {total} kəlannadə laa tag sabuwa sura nandə-ro mbeji."
   },
   "panel.filter": "Tace",
@@ -147,7 +159,11 @@
   "status.scanning": "Rolwa bincikedǝ ...",
   "status.scanningAt": "Rolwa {date}-lan bincikedǝ ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Rol {n}be meta kawudǝ ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Rolwa {n}be meta kawudǝ ..."
   },
   "status.loadingProgress": "Meta kawudǝ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Madubi bǝlabe mbejiba, kuru commitwa karatudǝro awo ba.",
   "commits.noSource": "Tushe zabenaba. Tushewabe menulan ngǝlan rashe fal zabi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Commit {commits} ref {n}lan.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Commitwa {commits} refwa {n}lan."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Commit {commits} ref {n}lan, layiwa {rows}ga haɗena, saba refwa tarihinzǝ fal.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Commitwa {commits} refwa {n}lan, layiwa {rows}ga haɗena, saba refwa tarihinzǝ fal."
   },
   "commits.column.date": "Tarikh",
@@ -185,18 +209,30 @@
   "feed.noSource": "Tushe zabenaba. Tushewabe menulan ngǝlan ma'ajiya fal zabi.",
   "feed.noMirror": "Madubi bǝlabe mbejiba, kuru tushewabe jeri karatudǝro ba.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} {total}-lan taga adǝlan, ma'ajiya {n}lan.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} {total}-lan taga adǝlan, ma'ajiyawa {n}lan."
   },
   "feed.failed": "GitHub {status} amsǝna.",
   "feed.anError": "kuskurea",
   "loader.loading": "Kawudǝ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Ngǝwu kawudǝ gǝrtǝ dakika {n}lan",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Ngǝwu kawudǝ gǝrtǝ dakikawa {n}lan"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Ngǝwu kawudǝ ngǝwuro sǝdǝna GitHubbe kaso ragowa awo dǝ; kawudǝ gǝrtǝ dakika {n}lan",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Ngǝwu kawudǝ ngǝwuro sǝdǝna GitHubbe kaso ragowa awo dǝ; kawudǝ gǝrtǝ dakikawa {n}lan"
   },
   "loader.menu.hint": "kǝlanzǝ shiyi ngǝwu kawudǝbe zaɓinwa ro",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Gudǝ samma, sa adǝ",
   "loader.menu.interval": "Rogǝ ngǝwu tambadǝ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "dakika {n} laa laa",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "dakikawa {n} laa laa"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "minti {n} laa laa",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "mintiwa {n} laa laa"
   },
   "loader.menu.off": "abada ba",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Shafi ngǝwu kawudǝ",
   "loader.overview.title": "Kawudǝ",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} gudǝ dǝ",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} gudǝ dǝ"
   },
   "loader.overview.none": "Awo kawudǝna baa.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Rashe",
   "feed.filter.clear": "Tacewa gozǝ",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Tacewa baltǝ {n} ladǝna.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Tacewa baltǝ {n} ladǝna."
   },
   "security.source.advisories": "Shawarawa",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "gargadi",
   "warnings.level.notice": "rubutu",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Gudǝ {n}-lan: kuskurewa {failure}, gargadiwa {warning}, rubutuwa {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Gudǝwa {n}-lan: kuskurewa {failure}, gargadiwa {warning}, rubutuwa {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: aiki {n}-lan {done} karatuna.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: aikiwa {n}-lan {done} karatuna."
   },
   "warnings.noRun": "Rashewa nasannazǝna kǝla workflow gudǝ baa.",
@@ -294,7 +354,11 @@
   "security.state.refused": "izini ba",
   "security.state.failed": "gǝnaba",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Sakamako {open} buɗewa ma'ajiya {n}lan. Adǝ hali sa adǝbe, kuru taga saa'abe ba.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Sakamako {open} buɗewa ma'ajiyawa {n}lan. Adǝ hali sa adǝbe, kuru taga saa'abe ba."
   },
   "security.withheld": "Server adǝ tokennzǝ Dependabot, lamba bindiyǝ-a sirri bindiyǝ-a faɗakarwawaro yikǝnyi, baƙo sammaso rǝkǝnadǝn; wakilzǝ lamba sammaso GitHubro kǝtǝna. Instance nǝmsǝro {flag} saitin mbeji.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub saa'a adǝlan tambayawa karena, kuru rashewabe layiwa zanadǝro gǝnaba. Forkbe nizam fǝlan kamǝl. Tacebe panellan token karadǝ, au surabe panellan rashewabe layiwa kashǝ, kasafi nizamro kǝlkǝl sǝdǝro.",
   "fork.refusedOther": "GitHub commitbe tarihiro {status} amsǝna, kuru rashewabe layiwa zanadǝro gǝnaba. Forkbe nizam fǝlan kamǝl.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Tag {n}lan {placed} ajiyana.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Tagwa {n}lan {placed} ajiyana."
   },
   "fork.tagsOrphaned": "Tag tarikh ba, kuru ragowa fal-fal tambaya fal lardǝ, saa'abe kaso ragowa awo adǝro sǝdǝnaba.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Ma'ajiya bǝdǝ, commitbe hanyawa-a haɗǝwanzǝ-a zanadǝro; dǝga layi tarihi adǝro kǝtǝna.",
   "forks.reading": "{repo} karatudǝ …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo}be fork kai tsaye {n}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo}be forkwa kai tsaye {n}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Sandilan {n} ngǝwu fork sǝdǝna; bǝdǝ, zurfilan lezǝro.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Sandilan {n} ngǝwu fork sǝdǝna; fal bǝdǝ, zurfilan lezǝro."
   },
   "forks.leaves": "sandilan fal dǝ ngǝwu fork sǝdǝnaba, kuru adǝ nizam samma.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Fǝlro jerdǝ",
   "matrix.sortDesc": "Ngǝlro jerdǝ",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Ginshik {n} gamaiya-ro bǝdǝ",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Ginshikwa {n} gamaiya-ro bǝdǝ"
   },
   "matrix.unfoldAll": "{n} samma bǝdǝ ({rare} kasattǝba)",
@@ -367,24 +447,44 @@
   "matrix.constant": "waltaba",
   "matrix.constantTitle": "Adǝlan rol samma kima fal",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "Layi {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "Layiwa {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "Layiwa {total}lan {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "Layiwa {total}lan {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "Ginshikwa {all}lan {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "Ginshikwa {all}lan {n}."
   },
   "matrix.noteHelp": "Jerdǝro kanunlan dannadǝ, fal-ga ngawo jerdǝro shift-a dannadǝ; wuri waltaro jadǝ, fadadǝro gefenzǝ jadǝ; samma karatudǝro kimalan dannadǝ, katinzǝ likadǝro rollan dannadǝ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id}-ga mabudi gamaiya {n}-ro bǝdǝ",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id}-ga mabudiwa gamaiya {n}-ro bǝdǝ"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Layiwa {n}lan {filled} kima mbeji",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Layiwa {n}lan {filled} kima mbeji"
   },
   "matrix.columnMenu": "Ginshikbe menu",
@@ -427,15 +527,27 @@
   "resources.title": "Kayawa",
   "resources.toggleTitle": "hankali, ajiya-a pid-a hidimawa sammalan tarana, cpu kurawu kǝlkǝl. Hidima fal-falro rabadǝro dannadǝ.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "Hidima {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "Hidimawa {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Rolwa {roles}be iri {n}. Alaka iri kunnanalan kǝlkǝl lissafna, kuru layi iri adǝ awo ajiyana nunana.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Rolwa {roles}be iriwa {n}. Alaka iri kunnanalan kǝlkǝl lissafna, kuru layi iri adǝ awo ajiyana nunana."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Rolwa {roles}lan alaka {n}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Rolwa {roles}lan alakawa {n}."
   },
   "bond.title": "Alakabe jadwal",
@@ -465,11 +577,19 @@
   "tests.code.run": "gudǝ",
   "tests.code.reading": "Imtihanwa karatudǝ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Fayil {n} kesuwa {cases}-be.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Fayilwa {n} kesuwa {cases}-be."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Gudǝ {run} sandi-lan {n} yaye faada.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Gudǝ {run} sandi-lan {n} yaye faada."
   },
   "tests.code.noCases": "Fayil adǝlan kes baa.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "iri adǝlan kila",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ba: core checkoutbe default.env (INFINITO_ENV_FILE) haɗǝ, ajiyadǝbe jerilan jerdǝro.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI jeri adǝlan layi {n} samanabega fitena, INFINITO_DISCOVERY_SORT-a. Kunnǝnyi rolbe sunro wǝltǝna: bayanbe mabudi kargǝnzǝ nonce, core gudǝ fal-falro zabena, kuru awo dǝ ngǝwu sǝdǝro gǝnaba.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI jeri adǝlan layiwa {n} samanabega fitena, INFINITO_DISCOVERY_SORT-a. Kunnǝnyi rolbe sunro wǝltǝna: bayanbe mabudi kargǝnzǝ nonce, core gudǝ fal-falro zabena, kuru awo dǝ ngǝwu sǝdǝro gǝnaba."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Layi {n} kofa {gate}-a nunadǝ.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Layiwa {n} kofa {gate}-a nunadǝ."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "CLI gudǝ {n} rolwa {roles}lan. Layi fal rolbe files/test/test.sh gudǝ fal, iri adǝ ajiyana baya. CLI imtihanwa <NAME>_SERVICE_ENABLED tutawa bayyanenaba, kuru hidima fal dǝ kashǝnaba; env ginshik rol awo bayyanena jerna.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "CLI gudǝwa {n} rolwa {roles}lan. Layi fal rolbe files/test/test.sh gudǝ fal, iri adǝ ajiyana baya. CLI imtihanwa <NAME>_SERVICE_ENABLED tutawa bayyanenaba, kuru hidima fal dǝ kashǝnaba; env ginshik rol awo bayyanena jerna."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Imtihan gudǝ {n} rolwa {roles}lan. {runs} gudǝna. {never} abada gudǝnaba saba kofa iri sammalan kashena, {skipped} irinzǝlan kǝlkǝl tsallakena. {always} abada tabbas ba saba iri fal dǝ kofanzǝ tabbatarnaba, {unknown} irinzǝlan kǝlkǝl bǝdǝna. Layi fal imtihan fal iri fallan.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Imtihan gudǝwa {n} rolwa {roles}lan. {runs} gudǝna. {never} abada gudǝnaba saba kofa iri sammalan kashena, {skipped} irinzǝlan kǝlkǝl tsallakena. {always} abada tabbas ba saba iri fal dǝ kofanzǝ tabbatarnaba, {unknown} irinzǝlan kǝlkǝl bǝdǝna. Layi fal imtihan fal iri fallan."
   },
   "tests.card.skip": "Tsallakebe kofawa",
@@ -518,7 +654,11 @@
   "tests.run.none": "gudǝ baa",
   "tests.run.failed": "Gudǝwa karatudǝro gǝnaba: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Layi {ran} {n}-lan gudǝ #{number}lan gudǝna; laan duskǝna.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Layiwa {ran} {n}-lan gudǝ #{number}lan gudǝna; laanwa duskǝna."
   },
   "tests.run.absent": "gudǝ adǝlan baa",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Gani sabuwalan kǝlǝwu",
   "filter.all": "samma",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after kwarara: rol {n}, jeribe gefewa {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after kwarara: rolwa {n}, jeribe gefewa {edges}"
   },
   "views.missing": "{files} tarikh zabenabelan ba. Gani adǝ adǝga karatuna, kuru hali adǝbe wurilan aikibe kwafi nunana.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Imtihanwa · {view}",
   "range.all": "samma",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ fayil {n} bacena",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ fayilwa {n} bacena"
   },
   "range.missingTitle": "{date} tsarin wakti adǝbega farko: {files} tadǝlan ba. Ganiwa adǝga karatunabe tokarena, saba bawo aikibe kwafi tarikh gargajiyabe kǝlan nunawa."

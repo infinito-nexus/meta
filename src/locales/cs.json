@@ -28,7 +28,9 @@
   "csp.reading": "Čtení souboru meta/csp.yml každé role…",
   "csp.progress": "CSP: {done} z {total} rolí",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} výjimka z výchozí politiky, deklarovaná {roles} rolemi.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
     "few": "{n} výjimky z výchozí politiky, deklarované {roles} rolemi.",
     "many": "{n} výjimky z výchozí politiky, deklarované {roles} rolemi.",
     "other": "{n} výjimek z výchozí politiky, deklarovaných {roles} rolemi."
@@ -45,7 +47,9 @@
   "todos.failed": "Zrcadlo neodpovědělo: {message}",
   "todos.capped": "Uvedeny jsou jen ty první.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} otevřená položka v {files} souborech.",
+    "two": "{n} open items across {files} files.",
     "few": "{n} otevřené položky v {files} souborech.",
     "many": "{n} otevřené položky v {files} souborech.",
     "other": "{n} otevřených položek v {files} souborech."
@@ -65,7 +69,9 @@
   "updates.failed": "Zrcadlo neodpovědělo: {message}",
   "updates.asked": "Dotázáno {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} z {total} připnutých obrazů má novější tag vlastního tvaru.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
     "few": "{n} z {total} připnutých obrazů mají novější tag vlastního tvaru.",
     "many": "{n} z {total} připnutých obrazů má novější tag vlastního tvaru.",
     "other": "{n} z {total} připnutých obrazů má novější tag vlastního tvaru."
@@ -153,7 +159,9 @@
   "status.scanning": "Prohledávání rolí ...",
   "status.scanningAt": "Prohledávání rolí k datu {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Načítání metadat {n} role ...",
+    "two": "Loading meta of {n} roles ...",
     "few": "Načítání metadat {n} rolí ...",
     "many": "Načítání metadat {n} role ...",
     "other": "Načítání metadat {n} rolí ..."
@@ -165,13 +173,17 @@
   "commits.noMirror": "Není lokální zrcadlo, takže není odkud číst commity.",
   "commits.noSource": "Není zaškrtnut žádný zdroj. Vyberte větev v nabídce zdrojů níže.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commitů v {n} refu.",
+    "two": "{commits} commits across {n} refs.",
     "few": "{commits} commitů ve {n} refech.",
     "many": "{commits} commitů v {n} refu.",
     "other": "{commits} commitů v {n} refech."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commitů v {n} refu, sloučeno z {rows} řádků, protože refy sdílejí historii.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "few": "{commits} commitů ve {n} refech, sloučeno z {rows} řádků, protože refy sdílejí historii.",
     "many": "{commits} commitů v {n} refu, sloučeno z {rows} řádků, protože refy sdílejí historii.",
     "other": "{commits} commitů v {n} refech, sloučeno z {rows} řádků, protože refy sdílejí historii."
@@ -197,7 +209,9 @@
   "feed.noSource": "Není zaškrtnut žádný zdroj. Vyberte repozitář v nabídce zdrojů níže.",
   "feed.noMirror": "Není lokální zrcadlo, takže není seznam zdrojů ke čtení.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} z {total} v tomto okně, v {n} repozitáři.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
     "few": "{inside} z {total} v tomto okně, ve {n} repozitářích.",
     "many": "{inside} z {total} v tomto okně, v {n} repozitáře.",
     "other": "{inside} z {total} v tomto okně, v {n} repozitářích."
@@ -206,13 +220,17 @@
   "feed.anError": "s chybou",
   "loader.loading": "Načítání …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Další obnovení za {n} sekundu",
+    "two": "Next refresh in {n} seconds",
     "few": "Další obnovení za {n} sekundy",
     "many": "Další obnovení za {n} sekundy",
     "other": "Další obnovení za {n} sekund"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Poslední obnovení bylo vynecháno kvůli šetření kvóty GitHubu; další pokus za {n} sekundu",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "few": "Poslední obnovení bylo vynecháno kvůli šetření kvóty GitHubu; další pokus za {n} sekundy",
     "many": "Poslední obnovení bylo vynecháno kvůli šetření kvóty GitHubu; další pokus za {n} sekundy",
     "other": "Poslední obnovení bylo vynecháno kvůli šetření kvóty GitHubu; další pokus za {n} sekund"
@@ -223,13 +241,17 @@
   "loader.menu.all": "Každý běh, hned",
   "loader.menu.interval": "Automaticky se ptát znovu",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "každou {n} sekundu",
+    "two": "every {n} seconds",
     "few": "každé {n} sekundy",
     "many": "každé {n} sekundy",
     "other": "každých {n} sekund"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "každou {n} minutu",
+    "two": "every {n} minutes",
     "few": "každé {n} minuty",
     "many": "každé {n} minuty",
     "other": "každých {n} minut"
@@ -240,7 +262,9 @@
   "loader.menu.page": "Znovu načíst stránku",
   "loader.overview.title": "Načítání",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} běží",
+    "two": "{n} running",
     "few": "{n} běží",
     "many": "{n} běží",
     "other": "{n} běží"
@@ -274,7 +298,9 @@
   "feed.filter.branch": "Větev",
   "feed.filter.clear": "Vymazat filtry",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Po filtrech zbývá {n}.",
+    "two": "{n} are left after the filters.",
     "few": "Po filtrech zbývají {n}.",
     "many": "Po filtrech zbývá {n}.",
     "other": "Po filtrech zbývá {n}."
@@ -299,13 +325,17 @@
   "warnings.level.warning": "varování",
   "warnings.level.notice": "poznámka",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Napříč {n} během: {failure} chyb, {warning} varování, {notice} poznámek.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "few": "Napříč {n} běhy: {failure} chyb, {warning} varování, {notice} poznámek.",
     "many": "Napříč {n} běhu: {failure} chyb, {warning} varování, {notice} poznámek.",
     "other": "Napříč {n} běhy: {failure} chyb, {warning} varování, {notice} poznámek."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: přečteno {done} z {n} úlohy.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
     "few": "{repo} {run}: přečteno {done} z {n} úloh.",
     "many": "{repo} {run}: přečteno {done} z {n} úlohy.",
     "other": "{repo} {run}: přečteno {done} z {n} úloh."
@@ -324,7 +354,9 @@
   "security.state.refused": "bez přístupu",
   "security.state.failed": "selhalo",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Otevřených nálezů: {open} v {n} repozitáři. Jde o aktuální stav, takže časové okno se neuplatní.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "few": "Otevřených nálezů: {open} ve {n} repozitářích. Jde o aktuální stav, takže časové okno se neuplatní.",
     "many": "Otevřených nálezů: {open} v {n} repozitáře. Jde o aktuální stav, takže časové okno se neuplatní.",
     "other": "Otevřených nálezů: {open} v {n} repozitářích. Jde o aktuální stav, takže časové okno se neuplatní."
@@ -355,7 +387,9 @@
   "fork.refusedExhausted": "GitHubu došly požadavky na tuto hodinu, takže nelze nakreslit čáry větví. Síť forků výše je úplná. Přidejte token v panelu filtrů, nebo vypněte čáry větví v panelu vzhledu, aby se rozpočet utratil jen za síť.",
   "fork.refusedOther": "GitHub odpověděl {status} na historie commitů, takže nelze nakreslit čáry větví. Síť forků výše je úplná.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Umístěno {placed} z {n} tagu.",
+    "two": "{placed} of {n} tags placed.",
     "few": "Umístěno {placed} ze {n} tagů.",
     "many": "Umístěno {placed} z {n} tagu.",
     "other": "Umístěno {placed} z {n} tagů."
@@ -366,13 +400,17 @@
   "fork.axisWhole": "{axis}. Otevřete repozitář, aby se nakreslily jeho dráhy commitů a sloučení; osa se pak zúží na tuto historii.",
   "forks.reading": "Čtení {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} přímý fork {repo}.",
+    "two": "{n} direct forks of {repo}.",
     "few": "{n} přímé forky {repo}.",
     "many": "{n} přímého forku {repo}.",
     "other": "{n} přímých forků {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} z nich má vlastní forky; otevřete ho a jděte hlouběji.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
     "few": "{n} z nich mají vlastní forky; otevřete jeden a jděte hlouběji.",
     "many": "{n} z nich má vlastní forky; otevřete jeden a jděte hlouběji.",
     "other": "{n} z nich má vlastní forky; otevřete jeden a jděte hlouběji."
@@ -393,7 +431,9 @@
   "matrix.sortAsc": "Řadit vzestupně",
   "matrix.sortDesc": "Řadit sestupně",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Rozbalit do {n} společného sloupce",
+    "two": "Unfold into {n} common columns",
     "few": "Rozbalit do {n} společných sloupců",
     "many": "Rozbalit do {n} společného sloupce",
     "other": "Rozbalit do {n} společných sloupců"
@@ -407,32 +447,42 @@
   "matrix.constant": "konstantní",
   "matrix.constantTitle": "Každá role tu má stejnou hodnotu",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} řádek",
+    "two": "{n} rows",
     "few": "{n} řádky",
     "many": "{n} řádku",
     "other": "{n} řádků"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} z {total} řádků",
+    "two": "{n} of {total} rows",
     "few": "{n} z {total} řádků",
     "many": "{n} z {total} řádků",
     "other": "{n} z {total} řádků"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} z {all} sloupců.",
+    "two": "{n} of {all} columns.",
     "few": "{n} z {all} sloupců.",
     "many": "{n} z {all} sloupců.",
     "other": "{n} z {all} sloupců."
   },
   "matrix.noteHelp": "Klikněte na záhlaví pro řazení, se Shiftem pro řazení podle více sloupců; přetažením ho přesunete, přetažením okraje rozšíříte; klikněte na hodnotu pro její celé zobrazení, klikněte na roli pro připnutí její karty.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Rozbalit {id} do {n} společného klíče",
+    "two": "Unfold {id} into its {n} common keys",
     "few": "Rozbalit {id} do {n} společných klíčů",
     "many": "Rozbalit {id} do {n} společného klíče",
     "other": "Rozbalit {id} do {n} společných klíčů"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} z {n} řádku má hodnotu",
+    "two": "{filled} of {n} rows carry a value",
     "few": "{filled} ze {n} řádků má hodnotu",
     "many": "{filled} z {n} řádku má hodnotu",
     "other": "{filled} z {n} řádků má hodnotu"
@@ -477,19 +527,25 @@
   "resources.title": "Prostředky",
   "resources.toggleTitle": "paměť, úložiště a pid se sčítají přes služby, cpu je maximum. Klikněte pro rozpis po službách.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} služba",
+    "two": "{n} services",
     "few": "{n} služby",
     "many": "{n} služby",
     "other": "{n} služeb"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} varianta z {roles} rolí. Vazba se počítá jen tam, kde ji varianta zapíná, takže řádek ukazuje, co daná varianta nasazuje.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "few": "{n} varianty z {roles} rolí. Vazba se počítá jen tam, kde ji varianta zapíná, takže řádek ukazuje, co daná varianta nasazuje.",
     "many": "{n} varianty z {roles} rolí. Vazba se počítá jen tam, kde ji varianta zapíná, takže řádek ukazuje, co daná varianta nasazuje.",
     "other": "{n} variant z {roles} rolí. Vazba se počítá jen tam, kde ji varianta zapíná, takže řádek ukazuje, co daná varianta nasazuje."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} vazba napříč {roles} rolemi.",
+    "two": "{n} bonds across {roles} roles.",
     "few": "{n} vazby napříč {roles} rolemi.",
     "many": "{n} vazby napříč {roles} rolemi.",
     "other": "{n} vazeb napříč {roles} rolemi."
@@ -521,13 +577,17 @@
   "tests.code.run": "běh",
   "tests.code.reading": "Načítání sady…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} soubor s {cases} případy.",
+    "two": "{n} files with {cases} cases.",
     "few": "{n} soubory s {cases} případy.",
     "many": "{n} souboru s {cases} případy.",
     "other": "{n} souborů s {cases} případy."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Běh {run} jich ohlásil {n}.",
+    "two": "Run {run} reported on {n} of them.",
     "few": "Běh {run} jich ohlásil {n}.",
     "many": "Běh {run} jich ohlásil {n}.",
     "other": "Běh {run} jich ohlásil {n}."
@@ -542,25 +602,33 @@
   "tests.gates.unknown": "možná v této variantě",
   "tests.note.noSort": "Chybí INFINITO_DISCOVERY_SORT: připojte default.env z checkoutu core (INFINITO_ENV_FILE), aby šlo řadit podle pořadí nasazení.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Pořadí CI odvozené zde z {n} objeveného řádku podle INFINITO_DISCOVERY_SORT. Shody rozhoduje název role: poslední klíč té specifikace je nonce, které core losuje při každém běhu a které nic nezopakuje.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "few": "Pořadí CI odvozené zde ze {n} objevených řádků podle INFINITO_DISCOVERY_SORT. Shody rozhoduje název role: poslední klíč té specifikace je nonce, které core losuje při každém běhu a které nic nezopakuje.",
     "many": "Pořadí CI odvozené zde z {n} objeveného řádku podle INFINITO_DISCOVERY_SORT. Shody rozhoduje název role: poslední klíč té specifikace je nonce, které core losuje při každém běhu a které nic nezopakuje.",
     "other": "Pořadí CI odvozené zde z {n} objevených řádků podle INFINITO_DISCOVERY_SORT. Shody rozhoduje název role: poslední klíč té specifikace je nonce, které core losuje při každém běhu a které nic nezopakuje."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Zobrazen {n} řádek s bránou {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
     "few": "Zobrazeny {n} řádky s bránou {gate}.",
     "many": "Zobrazeno {n} řádku s bránou {gate}.",
     "other": "Zobrazeno {n} řádků s bránou {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} běh CLI napříč {roles} rolemi. Jeden řádek je jeden běh files/test/test.sh role po nasazení dané varianty. Testy CLI nedeklarují žádné příznaky <NAME>_SERVICE_ENABLED, takže je žádná služba nevypne; sloupec env uvádí, co role skutečně deklaruje.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "few": "{n} běhy CLI napříč {roles} rolemi. Jeden řádek je jeden běh files/test/test.sh role po nasazení dané varianty. Testy CLI nedeklarují žádné příznaky <NAME>_SERVICE_ENABLED, takže je žádná služba nevypne; sloupec env uvádí, co role skutečně deklaruje.",
     "many": "{n} běhu CLI napříč {roles} rolemi. Jeden řádek je jeden běh files/test/test.sh role po nasazení dané varianty. Testy CLI nedeklarují žádné příznaky <NAME>_SERVICE_ENABLED, takže je žádná služba nevypne; sloupec env uvádí, co role skutečně deklaruje.",
     "other": "{n} běhů CLI napříč {roles} rolemi. Jeden řádek je jeden běh files/test/test.sh role po nasazení dané varianty. Testy CLI nedeklarují žádné příznaky <NAME>_SERVICE_ENABLED, takže je žádná služba nevypne; sloupec env uvádí, co role skutečně deklaruje."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} běh testu napříč {roles} rolemi. Běží: {runs}. Nikdy, protože brána je vypnutá v každé variantě: {never}; přeskočeno jen ve vlastní variantě: {skipped}. Nikdy jisté, protože žádná varianta nerozhoduje jejich bránu: {always}; otevřené jen ve vlastní variantě: {unknown}. Řádek je jeden test v jedné variantě.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "few": "{n} běhy testů napříč {roles} rolemi. Běží: {runs}. Nikdy, protože brána je vypnutá v každé variantě: {never}; přeskočeno jen ve vlastní variantě: {skipped}. Nikdy jisté, protože žádná varianta nerozhoduje jejich bránu: {always}; otevřené jen ve vlastní variantě: {unknown}. Řádek je jeden test v jedné variantě.",
     "many": "{n} běhu testů napříč {roles} rolemi. Běží: {runs}. Nikdy, protože brána je vypnutá v každé variantě: {never}; přeskočeno jen ve vlastní variantě: {skipped}. Nikdy jisté, protože žádná varianta nerozhoduje jejich bránu: {always}; otevřené jen ve vlastní variantě: {unknown}. Řádek je jeden test v jedné variantě.",
     "other": "{n} běhů testů napříč {roles} rolemi. Běží: {runs}. Nikdy, protože brána je vypnutá v každé variantě: {never}; přeskočeno jen ve vlastní variantě: {skipped}. Nikdy jisté, protože žádná varianta nerozhoduje jejich bránu: {always}; otevřené jen ve vlastní variantě: {unknown}. Řádek je jeden test v jedné variantě."
@@ -586,7 +654,9 @@
   "tests.run.none": "žádný běh",
   "tests.run.failed": "Běhy nelze přečíst: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "V běhu #{number} proběhlo {ran} z {n} řádku; ostatní jsou ztlumené.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "few": "V běhu #{number} proběhlo {ran} z {n} řádků; ostatní jsou ztlumené.",
     "many": "V běhu #{number} proběhlo {ran} z {n} řádku; ostatní jsou ztlumené.",
     "other": "V běhu #{number} proběhlo {ran} z {n} řádků; ostatní jsou ztlumené."
@@ -608,13 +678,17 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
@@ -631,7 +705,9 @@
   "tests.viewer.open": "Otevřít na nové kartě",
   "filter.all": "vše",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "tok run_after: {n} role, {edges} hran pořadí",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
     "few": "tok run_after: {n} role, {edges} hran pořadí",
     "many": "tok run_after: {n} role, {edges} hran pořadí",
     "other": "tok run_after: {n} rolí, {edges} hran pořadí"
@@ -641,7 +717,9 @@
   "view.testsWith": "Testy · {view}",
   "range.all": "vše",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ chybí {n} soubor",
+    "two": "⚠ {n} files missing",
     "few": "⚠ chybí {n} soubory",
     "many": "⚠ chybí {n} souboru",
     "other": "⚠ chybí {n} souborů"

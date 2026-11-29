@@ -28,7 +28,11 @@
   "csp.reading": "Kuverenga meta/csp.yml yebasa rimwe nerimwe …",
   "csp.progress": "CSP: {done} pamabasa {total}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Chisiyiso {n} pamutemo wekutanga, mabasa {roles} akachitaura.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Zvisiyiso {n} pamutemo wekutanga, mabasa {roles} akazvitaura."
   },
   "todos.column.kind": "Chiratidzo",
@@ -43,7 +47,11 @@
   "todos.failed": "Girazi harina kupindura: {message}",
   "todos.capped": "Zvekutanga chete ndizvo zvakanyorwa.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Chinhu {n} chakavhurika mumafaira {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Zvinhu {n} zvakavhurika mumafaira {files}."
   },
   "updates.column.state": "Mamiriro",
@@ -61,7 +69,11 @@
   "updates.failed": "Girazi harina kupindura: {message}",
   "updates.asked": "Zvakabvunzwa pa{date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} pamifananidzo {total} yakasungwa ine tag itsva yechimiro chayo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} pamifananidzo {total} yakasungwa ine tag itsva yechimiro chayo."
   },
   "panel.filter": "Sefa",
@@ -147,7 +159,11 @@
   "status.scanning": "Kuongorora mabasa ...",
   "status.scanningAt": "Kuongorora mabasa pa{date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Kurodha meta yebasa {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Kurodha meta yemabasa {n} ..."
   },
   "status.loadingProgress": "Kurodha meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Hapana girazi remuno, saka hapana pekuverenga zvinyorwa.",
   "commits.noSource": "Hapana tsime rakasarudzwa. Sarudza bazi mumenyu yematsime pazasi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Zvinyorwa {commits} mureferensi {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Zvinyorwa {commits} mumareferensi {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Zvinyorwa {commits} mureferensi {n}, zvakabatanidzwa kubva mumitsara {rows} nekuti mareferensi anogovana nhoroondo.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Zvinyorwa {commits} mumareferensi {n}, zvakabatanidzwa kubva mumitsara {rows} nekuti mareferensi anogovana nhoroondo."
   },
   "commits.column.date": "Zuva",
@@ -185,18 +209,30 @@
   "feed.noSource": "Hapana tsime rakasarudzwa. Sarudza dura mumenyu yematsime pazasi.",
   "feed.noMirror": "Hapana girazi remuno, saka hapana rondedzero yematsime yekuverenga.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} pa{total} munguva iyi, mudura {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} pa{total} munguva iyi, mumatura {n}."
   },
   "feed.failed": "GitHub yakapindura {status}.",
   "feed.anError": "nekukanganisa",
   "loader.loading": "Kurodha …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Kuvandudza kunotevera musekonzi {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Kuvandudza kunotevera mumasekonzi {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Kuvandudza kwekupedzisira kwakasvetukwa kuchengetedza chikamu cheGitHub; kuedza kunotevera musekonzi {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Kuvandudza kwekupedzisira kwakasvetukwa kuchengetedza chikamu cheGitHub; kuedza kunotevera mumasekonzi {n}"
   },
   "loader.menu.hint": "dzvanya kurudyi kuti uwane sarudzo dzekurodha zvakare",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Kumhanya kwese, izvozvi",
   "loader.menu.interval": "Bvunza zvakare otomatiki",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sekonzi {n} yega yega",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "masekonzi {n} ega ega"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "miniti {n} yega yega",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "maminiti {n} ega ega"
   },
   "loader.menu.off": "kwete",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Rodha peji zvakare",
   "loader.overview.title": "Kurodha",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} chiri kumhanya",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} zviri kumhanya"
   },
   "loader.overview.none": "Hapana chakarodhwa parizvino.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Bazi",
   "feed.filter.clear": "Bvisa masefa",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} chasara mushure mekusefa.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} zvasara mushure mekusefa."
   },
   "security.source.advisories": "Zviziviso",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "nyevero",
   "warnings.level.notice": "chiziviso",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Mukumhanya {n}: zvikanganiso {failure}, nyevero {warning}, ziviso {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Mukumhanya {n}: zvikanganiso {failure}, nyevero {warning}, ziviso {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} pabasa {n} raverengwa.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} pamabasa {n} averengwa."
   },
   "warnings.noRun": "Hapana bazi rakasarudzwa rine kumhanya kwemafambiro ebasa.",
@@ -294,7 +354,11 @@
   "security.state.refused": "hapana mvumo",
   "security.state.failed": "zvakundikana",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Zviwanikwa {open} zvakavhurika mudura {n}. Ndiwo mamiriro azvino, saka nguva yakasarudzwa haishandi.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Zviwanikwa {open} zvakavhurika mumatura {n}. Ndiwo mamiriro azvino, saka nguva yakasarudzwa haishandi."
   },
   "security.withheld": "Musevha uyu haukweretese tokeni yawo kuyambiro dzeDependabot, dzekuongorora kodhi nedzekuongorora zvakavanzika, nekuti mushanyi wese angadziona; nhamba imwe neimwe inobatanidza kuGitHub pachinzvimbo. Nzvimbo yakavanzika inogona kuseta {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub yapera zvikumbiro paawa iyi, saka hapana mitsetse yemapazi yaigona kudhirowewa. Mambure emafork ari pamusoro akakwana. Wedzera tokeni muphaneru yesefa, kana dzima mitsetse yemapazi muphaneru yechimiro kuti ushandise bhajeti pamambure chete.",
   "fork.refusedOther": "GitHub yakapindura {status} kunhoroondo dzezvinyorwa, saka hapana mitsetse yemapazi yaigona kudhirowewa. Mambure emafork ari pamusoro akakwana.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Tegi {placed} pa{n} yaiswa.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Mategi {placed} pa{n} aiswa."
   },
   "fork.tagsOrphaned": "Tegi harina zuva, saka rimwe nerimwe rakasara raizoda chikumbiro chisingashandiswe nechikamu chakasara cheawa.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Vhura dura kuti udhirowe nzira dzezvinyorwa nekubatanidzwa kwadzo; mutsetse wobva wadzikira kunhoroondo iyoyo.",
   "forks.reading": "Kuverenga {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork {n} yakananga ye{repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Mafork {n} akananga e{repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} yawo yakaforkwa zvakare; ivhure kuti upinde zvakadzama.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} awo akaforkwa zvakare; vhura imwe kuti upinde zvakadzama."
   },
   "forks.leaves": "hapana kana rimwe rawo rakaforkwa zvakare, saka aya ndiwo mambure ese.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Ronga zvichikwira",
   "matrix.sortDesc": "Ronga zvichidzika",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Petenura kuita koramu {n} yakajairwa",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Petenura kuita makoramu {n} akajairwa"
   },
   "matrix.unfoldAll": "Petenura ese {n} ({rare} asingawanzowanikwa)",
@@ -367,24 +447,44 @@
   "matrix.constant": "haichinji",
   "matrix.constantTitle": "Basa rimwe nerimwe rine kukosha kwakafanana pano",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "mutsara {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "mitsara {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "mutsara {n} pa{total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "mitsara {n} pa{total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "koramu {n} pa{all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "makoramu {n} pa{all}."
   },
   "matrix.noteHelp": "Dzvanya musoro kuti uronge, shift-dzvanya kuti uronge nezvinopfuura chimwe; ukweve kuti uufambise, kweva mucheto wawo kuti uwedzere upamhi; dzvanya kukosha kuti uverenge kwese, dzvanya basa kuti unamire kadhi raro.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Petenura {id} kuita kiyi yayo {n} yakajairwa",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Petenura {id} kuita makiyi ayo {n} akajairwa"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Mitsara {filled} pa{n} ine kukosha",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Mitsara {filled} pa{n} ine kukosha"
   },
   "matrix.columnMenu": "Menyu yekoramu",
@@ -427,15 +527,27 @@
   "resources.title": "Zviwanikwa",
   "resources.toggleTitle": "ndangariro, nzvimbo yekuchengetera nepids zvinowedzerwa pamasevhisi ese, cpu ndiyo yakakwirisa. Dzvanya kuti uzviparadzanise nesevhisi.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "sevhisi {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "masevhisi {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Mhando {n} yemabasa {roles}. Hukama hunoverengwa chete pairi kubvumidzwa nemhando, saka mutsara unoratidza zvinoiswa nemhando iyoyo.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Mhando {n} dzemabasa {roles}. Hukama hunoverengwa chete pairi kubvumidzwa nemhando, saka mutsara unoratidza zvinoiswa nemhando iyoyo."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Hukama {n} pamabasa {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Hukama {n} pamabasa {roles}."
   },
   "bond.title": "Matrikisi yehukama",
@@ -465,11 +577,19 @@
   "tests.code.run": "kumhanya",
   "tests.code.reading": "Kuverenga miedzo…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Faira {n} rine nyaya {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Mafaira {n} ane nyaya {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Kumhanya {run} kwakataura nezve {n} pazviri.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Kumhanya {run} kwakataura nezve {n} pazviri."
   },
   "tests.code.noCases": "Hapana nyaya yakawanikwa mufaira iri.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "zvimwe mumhando iyi",
   "tests.note.noSort": "Hapana INFINITO_DISCOVERY_SORT: batanidza default.env yecheckout yecore (INFINITO_ENV_FILE) kuti uronge nekurongwa kwekuisa.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Kurongwa kweCI kwakabviswa pano kubva pamutsara {n} wakawanikwa, ne INFINITO_DISCOVERY_SORT. Kana zvakaenzana zita rebasa rinoshandiswa: kiyi yekupedzisira yespec iyoyo inonce inosarudzwa necore pakumhanya kwega kwega, isingagoni kudzokororwa nemunhu.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Kurongwa kweCI kwakabviswa pano kubva pamitsara {n} yakawanikwa, ne INFINITO_DISCOVERY_SORT. Kana zvakaenzana zita rebasa rinoshandiswa: kiyi yekupedzisira yespec iyoyo inonce inosarudzwa necore pakumhanya kwega kwega, isingagoni kudzokororwa nemunhu."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Kuratidza mutsara {n} une gedhi {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Kuratidza mitsara {n} ine gedhi {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Kumhanya kweCLI {n} pamabasa {roles}. Mutsara mumwe kumhanya kumwe kwefiles/test/test.sh yebasa mushure mekunge mhando iyoyo yaiswa. Miedzo yeCLI haizivisi mireza ye<NAME>_SERVICE_ENABLED, saka hapana sevhisi inoidzima; koramu yeenv inoratidza zvinoziviswa nebasa chaizvo.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Kumhanya kweCLI {n} pamabasa {roles}. Mutsara mumwe kumhanya kumwe kwefiles/test/test.sh yebasa mushure mekunge mhando iyoyo yaiswa. Miedzo yeCLI haizivisi mireza ye<NAME>_SERVICE_ENABLED, saka hapana sevhisi inoidzima; koramu yeenv inoratidza zvinoziviswa nebasa chaizvo."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Kumhanya kwemuedzo {n} pamabasa {roles}. {runs} inoshanda. {never} haimboshande nekuti gedhi rakadzimwa mumhando dzese, {skipped} inosvetukwa chete mumhando yayo. {always} haimbovi nechokwadi nekuti hapana mhando inosarudza gedhi rayo, {unknown} yakavhurika chete mumhando yayo. Mutsara mumwe muedzo mumwe mumhando imwe.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Kumhanya kwemiedzo {n} pamabasa {roles}. {runs} inoshanda. {never} haimboshande nekuti gedhi rakadzimwa mumhando dzese, {skipped} inosvetukwa chete mumhando yayo. {always} haimbovi nechokwadi nekuti hapana mhando inosarudza gedhi rayo, {unknown} yakavhurika chete mumhando yayo. Mutsara mumwe muedzo mumwe mumhando imwe."
   },
   "tests.card.skip": "Magedhi ekusvetuka",
@@ -518,7 +654,11 @@
   "tests.run.none": "hapana kumhanya",
   "tests.run.failed": "Hazvina kugoneka kuverenga kumhanya: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} pamutsara {n} yakamhanya mukumhanya #{number}; imwe yakadzikiswa.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} pamitsara {n} yakamhanya mukumhanya #{number}; imwe yakadzikiswa."
   },
   "tests.run.absent": "kwete mukumhanya uku",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Vhura mutebhu itsva",
   "filter.all": "zvese",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "kuyerera kwe run_after: basa {n}, micheto yekurongwa {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "kuyerera kwe run_after: mabasa {n}, micheto yekurongwa {edges}"
   },
   "views.missing": "{files} haipo pazuva rakasarudzwa. Maonero aya anoverenga kubva mairi, saka aizoratidza kopi yekushandira pachinzvimbo chemamiriro iwayo.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Miedzo · {view}",
   "range.all": "zvese",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ faira {n} harisipo",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ mafaira {n} haasipo"
   },
   "range.missingTitle": "{date} iri pamberi pechimiro chazvino: {files} haipo ipapo. Maonero anoverenga kubva mairi akacheneswa nemuvara wegrey, nekuti kana zvisina kudaro aizoratidza kopi yekushandira pasi pezuva rekare."
