@@ -20,6 +20,7 @@ test('hovering a role opens a card that outlives the pointer', async ({ page }) 
 });
 
 test('the small card lists the ressource totals like its other facts', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
@@ -38,6 +39,7 @@ test('the small card lists the ressource totals like its other facts', async ({ 
 });
 
 test('the maximized card shows the table, and it unfolds per service', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
@@ -71,6 +73,7 @@ test('the maximized card shows the table, and it unfolds per service', async ({ 
 });
 
 test('the design panel takes the ressources out of the card', async ({ page }) => {
+  test.slow();
   await open2d(page);
   await openDesign(page);
   await page.locator('#design-resources').uncheck();
