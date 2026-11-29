@@ -28,7 +28,11 @@
   "csp.reading": "Iga rolli meta/csp.yml lugemine…",
   "csp.progress": "CSP: {done} / {total} rolli",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} erand vaikepoliitikast, deklareeritud {roles} rolli poolt.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} erandit vaikepoliitikast, deklareeritud {roles} rolli poolt."
   },
   "todos.column.kind": "Märgend",
@@ -43,7 +47,11 @@
   "todos.failed": "Peegel ei vastanud: {message}",
   "todos.capped": "Loetletud on ainult esimesed.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} avatud kirje {files} failis.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} avatud kirjet {files} failis."
   },
   "updates.column.state": "Olek",
@@ -61,7 +69,11 @@
   "updates.failed": "Peegel ei vastanud: {message}",
   "updates.asked": "Küsitud {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} kinnitatud tõmmisel {total}-st on uuem sama kujuga silt.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} kinnitatud tõmmisel {total}-st on uuem sama kujuga silt."
   },
   "panel.filter": "Filter",
@@ -147,7 +159,11 @@
   "status.scanning": "Rollide skannimine ...",
   "status.scanningAt": "Rollide skannimine seisuga {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} rolli meta laadimine ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} rolli meta laadimine ..."
   },
   "status.loadingProgress": "Meta laadimine {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Kohalikku peeglit pole, seega pole kust kommiteid lugeda.",
   "commits.noSource": "Ühtegi allikat pole märgitud. Vali allpool allikate menüüst haru.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} kommitit {n} viites.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} kommitit {n} viites."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} kommitit {n} viites, liidetud {rows} reast, kuna viidetel on ühine ajalugu.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} kommitit {n} viites, liidetud {rows} reast, kuna viidetel on ühine ajalugu."
   },
   "commits.column.date": "Kuupäev",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ühtegi allikat pole märgitud. Vali allpool allikate menüüst hoidla.",
   "feed.noMirror": "Kohalikku peeglit pole, seega pole allikate loendit, kust lugeda.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} / {total} selles aknas, kokku {n} hoidlas.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} / {total} selles aknas, kokku {n} hoidlas."
   },
   "feed.failed": "GitHub vastas koodiga {status}.",
   "feed.anError": "veaga",
   "loader.loading": "Laadimine …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Järgmine värskendus {n} sekundi pärast",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Järgmine värskendus {n} sekundi pärast"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Viimane värskendus jäeti GitHubi kvoodi säästmiseks vahele; järgmine katse {n} sekundi pärast",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Viimane värskendus jäeti GitHubi kvoodi säästmiseks vahele; järgmine katse {n} sekundi pärast"
   },
   "loader.menu.hint": "paremklõps uuesti laadimise valikute jaoks",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Iga käivitus, kohe",
   "loader.menu.interval": "Küsi automaatselt uuesti",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "iga {n} sekundi järel",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "iga {n} sekundi järel"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "iga {n} minuti järel",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "iga {n} minuti järel"
   },
   "loader.menu.off": "mitte kunagi",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Laadi leht uuesti",
   "loader.overview.title": "Laadimine",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} käib",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} käib"
   },
   "loader.overview.none": "Veel pole midagi laaditud.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Haru",
   "feed.filter.clear": "Tühjenda filtrid",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Pärast filtreid jääb alles {n}.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Pärast filtreid jääb alles {n}."
   },
   "security.source.advisories": "Turvateated",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "hoiatus",
   "warnings.level.notice": "märkus",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} käivituse kohta: {failure} viga, {warning} hoiatust, {notice} märkust.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} käivituse kohta: {failure} viga, {warning} hoiatust, {notice} märkust."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: loetud {done} tööd {n}-st.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: loetud {done} tööd {n}-st."
   },
   "warnings.noRun": "Ühelgi märgitud harul pole töövoo käivitust.",
@@ -294,7 +354,11 @@
   "security.state.refused": "juurdepääs puudub",
   "security.state.failed": "ebaõnnestus",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} avatud leidu {n} hoidlas. Need on hetkeseis, seega ajaaken ei kehti.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} avatud leidu kokku {n} hoidlas. Need on hetkeseis, seega ajaaken ei kehti."
   },
   "security.withheld": "See server ei laena oma pääsuluba Dependaboti, koodi skannimise ja saladuste skannimise hoiatuste jaoks, sest iga külastaja näeks neid; iga arv viitab selle asemel GitHubi. Privaatne eksemplar võib määrata {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHubil on selle tunni päringud otsas, seega harujooni joonistada ei saanud. Ülalolev forkide võrgustik on täielik. Lisa filtripaneelis pääsuluba või lülita kujunduspaneelis harujooned välja, et kulutada eelarve ainult võrgustikule.",
   "fork.refusedOther": "GitHub vastas kommitite ajaloo päringule koodiga {status}, seega harujooni joonistada ei saanud. Ülalolev forkide võrgustik on täielik.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Paigutatud {placed} silti {n}-st.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Paigutatud {placed} silti {n}-st."
   },
   "fork.tagsOrphaned": "Sildil pole kuupäeva, nii et ülejäänud nõuaksid igaüks päringut, millele selle tunni allesjäänud kvooti ei kulutata.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Ava hoidla, et joonistada selle kommitirajad ja liitmised; telg kitseneb siis selle ajaloole.",
   "forks.reading": "{repo} lugemine …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} otsene fork hoidlast {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} otsest forki hoidlast {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} neist on uuesti forgitud; ava see, et minna sügavamale.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} neist on uuesti forgitud; ava üks, et minna sügavamale."
   },
   "forks.leaves": "ühtegi neist pole uuesti forgitud, seega on see kogu võrgustik.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Sordi kasvavalt",
   "matrix.sortDesc": "Sordi kahanevalt",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Laienda {n} tavaliseks veeruks",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Laienda {n} tavaliseks veeruks"
   },
   "matrix.unfoldAll": "Laienda kõik {n} ({rare} haruldast)",
@@ -367,24 +447,44 @@
   "matrix.constant": "konstantne",
   "matrix.constantTitle": "Igal rollil on siin sama väärtus",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rida",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} rida"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} rida {total}-st",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} rida {total}-st"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} veerg {all}-st.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} veergu {all}-st."
   },
   "matrix.noteHelp": "Klõpsa pealkirjal sortimiseks, Shift-klõpsuga sordid mitme järgi; lohista pealkirja selle liigutamiseks, lohista selle serva laiendamiseks; klõpsa väärtusel, et seda tervikuna lugeda, klõpsa rollil, et selle kaart kinnitada.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Laienda {id} selle {n} tavaliseks võtmeks",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Laienda {id} selle {n} tavaliseks võtmeks"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} rida {n}-st sisaldab väärtust",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} rida {n}-st sisaldavad väärtust"
   },
   "matrix.columnMenu": "Veeru menüü",
@@ -427,15 +527,27 @@
   "resources.title": "Ressursid",
   "resources.toggleTitle": "mälu, salvestus ja PID-id summeeritakse üle teenuste, CPU on maksimum. Klõpsa, et jagada need teenuste kaupa.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} teenus",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} teenust"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variant {roles} rollist. Side loeb ainult seal, kus variant selle lubab, seega näitab rida, mida see variant juurutab.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} varianti {roles} rollist. Side loeb ainult seal, kus variant selle lubab, seega näitab rida, mida see variant juurutab."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} side {roles} rolli vahel.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} sidet {roles} rolli vahel."
   },
   "bond.title": "Sidemete maatriks",
@@ -465,11 +577,19 @@
   "tests.code.run": "käivitus",
   "tests.code.reading": "Komplekti lugemine…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fail {cases} juhtumiga.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} faili {cases} juhtumiga."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Käivitus {run} raporteeris neist {n}.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Käivitus {run} raporteeris neist {n}."
   },
   "tests.code.noCases": "Sellest failist ei leitud ühtegi juhtumit.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "võib-olla selles variandis",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT puudub: ühenda core-väljavõtte default.env (INFINITO_ENV_FILE), et sortida juurutusjärjestuse järgi.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI järjestus on siin tuletatud {n} leitud reast INFINITO_DISCOVERY_SORT järgi. Viigi korral otsustab rolli nimi: selle spetsifikatsiooni viimane võti on nonss, mille core igal käivitusel loosib ja mida keegi taasesitada ei saa.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI järjestus on siin tuletatud {n} leitud reast INFINITO_DISCOVERY_SORT järgi. Viigi korral otsustab rolli nimi: selle spetsifikatsiooni viimane võti on nonss, mille core igal käivitusel loosib ja mida keegi taasesitada ei saa."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Näidatakse {n} rida väravaga {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Näidatakse {n} rida väravaga {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-käivitus {roles} rollis. Üks rida on rolli files/test/test.sh üks käivitus pärast selle variandi juurutamist. CLI-testid ei deklareeri <NAME>_SERVICE_ENABLED lippe, seega ükski teenus ei lülita neid välja; env-veerg loetleb, mida roll tegelikult deklareerib.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-käivitust {roles} rollis. Üks rida on rolli files/test/test.sh üks käivitus pärast selle variandi juurutamist. CLI-testid ei deklareeri <NAME>_SERVICE_ENABLED lippe, seega ükski teenus ei lülita neid välja; env-veerg loetleb, mida roll tegelikult deklareerib."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} testikäivitus {roles} rollis. {runs} käivitub. {never} ei käivitu kunagi, sest värav on igas variandis väljas, {skipped} jäetakse vahele ainult oma variandis. {always} pole kunagi kindlad, sest ükski variant ei otsusta nende väravat, {unknown} on lahtised ainult oma variandis. Üks rida on üks test ühes variandis.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} testikäivitust {roles} rollis. {runs} käivitub. {never} ei käivitu kunagi, sest värav on igas variandis väljas, {skipped} jäetakse vahele ainult oma variandis. {always} pole kunagi kindlad, sest ükski variant ei otsusta nende väravat, {unknown} on lahtised ainult oma variandis. Üks rida on üks test ühes variandis."
   },
   "tests.card.skip": "Vahelejätmise väravad",
@@ -518,7 +654,11 @@
   "tests.run.none": "käivitus puudub",
   "tests.run.failed": "Käivitusi ei õnnestunud lugeda: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{n} reast {ran} käivitati käivituses #{number}; ülejäänud on tuhmistatud.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{n} reast {ran} käivitati käivituses #{number}; ülejäänud on tuhmistatud."
   },
   "tests.run.absent": "mitte selles käivituses",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Ava uuel vahekaardil",
   "filter.all": "kõik",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after voog: {n} roll, {edges} järjestusserva",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after voog: {n} rolli, {edges} järjestusserva"
   },
   "views.missing": "{files} pole valitud kuupäeval olemas. See vaade loeb sellest, seega näitaks see töökoopiat, mitte seda olekut.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Testid · {view}",
   "range.all": "kõik",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fail puudub",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} faili puudub"
   },
   "range.missingTitle": "{date} on praegusest skeemist vanem: {files} seal puudub. Sellest lugevad vaated on hallid, sest muidu näitaksid need töökoopiat vana kuupäeva all."

@@ -28,7 +28,9 @@
   "csp.reading": "Skaitomas kiekvienos rolės meta/csp.yml…",
   "csp.progress": "CSP: {done} iš {total} rolių",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} numatytosios politikos išimtis, paskelbta {roles} rolių.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
     "few": "{n} numatytosios politikos išimtys, paskelbtos {roles} rolių.",
     "many": "{n} numatytosios politikos išimties, paskelbta {roles} rolių.",
     "other": "{n} numatytosios politikos išimčių, paskelbta {roles} rolių."
@@ -45,7 +47,9 @@
   "todos.failed": "Veidrodis neatsakė: {message}",
   "todos.capped": "Išvardyti tik pirmieji iš jų.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} atviras elementas {files} failuose.",
+    "two": "{n} open items across {files} files.",
     "few": "{n} atviri elementai {files} failuose.",
     "many": "{n} atviro elemento {files} failuose.",
     "other": "{n} atvirų elementų {files} failuose."
@@ -65,7 +69,9 @@
   "updates.failed": "Veidrodis neatsakė: {message}",
   "updates.asked": "Paklausta {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} iš {total} prisegtų atvaizdų turi naujesnę savo formos žymą.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
     "few": "{n} iš {total} prisegtų atvaizdų turi naujesnę savo formos žymą.",
     "many": "{n} iš {total} prisegtų atvaizdų turi naujesnę savo formos žymą.",
     "other": "{n} iš {total} prisegtų atvaizdų turi naujesnę savo formos žymą."
@@ -153,7 +159,9 @@
   "status.scanning": "Skenuojamos rolės ...",
   "status.scanningAt": "Skenuojamos rolės ties {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Įkeliami meta duomenys: {n} rolė ...",
+    "two": "Loading meta of {n} roles ...",
     "few": "Įkeliami meta duomenys: {n} rolės ...",
     "many": "Įkeliami meta duomenys: {n} rolės ...",
     "other": "Įkeliami meta duomenys: {n} rolių ..."
@@ -165,13 +173,17 @@
   "commits.noMirror": "Nėra vietinio veidrodžio, todėl nėra iš kur skaityti komitų.",
   "commits.noSource": "Nepažymėtas joks šaltinis. Pasirinkite šaką toliau esančiame šaltinių meniu.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Komitų: {commits} per {n} nuorodą.",
+    "two": "{commits} commits across {n} refs.",
     "few": "Komitų: {commits} per {n} nuorodas.",
     "many": "Komitų: {commits} per {n} nuorodos.",
     "other": "Komitų: {commits} per {n} nuorodų."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Komitų: {commits} per {n} nuorodą, sujungta iš eilučių: {rows}, nes nuorodos turi bendrą istoriją.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "few": "Komitų: {commits} per {n} nuorodas, sujungta iš eilučių: {rows}, nes nuorodos turi bendrą istoriją.",
     "many": "Komitų: {commits} per {n} nuorodos, sujungta iš eilučių: {rows}, nes nuorodos turi bendrą istoriją.",
     "other": "Komitų: {commits} per {n} nuorodų, sujungta iš eilučių: {rows}, nes nuorodos turi bendrą istoriją."
@@ -197,7 +209,9 @@
   "feed.noSource": "Nepažymėtas joks šaltinis. Pasirinkite saugyklą toliau esančiame šaltinių meniu.",
   "feed.noMirror": "Nėra vietinio veidrodžio, todėl nėra šaltinių sąrašo, iš kurio skaityti.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} iš {total} šiame lange, per {n} saugyklą.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
     "few": "{inside} iš {total} šiame lange, per {n} saugyklas.",
     "many": "{inside} iš {total} šiame lange, per {n} saugyklos.",
     "other": "{inside} iš {total} šiame lange, per {n} saugyklų."
@@ -206,13 +220,17 @@
   "feed.anError": "su klaida",
   "loader.loading": "Įkeliama …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Kitas atnaujinimas po {n} sekundės",
+    "two": "Next refresh in {n} seconds",
     "few": "Kitas atnaujinimas po {n} sekundžių",
     "many": "Kitas atnaujinimas po {n} sekundės",
     "other": "Kitas atnaujinimas po {n} sekundžių"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Paskutinis atnaujinimas praleistas, kad būtų taupomas GitHub limitas; kitas bandymas po {n} sekundės",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "few": "Paskutinis atnaujinimas praleistas, kad būtų taupomas GitHub limitas; kitas bandymas po {n} sekundžių",
     "many": "Paskutinis atnaujinimas praleistas, kad būtų taupomas GitHub limitas; kitas bandymas po {n} sekundės",
     "other": "Paskutinis atnaujinimas praleistas, kad būtų taupomas GitHub limitas; kitas bandymas po {n} sekundžių"
@@ -223,13 +241,17 @@
   "loader.menu.all": "Visi paleidimai, dabar",
   "loader.menu.interval": "Klausti iš naujo automatiškai",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "kas {n} sekundę",
+    "two": "every {n} seconds",
     "few": "kas {n} sekundes",
     "many": "kas {n} sekundės",
     "other": "kas {n} sekundžių"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "kas {n} minutę",
+    "two": "every {n} minutes",
     "few": "kas {n} minutes",
     "many": "kas {n} minutės",
     "other": "kas {n} minučių"
@@ -240,7 +262,9 @@
   "loader.menu.page": "Įkelti puslapį iš naujo",
   "loader.overview.title": "Įkeliama",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "Vykdoma: {n}",
+    "two": "{n} running",
     "few": "Vykdoma: {n}",
     "many": "Vykdoma: {n}",
     "other": "Vykdoma: {n}"
@@ -274,7 +298,9 @@
   "feed.filter.branch": "Šaka",
   "feed.filter.clear": "Išvalyti filtrus",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Po filtrų liko {n} paleidimas.",
+    "two": "{n} are left after the filters.",
     "few": "Po filtrų liko {n} paleidimai.",
     "many": "Po filtrų liko {n} paleidimo.",
     "other": "Po filtrų liko {n} paleidimų."
@@ -299,13 +325,17 @@
   "warnings.level.warning": "perspėjimas",
   "warnings.level.notice": "pastaba",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Per {n} paleidimą: {failure} klaidų, {warning} perspėjimų, {notice} pastabų.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "few": "Per {n} paleidimus: {failure} klaidų, {warning} perspėjimų, {notice} pastabų.",
     "many": "Per {n} paleidimo: {failure} klaidų, {warning} perspėjimų, {notice} pastabų.",
     "other": "Per {n} paleidimų: {failure} klaidų, {warning} perspėjimų, {notice} pastabų."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: perskaityta {done} iš {n} užduoties.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
     "few": "{repo} {run}: perskaityta {done} iš {n} užduočių.",
     "many": "{repo} {run}: perskaityta {done} iš {n} užduoties.",
     "other": "{repo} {run}: perskaityta {done} iš {n} užduočių."
@@ -324,7 +354,9 @@
   "security.state.refused": "nėra prieigos",
   "security.state.failed": "nepavyko",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} atvirų radinių per {n} saugyklą. Tai dabartinė būsena, todėl laiko langas netaikomas.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "few": "{open} atvirų radinių per {n} saugyklas. Tai dabartinė būsena, todėl laiko langas netaikomas.",
     "many": "{open} atvirų radinių per {n} saugyklos. Tai dabartinė būsena, todėl laiko langas netaikomas.",
     "other": "{open} atvirų radinių per {n} saugyklų. Tai dabartinė būsena, todėl laiko langas netaikomas."
@@ -355,7 +387,9 @@
   "fork.refusedExhausted": "GitHub šią valandą nebeturi užklausų, todėl šakų linijų nubrėžti nepavyko. Aukščiau esantis atšakų tinklas yra pilnas. Pridėkite žetoną filtrų skydelyje arba išjunkite šakų linijas išvaizdos skydelyje, kad limitą išnaudotumėte tik tinklui.",
   "fork.refusedOther": "GitHub atsakė {status} dėl komitų istorijų, todėl šakų linijų nubrėžti nepavyko. Aukščiau esantis atšakų tinklas yra pilnas.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Išdėstyta {placed} iš {n} žymės.",
+    "two": "{placed} of {n} tags placed.",
     "few": "Išdėstyta {placed} iš {n} žymių.",
     "many": "Išdėstyta {placed} iš {n} žymės.",
     "other": "Išdėstyta {placed} iš {n} žymių."
@@ -366,13 +400,17 @@
   "fork.axisWhole": "{axis}. Atidarykite saugyklą, kad nubrėžtumėte jos komitų takus ir sujungimus; tada ašis susiaurėja iki tos istorijos.",
   "forks.reading": "Skaitoma {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} tiesioginė {repo} atšaka.",
+    "two": "{n} direct forks of {repo}.",
     "few": "{n} tiesioginės {repo} atšakos.",
     "many": "{n} tiesioginės {repo} atšakos.",
     "other": "{n} tiesioginių {repo} atšakų."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} iš jų turi savo atšakų; atidarykite ją, kad eitumėte giliau.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
     "few": "{n} iš jų turi savo atšakų; atidarykite vieną, kad eitumėte giliau.",
     "many": "{n} iš jų turi savo atšakų; atidarykite vieną, kad eitumėte giliau.",
     "other": "{n} iš jų turi savo atšakų; atidarykite vieną, kad eitumėte giliau."
@@ -393,7 +431,9 @@
   "matrix.sortAsc": "Rikiuoti didėjančiai",
   "matrix.sortDesc": "Rikiuoti mažėjančiai",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Išskleisti į {n} bendrą stulpelį",
+    "two": "Unfold into {n} common columns",
     "few": "Išskleisti į {n} bendrus stulpelius",
     "many": "Išskleisti į {n} bendro stulpelio",
     "other": "Išskleisti į {n} bendrų stulpelių"
@@ -407,32 +447,42 @@
   "matrix.constant": "pastovus",
   "matrix.constantTitle": "Visos rolės čia turi tą pačią reikšmę",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} eilutė",
+    "two": "{n} rows",
     "few": "{n} eilutės",
     "many": "{n} eilutės",
     "other": "{n} eilučių"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "Eilutės: {n} iš {total}",
+    "two": "{n} of {total} rows",
     "few": "Eilutės: {n} iš {total}",
     "many": "Eilutės: {n} iš {total}",
     "other": "Eilutės: {n} iš {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "Stulpeliai: {n} iš {all}.",
+    "two": "{n} of {all} columns.",
     "few": "Stulpeliai: {n} iš {all}.",
     "many": "Stulpeliai: {n} iš {all}.",
     "other": "Stulpeliai: {n} iš {all}."
   },
   "matrix.noteHelp": "Spustelėkite antraštę, kad surikiuotumėte, shift+spustelėjimas rikiuoja pagal kelis stulpelius; vilkite ją, kad perkeltumėte, vilkite jos kraštą, kad praplatintumėte; spustelėkite reikšmę, kad perskaitytumėte visą, spustelėkite rolę, kad prisegtumėte jos kortelę.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Išskleisti {id} į jo {n} bendrą raktą",
+    "two": "Unfold {id} into its {n} common keys",
     "few": "Išskleisti {id} į jo {n} bendrus raktus",
     "many": "Išskleisti {id} į jo {n} bendro rakto",
     "other": "Išskleisti {id} į jo {n} bendrų raktų"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Reikšmę turi {filled} iš {n} eilutės",
+    "two": "{filled} of {n} rows carry a value",
     "few": "Reikšmę turi {filled} iš {n} eilučių",
     "many": "Reikšmę turi {filled} iš {n} eilutės",
     "other": "Reikšmę turi {filled} iš {n} eilučių"
@@ -477,19 +527,25 @@
   "resources.title": "Ištekliai",
   "resources.toggleTitle": "atmintis, saugojimas ir pids sumuojami per paslaugas, cpu yra didžiausia reikšmė. Spustelėkite, kad išskaidytumėte pagal paslaugas.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} paslauga",
+    "two": "{n} services",
     "few": "{n} paslaugos",
     "many": "{n} paslaugos",
     "other": "{n} paslaugų"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variantas, rolių: {roles}. Ryšys skaičiuojamas tik ten, kur variantas jį įjungia, todėl eilutė rodo, ką tas variantas diegia.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "few": "{n} variantai, rolių: {roles}. Ryšys skaičiuojamas tik ten, kur variantas jį įjungia, todėl eilutė rodo, ką tas variantas diegia.",
     "many": "{n} varianto, rolių: {roles}. Ryšys skaičiuojamas tik ten, kur variantas jį įjungia, todėl eilutė rodo, ką tas variantas diegia.",
     "other": "{n} variantų, rolių: {roles}. Ryšys skaičiuojamas tik ten, kur variantas jį įjungia, todėl eilutė rodo, ką tas variantas diegia."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} ryšys, rolių: {roles}.",
+    "two": "{n} bonds across {roles} roles.",
     "few": "{n} ryšiai, rolių: {roles}.",
     "many": "{n} ryšio, rolių: {roles}.",
     "other": "{n} ryšių, rolių: {roles}."
@@ -521,13 +577,17 @@
   "tests.code.run": "paleidimas",
   "tests.code.reading": "Skaitomas rinkinys…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} failas su {cases} atvejais.",
+    "two": "{n} files with {cases} cases.",
     "few": "{n} failai su {cases} atvejais.",
     "many": "{n} failo su {cases} atvejais.",
     "other": "{n} failų su {cases} atvejais."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Paleidimas {run} pranešė apie {n} iš jų.",
+    "two": "Run {run} reported on {n} of them.",
     "few": "Paleidimas {run} pranešė apie {n} iš jų.",
     "many": "Paleidimas {run} pranešė apie {n} iš jų.",
     "other": "Paleidimas {run} pranešė apie {n} iš jų."
@@ -542,25 +602,33 @@
   "tests.gates.unknown": "galbūt šiame variante",
   "tests.note.noSort": "Nėra INFINITO_DISCOVERY_SORT: prijunkite core kopijos default.env (INFINITO_ENV_FILE), kad rikiuotumėte pagal diegimo tvarką.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI tvarka čia išvesta iš {n} aptiktos eilutės pagal INFINITO_DISCOVERY_SORT. Lygiosios sprendžiamos pagal rolės pavadinimą: paskutinis tos specifikacijos raktas yra nonce, kurį core išsitraukia kiekvienam paleidimui ir kurio niekas negali atkartoti.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "few": "CI tvarka čia išvesta iš {n} aptiktų eilučių pagal INFINITO_DISCOVERY_SORT. Lygiosios sprendžiamos pagal rolės pavadinimą: paskutinis tos specifikacijos raktas yra nonce, kurį core išsitraukia kiekvienam paleidimui ir kurio niekas negali atkartoti.",
     "many": "CI tvarka čia išvesta iš {n} aptiktos eilutės pagal INFINITO_DISCOVERY_SORT. Lygiosios sprendžiamos pagal rolės pavadinimą: paskutinis tos specifikacijos raktas yra nonce, kurį core išsitraukia kiekvienam paleidimui ir kurio niekas negali atkartoti.",
     "other": "CI tvarka čia išvesta iš {n} aptiktų eilučių pagal INFINITO_DISCOVERY_SORT. Lygiosios sprendžiamos pagal rolės pavadinimą: paskutinis tos specifikacijos raktas yra nonce, kurį core išsitraukia kiekvienam paleidimui ir kurio niekas negali atkartoti."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Rodoma {n} eilutė su vartais {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
     "few": "Rodomos {n} eilutės su vartais {gate}.",
     "many": "Rodoma {n} eilutės su vartais {gate}.",
     "other": "Rodoma {n} eilučių su vartais {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI paleidimas, rolių: {roles}. Viena eilutė yra vienas rolės files/test/test.sh paleidimas po to, kai tas variantas buvo įdiegtas. CLI testai nedeklaruoja jokių <NAME>_SERVICE_ENABLED vėliavėlių, todėl jokia paslauga jų neišjungia; env stulpelyje nurodyta, ką rolė deklaruoja.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "few": "{n} CLI paleidimai, rolių: {roles}. Viena eilutė yra vienas rolės files/test/test.sh paleidimas po to, kai tas variantas buvo įdiegtas. CLI testai nedeklaruoja jokių <NAME>_SERVICE_ENABLED vėliavėlių, todėl jokia paslauga jų neišjungia; env stulpelyje nurodyta, ką rolė deklaruoja.",
     "many": "{n} CLI paleidimo, rolių: {roles}. Viena eilutė yra vienas rolės files/test/test.sh paleidimas po to, kai tas variantas buvo įdiegtas. CLI testai nedeklaruoja jokių <NAME>_SERVICE_ENABLED vėliavėlių, todėl jokia paslauga jų neišjungia; env stulpelyje nurodyta, ką rolė deklaruoja.",
     "other": "{n} CLI paleidimų, rolių: {roles}. Viena eilutė yra vienas rolės files/test/test.sh paleidimas po to, kai tas variantas buvo įdiegtas. CLI testai nedeklaruoja jokių <NAME>_SERVICE_ENABLED vėliavėlių, todėl jokia paslauga jų neišjungia; env stulpelyje nurodyta, ką rolė deklaruoja."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} testo paleidimas, rolių: {roles}. Vykdomi: {runs}. Niekada nevykdomi, nes vartai išjungti visuose variantuose: {never}; praleidžiami tik savo variante: {skipped}. Niekada nėra tikri, nes joks variantas nenustato jų vartų: {always}; atviri tik savo variante: {unknown}. Eilutė yra vienas testas viename variante.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "few": "{n} testo paleidimai, rolių: {roles}. Vykdomi: {runs}. Niekada nevykdomi, nes vartai išjungti visuose variantuose: {never}; praleidžiami tik savo variante: {skipped}. Niekada nėra tikri, nes joks variantas nenustato jų vartų: {always}; atviri tik savo variante: {unknown}. Eilutė yra vienas testas viename variante.",
     "many": "{n} testo paleidimo, rolių: {roles}. Vykdomi: {runs}. Niekada nevykdomi, nes vartai išjungti visuose variantuose: {never}; praleidžiami tik savo variante: {skipped}. Niekada nėra tikri, nes joks variantas nenustato jų vartų: {always}; atviri tik savo variante: {unknown}. Eilutė yra vienas testas viename variante.",
     "other": "{n} testo paleidimų, rolių: {roles}. Vykdomi: {runs}. Niekada nevykdomi, nes vartai išjungti visuose variantuose: {never}; praleidžiami tik savo variante: {skipped}. Niekada nėra tikri, nes joks variantas nenustato jų vartų: {always}; atviri tik savo variante: {unknown}. Eilutė yra vienas testas viename variante."
@@ -586,7 +654,9 @@
   "tests.run.none": "nėra paleidimo",
   "tests.run.failed": "Nepavyko perskaityti paleidimų: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Paleidime #{number} vykdyta {ran} iš {n} eilutės; kitos pritemdytos.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "few": "Paleidime #{number} vykdyta {ran} iš {n} eilučių; kitos pritemdytos.",
     "many": "Paleidime #{number} vykdyta {ran} iš {n} eilutės; kitos pritemdytos.",
     "other": "Paleidime #{number} vykdyta {ran} iš {n} eilučių; kitos pritemdytos."
@@ -608,13 +678,17 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
@@ -631,7 +705,9 @@
   "tests.viewer.open": "Atidaryti naujame skirtuke",
   "filter.all": "visi",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after srautas: {n} rolė, tvarkos briaunų: {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
     "few": "run_after srautas: {n} rolės, tvarkos briaunų: {edges}",
     "many": "run_after srautas: {n} rolės, tvarkos briaunų: {edges}",
     "other": "run_after srautas: {n} rolių, tvarkos briaunų: {edges}"
@@ -641,7 +717,9 @@
   "view.testsWith": "Testai · {view}",
   "range.all": "visi",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ trūksta {n} failo",
+    "two": "⚠ {n} files missing",
     "few": "⚠ trūksta {n} failų",
     "many": "⚠ trūksta {n} failo",
     "other": "⚠ trūksta {n} failų"

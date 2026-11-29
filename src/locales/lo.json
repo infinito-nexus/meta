@@ -28,6 +28,11 @@
   "csp.reading": "ກຳລັງອ່ານ meta/csp.yml ຂອງທຸກບົດບາດ…",
   "csp.progress": "CSP: {done} ຈາກ {total} ບົດບາດ",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} ຂໍ້ຍົກເວັ້ນຈາກນະໂຍບາຍເລີ່ມຕົ້ນ, ປະກາດໂດຍ {roles} ບົດບາດ."
   },
   "todos.column.kind": "ເຄື່ອງໝາຍ",
@@ -42,6 +47,11 @@
   "todos.failed": "ກະຈົກບໍ່ຕອບ: {message}",
   "todos.capped": "ມີພຽງອັນທຳອິດເທົ່ານັ້ນທີ່ຖືກລາຍຊື່.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} ລາຍການທີ່ຍັງເປີດຢູ່ໃນ {files} ໄຟລ໌."
   },
   "updates.column.state": "ສະຖານະ",
@@ -59,6 +69,11 @@
   "updates.failed": "ກະຈົກບໍ່ຕອບ: {message}",
   "updates.asked": "ຖາມເມື່ອ {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ໃນ {total} ອິມເມຈທີ່ປັກໝຸດມີແທັກໃໝ່ກວ່າໃນຮູບແບບດຽວກັນ."
   },
   "panel.filter": "ຕົວກັ່ນຕອງ",
@@ -144,6 +159,11 @@
   "status.scanning": "ກຳລັງສະແກນບົດບາດ ...",
   "status.scanningAt": "ກຳລັງສະແກນບົດບາດ ໃນວັນທີ {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "ກຳລັງໂຫຼດເມຕາຂອງ {n} ບົດບາດ ..."
   },
   "status.loadingProgress": "ກຳລັງໂຫຼດເມຕາ {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "ບໍ່ມີມິເຣີທ້ອງຖິ່ນ ດັ່ງນັ້ນບໍ່ມີບ່ອນໃຫ້ອ່ານຄອມມິດ.",
   "commits.noSource": "ບໍ່ໄດ້ໝາຍແຫຼ່ງໃດ. ເລືອກສາຂາໃນເມນູແຫຼ່ງຂ້າງລຸ່ມ.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} ຄອມມິດ ໃນ {n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} ຄອມມິດ ໃນ {n} ref, ລວມຈາກ {rows} ແຖວ ເພາະວ່າ ref ເຫຼົ່ານັ້ນມີປະຫວັດຮ່ວມກັນ."
   },
   "commits.column.date": "ວັນທີ",
@@ -179,15 +209,30 @@
   "feed.noSource": "ບໍ່ໄດ້ໝາຍແຫຼ່ງໃດ. ເລືອກຣີໂພສິທໍຣີໃນເມນູແຫຼ່ງຂ້າງລຸ່ມ.",
   "feed.noMirror": "ບໍ່ມີມິເຣີທ້ອງຖິ່ນ ດັ່ງນັ້ນບໍ່ມີລາຍການແຫຼ່ງໃຫ້ອ່ານ.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ຈາກ {total} ໃນຊ່ວງນີ້, ໃນ {n} ຣີໂພສິທໍຣີ."
   },
   "feed.failed": "GitHub ຕອບ {status}.",
   "feed.anError": "ດ້ວຍຂໍ້ຜິດພາດ",
   "loader.loading": "ກຳລັງໂຫຼດ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "ໂຫຼດຄືນໃໝ່ຄັ້ງຕໍ່ໄປໃນອີກ {n} ວິນາທີ"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "ການໂຫຼດຄືນໃໝ່ຄັ້ງລ່າສຸດຖືກຂ້າມເພື່ອປະຫຍັດໂຄຕ້າ GitHub; ລອງໃໝ່ຄັ້ງຕໍ່ໄປໃນອີກ {n} ວິນາທີ"
   },
   "loader.menu.hint": "ຄລິກຂວາເພື່ອເບິ່ງຕົວເລືອກການໂຫຼດຄືນໃໝ່",
@@ -196,9 +241,19 @@
   "loader.menu.all": "ທຸກການແລ່ນ, ດຽວນີ້",
   "loader.menu.interval": "ຖາມຄືນໃໝ່ອັດຕະໂນມັດ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ທຸກໆ {n} ວິນາທີ"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ທຸກໆ {n} ນາທີ"
   },
   "loader.menu.off": "ບໍ່ເຄີຍ",
@@ -207,6 +262,11 @@
   "loader.menu.page": "ໂຫຼດໜ້າຄືນໃໝ່",
   "loader.overview.title": "ກຳລັງໂຫຼດ",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ກຳລັງແລ່ນ"
   },
   "loader.overview.none": "ຍັງບໍ່ມີຫຍັງໂຫຼດເທື່ອ.",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "ສາຂາ",
   "feed.filter.clear": "ລ້າງຕົວກັ່ນຕອງ",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "ຍັງເຫຼືອ {n} ລາຍການຫຼັງການກັ່ນຕອງ."
   },
   "security.source.advisories": "ຄຳແນະນຳ",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "ຄຳເຕືອນ",
   "warnings.level.notice": "ໝາຍເຫດ",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "ຕະຫຼອດ {n} ການແລ່ນ: ຂໍ້ຜິດພາດ {failure}, ຄຳເຕືອນ {warning}, ໝາຍເຫດ {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: ອ່ານແລ້ວ {done} ຈາກ {n} ວຽກ."
   },
   "warnings.noRun": "ບໍ່ມີສາຂາທີ່ຕິກໄວ້ອັນໃດມີການແລ່ນຂອງເວີກໂຟລ.",
@@ -279,6 +354,11 @@
   "security.state.refused": "ບໍ່ມີສິດເຂົ້າເຖິງ",
   "security.state.failed": "ລົ້ມເຫຼວ",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "ມີ {open} ບັນຫາທີ່ຍັງເປີດຢູ່ໃນ {n} ຣີໂພສິທໍຣີ. ນີ້ແມ່ນສະຖານະປັດຈຸບັນ, ສະນັ້ນຊ່ວງເວລາຈຶ່ງບໍ່ນຳໃຊ້."
   },
   "security.withheld": "ເຊີບເວີນີ້ບໍ່ໃຫ້ຢືມໂທເຄັນຂອງມັນສຳລັບການແຈ້ງເຕືອນ Dependabot, ການສະແກນໂຄດ ແລະ ການສະແກນຄວາມລັບ, ເພາະຜູ້ເຂົ້າຊົມທຸກຄົນຈະເຫັນພວກມັນ; ແຕ່ລະຈຳນວນຈະລິ້ງໄປຫາ GitHub ແທນ. ອິນສະແຕນສ່ວນຕົວສາມາດຕັ້ງ {flag} ໄດ້.",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "GitHub ໝົດຄຳຂໍສຳລັບຊົ່ວໂມງນີ້ ດັ່ງນັ້ນບໍ່ສາມາດແຕ້ມເສັ້ນສາຂາໄດ້. ເຄືອຂ່າຍຟອກຂ້າງເທິງຄົບຖ້ວນ. ເພີ່ມໂທເຄັນໃນແຜງຕົວກັ່ນຕອງ ຫຼື ປິດເສັ້ນສາຂາໃນແຜງການອອກແບບເພື່ອໃຊ້ງົບກັບເຄືອຂ່າຍຢ່າງດຽວ.",
   "fork.refusedOther": "GitHub ຕອບ {status} ສຳລັບປະຫວັດຄອມມິດ ດັ່ງນັ້ນບໍ່ສາມາດແຕ້ມເສັ້ນສາຂາໄດ້. ເຄືອຂ່າຍຟອກຂ້າງເທິງຄົບຖ້ວນ.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "ວາງແລ້ວ {placed} ຈາກ {n} ແທັກ."
   },
   "fork.tagsOrphaned": "ແທັກບໍ່ມີວັນທີ ດັ່ງນັ້ນແທັກທີ່ເຫຼືອແຕ່ລະອັນຈະໃຊ້ຄຳຂໍໜຶ່ງ ທີ່ໂຄຕ້າທີ່ເຫຼືອຂອງຊົ່ວໂມງບໍ່ໄດ້ໃຊ້ໃຫ້.",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}. ເປີດຣີໂພສິທໍຣີເພື່ອແຕ້ມເລນຄອມມິດ ແລະ ການລວມຂອງມັນ; ຈາກນັ້ນແກນຈະແຄບລົງເປັນປະຫວັດນັ້ນ.",
   "forks.reading": "ກຳລັງອ່ານ {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} ຟອກໂດຍກົງຂອງ {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ໃນນັ້ນຖືກຟອກອີກ; ເປີດອັນໜຶ່ງເພື່ອເຂົ້າໄປເລິກກວ່າ."
   },
   "forks.leaves": "ບໍ່ມີອັນໃດຖືກຟອກອີກ ດັ່ງນັ້ນນີ້ແມ່ນເຄືອຂ່າຍທັງໝົດ.",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "ຮຽງຈາກນ້ອຍຫາໃຫຍ່",
   "matrix.sortDesc": "ຮຽງຈາກໃຫຍ່ຫານ້ອຍ",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "ກາງອອກເປັນ {n} ຖັນທົ່ວໄປ"
   },
   "matrix.unfoldAll": "ກາງອອກທັງໝົດ {n} ({rare} ຫາຍາກ)",
@@ -347,19 +447,44 @@
   "matrix.constant": "ຄົງທີ່",
   "matrix.constantTitle": "ທຸກບົດບາດມີຄ່າດຽວກັນຢູ່ນີ້",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ແຖວ"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ຈາກ {total} ແຖວ"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ຈາກ {all} ຖັນ."
   },
   "matrix.noteHelp": "ຄລິກຫົວຖັນເພື່ອຈັດຮຽງ, shift-ຄລິກເພື່ອຈັດຮຽງຫຼາຍກວ່າໜຶ່ງ; ລາກເພື່ອຍ້າຍ, ລາກຂອບເພື່ອຂະຫຍາຍ; ຄລິກຄ່າເພື່ອອ່ານທັງໝົດ, ຄລິກບົດບາດເພື່ອປັກໝຸດບັດຂອງມັນ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "ກາງ {id} ອອກເປັນ {n} ກະແຈທົ່ວໄປຂອງມັນ"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} ຈາກ {n} ແຖວມີຄ່າ"
   },
   "matrix.columnMenu": "ເມນູຖັນ",
@@ -402,12 +527,27 @@
   "resources.title": "ຊັບພະຍາກອນ",
   "resources.toggleTitle": "ໜ່ວຍຄວາມຈຳ, ບ່ອນເກັບຂໍ້ມູນ ແລະ pids ລວມກັນທົ່ວບໍລິການ, cpu ແມ່ນຄ່າສູງສຸດ. ຄລິກເພື່ອແຍກຕາມບໍລິການ.",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ບໍລິການ"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} ຕົວແປຂອງ {roles} ບົດບາດ. ການເຊື່ອມໂຍງນັບສະເພາະບ່ອນທີ່ຕົວແປເປີດມັນ ດັ່ງນັ້ນແຖວໜຶ່ງສະແດງສິ່ງທີ່ຕົວແປນັ້ນຕິດຕັ້ງ."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} ການເຊື່ອມໂຍງ ລະຫວ່າງ {roles} ບົດບາດ."
   },
   "bond.title": "ມາຕຣິກການເຊື່ອມໂຍງ",
@@ -437,9 +577,19 @@
   "tests.code.run": "ການແລ່ນ",
   "tests.code.reading": "ກຳລັງອ່ານຊຸດ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} ໄຟລ໌ ມີ {cases} ກໍລະນີ."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "ການແລ່ນ {run} ໄດ້ລາຍງານ {n} ໃນນັ້ນ."
   },
   "tests.code.noCases": "ບໍ່ພົບກໍລະນີໃນໄຟລ໌ນີ້.",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "ອາດຈະຢູ່ໃນຕົວແປນີ້",
   "tests.note.noSort": "ບໍ່ມີ INFINITO_DISCOVERY_SORT: ເມົາ default.env ຂອງ checkout core (INFINITO_ENV_FILE) ເພື່ອຈັດຮຽງຕາມລຳດັບການຕິດຕັ້ງ.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "ລຳດັບ CI ໄດ້ມາຢູ່ນີ້ຈາກ {n} ແຖວທີ່ຄົ້ນພົບ ຕາມ INFINITO_DISCOVERY_SORT. ເມື່ອເທົ່າກັນຈະໃຊ້ຊື່ບົດບາດແທນ: ກະແຈສຸດທ້າຍຂອງສະເປັກນັ້ນແມ່ນ nonce ທີ່ core ສຸ່ມໃນແຕ່ລະການແລ່ນ ຊຶ່ງບໍ່ມີຫຍັງສາມາດສ້າງຄືນໄດ້."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "ກຳລັງສະແດງ {n} ແຖວທີ່ມີປະຕູ {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} ການແລ່ນ CLI ໃນ {roles} ບົດບາດ. ໜຶ່ງແຖວແມ່ນການແລ່ນ files/test/test.sh ຂອງບົດບາດໜຶ່ງຄັ້ງ ຫຼັງຈາກຕົວແປນັ້ນຕິດຕັ້ງແລ້ວ. ການທົດສອບ CLI ບໍ່ປະກາດທຸງ <NAME>_SERVICE_ENABLED ດັ່ງນັ້ນບໍ່ມີບໍລິການໃດປິດມັນໄດ້; ຖັນ env ສະແດງສິ່ງທີ່ບົດບາດປະກາດແທ້."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} ການແລ່ນທົດສອບ ໃນ {roles} ບົດບາດ. {runs} ແລ່ນ. {never} ບໍ່ເຄີຍແລ່ນ ເພາະປະຕູປິດໃນທຸກຕົວແປ, {skipped} ຖືກຂ້າມສະເພາະໃນຕົວແປຂອງມັນເອງ. {always} ບໍ່ເຄີຍແນ່ນອນ ເພາະບໍ່ມີຕົວແປໃດຕັດສິນປະຕູຂອງມັນ, {unknown} ເປີດສະເພາະໃນຕົວແປຂອງມັນເອງ. ໜຶ່ງແຖວແມ່ນໜຶ່ງການທົດສອບໃນໜຶ່ງຕົວແປ."
   },
   "tests.card.skip": "ປະຕູຂ້າມ",
@@ -484,6 +654,11 @@
   "tests.run.none": "ບໍ່ມີການແລ່ນ",
   "tests.run.failed": "ບໍ່ສາມາດອ່ານການແລ່ນໄດ້: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ຈາກ {n} ແຖວໄດ້ແລ່ນໃນການແລ່ນ #{number}; ແຖວອື່ນຖືກເຮັດໃຫ້ຈາງລົງ."
   },
   "tests.run.absent": "ບໍ່ຢູ່ໃນການແລ່ນນີ້",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "ເປີດໃນແທັບໃໝ່",
   "filter.all": "ທັງໝົດ",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "ກະແສ run_after: {n} ບົດບາດ, {edges} ຂອບລຳດັບ"
   },
   "views.missing": "{files} ບໍ່ມີຢູ່ໃນວັນທີທີ່ເລືອກ. ມຸມມອງນີ້ອ່ານຈາກມັນ ດັ່ງນັ້ນມັນຈະສະແດງສຳເນົາທີ່ກຳລັງເຮັດວຽກແທນສະຖານະນັ້ນ.",
@@ -527,6 +717,11 @@
   "view.testsWith": "ການທົດສອບ · {view}",
   "range.all": "ທັງໝົດ",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ ຂາດ {n} ໄຟລ໌"
   },
   "range.missingTitle": "{date} ເກົ່າກວ່າສະຄີມາປັດຈຸບັນ: {files} ຂາດຫາຍຢູ່ນັ້ນ. ມຸມມອງທີ່ອ່ານຈາກມັນຖືກເຮັດເປັນສີເທົາ ເພາະບໍ່ດັ່ງນັ້ນມັນຈະສະແດງສຳເນົາທີ່ກຳລັງເຮັດວຽກພາຍໃຕ້ວັນທີເກົ່າ."

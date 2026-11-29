@@ -28,7 +28,11 @@
   "csp.reading": "Savaat tamaita meta/csp.yml-ŋat naaqtuaq…",
   "csp.progress": "CSP: {done} savaat {total}-ŋiñ",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} allanŋuruaq maliġusrit ilaŋanniñ, savaat {roles} nalunaiqsipkaraat.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} allanŋuruat maliġusrit ilaŋanniñ, savaat {roles} nalunaiqsipkaraat."
   },
   "todos.column.kind": "Nalunaikkun",
@@ -43,7 +47,11 @@
   "todos.failed": "Tarraq kiuŋitchuq: {message}",
   "todos.capped": "Sivulliit kisimik aglaktaut.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} savaksraq {files} aglaatni.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} savaksrat {files} aglaatni."
   },
   "updates.column.state": "Qanuġitilaaŋa",
@@ -61,7 +69,11 @@
   "updates.failed": "Tarraq kiuŋitchuq: {message}",
   "updates.asked": "Apiqsruġnaqtuq {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} {total} ajjiġiaŋnit aŋmaqsimaruanit piqaġuq nutaamik tag-mik ilimigun.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} {total} ajjiġiaŋnit aŋmaqsimaruanit piqaġuq nutaamik tag-mik ilimigun."
   },
   "panel.filter": "Aviktuun",
@@ -147,7 +159,11 @@
   "status.scanning": "Savaat qiñiqtaat ...",
   "status.scanningAt": "Savaat qiñiqtaat {date}-mi ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Meta {n} savaamiñ tigusiruq ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Meta {n} savaaniñ tigusiruq ..."
   },
   "status.loadingProgress": "Meta tigusiruq {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Tarraŋŋun maaniittuq piŋŋitchuq, taatnaqłuni iḷiḷġaat taiguaksraŋisa kaŋiŋat piŋŋitchuq.",
   "commits.noSource": "Kaŋiq tiguaŋŋitchuq. Tiguġuŋ avguun kaŋiit piksraqtaksraŋanni ataani.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} iḷiḷġaat {n} tikkuunmi.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} iḷiḷġaat {n} tikkuutini."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} iḷiḷġaat {n} tikkuunmi, {rows} sanimuktaniñ katitchiŋaruat tikkuutit uqaluktuaġmik atautchimik piqaġamiŋ.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} iḷiḷġaat {n} tikkuutini, {rows} sanimuktaniñ katitchiŋaruat tikkuutit uqaluktuaġmik atautchimik piqaġamiŋ."
   },
   "commits.column.date": "Uvlua",
@@ -185,18 +209,30 @@
   "feed.noSource": "Kaŋiq tiguaŋŋitchuq. Tiguġuŋ iḷiġvik kaŋiit piksraqtaksraŋanni ataani.",
   "feed.noMirror": "Tarraŋŋun maaniittuq piŋŋitchuq, taatnaqłuni kaŋiit makpiġaaŋat taiguaksraŋŋitchuq.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} {total}-niñ igalaami uvani, {n} iḷiġvikmi.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} {total}-niñ igalaami uvani, {n} iḷiġvigni."
   },
   "feed.failed": "GitHub kiggutiruq {status}.",
   "feed.anError": "tammaŋniqłuni",
   "loader.loading": "Tigusiruq …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Utiqtitchiniq aglaan {n} sikunmi",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Utiqtitchiniq aglaan {n} sikunni"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Kiŋuliq utiqtitchiniq qaaŋiqsuġaa GitHub-ŋum apiqsruutiŋit sassami iḷiŋaruat nakuuŋniaġlugich; aglaan savaktitchiniq {n} sikunmi",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Kiŋuliq utiqtitchiniq qaaŋiqsuġaa GitHub-ŋum apiqsruutiŋit sassami iḷiŋaruat nakuuŋniaġlugich; aglaan savaktitchiniq {n} sikunni"
   },
   "loader.menu.hint": "taliqpiŋmun tuugiñ utiqtitchiniġmun piksrat",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Savaktitchiniit iluqaisa, pakma",
   "loader.menu.interval": "Apiqsruġiñ tuvlilugu iŋmiŋnik",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sikun {n} tamaitna",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "sikunit {n} tamaitna"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "minit {n} tamaitna",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "minitit {n} tamaitna"
   },
   "loader.menu.off": "qaŋaġluunniiñ",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Utiqtitchiñ makpiġaaq",
   "loader.overview.title": "Tigusiruq",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} savaktuq",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} savaktut"
   },
   "loader.overview.none": "Suli sumik tigusiqanngitchuq.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Avguun",
   "feed.filter.clear": "Piiġuŋ aviktuutit",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} iñiqsuq aviktuutit kiŋuaġni.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} iñiqsut aviktuutit kiŋuaġni."
   },
   "security.source.advisories": "Uqallautit",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "itqanaiyaġun",
   "warnings.level.notice": "titiġaq",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} savaktitchiniġmi: {failure} tammaŋniq, {warning} itqanaiyaġun, {notice} titiġaq.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} savaktitchiniġni: {failure} tammaŋniq, {warning} itqanaiyaġun, {notice} titiġaq."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} savaanniñ {done} taiguaqtuaq.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} savaanniñ {done} taiguaqtut."
   },
   "warnings.noRun": "Avguutit naunaiyaqtuat savaktitchiniqaŋitchut savaaġusiġmi.",
@@ -294,7 +354,11 @@
   "security.state.refused": "isiġñaŋŋitchuq",
   "security.state.failed": "piyuŋŋitchuq",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} aŋmaqtut paqitat {n} iḷiġvikmi. Pakmapak qanuġitilaaŋat, taatnaqłuni piviksraq igalaaq atuŋŋitchuq.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} aŋmaqtut paqitat {n} iḷiġvigni. Pakmapak qanuġitilaaŋat, taatnaqłuni piviksraq igalaaq atuŋŋitchuq."
   },
   "security.withheld": "Una savaqtuun atuġñaġitchaa tuukaŋmiñik Dependabot, kuut qiñiqtuġun, iriqsimaaŋich qiñiqtuġun qaunaksrautiŋiññun, tamarmik tikitchuat qiñiġniaġmatigik; taatnaqłuni kisitchiat tamarmik GitHub-mun atiqtut. Iñuŋmiñaaq savaqtuun iḷiqsiñiaqtuq {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub apiqsruutiŋi nuŋuŋaruat sassami uvani, taatnaqłuni avguun titiġaŋich titiġaksraŋŋitchut. Avguġaat kuvraŋat qaŋani iñiġiruq. Iḷaliuġuŋ tuukan aviktuun iḷiġviaŋani, naagga umiksiuŋ avguun titiġaŋich sanaaġusiq iḷiġviaŋani kisitchiun kuvraŋmun kisiŋa atuġukkuvgu.",
   "fork.refusedOther": "GitHub kiggutiruq {status} iḷiḷġaat uqaluktuaŋisa, taatnaqłuni avguun titiġaŋich titiġaksraŋŋitchut. Avguġaat kuvraŋat qaŋani iñiġiruq.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} {n} atiqsiunmiñ iḷiŋaruq.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} {n} atiqsiutiniñ iḷiŋaruat."
   },
   "fork.tagsOrphaned": "Atiqsiun uvluqaŋŋitchuq, taatnaqłuni sivuŋŋaŋi apiqsruummik atausiġmik atuġniaġaat, sassam iḷaŋa iḷiŋaruaq taavrumuŋa atuġŋitchuq.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Aŋmaġuŋ iḷiġvik iḷiḷġaaŋisa aqqutaŋich katitchiŋiḷu titiġniaġuvich; aqqutaq tavra uqaluktuaŋanun mikiḷiruq.",
   "forks.reading": "{repo} taiguaġiruq …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} avguġaaq {repo}-miñ tavraŋŋaq.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} avguġaat {repo}-miñ tavraŋŋaat."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} iḷaŋi avguqqiŋaruq; aŋmaġuŋ itiŋŋaġniaġuvich.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} iḷaŋi avguqqiŋaruat; aŋmaġuŋ atausiq itiŋŋaġniaġuvich."
   },
   "forks.leaves": "atausiġmik avguqqiŋŋitchut, taatnaqłuni una kuvraq iḷuqaan.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Iñiqsuġlugich qutchiksiġlugich",
   "matrix.sortDesc": "Iñiqsuġlugich atqaġlugich",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Siammaġuŋ {n} qilaŋmuktamun piqatigiiktuamun",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Siammaġuŋ {n} qilaŋmuktanun piqatigiiktuanun"
   },
   "matrix.unfoldAll": "Siammaġlugich iḷuqaisa {n} ({rare} pivaŋŋitchuat)",
@@ -367,24 +447,44 @@
   "matrix.constant": "allaŋŋuŋŋitchuq",
   "matrix.constantTitle": "Savaaq tamarmi naliġutimik atautchimik maani piqaqtuq",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} sanimuktaq",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} sanimuktat"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} {total} sanimuktaniñ",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} {total} sanimuktaniñ"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} {all} qilaŋmuktaniñ.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} {all} qilaŋmuktaniñ."
   },
   "matrix.noteHelp": "Naqiġuŋ niaquq iñiqsuġukkuvgich, shift-naqiġuŋ atautchimiñ amigaitchuanik iñiqsuġukkuvgich; nusukkuŋ nuutiġukkuvgu, sinaa nusukkuŋ aŋiklisiġukkuvgu; naqiġuŋ naliġun iḷuqaan taiguġukkuvgu, naqiġuŋ savaaq kaatia qiḷiġukkuvgu.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Siammaġuŋ {id} {n} aŋmauŋanun piqatigiiktuamun",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Siammaġuŋ {id} {n} aŋmautiŋinun piqatigiiktuanun"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} {n} sanimuktamiñ naliġutiqaqtuq",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} {n} sanimuktaniñ naliġutiqaqtut"
   },
   "matrix.columnMenu": "Qilaŋmuktam piksraqtaksraŋi",
@@ -427,15 +527,27 @@
   "resources.title": "Atuġaksrat",
   "resources.toggleTitle": "Itqaġun, tuqqusiun PID-illu ikayuutini katitchiŋaruat, CPU aŋitkaan. Naqiġuŋ ikayuun tamarmi aviktuġukkuvgich.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ikayuun",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ikayuutit"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} allaŋŋuaq {roles} savaaniñ. Qiḷġun kisitchiŋaruq allaŋŋuam aŋiġikkaŋani kisiŋa, taatnaqłuni sanimuktaq tautuktitchiruq allaŋŋuam iñiqtitchikkaŋanik.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} allaŋŋuat {roles} savaaniñ. Qiḷġun kisitchiŋaruq allaŋŋuam aŋiġikkaŋani kisiŋa, taatnaqłuni sanimuktaq tautuktitchiruq allaŋŋuam iñiqtitchikkaŋanik."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} qiḷġun {roles} savaani.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} qiḷġutit {roles} savaani."
   },
   "bond.title": "Qiḷġutit matriksaŋat",
@@ -465,11 +577,19 @@
   "tests.code.run": "savaktitchiniq",
   "tests.code.reading": "Uuktuutit taiguaġiruq…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} makpiġaaq {cases} kaasitlu.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} makpiġaat {cases} kaasitlu."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Savaktitchiniq {run} uqaqtuq {n}-nik taamaniñ.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Savaktitchiniq {run} uqaqtuq {n}-nik taamaniñ."
   },
   "tests.code.noCases": "Kaasiq nanitchaŋitchuq makpiġaami uvani.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "immaqa allaŋŋuami uvani",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT piŋŋitchuq: iḷiuŋ core-m default.env (INFINITO_ENV_FILE) iñiqtitchiniŋata iñiqsuiniŋagun iñiqsuġukkuvgich.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI iñiqsuiniq maani {n} sanimuktamiñ nanisiamiñ INFINITO_DISCOVERY_SORT-kun. Atautchimuktuat savaam atqagun iñiqsuġaat: taavrum iñiqsuiniŋata aŋmautaa kiŋulliq nonce, core-m savaktitchiniq tamarmi nusuktaŋa, sumiŋŋunniiñ sanaqqiksraŋŋitchuq.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI iñiqsuiniq maani {n} sanimuktaniñ nanisianiñ INFINITO_DISCOVERY_SORT-kun. Atautchimuktuat savaam atqagun iñiqsuġaat: taavrum iñiqsuiniŋata aŋmautaa kiŋulliq nonce, core-m savaktitchiniq tamarmi nusuktaŋa, sumiŋŋunniiñ sanaqqiksraŋŋitchuq."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Tautuktitchiruq {n} sanimuktamik paaqaqtuamik {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Tautuktitchiruq {n} sanimuktanik paaqaqtuanik {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI savaktitchiniq {roles} savaani. Sanimuktaq atausiq savaam files/test/test.sh atautchimik savaktitchiniŋa allaŋŋuaq iñiqtitchiŋmata. CLI uuktuutit <NAME>_SERVICE_ENABLED nalunaiqsiutiŋich uqaġiŋŋitkaich, taatnaqłuni ikayuun atausiq umiksiŋŋitkaich; env qilaŋmuktaq savaam uqaġikkaŋanik tautuktitchiruq.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI savaktitchiniŋich {roles} savaani. Sanimuktaq atausiq savaam files/test/test.sh atautchimik savaktitchiniŋa allaŋŋuaq iñiqtitchiŋmata. CLI uuktuutit <NAME>_SERVICE_ENABLED nalunaiqsiutiŋich uqaġiŋŋitkaich, taatnaqłuni ikayuun atausiq umiksiŋŋitkaich; env qilaŋmuktaq savaam uqaġikkaŋanik tautuktitchiruq."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} uuktuun savaktitchiniq {roles} savaani. Savaktut: {runs}. Qaŋaġluunniiñ savaŋŋitchut paa umiŋmata allaŋŋuat tamarmiŋ: {never}; allaŋŋuamiŋni kisiŋa qaaŋiŋaruat: {skipped}. Nalunaiŋŋitchut qaŋaġluunniiñ allaŋŋuaq atausiq paaŋat nalunaiqsiŋŋitkaa: {always}; allaŋŋuamiŋni kisiŋa aŋmaŋaruat: {unknown}. Sanimuktaq uuktuun atausiq allaŋŋuami atausiġmi.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} uuktuutit savaktitchiniŋich {roles} savaani. Savaktut: {runs}. Qaŋaġluunniiñ savaŋŋitchut paa umiŋmata allaŋŋuat tamarmiŋ: {never}; allaŋŋuamiŋni kisiŋa qaaŋiŋaruat: {skipped}. Nalunaiŋŋitchut qaŋaġluunniiñ allaŋŋuaq atausiq paaŋat nalunaiqsiŋŋitkaa: {always}; allaŋŋuamiŋni kisiŋa aŋmaŋaruat: {unknown}. Sanimuktaq uuktuun atausiq allaŋŋuami atausiġmi."
   },
   "tests.card.skip": "Qaaŋiġun paat",
@@ -518,7 +654,11 @@
   "tests.run.none": "savaktitchiniq piitchuq",
   "tests.run.failed": "Savaktitchiniġit taiguaksraŋŋitchut: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} {n}-niñ sanimuktaq savaktuq savaktitchiniġmi #{number}; allat taaqsipkaqtut.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} {n}-niñ sanimuktat savaktut savaktitchiniġmi #{number}; allat taaqsipkaqtut."
   },
   "tests.run.absent": "savaktitchiniġmi uvani piitchuq",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Aŋmaġuŋ qiñiġusiġmi nutaami",
   "filter.all": "iḷuqaan",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after kuuġniq: {n} savaaq, {edges} iñiqsuiniq katiġutit",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after kuuġniq: {n} savaat, {edges} iñiqsuiniq katiġutit"
   },
   "views.missing": "{files} piŋŋitchuq uvlumi tiguaŋani. Una qiñiġusiq taavrumiŋŋa taiguaqtuq, taatnaqłuni savaktuat kopiŋat tautuktitchisuŋniaqtuq taavrum qanuġitilaaŋata iñiŋani.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Uuktuutit · {view}",
   "range.all": "iḷuqaan",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} makpiġaaq piŋŋitchuq",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} makpiġaat piŋŋitchut"
   },
   "range.missingTitle": "{date} sivuani piŋaruq sanaaġusiġmiñ pakmaŋŋaaġmiñ: {files} tavrani piŋŋitchuq. Qiñiġusiit taavrumiŋŋa taiguaqtuat qiġŋaqtaat, taimaŋŋaitchumiŋ savaktuat kopiŋat uvluq utuqqaq ataani tautuktitchisuŋniaġamiŋ."

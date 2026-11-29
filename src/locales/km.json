@@ -28,6 +28,11 @@
   "csp.reading": "កំពុងអាន meta/csp.yml របស់តួនាទីនីមួយៗ…",
   "csp.progress": "CSP: {done} ក្នុងចំណោម {total} តួនាទី",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "ករណីលើកលែង {n} ចំពោះគោលការណ៍លំនាំដើម ដែលប្រកាសដោយតួនាទី {roles}។"
   },
   "todos.column.kind": "សញ្ញាសម្គាល់",
@@ -42,6 +47,11 @@
   "todos.failed": "កញ្ចក់មិនបានឆ្លើយតប៖ {message}",
   "todos.capped": "មានតែធាតុដំបូងប៉ុណ្ណោះដែលត្រូវបានរាយ។",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "ធាតុបើកចំហ {n} នៅក្នុងឯកសារ {files}។"
   },
   "updates.column.state": "ស្ថានភាព",
@@ -59,6 +69,11 @@
   "updates.failed": "កញ្ចក់មិនបានឆ្លើយតប៖ {message}",
   "updates.asked": "បានសួរនៅ {date}។",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ក្នុងចំណោម {total} រូបភាពដែលបានខ្ទាស់ មានស្លាកថ្មីជាងក្នុងទម្រង់ដូចគ្នា។"
   },
   "panel.filter": "តម្រង",
@@ -144,6 +159,11 @@
   "status.scanning": "កំពុងស្កេនតួនាទី ...",
   "status.scanningAt": "កំពុងស្កេនតួនាទីនៅ {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "កំពុងផ្ទុកទិន្នន័យមេតានៃតួនាទី {n} ..."
   },
   "status.loadingProgress": "កំពុងផ្ទុកទិន្នន័យមេតា {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "គ្មានកញ្ចក់ក្នុងស្រុក ដូច្នេះគ្មានកន្លែងអានខមមីតទេ។",
   "commits.noSource": "មិនបានធីកប្រភពណាមួយទេ។ ជ្រើសសាខាមួយនៅក្នុងម៉ឺនុយប្រភពខាងក្រោម។",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "ខមមីត {commits} នៅទូទាំងឯកសារយោង {n}។"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "ខមមីត {commits} នៅទូទាំងឯកសារយោង {n} បានបញ្ចូលគ្នាពីជួរដេក {rows} ព្រោះឯកសារយោងចែករំលែកប្រវត្តិដូចគ្នា។"
   },
   "commits.column.date": "កាលបរិច្ឆេទ",
@@ -179,15 +209,30 @@
   "feed.noSource": "មិនបានធីកប្រភពណាមួយទេ។ ជ្រើសឃ្លាំងមួយនៅក្នុងម៉ឺនុយប្រភពខាងក្រោម។",
   "feed.noMirror": "គ្មានកញ្ចក់ក្នុងស្រុក ដូច្នេះគ្មានបញ្ជីប្រភពសម្រាប់អានទេ។",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ក្នុងចំណោម {total} នៅក្នុងចន្លោះនេះ នៅទូទាំងឃ្លាំង {n}។"
   },
   "feed.failed": "GitHub បានឆ្លើយ {status}។",
   "feed.anError": "មានកំហុស",
   "loader.loading": "កំពុងផ្ទុក …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "ការផ្ទុកឡើងវិញបន្ទាប់ក្នុងរយៈពេល {n} វិនាទី"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "ការផ្ទុកឡើងវិញចុងក្រោយត្រូវបានរំលង ដើម្បីសន្សំកូតា GitHub ការព្យាយាមបន្ទាប់ក្នុងរយៈពេល {n} វិនាទី"
   },
   "loader.menu.hint": "ចុចកណ្ដុរស្ដាំសម្រាប់ជម្រើសផ្ទុកឡើងវិញ",
@@ -196,9 +241,19 @@
   "loader.menu.all": "ដំណើរការទាំងអស់ ឥឡូវនេះ",
   "loader.menu.interval": "សួរម្ដងទៀតដោយស្វ័យប្រវត្តិ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "រៀងរាល់ {n} វិនាទី"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "រៀងរាល់ {n} នាទី"
   },
   "loader.menu.off": "មិនដែល",
@@ -207,6 +262,11 @@
   "loader.menu.page": "ផ្ទុកទំព័រឡើងវិញ",
   "loader.overview.title": "កំពុងផ្ទុក",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} កំពុងដំណើរការ"
   },
   "loader.overview.none": "មិនទាន់មានអ្វីត្រូវបានផ្ទុកនៅឡើយទេ។",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "សាខា",
   "feed.filter.clear": "សម្អាតតម្រង",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "នៅសល់ {n} បន្ទាប់ពីតម្រង។"
   },
   "security.source.advisories": "សេចក្ដីជូនដំណឹងសុវត្ថិភាព",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "ការព្រមាន",
   "warnings.level.notice": "ការជូនដំណឹង",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "នៅទូទាំងដំណើរការ {n}៖ កំហុស {failure}, ការព្រមាន {warning}, ការជូនដំណឹង {notice}។"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}៖ បានអាន {done} ក្នុងចំណោមការងារ {n}។"
   },
   "warnings.noRun": "គ្មានសាខាណាមួយដែលបានធីក មានដំណើរការលំហូរការងារទេ។",
@@ -279,6 +354,11 @@
   "security.state.refused": "គ្មានសិទ្ធិចូល",
   "security.state.failed": "បរាជ័យ",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "ការរកឃើញបើកចំហ {open} នៅទូទាំងឃ្លាំង {n}។ ទាំងនេះជាស្ថានភាពបច្ចុប្បន្ន ដូច្នេះចន្លោះពេលមិនអនុវត្តទេ។"
   },
   "security.withheld": "ម៉ាស៊ីនមេនេះមិនខ្ចីថូខឹនរបស់វាសម្រាប់ការជូនដំណឹង Dependabot ការស្កេនកូដ និងការស្កេនអាថ៌កំបាំងទេ ព្រោះអ្នកទស្សនាគ្រប់រូបនឹងឃើញវា ផ្ទុយទៅវិញ ចំនួននីមួយៗភ្ជាប់ទៅ GitHub។ ឧទាហរណ៍ឯកជនអាចកំណត់ {flag}។",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "GitHub អស់សំណើសម្រាប់ម៉ោងនេះហើយ ដូច្នេះមិនអាចគូរខ្សែសាខាបានទេ។ បណ្ដាញហ្វ័កខាងលើពេញលេញ។ បន្ថែមថូខឹននៅក្នុងផ្ទាំងតម្រង ឬបិទខ្សែសាខានៅក្នុងផ្ទាំងរចនា ដើម្បីចំណាយថវិកាលើបណ្ដាញតែប៉ុណ្ណោះ។",
   "fork.refusedOther": "GitHub បានឆ្លើយ {status} សម្រាប់ប្រវត្តិខមមីត ដូច្នេះមិនអាចគូរខ្សែសាខាបានទេ។ បណ្ដាញហ្វ័កខាងលើពេញលេញ។",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "បានដាក់ស្លាក {placed} ក្នុងចំណោម {n}។"
   },
   "fork.tagsOrphaned": "ស្លាកគ្មានកាលបរិច្ឆេទ ដូច្នេះស្លាកដែលនៅសល់នីមួយៗនឹងចំណាយសំណើមួយ ដែលកូតាដែលនៅសល់នៃម៉ោងនេះមិនចំណាយលើវាទេ។",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}។ បើកឃ្លាំងមួយដើម្បីគូរផ្លូវខមមីត និងការបញ្ចូលគ្នារបស់វា។ បន្ទាប់មកអ័ក្សរួមតូចមកប្រវត្តិនោះ។",
   "forks.reading": "កំពុងអាន {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "ហ្វ័កផ្ទាល់ {n} នៃ {repo}។"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ក្នុងចំណោមពួកវាត្រូវបានហ្វ័កម្ដងទៀត។ បើកមួយដើម្បីដើរកាន់តែជ្រៅ។"
   },
   "forks.leaves": "គ្មានមួយណាត្រូវបានហ្វ័កម្ដងទៀតទេ ដូច្នេះនេះគឺជាបណ្ដាញទាំងមូល។",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "តម្រៀបពីតូចទៅធំ",
   "matrix.sortDesc": "តម្រៀបពីធំទៅតូច",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "ពន្លាទៅជាជួរឈរទូទៅ {n}"
   },
   "matrix.unfoldAll": "ពន្លាទាំងអស់ {n} ({rare} កម្រ)",
@@ -347,19 +447,44 @@
   "matrix.constant": "ថេរ",
   "matrix.constantTitle": "តួនាទីទាំងអស់មានតម្លៃដូចគ្នានៅទីនេះ",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "ជួរដេក {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "ជួរដេក {n} ក្នុងចំណោម {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "ជួរឈរ {n} ក្នុងចំណោម {all}។"
   },
   "matrix.noteHelp": "ចុចក្បាលជួរឈរដើម្បីតម្រៀប ចុច shift ដើម្បីតម្រៀបតាមច្រើនជួរ។ អូសវាដើម្បីផ្លាស់ទី អូសគែមវាដើម្បីពង្រីក។ ចុចតម្លៃដើម្បីអានទាំងមូល ចុចតួនាទីដើម្បីខ្ទាស់កាតរបស់វា។",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "ពន្លា {id} ទៅជាកូនសោទូទៅ {n} របស់វា"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "ជួរដេក {filled} ក្នុងចំណោម {n} មានតម្លៃ"
   },
   "matrix.columnMenu": "ម៉ឺនុយជួរឈរ",
@@ -402,12 +527,27 @@
   "resources.title": "ធនធាន",
   "resources.toggleTitle": "អង្គចងចាំ ទំហំផ្ទុក និង PID ត្រូវបានបូកលើសេវា CPU គឺជាអតិបរមា។ ចុចដើម្បីបំបែកតាមសេវានីមួយៗ។",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "សេវា {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "វ៉ារ្យ៉ង់ {n} នៃតួនាទី {roles}។ ចំណងរាប់តែកន្លែងដែលវ៉ារ្យ៉ង់បើកវា ដូច្នេះជួរដេកបង្ហាញអ្វីដែលវ៉ារ្យ៉ង់នោះដាក់ឱ្យប្រើ។"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "ចំណង {n} នៅទូទាំងតួនាទី {roles}។"
   },
   "bond.title": "ម៉ាទ្រីសចំណង",
@@ -437,9 +577,19 @@
   "tests.code.run": "ដំណើរការ",
   "tests.code.reading": "កំពុងអានឈុត…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "ឯកសារ {n} ដែលមានករណី {cases}។"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "ដំណើរការ {run} បានរាយការណ៍អំពី {n} ក្នុងចំណោមនោះ។"
   },
   "tests.code.noCases": "រកមិនឃើញករណីណាមួយក្នុងឯកសារនេះទេ។",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "ប្រហែលក្នុងវ៉ារ្យ៉ង់នេះ",
   "tests.note.noSort": "គ្មាន INFINITO_DISCOVERY_SORT៖ ម៉ោន default.env នៃ core (INFINITO_ENV_FILE) ដើម្បីតម្រៀបតាមលំដាប់ដាក់ឱ្យប្រើ។",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "លំដាប់ CI ទាញចេញនៅទីនេះពីជួរដេកដែលបានរកឃើញ {n} តាម INFINITO_DISCOVERY_SORT។ ពេលស្មើគ្នា ប្រើឈ្មោះតួនាទី៖ កូនសោចុងក្រោយនៃការកំណត់នោះ គឺជាតម្លៃប្រើម្ដងដែល core ចាប់ក្នុងការដំណើរការនីមួយៗ ដែលគ្មានអ្វីអាចបង្កើតឡើងវិញបាន។"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "កំពុងបង្ហាញជួរដេក {n} ដែលមានទ្វារ {gate}។"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "ការដំណើរការ CLI {n} នៅទូទាំងតួនាទី {roles}។ ជួរដេកមួយ គឺការដំណើរការមួយនៃ files/test/test.sh របស់តួនាទី បន្ទាប់ពីវ៉ារ្យ៉ង់នោះត្រូវបានដាក់ឱ្យប្រើ។ តេស្ត CLI មិនប្រកាសទង់ <NAME>_SERVICE_ENABLED ទេ ដូច្នេះគ្មានសេវាណាបិទវាឡើយ។ ជួរឈរ env រាយអ្វីដែលតួនាទីប្រកាស។"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "ការដំណើរការតេស្ត {n} នៅទូទាំងតួនាទី {roles}។ {runs} ដំណើរការ។ {never} មិនដែលដំណើរការ ព្រោះទ្វារមួយបិទក្នុងវ៉ារ្យ៉ង់ទាំងអស់ {skipped} ត្រូវបានរំលងតែក្នុងវ៉ារ្យ៉ង់ផ្ទាល់ខ្លួន។ {always} មិនដែលប្រាកដ ព្រោះគ្មានវ៉ារ្យ៉ង់ណាកំណត់ទ្វាររបស់វា {unknown} ចំហតែក្នុងវ៉ារ្យ៉ង់ផ្ទាល់ខ្លួន។ ជួរដេកមួយ គឺតេស្តមួយក្នុងវ៉ារ្យ៉ង់មួយ។"
   },
   "tests.card.skip": "ទ្វាររំលង",
@@ -484,6 +654,11 @@
   "tests.run.none": "គ្មានដំណើរការ",
   "tests.run.failed": "មិនអាចអានដំណើរការបានទេ៖ {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ក្នុងចំណោម {n} ជួរបានដំណើរការក្នុងដំណើរការ #{number}។ ជួរផ្សេងទៀតត្រូវបានធ្វើឱ្យស្រអាប់។"
   },
   "tests.run.absent": "មិនមាននៅក្នុងដំណើរការនេះទេ",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "បើកក្នុងផ្ទាំងថ្មី",
   "filter.all": "ទាំងអស់",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "លំហូរ run_after៖ តួនាទី {n} ខ្សែលំដាប់ {edges}"
   },
   "views.missing": "{files} មិនមាននៅកាលបរិច្ឆេទដែលបានជ្រើសទេ។ ទិដ្ឋភាពនេះអានពីវា ដូច្នេះវានឹងបង្ហាញច្បាប់ចម្លងការងារ ជំនួសឱ្យស្ថានភាពនោះ។",
@@ -527,6 +717,11 @@
   "view.testsWith": "តេស្ត · {view}",
   "range.all": "ទាំងអស់",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ បាត់ឯកសារ {n}"
   },
   "range.missingTitle": "{date} មុនគ្រោងការណ៍បច្ចុប្បន្ន៖ {files} បាត់នៅទីនោះ។ ទិដ្ឋភាពដែលអានពីវាត្រូវបានធ្វើឱ្យប្រផេះ ព្រោះបើមិនដូច្នោះទេ វានឹងបង្ហាញច្បាប់ចម្លងការងារក្រោមកាលបរិច្ឆេទចាស់។"

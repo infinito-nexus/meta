@@ -28,7 +28,11 @@
   "csp.reading": "د هر رول meta/csp.yml لوستل کېږي…",
   "csp.progress": "CSP: له {total} رولونو {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "د تلواله تګلارې {n} استثنا، چې {roles} رولونو اعلان کړې.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "د تلواله تګلارې {n} استثناوې، چې {roles} رولونو اعلان کړې."
   },
   "todos.column.kind": "نښه",
@@ -43,7 +47,11 @@
   "todos.failed": "هېنداره ځواب ونه ویلو: {message}",
   "todos.capped": "یوازې لومړني یې لړلیک شوي.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "په {files} دوتنو کې {n} خلاص توکی.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "په {files} دوتنو کې {n} خلاص توکي."
   },
   "updates.column.state": "حالت",
@@ -61,7 +69,11 @@
   "updates.failed": "هېنداره ځواب ونه ویلو: {message}",
   "updates.asked": "په {date} وپوښتل شو.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "له {total} ټاکل شویو انځورونو {n} یې د خپل شکل نوی ټګ لري.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "له {total} ټاکل شویو انځورونو {n} یې د خپل شکل نوی ټګ لري."
   },
   "panel.filter": "چاڼګر",
@@ -147,7 +159,11 @@
   "status.scanning": "رولونه کتل کېږي ...",
   "status.scanningAt": "په {date} کې رولونه کتل کېږي ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "د {n} رول مېټا پورته کېږي ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "د {n} رولونو مېټا پورته کېږي ..."
   },
   "status.loadingProgress": "مېټا پورته کېږي {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "ځایي هنداره نشته، نو د کمېټونو د لوستلو لپاره څه نشته.",
   "commits.noSource": "هېڅ سرچینه نه ده ټاکل شوې. لاندې د سرچینو په مېنو کې یوه څانګه وټاکئ.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} کمېټونه په {n} ریف کې.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} کمېټونه په {n} ریفونو کې."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} کمېټونه په {n} ریف کې، له {rows} کتارونو یو ځای شوي ځکه چې ریفونه ګډ تاریخ لري.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} کمېټونه په {n} ریفونو کې، له {rows} کتارونو یو ځای شوي ځکه چې ریفونه ګډ تاریخ لري."
   },
   "commits.column.date": "نېټه",
@@ -185,18 +209,30 @@
   "feed.noSource": "هېڅ سرچینه نه ده ټاکل شوې. لاندې د سرچینو په مېنو کې یو زېرمتون وټاکئ.",
   "feed.noMirror": "ځایي هنداره نشته، نو د لوستلو لپاره د سرچینو لړلیک نشته.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "په دې کړکۍ کې له {total} څخه {inside}، په {n} زېرمتون کې.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "په دې کړکۍ کې له {total} څخه {inside}، په {n} زېرمتونونو کې."
   },
   "feed.failed": "GitHub ځواب ورکړ: {status}.",
   "feed.anError": "له تېروتنې سره",
   "loader.loading": "پورته کېږي …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "راتلونکی تازه کول په {n} ثانیه کې",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "راتلونکی تازه کول په {n} ثانیو کې"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "وروستی تازه کول د GitHub د ونډې د سپمولو لپاره پرېښودل شو؛ راتلونکې هڅه په {n} ثانیه کې",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "وروستی تازه کول د GitHub د ونډې د سپمولو لپاره پرېښودل شو؛ راتلونکې هڅه په {n} ثانیو کې"
   },
   "loader.menu.hint": "د بیا پورته کولو انتخابونو لپاره ښي کلیک وکړئ",
@@ -205,11 +241,19 @@
   "loader.menu.all": "هره چلېدنه، اوس",
   "loader.menu.interval": "په خپلکاره ډول بیا وپوښتئ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "په هره {n} ثانیه کې",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "په هرو {n} ثانیو کې"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "په هره {n} دقیقه کې",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "په هرو {n} دقیقو کې"
   },
   "loader.menu.off": "هېڅکله",
@@ -218,7 +262,11 @@
   "loader.menu.page": "پاڼه بیا پورته کړئ",
   "loader.overview.title": "پورته کېږي",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} روان دی",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} روان دي"
   },
   "loader.overview.none": "تر اوسه هېڅ نه دي پورته شوي.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "څانګه",
   "feed.filter.clear": "چاڼګرونه پاک کړئ",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "له چاڼګرونو وروسته {n} پاتې دی.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "له چاڼګرونو وروسته {n} پاتې دي."
   },
   "security.source.advisories": "مشورې",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "اخطار",
   "warnings.level.notice": "یادښت",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "په {n} چلېدنه کې: {failure} تېروتنې، {warning} اخطارونه، {notice} یادښتونه.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "په {n} چلېدنو کې: {failure} تېروتنې، {warning} اخطارونه، {notice} یادښتونه."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: له {n} دندې څخه {done} ولوستل شوه.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: له {n} دندو څخه {done} ولوستل شوې."
   },
   "warnings.noRun": "د نښه شویو څانګو له جملې څخه هېڅ یوه د کاري بهیر چلېدنه نلري.",
@@ -294,7 +354,11 @@
   "security.state.refused": "لاسرسی نشته",
   "security.state.failed": "ناکام",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "په {n} زېرمتون کې {open} پرانیستې موندنې. دا اوسنی حالت دی، نو د وخت کړکۍ پرې نه تطبیقېږي.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "په {n} زېرمتونونو کې {open} پرانیستې موندنې. دا اوسنی حالت دی، نو د وخت کړکۍ پرې نه تطبیقېږي."
   },
   "security.withheld": "دا سرور خپل ټوکن د Dependabot، د کوډ سکن او د رازونو سکن خبرتیاوو لپاره نه ورکوي، ځکه چې هر لیدونکی به یې ووینې؛ پر ځای یې هره شمېره GitHub ته لینک کوي. یوه شخصي بېلګه کولی شي {flag} وټاکي.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "د دې ساعت لپاره د GitHub غوښتنې پای ته رسېدلې، نو د څانګو کرښې ونه ایستل شوې. پورته د فورکونو شبکه بشپړه ده. د چاڼګر په تخته کې ټوکن ورزیات کړئ، یا د ډيزاين په تخته کې د څانګو کرښې بندې کړئ ترڅو بودیجه یوازې پر شبکه ولګېږي.",
   "fork.refusedOther": "GitHub د کمېټونو تاریخونو لپاره {status} ځواب ورکړ، نو د څانګو کرښې ونه ایستل شوې. پورته د فورکونو شبکه بشپړه ده.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "له {n} ټګ څخه {placed} ځای پر ځای شو.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "له {n} ټګونو څخه {placed} ځای پر ځای شول."
   },
   "fork.tagsOrphaned": "ټګ نېټه نه لري، نو پاتې هر یو به یوه غوښتنه ولګوي چې د ساعت پاتې ونډه پرې نه لګول کېږي.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. یو زېرمتون پرانیزئ ترڅو د هغه د کمېټونو لیکې او یوځای کېدنې وکاږئ؛ بیا محور هغه تاریخ ته تنګېږي.",
   "forks.reading": "{repo} لوستل کېږي …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "د {repo} {n} مستقیم فورک.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "د {repo} {n} مستقیم فورکونه."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "له دوی څخه {n} بیا فورک شوی؛ د ژورو تګ لپاره یې پرانیزئ.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "له دوی څخه {n} بیا فورک شوي؛ د ژورو تګ لپاره یو پرانیزئ."
   },
   "forks.leaves": "له دوی څخه هېڅ یو بیا نه دی فورک شوی، نو دا ټوله شبکه ده.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "پورته کېدونکی ترتیب",
   "matrix.sortDesc": "ښکته کېدونکی ترتیب",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "په {n} ګډه ستنه کې یې وغځوئ",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "په {n} ګډو ستنو کې یې وغځوئ"
   },
   "matrix.unfoldAll": "ټول {n} وغځوئ ({rare} نادر)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ثابت",
   "matrix.constantTitle": "دلته هر رول ورته ارزښت لري",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} کتار",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} کتارونه"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "له {total} کتارونو {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "له {total} کتارونو {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "له {all} ستنو {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "له {all} ستنو {n}."
   },
   "matrix.noteHelp": "د ترتیب لپاره پر سرلیک کلیک وکړئ، له یوې زیاتو له مخې د ترتیب لپاره shift-کلیک؛ د خوځولو لپاره یې کش کړئ، د پراخولو لپاره یې څنډه کش کړئ؛ د بشپړ لوستلو لپاره پر ارزښت کلیک وکړئ، د کارت د ځړولو لپاره پر رول کلیک وکړئ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} په خپله {n} ګډه کیلي کې وغځوئ",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} په خپلو {n} ګډو کیلیو کې وغځوئ"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "له {n} کتار څخه {filled} ارزښت لري",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "له {n} کتارونو څخه {filled} ارزښت لري"
   },
   "matrix.columnMenu": "د ستنې مېنو",
@@ -427,15 +527,27 @@
   "resources.title": "سرچینې",
   "resources.toggleTitle": "حافظه، ذخیره او PID ګانې د خدمتونو پر سر جمع کېږي، CPU اعظمي ارزښت دی. د هر خدمت له مخې د وېشلو لپاره کلیک وکړئ.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} خدمت",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} خدمتونه"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "د {roles} رولونو {n} ډول. اړیکه یوازې هلته شمېرل کېږي چې ډول یې فعالوي، نو کتار ښيي چې هغه ډول څه ځای پر ځای کوي.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "د {roles} رولونو {n} ډولونه. اړیکه یوازې هلته شمېرل کېږي چې ډول یې فعالوي، نو کتار ښيي چې هغه ډول څه ځای پر ځای کوي."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "په {roles} رولونو کې {n} اړیکه.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "په {roles} رولونو کې {n} اړیکې."
   },
   "bond.title": "د اړیکو ماټرکس",
@@ -465,11 +577,19 @@
   "tests.code.run": "چلېدنه",
   "tests.code.reading": "ازموینې لوستل کېږي…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} دوتنه له {cases} قضیو سره.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} دوتنې له {cases} قضیو سره."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "چلېدنې {run} له هغو څخه د {n} راپور ورکړ.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "چلېدنې {run} له هغو څخه د {n} راپور ورکړ."
   },
   "tests.code.noCases": "په دې دوتنه کې هېڅ قضیه ونه موندل شوه.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "شاید په دې ډول کې",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT نشته: د core د کاري کاپي default.env (INFINITO_ENV_FILE) نصب کړئ ترڅو د ځای پر ځای کولو د ترتیب له مخې ترتیب شي.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "د CI ترتیب دلته له {n} موندل شوي کتار څخه د INFINITO_DISCOVERY_SORT له مخې اخیستل شوی. مساوي حالتونه د رول نوم ته ورګرځي: د هغې ځانګړتیا وروستۍ کیلي یو nonce دی چې core یې په هره چلېدنه کې راکاږي، او هېڅ شی یې بیا نشي جوړولی.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "د CI ترتیب دلته له {n} موندل شویو کتارونو څخه د INFINITO_DISCOVERY_SORT له مخې اخیستل شوی. مساوي حالتونه د رول نوم ته ورګرځي: د هغې ځانګړتیا وروستۍ کیلي یو nonce دی چې core یې په هره چلېدنه کې راکاږي، او هېڅ شی یې بیا نشي جوړولی."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "هغه {n} کتار ښودل کېږي چې دروازه یې {gate} ده.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "هغه {n} کتارونه ښودل کېږي چې دروازه یې {gate} ده."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "په {roles} رولونو کې {n} CLI چلېدنه. یو کتار د هغه ډول له ځای پر ځای کېدو وروسته د رول د files/test/test.sh یوه چلېدنه ده. CLI ازموینې د <NAME>_SERVICE_ENABLED بیرغونه نه اعلانوي، نو هېڅ خدمت یې نه بندوي؛ د env ستنه هغه څه لړلیکوي چې رول یې اعلانوي.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "په {roles} رولونو کې {n} CLI چلېدنې. یو کتار د هغه ډول له ځای پر ځای کېدو وروسته د رول د files/test/test.sh یوه چلېدنه ده. CLI ازموینې د <NAME>_SERVICE_ENABLED بیرغونه نه اعلانوي، نو هېڅ خدمت یې نه بندوي؛ د env ستنه هغه څه لړلیکوي چې رول یې اعلانوي."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "په {roles} رولونو کې د ازموینې {n} چلېدنه. چلېږي: {runs}. هېڅکله نه چلېږي ځکه چې دروازه په هر ډول کې بنده ده: {never}؛ یوازې په خپل ډول کې پرېښودل شوي: {skipped}. هېڅکله ډاډمن نه ځکه چې هېڅ ډول یې دروازه نه ټاکي: {always}؛ یوازې په خپل ډول کې پرانیستي: {unknown}. یو کتار په یوه ډول کې یوه ازموینه ده.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "په {roles} رولونو کې د ازموینې {n} چلېدنې. چلېږي: {runs}. هېڅکله نه چلېږي ځکه چې دروازه په هر ډول کې بنده ده: {never}؛ یوازې په خپل ډول کې پرېښودل شوي: {skipped}. هېڅکله ډاډمن نه ځکه چې هېڅ ډول یې دروازه نه ټاکي: {always}؛ یوازې په خپل ډول کې پرانیستي: {unknown}. یو کتار په یوه ډول کې یوه ازموینه ده."
   },
   "tests.card.skip": "د پرېښودو دروازې",
@@ -518,7 +654,11 @@
   "tests.run.none": "هیڅ چلېدنه نشته",
   "tests.run.failed": "چلېدنې ونه لوستل شوې: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "په چلېدنه #{number} کې له {n} کتار څخه {ran} وچلېد؛ نور کمرنګه شوي دي.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "په چلېدنه #{number} کې له {n} کتارونو څخه {ran} وچلېدل؛ نور کمرنګه شوي دي."
   },
   "tests.run.absent": "په دې چلېدنه کې نه",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "په نوي ټب کې پرانیزئ",
   "filter.all": "ټول",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "د run_after بهیر: {n} رول، {edges} د ترتیب څنډې",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "د run_after بهیر: {n} رولونه، {edges} د ترتیب څنډې"
   },
   "views.missing": "{files} په ټاکلې نېټه کې شتون نه لري. دا ننداره له هغه څخه لولي، نو د هغه حالت پر ځای به کاري کاپي ښيي.",
@@ -565,7 +717,11 @@
   "view.testsWith": "ازموینې · {view}",
   "range.all": "ټول",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} فایل نشته",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} فایلونه نشته"
   },
   "range.missingTitle": "{date} له اوسني سکیما څخه مخکې ده: {files} هلته نشته. هغه ننداري چې له هغه څخه لولي خړې شوې دي، ځکه چې که نه نو د زړې نېټې لاندې به کاري کاپي ښيي."

@@ -28,7 +28,11 @@
   "csp.reading": "Po lexohet meta/csp.yml i çdo roli…",
   "csp.progress": "CSP: {done} nga {total} role",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} përjashtim nga politika e parazgjedhur, deklaruar nga {roles} role.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} përjashtime nga politika e parazgjedhur, deklaruar nga {roles} role."
   },
   "todos.column.kind": "Shënues",
@@ -43,7 +47,11 @@
   "todos.failed": "Pasqyra nuk u përgjigj: {message}",
   "todos.capped": "Renditen vetëm të parët prej tyre.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} zë i hapur në {files} skedarë.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} zëra të hapur në {files} skedarë."
   },
   "updates.column.state": "Gjendja",
@@ -61,7 +69,11 @@
   "updates.failed": "Pasqyra nuk u përgjigj: {message}",
   "updates.asked": "Pyetur më {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} nga {total} imazhe të fiksuara ka një etiketë më të re të formës së vet.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} nga {total} imazhe të fiksuara kanë një etiketë më të re të formës së vet."
   },
   "panel.filter": "Filtri",
@@ -147,7 +159,11 @@
   "status.scanning": "Po skanohen rolet ...",
   "status.scanningAt": "Po skanohen rolet më {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Po ngarkohen metadatat e {n} roli ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Po ngarkohen metadatat e {n} roleve ..."
   },
   "status.loadingProgress": "Po ngarkohen metadatat {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Nuk ka pasqyrë lokale, ndaj nuk ka nga të lexohen commit-et.",
   "commits.noSource": "Asnjë burim i shënuar. Zgjidh një degë në menynë e burimeve më poshtë.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commit-e në {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commit-e në {n} ref-e."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commit-e në {n} ref, të bashkuara nga {rows} rreshta sepse ref-et ndajnë historinë.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commit-e në {n} ref-e, të bashkuara nga {rows} rreshta sepse ref-et ndajnë historinë."
   },
   "commits.column.date": "Data",
@@ -185,18 +209,30 @@
   "feed.noSource": "Asnjë burim i shënuar. Zgjidh një depo në menynë e burimeve më poshtë.",
   "feed.noMirror": "Nuk ka pasqyrë lokale, ndaj nuk ka listë burimesh për t'u lexuar.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} nga {total} në këtë dritare, në {n} depo.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} nga {total} në këtë dritare, në {n} depo."
   },
   "feed.failed": "GitHub u përgjigj {status}.",
   "feed.anError": "me një gabim",
   "loader.loading": "Po ngarkohet …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Rifreskimi i radhës pas {n} sekonde",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Rifreskimi i radhës pas {n} sekondash"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Rifreskimi i fundit u anashkalua për të kursyer kuotën e GitHub-it; prova e radhës pas {n} sekonde",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Rifreskimi i fundit u anashkalua për të kursyer kuotën e GitHub-it; prova e radhës pas {n} sekondash"
   },
   "loader.menu.hint": "klikim i djathtë për opsionet e ringarkimit",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Të gjitha ekzekutimet, tani",
   "loader.menu.interval": "Pyet sërish automatikisht",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "çdo {n} sekondë",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "çdo {n} sekonda"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "çdo {n} minutë",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "çdo {n} minuta"
   },
   "loader.menu.off": "kurrë",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Ringarko faqen",
   "loader.overview.title": "Ngarkimi",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} në ekzekutim",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} në ekzekutim"
   },
   "loader.overview.none": "Ende nuk është ngarkuar asgjë.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Dega",
   "feed.filter.clear": "Pastro filtrat",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Pas filtrave mbetet {n}.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Pas filtrave mbeten {n}."
   },
   "security.source.advisories": "Këshillat e sigurisë",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "paralajmërim",
   "warnings.level.notice": "shënim",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Në {n} ekzekutim: {failure} gabime, {warning} paralajmërime, {notice} shënime.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Në {n} ekzekutime: {failure} gabime, {warning} paralajmërime, {notice} shënime."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: u lexua {done} nga {n} punë.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: u lexuan {done} nga {n} punë."
   },
   "warnings.noRun": "Asnjë nga degët e shënuara nuk ka një ekzekutim workflow-i.",
@@ -294,7 +354,11 @@
   "security.state.refused": "pa qasje",
   "security.state.failed": "dështoi",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} gjetje të hapura në {n} depo. Ato janë gjendja aktuale, ndaj dritarja kohore nuk zbatohet.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} gjetje të hapura në {n} depo. Ato janë gjendja aktuale, ndaj dritarja kohore nuk zbatohet."
   },
   "security.withheld": "Ky server nuk e jep hua token-in e vet për sinjalizimet e Dependabot, të skanimit të kodit dhe të skanimit të sekreteve, sepse do t'i shihte çdo vizitor; secili numër lidhet në vend të kësaj me GitHub. Një instancë private mund të vendosë {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub-it i kanë mbaruar kërkesat për këtë orë, ndaj nuk mund të vizatohen vijat e degëve. Rrjeti i fork-eve më sipër është i plotë. Shto një token në panelin e filtrit, ose çaktivizo vijat e degëve në panelin e pamjes që buxheti të shpenzohet vetëm për rrjetin.",
   "fork.refusedOther": "GitHub u përgjigj {status} për historitë e commit-eve, ndaj nuk mund të vizatohen vijat e degëve. Rrjeti i fork-eve më sipër është i plotë.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} nga {n} etiketë u vendos.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} nga {n} etiketa u vendosën."
   },
   "fork.tagsOrphaned": "Një etiketë nuk ka datë, ndaj secila nga të tjerat do të kushtonte një kërkesë për të cilën kuota e mbetur e orës nuk shpenzohet.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Hap një depo për të vizatuar korsitë e commit-eve dhe bashkimet e saj; boshti pastaj ngushtohet në atë histori.",
   "forks.reading": "Po lexohet {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork i drejtpërdrejtë i {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork-e të drejtpërdrejta të {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} prej tyre ka fork-e të veta; hape për të shkuar më thellë.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} prej tyre kanë fork-e të veta; hap njërin për të shkuar më thellë."
   },
   "forks.leaves": "asnjëri prej tyre nuk ka fork-e të veta, ndaj ky është i gjithë rrjeti.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Rendit në rritje",
   "matrix.sortDesc": "Rendit në zbritje",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Shpalos në {n} kolonë të zakonshme",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Shpalos në {n} kolona të zakonshme"
   },
   "matrix.unfoldAll": "Shpalos të gjitha {n} ({rare} të rralla)",
@@ -367,24 +447,44 @@
   "matrix.constant": "konstante",
   "matrix.constantTitle": "Çdo rol ka të njëjtën vlerë këtu",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rresht",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} rreshta"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} nga {total} rreshta",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} nga {total} rreshta"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} nga {all} kolona.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} nga {all} kolona."
   },
   "matrix.noteHelp": "Kliko një titull për të renditur, shift-kliko për të renditur sipas më shumë se një; tërhiqe për ta lëvizur, tërhiq skajin për ta zgjeruar; kliko një vlerë për ta lexuar të plotë, kliko një rol për të fiksuar kartën e tij.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Shpalos {id} në {n} çelës të zakonshëm",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Shpalos {id} në {n} çelësat e tij të zakonshëm"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} nga {n} rresht kanë vlerë",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} nga {n} rreshta kanë vlerë"
   },
   "matrix.columnMenu": "Menyja e kolonës",
@@ -427,15 +527,27 @@
   "resources.title": "Resurset",
   "resources.toggleTitle": "memoria, hapësira dhe pid-et mblidhen për të gjitha shërbimet, cpu është maksimumi. Kliko për t'i ndarë sipas shërbimit.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} shërbim",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} shërbime"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variant i {roles} roleve. Një lidhje llogaritet vetëm aty ku varianti e aktivizon, ndaj një rresht tregon çfarë vendos ai variant.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} variante të {roles} roleve. Një lidhje llogaritet vetëm aty ku varianti e aktivizon, ndaj një rresht tregon çfarë vendos ai variant."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} lidhje në {roles} role.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} lidhje në {roles} role."
   },
   "bond.title": "Matrica e lidhjeve",
@@ -465,11 +577,19 @@
   "tests.code.run": "ekzekutim",
   "tests.code.reading": "Po lexohet grupi…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} skedar me {cases} raste.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} skedarë me {cases} raste."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Ekzekutimi {run} raportoi për {n} prej tyre.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Ekzekutimi {run} raportoi për {n} prej tyre."
   },
   "tests.code.noCases": "Nuk u gjet asnjë rast në këtë skedar.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ndoshta në këtë variant",
   "tests.note.noSort": "Mungon INFINITO_DISCOVERY_SORT: monto default.env të checkout-it core (INFINITO_ENV_FILE) për të renditur sipas radhës së vendosjes.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Renditja e CI nxjerrë këtu nga {n} rresht i zbuluar, sipas INFINITO_DISCOVERY_SORT. Barazitë zgjidhen me emrin e rolit: çelësi i fundit i asaj specifikimi është një nonce që core e tërheq në çdo ekzekutim, të cilin asgjë nuk mund ta riprodhojë.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Renditja e CI nxjerrë këtu nga {n} rreshta të zbuluar, sipas INFINITO_DISCOVERY_SORT. Barazitë zgjidhen me emrin e rolit: çelësi i fundit i asaj specifikimi është një nonce që core e tërheq në çdo ekzekutim, të cilin asgjë nuk mund ta riprodhojë."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Po shfaqet {n} rresht me portën {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Po shfaqen {n} rreshtat me portën {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} ekzekutim CLI në {roles} role. Një rresht është një ekzekutim i files/test/test.sh të rolit pasi u vendos ai variant. Testet CLI nuk deklarojnë flamuj <NAME>_SERVICE_ENABLED, ndaj asnjë shërbim nuk i çaktivizon; kolona env liston atë që roli vërtet deklaron.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} ekzekutime CLI në {roles} role. Një rresht është një ekzekutim i files/test/test.sh të rolit pasi u vendos ai variant. Testet CLI nuk deklarojnë flamuj <NAME>_SERVICE_ENABLED, ndaj asnjë shërbim nuk i çaktivizon; kolona env liston atë që roli vërtet deklaron."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} ekzekutim testi në {roles} role. {runs} ekzekutohen. {never} nuk ekzekutohen kurrë sepse një portë është joaktive në çdo variant, {skipped} kapërcehen vetëm në variantin e tyre. {always} nuk janë kurrë të sigurta sepse asnjë variant nuk e përcakton portën e tyre, {unknown} janë të hapura vetëm në variantin e tyre. Një rresht është një test në një variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} ekzekutime testesh në {roles} role. {runs} ekzekutohen. {never} nuk ekzekutohen kurrë sepse një portë është joaktive në çdo variant, {skipped} kapërcehen vetëm në variantin e tyre. {always} nuk janë kurrë të sigurta sepse asnjë variant nuk e përcakton portën e tyre, {unknown} janë të hapura vetëm në variantin e tyre. Një rresht është një test në një variant."
   },
   "tests.card.skip": "Portat e kapërcimit",
@@ -518,7 +654,11 @@
   "tests.run.none": "asnjë ekzekutim",
   "tests.run.failed": "Ekzekutimet nuk mund të lexoheshin: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} nga {n} rresht u ekzekutua në ekzekutimin #{number}; të tjerët janë zbehur.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} nga {n} rreshta u ekzekutuan në ekzekutimin #{number}; të tjerët janë zbehur."
   },
   "tests.run.absent": "jo në këtë ekzekutim",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Hape në skedë të re",
   "filter.all": "të gjitha",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "rrjedha run_after: {n} rol, {edges} brinjë renditjeje",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "rrjedha run_after: {n} role, {edges} brinjë renditjeje"
   },
   "views.missing": "{files} nuk ekziston në datën e zgjedhur. Kjo pamje lexon prej tij, ndaj do të tregonte kopjen e punës në vend të asaj gjendjeje.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Testet · {view}",
   "range.all": "të gjitha",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ mungon {n} skedar",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ mungojnë {n} skedarë"
   },
   "range.missingTitle": "{date} është para skemës aktuale: {files} mungon atje. Pamjet që lexojnë prej tij janë zbehur, sepse përndryshe do të tregonin kopjen e punës nën një datë të vjetër."

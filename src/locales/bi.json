@@ -28,7 +28,11 @@
   "csp.reading": "I stap ridim meta/csp.yml blong evri rol …",
   "csp.progress": "CSP: {done} long {total} rol",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} eksepsen long defol polisi, {roles} rol i talemaot.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} eksepsen long defol polisi, {roles} rol i talemaot."
   },
   "todos.column.kind": "Maka",
@@ -43,7 +47,11 @@
   "todos.failed": "Kopi i no ansa: {message}",
   "todos.capped": "Ol fas wan nomo i stap long lis.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} samting i open long {files} fael.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} samting i open long {files} fael."
   },
   "updates.column.state": "Stat",
@@ -61,7 +69,11 @@
   "updates.failed": "Kopi i no ansa: {message}",
   "updates.asked": "Askem long {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} long {total} imej we oli pinim i gat wan niufala tag blong sem fasin.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} long {total} imej we oli pinim i gat wan niufala tag blong sem fasin."
   },
   "panel.filter": "Filta",
@@ -147,7 +159,11 @@
   "status.scanning": "I stap lukluk ol rol ...",
   "status.scanningAt": "I stap lukluk ol rol long {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "I stap lodem meta blong {n} rol ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "I stap lodem meta blong {n} rol ..."
   },
   "status.loadingProgress": "I stap lodem meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "I no gat lokol kopi, ale i no gat ples blong ridim ol komit.",
   "commits.noSource": "Yu no jusum wan sos. Jusum wan brens long menu blong ol sos daon.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} komit long {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} komit long {n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} komit long {n} ref, oli joenem long {rows} laen from ol ref oli serem sem histri.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} komit long {n} ref, oli joenem long {rows} laen from ol ref oli serem sem histri."
   },
   "commits.column.date": "Deit",
@@ -185,18 +209,30 @@
   "feed.noSource": "Yu no jusum wan sos. Jusum wan ripo long menu blong ol sos daon.",
   "feed.noMirror": "I no gat lokol kopi, ale i no gat lis blong ol sos blong ridim.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} long {total} long taem ia, long {n} ripo.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} long {total} long taem ia, long {n} ripo."
   },
   "feed.failed": "GitHub i ansa {status}.",
   "feed.anError": "wetem eror",
   "loader.loading": "I stap lodem …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Nekis rifres long {n} seken",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Nekis rifres long {n} seken"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Laswan rifres i skip blong sevem kwota blong GitHub; nekis traem long {n} seken",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Laswan rifres i skip blong sevem kwota blong GitHub; nekis traem long {n} seken"
   },
   "loader.menu.hint": "kilik long raet saed blong ol joes blong lodem bakegen",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Evri ron, naoia",
   "loader.menu.interval": "Askem bakegen otomatik",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "evri {n} seken",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "evri {n} seken"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "evri {n} minit",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "evri {n} minit"
   },
   "loader.menu.off": "neva",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Lodem pej bakegen",
   "loader.overview.title": "I stap lodem",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} i stap ron",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} i stap ron"
   },
   "loader.overview.none": "I no gat wan samting i lod yet.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Brens",
   "feed.filter.clear": "Klinim ol filta",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} i stap yet afta ol filta.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} i stap yet afta ol filta."
   },
   "security.source.advisories": "Ol advaes",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "woning",
   "warnings.level.notice": "smol tok",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Long {n} ron: {failure} eror, {warning} woning, {notice} smol tok.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Long {n} ron: {failure} eror, {warning} woning, {notice} smol tok."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: mifala i ridim {done} long {n} wok.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: mifala i ridim {done} long {n} wok."
   },
   "warnings.noRun": "I no gat wan brens we yu makem i gat wan wokflo ron.",
@@ -294,7 +354,11 @@
   "security.state.refused": "i no save go insaed",
   "security.state.failed": "i no wok",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} problem we i open yet long {n} ripo. Hemia stat blong naoia, ale taem ia i no kaontem olgeta.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} problem we i open yet long {n} ripo. Hemia stat blong naoia, ale taem ia i no kaontem olgeta."
   },
   "security.withheld": "Seva ia i no givim token blong hem long ol woning blong Dependabot, jekem kod mo jekem sikret, from we evri man we i kam i save luk olgeta; ale evri namba i go long GitHub. Wan praevet seva i save setem {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub i no moa gat rikwes long aoa ia, ale i no save droem ol laen blong brens. Netwok blong fok antap i ful. Putum wan token long panel blong filta, o tanem i of ol laen blong brens long panel blong luk blong yusum limit long netwok nomo.",
   "fork.refusedOther": "GitHub i ansa {status} long histri blong ol komit, ale i no save droem ol laen blong brens. Netwok blong fok antap i ful.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} long {n} tag i stap long ples blong hem.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} long {n} tag oli stap long ples blong olgeta."
   },
   "fork.tagsOrphaned": "Wan tag i no gat deit, ale evri narafala tag bae i kosem wan rikwes, mo limit we i stap long aoa ia i no go long olgeta.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Openem wan ripo blong droem ol rod blong komit mo ol joen blong hem; afta aksis i kam smol i go long histri ia.",
   "forks.reading": "I stap ridim {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} stret fok blong {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} stret fok blong {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} long olgeta i gat fok bakegen; openem blong go daon moa.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} long olgeta oli gat fok bakegen; openem wan blong go daon moa."
   },
   "forks.leaves": "i no gat wan long olgeta we i gat fok bakegen, ale hemia nao ful netwok.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Stretem i go antap",
   "matrix.sortDesc": "Stretem i go daon",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Openem i kam {n} kolum we i komon",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Openem i kam {n} kolum we oli komon"
   },
   "matrix.unfoldAll": "Openem evri {n} ({rare} we i no plante)",
@@ -367,24 +447,44 @@
   "matrix.constant": "i no jenis",
   "matrix.constantTitle": "Evri rol i gat sem valiu long ples ia",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} laen",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} laen"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} long {total} laen",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} long {total} laen"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} long {all} kolum.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} long {all} kolum."
   },
   "matrix.noteHelp": "Kilik long wan hed blong stretem, shift-kilik blong stretem folem moa long wan; pulum blong muvum, pulum saed blong hem blong mekem i waed; kilik long wan valiu blong ridim ful, kilik long wan rol blong pinim kad blong hem.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Openem {id} i kam {n} ki we i komon",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Openem {id} i kam {n} ki we oli komon"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} long {n} laen i gat valiu",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} long {n} laen oli gat valiu"
   },
   "matrix.columnMenu": "Menu blong kolum",
@@ -427,15 +527,27 @@
   "resources.title": "Ol risos",
   "resources.toggleTitle": "memori, stoa mo pids oli kaontem tugeta long ol seves, cpu i hae namba. Kilik blong soem long evri seves.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} seves",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} seves"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} kaen blong {roles} rol. Wan joen i kaon nomo long ples we kaen i openem, ale wan laen i soem wanem kaen ia i putum.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} kaen blong {roles} rol. Wan joen i kaon nomo long ples we kaen i openem, ale wan laen i soem wanem kaen ia i putum."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} joen long {roles} rol.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} joen long {roles} rol."
   },
   "bond.title": "Tebol blong joen",
@@ -465,11 +577,19 @@
   "tests.code.run": "ron",
   "tests.code.reading": "I stap ridim ol tes…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fael wetem {cases} kes.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fael wetem {cases} kes."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Ron {run} i talem long {n} long olgeta.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Ron {run} i talem long {n} long olgeta."
   },
   "tests.code.noCases": "I no gat kes long fael ia.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ating long kaen ia",
   "tests.note.noSort": "I no gat INFINITO_DISCOVERY_SORT: putum default.env blong core (INFINITO_ENV_FILE) blong stretem folem oda blong putum.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Oda blong CI i kam long ples ia long {n} laen we oli faenem, folem INFINITO_DISCOVERY_SORT. Sapos tufala i sem, nem blong rol i disaed: laswan ki blong spek ia i wan nonce we core i pikim long evri ron, mo i no gat samting we i save mekem bakegen.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Oda blong CI i kam long ples ia long {n} laen we oli faenem, folem INFINITO_DISCOVERY_SORT. Sapos tufala i sem, nem blong rol i disaed: laswan ki blong spek ia i wan nonce we core i pikim long evri ron, mo i no gat samting we i save mekem bakegen."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "I soem {n} laen wetem get {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "I soem ol {n} laen wetem get {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI ron long {roles} rol. Wan laen i wan ron blong files/test/test.sh blong rol afta we kaen ia i putum finis. Ol CLI tes oli no talemaot eni <NAME>_SERVICE_ENABLED flag, ale i no gat seves we i tanem olgeta i of; env kolum i soem wanem rol i talemaot.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI ron long {roles} rol. Wan laen i wan ron blong files/test/test.sh blong rol afta we kaen ia i putum finis. Ol CLI tes oli no talemaot eni <NAME>_SERVICE_ENABLED flag, ale i no gat seves we i tanem olgeta i of; env kolum i soem wanem rol i talemaot."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} tes ron long {roles} rol. {runs} i ron. {never} i neva ron from wan get i of long evri kaen, {skipped} oli skip long kaen blong olgeta nomo. {always} oli neva sua from i no gat kaen we i makem get blong olgeta, {unknown} oli open long kaen blong olgeta nomo. Wan laen i wan tes long wan kaen.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} tes ron long {roles} rol. {runs} i ron. {never} i neva ron from wan get i of long evri kaen, {skipped} oli skip long kaen blong olgeta nomo. {always} oli neva sua from i no gat kaen we i makem get blong olgeta, {unknown} oli open long kaen blong olgeta nomo. Wan laen i wan tes long wan kaen."
   },
   "tests.card.skip": "Ol get blong skip",
@@ -518,7 +654,11 @@
   "tests.run.none": "i no gat ron",
   "tests.run.failed": "I no save ridim ol ron: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} long {n} laen i ron long ron #{number}; ol narafala oli no klia.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} long ol {n} laen oli ron long ron #{number}; ol narafala oli no klia."
   },
   "tests.run.absent": "i no long ron ia",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Openem long wan niufala tab",
   "filter.all": "evriwan",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "flo blong run_after: {n} rol, {edges} laen blong oda",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "flo blong run_after: {n} rol, {edges} laen blong oda"
   },
   "views.missing": "{files} i no stap long deit we yu jusum. Luk ia i ridim long hem, ale bae i soem kopi blong wok naoia, i no stat ia.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Ol tes · {view}",
   "range.all": "evriwan",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fael i no stap",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fael oli no stap"
   },
   "range.missingTitle": "{date} i bifo long skima blong naoia: {files} i no stap long taem ia. Ol luk we i ridim long hem oli gri, from sapos no bae oli soem kopi blong wok naoia anda long wan olfala deit."

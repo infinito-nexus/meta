@@ -28,6 +28,7 @@
   "csp.reading": "Qed jinqara l-meta/csp.yml ta' kull rwol…",
   "csp.progress": "CSP: {done} minn {total} rwoli",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} eċċezzjoni għall-politika awtomatika, iddikjarata minn {roles} rwoli.",
     "two": "{n} eċċezzjonijiet għall-politika awtomatika, iddikjarati minn {roles} rwoli.",
     "few": "{n} eċċezzjonijiet għall-politika awtomatika, iddikjarati minn {roles} rwoli.",
@@ -46,6 +47,7 @@
   "todos.failed": "Il-mera ma weġbitx: {message}",
   "todos.capped": "Huma elenkati biss l-ewwel minnhom.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} element miftuħ f'{files} fajls.",
     "two": "{n} elementi miftuħa f'{files} fajls.",
     "few": "{n} elementi miftuħa f'{files} fajls.",
@@ -67,6 +69,7 @@
   "updates.failed": "Il-mera ma weġbitx: {message}",
   "updates.asked": "Mistoqsi fil-{date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} minn {total} immaġni mwaħħla għandhom tikketta aktar ġdida tal-istess forma.",
     "two": "{n} minn {total} immaġni mwaħħla għandhom tikketta aktar ġdida tal-istess forma.",
     "few": "{n} minn {total} immaġni mwaħħla għandhom tikketta aktar ġdida tal-istess forma.",
@@ -156,6 +159,7 @@
   "status.scanning": "Qed jiġu skennjati r-rwoli ...",
   "status.scanningAt": "Qed jiġu skennjati r-rwoli fl-{date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Qed titgħabba l-meta ta' {n} rwol ...",
     "two": "Qed titgħabba l-meta ta' {n} rwoli ...",
     "few": "Qed titgħabba l-meta ta' {n} rwoli ...",
@@ -169,6 +173,7 @@
   "commits.noMirror": "M'hemmx mera lokali, għalhekk m'hemm minn fejn jinqraw commits.",
   "commits.noSource": "L-ebda sors immarkat. Agħżel fergħa fil-menu tas-sorsi hawn taħt.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commits f'{n} ref.",
     "two": "{commits} commits f'{n} refs.",
     "few": "{commits} commits f'{n} refs.",
@@ -176,6 +181,7 @@
     "other": "{commits} commits f'{n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commits f'{n} ref, magħquda minn {rows} ringiela għax ir-refs jaqsmu l-istorja.",
     "two": "{commits} commits f'{n} refs, magħquda minn {rows} ringiela għax ir-refs jaqsmu l-istorja.",
     "few": "{commits} commits f'{n} refs, magħquda minn {rows} ringiela għax ir-refs jaqsmu l-istorja.",
@@ -203,6 +209,7 @@
   "feed.noSource": "L-ebda sors immarkat. Agħżel repożitorju fil-menu tas-sorsi hawn taħt.",
   "feed.noMirror": "M'hemmx mera lokali, għalhekk m'hemmx lista ta' sorsi x'tinqara.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} minn {total} f'din it-tieqa, f'{n} repożitorju.",
     "two": "{inside} minn {total} f'din it-tieqa, f'{n} repożitorji.",
     "few": "{inside} minn {total} f'din it-tieqa, f'{n} repożitorji.",
@@ -213,6 +220,7 @@
   "feed.anError": "b'żball",
   "loader.loading": "Qed jitgħabba …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "L-aġġornament li jmiss fi żmien {n} sekonda",
     "two": "L-aġġornament li jmiss fi żmien {n} sekondi",
     "few": "L-aġġornament li jmiss fi żmien {n} sekondi",
@@ -220,6 +228,7 @@
     "other": "L-aġġornament li jmiss fi żmien {n} sekonda"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "L-aħħar aġġornament inqabeż biex tiġi ffrankata l-kwota ta' GitHub; il-prova li jmiss fi żmien {n} sekonda",
     "two": "L-aħħar aġġornament inqabeż biex tiġi ffrankata l-kwota ta' GitHub; il-prova li jmiss fi żmien {n} sekondi",
     "few": "L-aħħar aġġornament inqabeż biex tiġi ffrankata l-kwota ta' GitHub; il-prova li jmiss fi żmien {n} sekondi",
@@ -232,6 +241,7 @@
   "loader.menu.all": "Kull tħaddim, issa",
   "loader.menu.interval": "Staqsi mill-ġdid awtomatikament",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "kull {n} sekonda",
     "two": "kull {n} sekondi",
     "few": "kull {n} sekondi",
@@ -239,6 +249,7 @@
     "other": "kull {n} sekonda"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "kull {n} minuta",
     "two": "kull {n} minuti",
     "few": "kull {n} minuti",
@@ -251,6 +262,7 @@
   "loader.menu.page": "Erġa' tella' l-paġna",
   "loader.overview.title": "Qed jitgħabba",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} għaddej",
     "two": "{n} għaddejjin",
     "few": "{n} għaddejjin",
@@ -286,6 +298,7 @@
   "feed.filter.branch": "Fergħa",
   "feed.filter.clear": "Neħħi l-filtri",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Wara l-filtri jibqa' {n}.",
     "two": "Wara l-filtri jibqgħu {n}.",
     "few": "Wara l-filtri jibqgħu {n}.",
@@ -312,6 +325,7 @@
   "warnings.level.warning": "twissija",
   "warnings.level.notice": "avviż",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Fuq {n} tħaddim: {failure} żbalji, {warning} twissijiet, {notice} avviżi.",
     "two": "Fuq {n} tħaddimiet: {failure} żbalji, {warning} twissijiet, {notice} avviżi.",
     "few": "Fuq {n} tħaddimiet: {failure} żbalji, {warning} twissijiet, {notice} avviżi.",
@@ -319,6 +333,7 @@
     "other": "Fuq {n} tħaddim: {failure} żbalji, {warning} twissijiet, {notice} avviżi."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: inqraw {done} minn {n} xogħol.",
     "two": "{repo} {run}: inqraw {done} minn {n} xogħlijiet.",
     "few": "{repo} {run}: inqraw {done} minn {n} xogħlijiet.",
@@ -339,6 +354,7 @@
   "security.state.refused": "l-ebda aċċess",
   "security.state.failed": "falla",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} sejbiet miftuħa f'{n} repożitorju. Huma l-istat attwali, għalhekk it-tieqa tal-ħin ma tapplikax.",
     "two": "{open} sejbiet miftuħa f'{n} repożitorji. Huma l-istat attwali, għalhekk it-tieqa tal-ħin ma tapplikax.",
     "few": "{open} sejbiet miftuħa f'{n} repożitorji. Huma l-istat attwali, għalhekk it-tieqa tal-ħin ma tapplikax.",
@@ -371,6 +387,7 @@
   "fork.refusedExhausted": "GitHub spiċċawlu t-talbiet għal din is-siegħa, għalhekk ma setgħu jinġibdu l-ebda linji tal-fergħat. In-netwerk tal-forks hawn fuq huwa komplut. Żid token fil-pannell tal-filtru, jew itfi l-linji tal-fergħat fil-pannell tad-dehra biex il-baġit jintefaq fuq in-netwerk biss.",
   "fork.refusedOther": "GitHub wieġeb {status} għall-istorja tal-commits, għalhekk ma setgħu jinġibdu l-ebda linji tal-fergħat. In-netwerk tal-forks hawn fuq huwa komplut.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} minn {n} tikketta tqiegħdu.",
     "two": "{placed} minn {n} tikketti tqiegħdu.",
     "few": "{placed} minn {n} tikketti tqiegħdu.",
@@ -383,6 +400,7 @@
   "fork.axisWhole": "{axis}. Iftaħ repożitorju biex tinġibed il-korsiji tal-commits u l-għaqdiet tiegħu; imbagħad l-assi jiċkien għal dik l-istorja.",
   "forks.reading": "Qed jinqara {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork dirett ta' {repo}.",
     "two": "{n} forks diretti ta' {repo}.",
     "few": "{n} forks diretti ta' {repo}.",
@@ -390,6 +408,7 @@
     "other": "{n} fork dirett ta' {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} minnhom għandu l-forks tiegħu; iftħu biex tidħol aktar fil-fond.",
     "two": "{n} minnhom għandhom il-forks tagħhom; iftaħ wieħed biex tidħol aktar fil-fond.",
     "few": "{n} minnhom għandhom il-forks tagħhom; iftaħ wieħed biex tidħol aktar fil-fond.",
@@ -412,6 +431,7 @@
   "matrix.sortAsc": "Irranġa axxendenti",
   "matrix.sortDesc": "Irranġa dixxendenti",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Iftaħ f'{n} kolonna komuni",
     "two": "Iftaħ f'{n} kolonni komuni",
     "few": "Iftaħ f'{n} kolonni komuni",
@@ -427,6 +447,7 @@
   "matrix.constant": "kostanti",
   "matrix.constantTitle": "Kull rwol għandu l-istess valur hawn",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ringiela",
     "two": "{n} ringieli",
     "few": "{n} ringieli",
@@ -434,6 +455,7 @@
     "other": "{n} ringiela"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} minn {total} ringiela",
     "two": "{n} minn {total} ringiela",
     "few": "{n} minn {total} ringiela",
@@ -441,6 +463,7 @@
     "other": "{n} minn {total} ringiela"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} minn {all} kolonna.",
     "two": "{n} minn {all} kolonna.",
     "few": "{n} minn {all} kolonna.",
@@ -449,6 +472,7 @@
   },
   "matrix.noteHelp": "Ikklikkja intestatura biex tirranġa, shift-klikk biex tirranġa skont aktar minn waħda; kaxkarha biex iċċaqlaqha, kaxkar it-tarf tagħha biex twessagħha; ikklikkja valur biex taqrah kollu, ikklikkja rwol biex twaħħal il-karta tiegħu.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Iftaħ {id} f'{n} ċavetta komuni",
     "two": "Iftaħ {id} f'{n} ċwievet komuni",
     "few": "Iftaħ {id} f'{n} ċwievet komuni",
@@ -456,6 +480,7 @@
     "other": "Iftaħ {id} f'{n} ċavetta komuni"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} minn {n} ringiela għandhom valur",
     "two": "{filled} minn {n} ringieli għandhom valur",
     "few": "{filled} minn {n} ringieli għandhom valur",
@@ -502,6 +527,7 @@
   "resources.title": "Riżorsi",
   "resources.toggleTitle": "il-memorja, il-ħażna u l-pids jingħaddu fuq is-servizzi kollha, is-cpu huwa l-massimu. Ikklikkja biex taqsamhom skont is-servizz.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} servizz",
     "two": "{n} servizzi",
     "few": "{n} servizzi",
@@ -509,6 +535,7 @@
     "other": "{n} servizz"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} varjant ta' {roles} rwoli. Rabta tgħodd biss fejn il-varjant jixgħelha, għalhekk ringiela turi x'jiskjera dak il-varjant.",
     "two": "{n} varjanti ta' {roles} rwoli. Rabta tgħodd biss fejn il-varjant jixgħelha, għalhekk ringiela turi x'jiskjera dak il-varjant.",
     "few": "{n} varjanti ta' {roles} rwoli. Rabta tgħodd biss fejn il-varjant jixgħelha, għalhekk ringiela turi x'jiskjera dak il-varjant.",
@@ -516,6 +543,7 @@
     "other": "{n} varjant ta' {roles} rwoli. Rabta tgħodd biss fejn il-varjant jixgħelha, għalhekk ringiela turi x'jiskjera dak il-varjant."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} rabta fuq {roles} rwoli.",
     "two": "{n} rabtiet fuq {roles} rwoli.",
     "few": "{n} rabtiet fuq {roles} rwoli.",
@@ -549,6 +577,7 @@
   "tests.code.run": "tħaddim",
   "tests.code.reading": "Qed tinqara s-suite…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fajl b'{cases} każijiet.",
     "two": "{n} fajls b'{cases} każijiet.",
     "few": "{n} fajls b'{cases} każijiet.",
@@ -556,6 +585,7 @@
     "other": "{n} fajl b'{cases} każijiet."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "It-tħaddim {run} irrapporta {n} minnhom.",
     "two": "It-tħaddim {run} irrapporta {n} minnhom.",
     "few": "It-tħaddim {run} irrapporta {n} minnhom.",
@@ -572,6 +602,7 @@
   "tests.gates.unknown": "forsi f'dan il-varjant",
   "tests.note.noSort": "M'hemmx INFINITO_DISCOVERY_SORT: immonta d-default.env tal-checkout ta' core (INFINITO_ENV_FILE) biex tirranġa skont l-ordni tal-iskjerament.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Ordni tas-CI miksuba hawn minn {n} ringiela skoperta, skont INFINITO_DISCOVERY_SORT. L-ugwaljanzi jerġgħu lura għall-isem tar-rwol: l-aħħar ċavetta ta' dik l-ispeċifikazzjoni hija nonce li core jiġbed f'kull tħaddim, u li xejn ma jista' jirriproduċi.",
     "two": "Ordni tas-CI miksuba hawn minn {n} ringieli skoperti, skont INFINITO_DISCOVERY_SORT. L-ugwaljanzi jerġgħu lura għall-isem tar-rwol: l-aħħar ċavetta ta' dik l-ispeċifikazzjoni hija nonce li core jiġbed f'kull tħaddim, u li xejn ma jista' jirriproduċi.",
     "few": "Ordni tas-CI miksuba hawn minn {n} ringieli skoperti, skont INFINITO_DISCOVERY_SORT. L-ugwaljanzi jerġgħu lura għall-isem tar-rwol: l-aħħar ċavetta ta' dik l-ispeċifikazzjoni hija nonce li core jiġbed f'kull tħaddim, u li xejn ma jista' jirriproduċi.",
@@ -579,6 +610,7 @@
     "other": "Ordni tas-CI miksuba hawn minn {n} ringiela skoperta, skont INFINITO_DISCOVERY_SORT. L-ugwaljanzi jerġgħu lura għall-isem tar-rwol: l-aħħar ċavetta ta' dik l-ispeċifikazzjoni hija nonce li core jiġbed f'kull tħaddim, u li xejn ma jista' jirriproduċi."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Qed tintwera l-{n} ringiela bix-xatba {gate}.",
     "two": "Qed jintwerew l-{n} ringieli bix-xatba {gate}.",
     "few": "Qed jintwerew l-{n} ringieli bix-xatba {gate}.",
@@ -586,6 +618,7 @@
     "other": "Qed jintwerew l-{n} ringiela bix-xatba {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} tħaddim CLI fuq {roles} rwoli. Ringiela waħda hija tħaddim wieħed tal-files/test/test.sh tar-rwol wara li dak il-varjant ġie skjerat. It-testijiet CLI ma jiddikjaraw l-ebda bandiera <NAME>_SERVICE_ENABLED, għalhekk l-ebda servizz ma jitfihom; il-kolonna env telenka dak li r-rwol verament jiddikjara.",
     "two": "{n} tħaddimiet CLI fuq {roles} rwoli. Ringiela waħda hija tħaddim wieħed tal-files/test/test.sh tar-rwol wara li dak il-varjant ġie skjerat. It-testijiet CLI ma jiddikjaraw l-ebda bandiera <NAME>_SERVICE_ENABLED, għalhekk l-ebda servizz ma jitfihom; il-kolonna env telenka dak li r-rwol verament jiddikjara.",
     "few": "{n} tħaddimiet CLI fuq {roles} rwoli. Ringiela waħda hija tħaddim wieħed tal-files/test/test.sh tar-rwol wara li dak il-varjant ġie skjerat. It-testijiet CLI ma jiddikjaraw l-ebda bandiera <NAME>_SERVICE_ENABLED, għalhekk l-ebda servizz ma jitfihom; il-kolonna env telenka dak li r-rwol verament jiddikjara.",
@@ -593,6 +626,7 @@
     "other": "{n} tħaddim CLI fuq {roles} rwoli. Ringiela waħda hija tħaddim wieħed tal-files/test/test.sh tar-rwol wara li dak il-varjant ġie skjerat. It-testijiet CLI ma jiddikjaraw l-ebda bandiera <NAME>_SERVICE_ENABLED, għalhekk l-ebda servizz ma jitfihom; il-kolonna env telenka dak li r-rwol verament jiddikjara."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} tħaddim ta' test fuq {roles} rwoli. Jaħdmu: {runs}. Qatt ma jaħdmu għax xatba mitfija f'kull varjant: {never}; jinqabżu biss fil-varjant tagħhom: {skipped}. Qatt ċerti għax l-ebda varjant ma jiddeċiedi x-xatba tagħhom: {always}; miftuħa biss fil-varjant tagħhom: {unknown}. Ringiela hija test wieħed f'varjant wieħed.",
     "two": "{n} tħaddimiet ta' testijiet fuq {roles} rwoli. Jaħdmu: {runs}. Qatt ma jaħdmu għax xatba mitfija f'kull varjant: {never}; jinqabżu biss fil-varjant tagħhom: {skipped}. Qatt ċerti għax l-ebda varjant ma jiddeċiedi x-xatba tagħhom: {always}; miftuħa biss fil-varjant tagħhom: {unknown}. Ringiela hija test wieħed f'varjant wieħed.",
     "few": "{n} tħaddimiet ta' testijiet fuq {roles} rwoli. Jaħdmu: {runs}. Qatt ma jaħdmu għax xatba mitfija f'kull varjant: {never}; jinqabżu biss fil-varjant tagħhom: {skipped}. Qatt ċerti għax l-ebda varjant ma jiddeċiedi x-xatba tagħhom: {always}; miftuħa biss fil-varjant tagħhom: {unknown}. Ringiela hija test wieħed f'varjant wieħed.",
@@ -620,6 +654,7 @@
   "tests.run.none": "l-ebda tħaddim",
   "tests.run.failed": "It-tħaddimiet ma setgħux jinqraw: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} minn {n} ringiela ħadmet fit-tħaddim #{number}; il-oħrajn huma mdallma.",
     "two": "{ran} minn {n} ringieli ħadmu fit-tħaddim #{number}; il-oħrajn huma mdallma.",
     "few": "{ran} minn {n} ringieli ħadmu fit-tħaddim #{number}; il-oħrajn huma mdallma.",
@@ -643,6 +678,7 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
@@ -650,6 +686,7 @@
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
     "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
@@ -668,6 +705,7 @@
   "tests.viewer.open": "Iftaħ f'tab ġdid",
   "filter.all": "kollha",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "fluss run_after: {n} rwol, {edges} truf tal-ordni",
     "two": "fluss run_after: {n} rwoli, {edges} truf tal-ordni",
     "few": "fluss run_after: {n} rwoli, {edges} truf tal-ordni",
@@ -679,6 +717,7 @@
   "view.testsWith": "Testijiet · {view}",
   "range.all": "kollha",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fajl nieqes",
     "two": "⚠ {n} fajls neqsin",
     "few": "⚠ {n} fajls neqsin",

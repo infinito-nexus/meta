@@ -28,7 +28,9 @@
   "csp.reading": "Читання meta/csp.yml кожної ролі …",
   "csp.progress": "CSP: {done} з {total} ролей",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} виняток із типової політики, оголошений {roles} ролями.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
     "few": "{n} винятки із типової політики, оголошені {roles} ролями.",
     "many": "{n} винятків із типової політики, оголошених {roles} ролями.",
     "other": "{n} винятку із типової політики, оголошеного {roles} ролями."
@@ -45,7 +47,9 @@
   "todos.failed": "Дзеркало не відповіло: {message}",
   "todos.capped": "Наведено лише перші з них.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} відкритий пункт у {files} файлах.",
+    "two": "{n} open items across {files} files.",
     "few": "{n} відкриті пункти у {files} файлах.",
     "many": "{n} відкритих пунктів у {files} файлах.",
     "other": "{n} відкритого пункту у {files} файлах."
@@ -65,7 +69,9 @@
   "updates.failed": "Дзеркало не відповіло: {message}",
   "updates.asked": "Запитано {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} з {total} закріплених образів має новіший тег своєї форми.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
     "few": "{n} з {total} закріплених образів мають новіший тег своєї форми.",
     "many": "{n} з {total} закріплених образів мають новіший тег своєї форми.",
     "other": "{n} з {total} закріплених образів мають новіший тег своєї форми."
@@ -153,7 +159,9 @@
   "status.scanning": "Сканування ролей ...",
   "status.scanningAt": "Сканування ролей на {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Завантаження meta {n} ролі ...",
+    "two": "Loading meta of {n} roles ...",
     "few": "Завантаження meta {n} ролей ...",
     "many": "Завантаження meta {n} ролей ...",
     "other": "Завантаження meta {n} ролі ..."
@@ -165,13 +173,17 @@
   "commits.noMirror": "Немає локального дзеркала, тож немає звідки читати коміти.",
   "commits.noSource": "Не позначено жодного джерела. Виберіть гілку в меню джерел нижче.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} комітів у {n} посиланні.",
+    "two": "{commits} commits across {n} refs.",
     "few": "{commits} комітів у {n} посиланнях.",
     "many": "{commits} комітів у {n} посиланнях.",
     "other": "{commits} комітів у {n} посилання."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} комітів у {n} посиланні, об’єднано з {rows} рядків, бо посилання мають спільну історію.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "few": "{commits} комітів у {n} посиланнях, об’єднано з {rows} рядків, бо посилання мають спільну історію.",
     "many": "{commits} комітів у {n} посиланнях, об’єднано з {rows} рядків, бо посилання мають спільну історію.",
     "other": "{commits} комітів у {n} посилання, об’єднано з {rows} рядків, бо посилання мають спільну історію."
@@ -197,7 +209,9 @@
   "feed.noSource": "Не позначено жодного джерела. Виберіть репозиторій у меню джерел нижче.",
   "feed.noMirror": "Немає локального дзеркала, тож немає списку джерел для читання.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} з {total} у цьому вікні, у {n} репозиторії.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
     "few": "{inside} з {total} у цьому вікні, у {n} репозиторіях.",
     "many": "{inside} з {total} у цьому вікні, у {n} репозиторіях.",
     "other": "{inside} з {total} у цьому вікні, у {n} репозиторію."
@@ -206,13 +220,17 @@
   "feed.anError": "з помилкою",
   "loader.loading": "Завантаження …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Наступне оновлення через {n} секунду",
+    "two": "Next refresh in {n} seconds",
     "few": "Наступне оновлення через {n} секунди",
     "many": "Наступне оновлення через {n} секунд",
     "other": "Наступне оновлення через {n} секунди"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Останнє оновлення пропущено, щоб зберегти квоту GitHub; наступна спроба через {n} секунду",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "few": "Останнє оновлення пропущено, щоб зберегти квоту GitHub; наступна спроба через {n} секунди",
     "many": "Останнє оновлення пропущено, щоб зберегти квоту GitHub; наступна спроба через {n} секунд",
     "other": "Останнє оновлення пропущено, щоб зберегти квоту GitHub; наступна спроба через {n} секунди"
@@ -223,13 +241,17 @@
   "loader.menu.all": "Усі запуски, зараз",
   "loader.menu.interval": "Автоматично питати знову",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "кожну {n} секунду",
+    "two": "every {n} seconds",
     "few": "кожні {n} секунди",
     "many": "кожні {n} секунд",
     "other": "кожні {n} секунди"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "кожну {n} хвилину",
+    "two": "every {n} minutes",
     "few": "кожні {n} хвилини",
     "many": "кожні {n} хвилин",
     "other": "кожні {n} хвилини"
@@ -240,7 +262,9 @@
   "loader.menu.page": "Перезавантажити сторінку",
   "loader.overview.title": "Завантаження",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} триває",
+    "two": "{n} running",
     "few": "{n} тривають",
     "many": "{n} тривають",
     "other": "{n} триває"
@@ -274,7 +298,9 @@
   "feed.filter.branch": "Гілка",
   "feed.filter.clear": "Очистити фільтри",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Після фільтрів залишається {n} запуск.",
+    "two": "{n} are left after the filters.",
     "few": "Після фільтрів залишаються {n} запуски.",
     "many": "Після фільтрів залишається {n} запусків.",
     "other": "Після фільтрів залишається {n} запуску."
@@ -299,13 +325,17 @@
   "warnings.level.warning": "попередження",
   "warnings.level.notice": "примітка",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "За {n} запуск: {failure} помилок, {warning} попереджень, {notice} приміток.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "few": "За {n} запуски: {failure} помилок, {warning} попереджень, {notice} приміток.",
     "many": "За {n} запусків: {failure} помилок, {warning} попереджень, {notice} приміток.",
     "other": "За {n} запуску: {failure} помилок, {warning} попереджень, {notice} приміток."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: прочитано {done} з {n} завдання.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
     "few": "{repo} {run}: прочитано {done} з {n} завдань.",
     "many": "{repo} {run}: прочитано {done} з {n} завдань.",
     "other": "{repo} {run}: прочитано {done} з {n} завдання."
@@ -324,7 +354,9 @@
   "security.state.refused": "немає доступу",
   "security.state.failed": "збій",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} відкритих знахідок у {n} репозиторії. Це поточний стан, тож часове вікно не застосовується.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "few": "{open} відкритих знахідок у {n} репозиторіях. Це поточний стан, тож часове вікно не застосовується.",
     "many": "{open} відкритих знахідок у {n} репозиторіях. Це поточний стан, тож часове вікно не застосовується.",
     "other": "{open} відкритих знахідок у {n} репозиторію. Це поточний стан, тож часове вікно не застосовується."
@@ -355,7 +387,9 @@
   "fork.refusedExhausted": "У GitHub закінчилися запити на цю годину, тож лінії гілок не вдалося намалювати. Мережа форків вище повна. Додайте токен у панелі фільтра або вимкніть лінії гілок у панелі вигляду, щоб витрачати ліміт лише на мережу.",
   "fork.refusedOther": "GitHub відповів {status} на запит історій комітів, тож лінії гілок не вдалося намалювати. Мережа форків вище повна.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Розміщено {placed} з {n} тегу.",
+    "two": "{placed} of {n} tags placed.",
     "few": "Розміщено {placed} з {n} тегів.",
     "many": "Розміщено {placed} з {n} тегів.",
     "other": "Розміщено {placed} з {n} тегу."
@@ -366,13 +400,17 @@
   "fork.axisWhole": "{axis}. Відкрийте репозиторій, щоб намалювати його доріжки комітів і злиття; тоді вісь звузиться до цієї історії.",
   "forks.reading": "Читання {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} прямий форк {repo}.",
+    "two": "{n} direct forks of {repo}.",
     "few": "{n} прямі форки {repo}.",
     "many": "{n} прямих форків {repo}.",
     "other": "{n} прямого форку {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} з них має власні форки; відкрийте його, щоб піти глибше.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
     "few": "{n} з них мають власні форки; відкрийте один, щоб піти глибше.",
     "many": "{n} з них мають власні форки; відкрийте один, щоб піти глибше.",
     "other": "{n} з них мають власні форки; відкрийте один, щоб піти глибше."
@@ -393,7 +431,9 @@
   "matrix.sortAsc": "Сортувати за зростанням",
   "matrix.sortDesc": "Сортувати за спаданням",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Розгорнути в {n} спільний стовпець",
+    "two": "Unfold into {n} common columns",
     "few": "Розгорнути в {n} спільні стовпці",
     "many": "Розгорнути в {n} спільних стовпців",
     "other": "Розгорнути в {n} спільного стовпця"
@@ -407,32 +447,42 @@
   "matrix.constant": "стала",
   "matrix.constantTitle": "Кожна роль має тут те саме значення",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} рядок",
+    "two": "{n} rows",
     "few": "{n} рядки",
     "many": "{n} рядків",
     "other": "{n} рядка"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} з {total} рядків",
+    "two": "{n} of {total} rows",
     "few": "{n} з {total} рядків",
     "many": "{n} з {total} рядків",
     "other": "{n} з {total} рядків"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} з {all} стовпців.",
+    "two": "{n} of {all} columns.",
     "few": "{n} з {all} стовпців.",
     "many": "{n} з {all} стовпців.",
     "other": "{n} з {all} стовпців."
   },
   "matrix.noteHelp": "Клацніть заголовок для сортування, shift-клацання сортує за кількома; перетягніть його, щоб перемістити, перетягніть край, щоб розширити; клацніть значення, щоб прочитати його повністю, клацніть роль, щоб закріпити її картку.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Розгорнути {id} в {n} спільний ключ",
+    "two": "Unfold {id} into its {n} common keys",
     "few": "Розгорнути {id} в {n} спільні ключі",
     "many": "Розгорнути {id} в {n} спільних ключів",
     "other": "Розгорнути {id} в {n} спільного ключа"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} з {n} рядка мають значення",
+    "two": "{filled} of {n} rows carry a value",
     "few": "{filled} з {n} рядків мають значення",
     "many": "{filled} з {n} рядків мають значення",
     "other": "{filled} з {n} рядка мають значення"
@@ -477,19 +527,25 @@
   "resources.title": "Ресурси",
   "resources.toggleTitle": "пам’ять, сховище й pids підсумовуються за сервісами, cpu — максимум. Клацніть, щоб розбити за сервісами.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} сервіс",
+    "two": "{n} services",
     "few": "{n} сервіси",
     "many": "{n} сервісів",
     "other": "{n} сервісу"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} варіант із {roles} ролей. Зв’язок враховується лише там, де варіант його вмикає, тож рядок показує, що розгортає цей варіант.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "few": "{n} варіанти із {roles} ролей. Зв’язок враховується лише там, де варіант його вмикає, тож рядок показує, що розгортає цей варіант.",
     "many": "{n} варіантів із {roles} ролей. Зв’язок враховується лише там, де варіант його вмикає, тож рядок показує, що розгортає цей варіант.",
     "other": "{n} варіанта із {roles} ролей. Зв’язок враховується лише там, де варіант його вмикає, тож рядок показує, що розгортає цей варіант."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} зв’язок між {roles} ролями.",
+    "two": "{n} bonds across {roles} roles.",
     "few": "{n} зв’язки між {roles} ролями.",
     "many": "{n} зв’язків між {roles} ролями.",
     "other": "{n} зв’язку між {roles} ролями."
@@ -507,7 +563,7 @@
   "tests.kind.unit": "Модульні",
   "tests.kind.integration": "Інтеграційні",
   "tests.kind.external": "Зовнішні",
-  "tests.kind.lint": "Лінт",
+  "tests.kind.lint": "Lint",
   "tests.kind.performance": "Продуктивність",
   "tests.kind.regression": "Регресійні",
   "tests.language.python": "Python",
@@ -521,13 +577,17 @@
   "tests.code.run": "запуск",
   "tests.code.reading": "Читання набору…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} файл з {cases} випадками.",
+    "two": "{n} files with {cases} cases.",
     "few": "{n} файли з {cases} випадками.",
     "many": "{n} файлів з {cases} випадками.",
     "other": "{n} файла з {cases} випадками."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Запуск {run} повідомив про {n} з них.",
+    "two": "Run {run} reported on {n} of them.",
     "few": "Запуск {run} повідомив про {n} з них.",
     "many": "Запуск {run} повідомив про {n} з них.",
     "other": "Запуск {run} повідомив про {n} з них."
@@ -542,25 +602,33 @@
   "tests.gates.unknown": "можливо в цьому варіанті",
   "tests.note.noSort": "Немає INFINITO_DISCOVERY_SORT: змонтуйте default.env з checkout core (INFINITO_ENV_FILE), щоб сортувати за порядком розгортання.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Порядок CI виведено тут із {n} знайденого рядка за INFINITO_DISCOVERY_SORT. За рівності береться назва ролі: останній ключ цієї специфікації — це nonce, який core вибирає на кожен запуск і який ніщо не може відтворити.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "few": "Порядок CI виведено тут із {n} знайдених рядків за INFINITO_DISCOVERY_SORT. За рівності береться назва ролі: останній ключ цієї специфікації — це nonce, який core вибирає на кожен запуск і який ніщо не може відтворити.",
     "many": "Порядок CI виведено тут із {n} знайдених рядків за INFINITO_DISCOVERY_SORT. За рівності береться назва ролі: останній ключ цієї специфікації — це nonce, який core вибирає на кожен запуск і який ніщо не може відтворити.",
     "other": "Порядок CI виведено тут із {n} знайденого рядка за INFINITO_DISCOVERY_SORT. За рівності береться назва ролі: останній ключ цієї специфікації — це nonce, який core вибирає на кожен запуск і який ніщо не може відтворити."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Показано {n} рядок з умовою {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
     "few": "Показано {n} рядки з умовою {gate}.",
     "many": "Показано {n} рядків з умовою {gate}.",
     "other": "Показано {n} рядка з умовою {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} запуск CLI для {roles} ролей. Один рядок — це один запуск files/test/test.sh ролі після розгортання цього варіанта. Тести CLI не оголошують прапорців <NAME>_SERVICE_ENABLED, тож жоден сервіс їх не вимикає; стовпець env показує, що роль таки оголошує.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "few": "{n} запуски CLI для {roles} ролей. Один рядок — це один запуск files/test/test.sh ролі після розгортання цього варіанта. Тести CLI не оголошують прапорців <NAME>_SERVICE_ENABLED, тож жоден сервіс їх не вимикає; стовпець env показує, що роль таки оголошує.",
     "many": "{n} запусків CLI для {roles} ролей. Один рядок — це один запуск files/test/test.sh ролі після розгортання цього варіанта. Тести CLI не оголошують прапорців <NAME>_SERVICE_ENABLED, тож жоден сервіс їх не вимикає; стовпець env показує, що роль таки оголошує.",
     "other": "{n} запуску CLI для {roles} ролей. Один рядок — це один запуск files/test/test.sh ролі після розгортання цього варіанта. Тести CLI не оголошують прапорців <NAME>_SERVICE_ENABLED, тож жоден сервіс їх не вимикає; стовпець env показує, що роль таки оголошує."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} запуск тесту для {roles} ролей. Запускаються: {runs}. Ніколи не запускаються, бо умова вимкнена в кожному варіанті: {never}; пропускаються лише у своєму варіанті: {skipped}. Ніколи не певні, бо жоден варіант не визначає їхню умову: {always}; відкриті лише у своєму варіанті: {unknown}. Рядок — це один тест в одному варіанті.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "few": "{n} запуски тестів для {roles} ролей. Запускаються: {runs}. Ніколи не запускаються, бо умова вимкнена в кожному варіанті: {never}; пропускаються лише у своєму варіанті: {skipped}. Ніколи не певні, бо жоден варіант не визначає їхню умову: {always}; відкриті лише у своєму варіанті: {unknown}. Рядок — це один тест в одному варіанті.",
     "many": "{n} запусків тестів для {roles} ролей. Запускаються: {runs}. Ніколи не запускаються, бо умова вимкнена в кожному варіанті: {never}; пропускаються лише у своєму варіанті: {skipped}. Ніколи не певні, бо жоден варіант не визначає їхню умову: {always}; відкриті лише у своєму варіанті: {unknown}. Рядок — це один тест в одному варіанті.",
     "other": "{n} запуску тестів для {roles} ролей. Запускаються: {runs}. Ніколи не запускаються, бо умова вимкнена в кожному варіанті: {never}; пропускаються лише у своєму варіанті: {skipped}. Ніколи не певні, бо жоден варіант не визначає їхню умову: {always}; відкриті лише у своєму варіанті: {unknown}. Рядок — це один тест в одному варіанті."
@@ -586,7 +654,9 @@
   "tests.run.none": "немає запуску",
   "tests.run.failed": "Не вдалося прочитати запуски: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "У запуску #{number} виконано {ran} з {n} рядка; решту приглушено.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "few": "У запуску #{number} виконано {ran} з {n} рядків; решту приглушено.",
     "many": "У запуску #{number} виконано {ran} з {n} рядків; решту приглушено.",
     "other": "У запуску #{number} виконано {ran} з {n} рядка; решту приглушено."
@@ -608,13 +678,17 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
@@ -631,7 +705,9 @@
   "tests.viewer.open": "Відкрити в новій вкладці",
   "filter.all": "усі",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "потік run_after: {n} роль, ребер упорядкування: {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
     "few": "потік run_after: {n} ролі, ребер упорядкування: {edges}",
     "many": "потік run_after: {n} ролей, ребер упорядкування: {edges}",
     "other": "потік run_after: {n} ролі, ребер упорядкування: {edges}"
@@ -641,7 +717,9 @@
   "view.testsWith": "Тести · {view}",
   "range.all": "усі",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ бракує {n} файлу",
+    "two": "⚠ {n} files missing",
     "few": "⚠ бракує {n} файлів",
     "many": "⚠ бракує {n} файлів",
     "other": "⚠ бракує {n} файлу"

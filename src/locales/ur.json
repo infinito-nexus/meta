@@ -28,7 +28,11 @@
   "csp.reading": "ہر کردار کی meta/csp.yml پڑھی جا رہی ہے…",
   "csp.progress": "CSP: {total} کرداروں میں سے {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "طے شدہ پالیسی سے {n} استثنا، جو {roles} کرداروں نے بیان کیا۔",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "طے شدہ پالیسی سے {n} استثناءات، جو {roles} کرداروں نے بیان کیے۔"
   },
   "todos.column.kind": "نشان",
@@ -43,7 +47,11 @@
   "todos.failed": "آئینے نے جواب نہیں دیا: {message}",
   "todos.capped": "ان میں سے صرف پہلی درج ہیں۔",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} فائلوں میں {n} کھلی شے۔",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} فائلوں میں {n} کھلی اشیاء۔"
   },
   "updates.column.state": "حالت",
@@ -61,7 +69,11 @@
   "updates.failed": "آئینے نے جواب نہیں دیا: {message}",
   "updates.asked": "{date} کو پوچھا گیا۔",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} پن شدہ امیجز میں سے {n} کے پاس اپنی شکل کا نیا ٹیگ ہے۔",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} پن شدہ امیجز میں سے {n} کے پاس اپنی شکل کا نیا ٹیگ ہے۔"
   },
   "panel.filter": "فلٹر",
@@ -147,7 +159,11 @@
   "status.scanning": "کردار اسکین ہو رہے ہیں ...",
   "status.scanningAt": "{date} پر کردار اسکین ہو رہے ہیں ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} کردار کا میٹا لوڈ ہو رہا ہے ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} کرداروں کا میٹا لوڈ ہو رہا ہے ..."
   },
   "status.loadingProgress": "میٹا لوڈ ہو رہا ہے {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "کوئی مقامی مرر نہیں، اس لیے کمٹس پڑھنے کا کوئی ذریعہ نہیں۔",
   "commits.noSource": "کوئی ماخذ منتخب نہیں۔ نیچے ماخذ مینو میں کوئی برانچ چنیں۔",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} ریف میں {commits} کمٹس۔",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} ریفس میں {commits} کمٹس۔"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} ریف میں {commits} کمٹس، {rows} قطاروں سے یکجا کیے گئے کیونکہ ریفس کی تاریخ مشترک ہے۔",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} ریفس میں {commits} کمٹس، {rows} قطاروں سے یکجا کیے گئے کیونکہ ریفس کی تاریخ مشترک ہے۔"
   },
   "commits.column.date": "تاریخ",
@@ -185,18 +209,30 @@
   "feed.noSource": "کوئی ماخذ منتخب نہیں۔ نیچے ماخذ مینو میں کوئی ریپوزٹری چنیں۔",
   "feed.noMirror": "کوئی مقامی مرر نہیں، اس لیے پڑھنے کو ماخذ کی کوئی فہرست نہیں۔",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "اس ونڈو میں {total} میں سے {inside}، {n} ریپوزٹری میں۔",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "اس ونڈو میں {total} میں سے {inside}، {n} ریپوزٹریز میں۔"
   },
   "feed.failed": "GitHub نے {status} جواب دیا۔",
   "feed.anError": "خرابی کے ساتھ",
   "loader.loading": "لوڈ ہو رہا ہے …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "اگلا ریفریش {n} سیکنڈ میں",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "اگلا ریفریش {n} سیکنڈ میں"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub کوٹہ بچانے کے لیے پچھلا ریفریش چھوڑ دیا گیا؛ اگلی کوشش {n} سیکنڈ میں",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub کوٹہ بچانے کے لیے پچھلا ریفریش چھوڑ دیا گیا؛ اگلی کوشش {n} سیکنڈ میں"
   },
   "loader.menu.hint": "دوبارہ لوڈ کے اختیارات کے لیے دایاں کلک کریں",
@@ -205,11 +241,19 @@
   "loader.menu.all": "تمام رنز، ابھی",
   "loader.menu.interval": "خودکار طور پر دوبارہ پوچھیں",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ہر {n} سیکنڈ بعد",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ہر {n} سیکنڈ بعد"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ہر {n} منٹ بعد",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ہر {n} منٹ بعد"
   },
   "loader.menu.off": "کبھی نہیں",
@@ -218,7 +262,11 @@
   "loader.menu.page": "صفحہ دوبارہ لوڈ کریں",
   "loader.overview.title": "لوڈ ہو رہا ہے",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} جاری",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} جاری"
   },
   "loader.overview.none": "ابھی تک کچھ لوڈ نہیں ہوا۔",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "برانچ",
   "feed.filter.clear": "فلٹرز صاف کریں",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "فلٹرز کے بعد {n} باقی ہے۔",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "فلٹرز کے بعد {n} باقی ہیں۔"
   },
   "security.source.advisories": "ایڈوائزریز",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "انتباہ",
   "warnings.level.notice": "نوٹ",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} رن میں: {failure} خرابیاں، {warning} انتباہات، {notice} نوٹس۔",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} رنز میں: {failure} خرابیاں، {warning} انتباہات، {notice} نوٹس۔"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} جاب میں سے {done} پڑھا گیا۔",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} جابز میں سے {done} پڑھے گئے۔"
   },
   "warnings.noRun": "منتخب کردہ برانچوں میں سے کسی کا بھی کوئی ورک فلو رن نہیں۔",
@@ -294,7 +354,11 @@
   "security.state.refused": "رسائی نہیں",
   "security.state.failed": "ناکام",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} ریپوزٹری میں {open} کھلی دریافتیں۔ یہ موجودہ حالت ہیں، اس لیے وقت کی ونڈو لاگو نہیں ہوتی۔",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} ریپوزٹریز میں {open} کھلی دریافتیں۔ یہ موجودہ حالت ہیں، اس لیے وقت کی ونڈو لاگو نہیں ہوتی۔"
   },
   "security.withheld": "یہ سرور Dependabot، کوڈ اسکیننگ اور سیکرٹ اسکیننگ الرٹس کے لیے اپنا ٹوکن نہیں دیتا، کیونکہ ہر وزیٹر انہیں دیکھ لیتا؛ اس کے بجائے ہر گنتی GitHub سے لنک کرتی ہے۔ ایک نجی انسٹینس {flag} سیٹ کر سکتا ہے۔",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "اس گھنٹے GitHub کی درخواستیں ختم ہو چکی ہیں، اس لیے کوئی برانچ لائن نہیں بنائی جا سکی۔ اوپر کا فورک نیٹ ورک مکمل ہے۔ فلٹر پینل میں ٹوکن شامل کریں، یا بجٹ صرف نیٹ ورک پر خرچ کرنے کے لیے ڈیزائن پینل میں برانچ لائنیں بند کریں۔",
   "fork.refusedOther": "GitHub نے کمٹ تاریخوں کے لیے {status} جواب دیا، اس لیے کوئی برانچ لائن نہیں بنائی جا سکی۔ اوپر کا فورک نیٹ ورک مکمل ہے۔",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} ٹیگ میں سے {placed} رکھا گیا۔",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} ٹیگز میں سے {placed} رکھے گئے۔"
   },
   "fork.tagsOrphaned": "ٹیگ کی کوئی تاریخ نہیں ہوتی، اس لیے باقی ہر ایک پر ایسی درخواست خرچ ہوتی جس پر گھنٹے کا بقیہ کوٹہ خرچ نہیں کیا جاتا۔",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}۔ کمٹ لینز اور مرجز بنانے کے لیے کوئی ریپوزٹری کھولیں؛ پھر محور اس تاریخ تک سمٹ جاتا ہے۔",
   "forks.reading": "{repo} پڑھا جا رہا ہے …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} کا {n} براہِ راست فورک۔",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} کے {n} براہِ راست فورکس۔"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "ان میں سے {n} کا دوبارہ فورک ہوا ہے؛ مزید گہرائی میں جانے کے لیے اسے کھولیں۔",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "ان میں سے {n} کے دوبارہ فورک ہوئے ہیں؛ مزید گہرائی میں جانے کے لیے کوئی ایک کھولیں۔"
   },
   "forks.leaves": "ان میں سے کسی کا دوبارہ فورک نہیں ہوا، اس لیے یہی پورا نیٹ ورک ہے۔",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "صعودی ترتیب دیں",
   "matrix.sortDesc": "نزولی ترتیب دیں",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} عام کالم میں کھولیں",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} عام کالموں میں کھولیں"
   },
   "matrix.unfoldAll": "تمام {n} کھولیں ({rare} نایاب)",
@@ -367,24 +447,44 @@
   "matrix.constant": "مستقل",
   "matrix.constantTitle": "یہاں ہر کردار کی ایک ہی قدر ہے",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} قطار",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} قطاریں"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} میں سے {n} قطار",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} میں سے {n} قطاریں"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} میں سے {n} کالم۔",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} میں سے {n} کالم۔"
   },
   "matrix.noteHelp": "ترتیب کے لیے سرخی پر کلک کریں، ایک سے زیادہ کے لحاظ سے ترتیب کے لیے shift کے ساتھ کلک کریں؛ منتقل کرنے کے لیے اسے گھسیٹیں، چوڑا کرنے کے لیے اس کا کنارہ گھسیٹیں؛ پوری قدر پڑھنے کے لیے اس پر کلک کریں، کارڈ پن کرنے کے لیے کردار پر کلک کریں۔",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} کو اس کی {n} عام کلید میں کھولیں",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} کو اس کی {n} عام کلیدوں میں کھولیں"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} میں سے {filled} قطاروں میں قدر موجود ہے",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} میں سے {filled} قطاروں میں قدر موجود ہے"
   },
   "matrix.columnMenu": "کالم مینو",
@@ -427,15 +527,27 @@
   "resources.title": "وسائل",
   "resources.toggleTitle": "mem، اسٹوریج اور pids سروسز پر جمع کیے جاتے ہیں، cpu زیادہ سے زیادہ قدر ہے۔ ہر سروس کے لحاظ سے تفصیل کے لیے کلک کریں۔",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} سروس",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} سروسز"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} کرداروں کا {n} ویریئنٹ۔ بندھن صرف وہیں شمار ہوتا ہے جہاں ویریئنٹ اسے فعال کرے، اس لیے ہر قطار دکھاتی ہے کہ وہ ویریئنٹ کیا ڈیپلائے کرتا ہے۔",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} کرداروں کے {n} ویریئنٹس۔ بندھن صرف وہیں شمار ہوتا ہے جہاں ویریئنٹ اسے فعال کرے، اس لیے ہر قطار دکھاتی ہے کہ وہ ویریئنٹ کیا ڈیپلائے کرتا ہے۔"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} کرداروں میں {n} بندھن۔",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} کرداروں میں {n} بندھن۔"
   },
   "bond.title": "بندھن میٹرکس",
@@ -465,11 +577,19 @@
   "tests.code.run": "رن",
   "tests.code.reading": "سوٹ پڑھا جا رہا ہے…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} کیسز کے ساتھ {n} فائل۔",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} کیسز کے ساتھ {n} فائلیں۔"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "رن {run} نے ان میں سے {n} کی اطلاع دی۔",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "رن {run} نے ان میں سے {n} کی اطلاع دی۔"
   },
   "tests.code.noCases": "اس فائل میں کوئی کیس نہیں ملا۔",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "اس ویریئنٹ میں شاید",
   "tests.note.noSort": "کوئی INFINITO_DISCOVERY_SORT نہیں: ڈیپلائے ترتیب سے ترتیب دینے کے لیے core چیک آؤٹ کی default.env ماؤنٹ کریں (INFINITO_ENV_FILE)۔",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI ترتیب یہاں {n} دریافت شدہ قطار سے INFINITO_DISCOVERY_SORT کے مطابق اخذ کی گئی۔ برابری کی صورت میں کردار کا نام فیصلہ کرتا ہے: اس اسپیک کی آخری کلید ایک nonce ہے جو core ہر رن میں نکالتا ہے اور جسے کوئی دوبارہ پیدا نہیں کر سکتا۔",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI ترتیب یہاں {n} دریافت شدہ قطاروں سے INFINITO_DISCOVERY_SORT کے مطابق اخذ کی گئی۔ برابری کی صورت میں کردار کا نام فیصلہ کرتا ہے: اس اسپیک کی آخری کلید ایک nonce ہے جو core ہر رن میں نکالتا ہے اور جسے کوئی دوبارہ پیدا نہیں کر سکتا۔"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "گیٹ {gate} والی {n} قطار دکھائی جا رہی ہے۔",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "گیٹ {gate} والی {n} قطاریں دکھائی جا رہی ہیں۔"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} کرداروں میں {n} CLI رن۔ ایک قطار اس ویریئنٹ کے ڈیپلائے کے بعد کردار کی files/test/test.sh کا ایک رن ہے۔ CLI ٹیسٹ کوئی <NAME>_SERVICE_ENABLED فلیگ اعلان نہیں کرتے، اس لیے کوئی سروس انہیں بند نہیں کرتی؛ env کالم وہ دکھاتا ہے جو کردار واقعی اعلان کرتا ہے۔",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} کرداروں میں {n} CLI رنز۔ ایک قطار اس ویریئنٹ کے ڈیپلائے کے بعد کردار کی files/test/test.sh کا ایک رن ہے۔ CLI ٹیسٹ کوئی <NAME>_SERVICE_ENABLED فلیگ اعلان نہیں کرتے، اس لیے کوئی سروس انہیں بند نہیں کرتی؛ env کالم وہ دکھاتا ہے جو کردار واقعی اعلان کرتا ہے۔"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} کرداروں میں {n} ٹیسٹ رن۔ {runs} چلتے ہیں۔ {never} کبھی نہیں چلتے کیونکہ ایک گیٹ ہر ویریئنٹ میں بند ہے، {skipped} صرف اپنے ویریئنٹ میں چھوڑے جاتے ہیں۔ {always} کبھی یقینی نہیں کیونکہ کوئی ویریئنٹ ان کا گیٹ طے نہیں کرتا، {unknown} صرف اپنے ویریئنٹ میں کھلے ہیں۔ ایک قطار ایک ویریئنٹ میں ایک ٹیسٹ ہے۔",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} کرداروں میں {n} ٹیسٹ رنز۔ {runs} چلتے ہیں۔ {never} کبھی نہیں چلتے کیونکہ ایک گیٹ ہر ویریئنٹ میں بند ہے، {skipped} صرف اپنے ویریئنٹ میں چھوڑے جاتے ہیں۔ {always} کبھی یقینی نہیں کیونکہ کوئی ویریئنٹ ان کا گیٹ طے نہیں کرتا، {unknown} صرف اپنے ویریئنٹ میں کھلے ہیں۔ ایک قطار ایک ویریئنٹ میں ایک ٹیسٹ ہے۔"
   },
   "tests.card.skip": "اسکپ گیٹ",
@@ -518,7 +654,11 @@
   "tests.run.none": "کوئی رن نہیں",
   "tests.run.failed": "رنز نہیں پڑھے جا سکے: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "رن #{number} میں {n} قطار میں سے {ran} چلی؛ باقی مدھم کر دی گئی ہیں۔",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "رن #{number} میں {n} قطاروں میں سے {ran} چلیں؛ باقی مدھم کر دی گئی ہیں۔"
   },
   "tests.run.absent": "اس رن میں نہیں",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "نئے ٹیب میں کھولیں",
   "filter.all": "سب",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after بہاؤ: {n} کردار، {edges} ترتیبی کنارے",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after بہاؤ: {n} کردار، {edges} ترتیبی کنارے"
   },
   "views.missing": "{files} منتخب تاریخ پر موجود نہیں۔ یہ منظر اسی سے پڑھتا ہے، اس لیے یہ اس حالت کے بجائے ورکنگ کاپی دکھاتا۔",
@@ -565,7 +717,11 @@
   "view.testsWith": "ٹیسٹ · {view}",
   "range.all": "سب",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} فائل غائب",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} فائلیں غائب"
   },
   "range.missingTitle": "{date} موجودہ اسکیما سے پہلے کی ہے: وہاں {files} موجود نہیں۔ اس سے پڑھنے والے منظر مدھم کر دیے گئے ہیں، ورنہ وہ پرانی تاریخ کے تحت ورکنگ کاپی دکھاتے۔"

@@ -28,7 +28,11 @@
   "csp.reading": "Minden szerepkör meta/csp.yml fájljának olvasása…",
   "csp.progress": "CSP: {total} szerepkörből {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} kivétel az alapértelmezett szabályzat alól, {roles} szerepkör deklarálta.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} kivétel az alapértelmezett szabályzat alól, {roles} szerepkör deklarálta."
   },
   "todos.column.kind": "Jelölő",
@@ -43,7 +47,11 @@
   "todos.failed": "A tükör nem válaszolt: {message}",
   "todos.capped": "Csak az elsők szerepelnek a listán.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} nyitott elem {files} fájlban.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} nyitott elem {files} fájlban."
   },
   "updates.column.state": "Állapot",
@@ -61,7 +69,11 @@
   "updates.failed": "A tükör nem válaszolt: {message}",
   "updates.asked": "Lekérdezve: {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} rögzített lemezképből {n} rendelkezik saját formájú újabb címkével.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} rögzített lemezképből {n} rendelkezik saját formájú újabb címkével."
   },
   "panel.filter": "Szűrő",
@@ -147,7 +159,11 @@
   "status.scanning": "Szerepkörök beolvasása ...",
   "status.scanningAt": "Szerepkörök beolvasása ({date}) ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} szerepkör metaadatainak betöltése ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} szerepkör metaadatainak betöltése ..."
   },
   "status.loadingProgress": "Metaadatok betöltése {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Nincs helyi tükör, így nincs honnan commitokat olvasni.",
   "commits.noSource": "Nincs kijelölt forrás. Válassz egy ágat lent a források menüben.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commit {n} hivatkozásban.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commit {n} hivatkozásban."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commit {n} hivatkozásban, {rows} sorból összevonva, mert a hivatkozások előzményei közösek.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commit {n} hivatkozásban, {rows} sorból összevonva, mert a hivatkozások előzményei közösek."
   },
   "commits.column.date": "Dátum",
@@ -185,18 +209,30 @@
   "feed.noSource": "Nincs kijelölt forrás. Válassz egy tárolót lent a források menüben.",
   "feed.noMirror": "Nincs helyi tükör, így nincs forráslista, amelyből olvasni lehetne.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{total} közül {inside} ebben az ablakban, {n} tárolóban.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{total} közül {inside} ebben az ablakban, {n} tárolóban."
   },
   "feed.failed": "A GitHub válasza: {status}.",
   "feed.anError": "hibával",
   "loader.loading": "Betöltés …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Következő frissítés {n} másodperc múlva",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Következő frissítés {n} másodperc múlva"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Az utolsó frissítés kimaradt a GitHub-keret kímélése érdekében; következő próbálkozás {n} másodperc múlva",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Az utolsó frissítés kimaradt a GitHub-keret kímélése érdekében; következő próbálkozás {n} másodperc múlva"
   },
   "loader.menu.hint": "jobb klikk az újratöltési beállításokhoz",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Minden futtatás, most",
   "loader.menu.interval": "Automatikus újrakérdezés",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "{n} másodpercenként",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} másodpercenként"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "{n} percenként",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} percenként"
   },
   "loader.menu.off": "soha",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Az oldal újratöltése",
   "loader.overview.title": "Betöltés",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} folyamatban",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} folyamatban"
   },
   "loader.overview.none": "Még semmi sem töltődött be.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Ág",
   "feed.filter.clear": "Szűrők törlése",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "A szűrők után {n} maradt.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "A szűrők után {n} maradt."
   },
   "security.source.advisories": "Biztonsági közlemények",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "figyelmeztetés",
   "warnings.level.notice": "megjegyzés",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} futtatásban: {failure} hiba, {warning} figyelmeztetés, {notice} megjegyzés.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} futtatásban: {failure} hiba, {warning} figyelmeztetés, {notice} megjegyzés."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} feladatból {done} beolvasva.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} feladatból {done} beolvasva."
   },
   "warnings.noRun": "A kipipált ágak egyikének sincs munkafolyamat-futtatása.",
@@ -294,7 +354,11 @@
   "security.state.refused": "nincs hozzáférés",
   "security.state.failed": "sikertelen",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} nyitott találat {n} tárolóban. Ez a jelenlegi állapot, ezért az időablak nem vonatkozik rá.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} nyitott találat {n} tárolóban. Ez a jelenlegi állapot, ezért az időablak nem vonatkozik rá."
   },
   "security.withheld": "Ez a szerver nem kölcsönzi a tokenjét a Dependabot-, kódvizsgálati és titokvizsgálati riasztásokhoz, mert minden látogató látná őket; ehelyett minden szám a GitHubra mutat. Egy privát példány beállíthatja ezt: {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "A GitHub erre az órára kifogyott a kérésekből, ezért nem rajzolhatók ágvonalak. A fenti fork-hálózat teljes. Adj meg egy tokent a szűrőpanelen, vagy kapcsold ki az ágvonalakat a megjelenés panelen, hogy a keretet csak a hálózatra fordítsd.",
   "fork.refusedOther": "A GitHub {status} választ adott a commitelőzményekre, ezért nem rajzolhatók ágvonalak. A fenti fork-hálózat teljes.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} címkéből {placed} elhelyezve.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} címkéből {placed} elhelyezve."
   },
   "fork.tagsOrphaned": "Egy címkének nincs dátuma, így a többi egyenként egy-egy kérésbe kerülne, amelyre az óra maradék kerete nem fordítódik.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Nyiss meg egy tárolót a commitsávok és összevonások megrajzolásához; a tengely ekkor erre az előzményre szűkül.",
   "forks.reading": "{repo} olvasása …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo}: {n} közvetlen fork.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo}: {n} közvetlen fork."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Közülük {n} tovább van forkolva; nyisd meg a mélyebb bejáráshoz.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Közülük {n} tovább van forkolva; nyiss meg egyet a mélyebb bejáráshoz."
   },
   "forks.leaves": "egyiküket sem forkolták tovább, így ez a teljes hálózat.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Növekvő rendezés",
   "matrix.sortDesc": "Csökkenő rendezés",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Kibontás {n} gyakori oszlopra",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Kibontás {n} gyakori oszlopra"
   },
   "matrix.unfoldAll": "Mind a(z) {n} kibontása ({rare} ritka)",
@@ -367,24 +447,44 @@
   "matrix.constant": "állandó",
   "matrix.constantTitle": "Itt minden szerepkörnek ugyanaz az értéke",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} sor",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} sor"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} sorból {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} sorból {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} oszlopból {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} oszlopból {n}."
   },
   "matrix.noteHelp": "Kattints egy fejlécre a rendezéshez, Shift+kattintással több szempont szerint rendezhetsz; húzd az áthelyezéshez, húzd a szélét a szélesítéshez; kattints egy értékre a teljes szövegéért, kattints egy szerepkörre a kártyája rögzítéséhez.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} kibontása {n} gyakori kulcsára",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} kibontása {n} gyakori kulcsára"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} sorból {filled} tartalmaz értéket",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} sorból {filled} tartalmaz értéket"
   },
   "matrix.columnMenu": "Oszlopmenü",
@@ -427,15 +527,27 @@
   "resources.title": "Erőforrások",
   "resources.toggleTitle": "A mem, a tárhely és a pids a szolgáltatásokra összegezve, a cpu a maximum. Kattints a szolgáltatásonkénti bontáshoz.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} szolgáltatás",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} szolgáltatás"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} szerepkör {n} változata. Egy kötés csak ott számít, ahol a változat engedélyezi, így egy sor azt mutatja, amit az adott változat telepít.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} szerepkör {n} változata. Egy kötés csak ott számít, ahol a változat engedélyezi, így egy sor azt mutatja, amit az adott változat telepít."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} kötés {roles} szerepkör között.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} kötés {roles} szerepkör között."
   },
   "bond.title": "Kötésmátrix",
@@ -465,11 +577,19 @@
   "tests.code.run": "futtatás",
   "tests.code.reading": "A készlet beolvasása…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fájl {cases} esettel.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fájl {cases} esettel."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "A(z) {run} futtatás közülük {n} esetében adott jelentést.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "A(z) {run} futtatás közülük {n} esetében adott jelentést."
   },
   "tests.code.noCases": "Ebben a fájlban nem található eset.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "talán ebben a változatban",
   "tests.note.noSort": "Nincs INFINITO_DISCOVERY_SORT: csatold a core checkout default.env fájlját (INFINITO_ENV_FILE) a telepítési sorrend szerinti rendezéshez.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "A CI-sorrend itt {n} felfedezett sorból származik, az INFINITO_DISCOVERY_SORT alapján. Egyezéskor a szerepkörnév dönt: a specifikáció utolsó kulcsa egy nonce, amelyet a core futtatásonként sorsol, és amelyet semmi sem tud reprodukálni.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "A CI-sorrend itt {n} felfedezett sorból származik, az INFINITO_DISCOVERY_SORT alapján. Egyezéskor a szerepkörnév dönt: a specifikáció utolsó kulcsa egy nonce, amelyet a core futtatásonként sorsol, és amelyet semmi sem tud reprodukálni."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "A(z) {gate} kapuval jelölt {n} sor látható.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "A(z) {gate} kapuval jelölt {n} sor látható."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-futtatás {roles} szerepkörön. Egy sor a szerepkör files/test/test.sh fájljának egy futtatása, miután az adott változat települt. A CLI-tesztek nem deklarálnak <NAME>_SERVICE_ENABLED jelzőket, így egyetlen szolgáltatás sem kapcsolja ki őket; az env oszlop azt sorolja fel, amit a szerepkör ténylegesen deklarál.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-futtatás {roles} szerepkörön. Egy sor a szerepkör files/test/test.sh fájljának egy futtatása, miután az adott változat települt. A CLI-tesztek nem deklarálnak <NAME>_SERVICE_ENABLED jelzőket, így egyetlen szolgáltatás sem kapcsolja ki őket; az env oszlop azt sorolja fel, amit a szerepkör ténylegesen deklarál."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} tesztfuttatás {roles} szerepkörön. {runs} fut. {never} sosem fut, mert egy kapu minden változatban ki van kapcsolva, {skipped} csak a saját változatában marad ki. {always} sosem biztos, mert egyik változat sem dönti el a kapuját, {unknown} csak a saját változatában nyitott. Egy sor egy teszt egy változatban.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} tesztfuttatás {roles} szerepkörön. {runs} fut. {never} sosem fut, mert egy kapu minden változatban ki van kapcsolva, {skipped} csak a saját változatában marad ki. {always} sosem biztos, mert egyik változat sem dönti el a kapuját, {unknown} csak a saját változatában nyitott. Egy sor egy teszt egy változatban."
   },
   "tests.card.skip": "Kihagyási kapuk",
@@ -518,7 +654,11 @@
   "tests.run.none": "nincs futtatás",
   "tests.run.failed": "Nem sikerült beolvasni a futtatásokat: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "A(z) #{number} futtatásban {n} sorból {ran} futott le; a többi halványítva van.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "A(z) #{number} futtatásban {n} sorból {ran} futott le; a többi halványítva van."
   },
   "tests.run.absent": "nincs ebben a futtatásban",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Megnyitás új lapon",
   "filter.all": "mind",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after folyam: {n} szerepkör, {edges} sorrendi él",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after folyam: {n} szerepkör, {edges} sorrendi él"
   },
   "views.missing": "{files} nem létezik a választott dátumon. Ez a nézet belőle olvas, így a munkapéldányt mutatná, nem azt az állapotot.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Tesztek · {view}",
   "range.all": "mind",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fájl hiányzik",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fájl hiányzik"
   },
   "range.missingTitle": "{date} a jelenlegi sémánál régebbi: ott {files} hiányzik. Az ebből olvasó nézetek szürkék, mert különben a munkapéldányt mutatnák egy régi dátum alatt."

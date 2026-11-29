@@ -28,7 +28,11 @@
   "csp.reading": "Lêst de meta/csp.yml fan elke rol…",
   "csp.progress": "CSP: {done} fan {total} rollen",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} útsûndering op it standertbelied, oanjûn troch {roles} rollen.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} útsûnderings op it standertbelied, oanjûn troch {roles} rollen."
   },
   "todos.column.kind": "Marker",
@@ -43,7 +47,11 @@
   "todos.failed": "De spegel joech gjin antwurd: {message}",
   "todos.capped": "Allinnich de earsten dêrfan wurde neamd.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} iepen item yn {files} triemmen.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} iepen items yn {files} triemmen."
   },
   "updates.column.state": "Status",
@@ -61,7 +69,11 @@
   "updates.failed": "De spegel joech gjin antwurd: {message}",
   "updates.asked": "Frege op {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} fan {total} fêstsette ôfbyldings hat in nijere tag fan syn eigen foarm.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} fan {total} fêstsette ôfbyldings hawwe in nijere tag fan har eigen foarm."
   },
   "panel.filter": "Filter",
@@ -147,7 +159,11 @@
   "status.scanning": "Rollen scanne ...",
   "status.scanningAt": "Rollen scanne op {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Meta fan {n} rol lade ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Meta fan {n} rollen lade ..."
   },
   "status.loadingProgress": "Meta lade {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Gjin lokale spegel, dus der is neat om commits út te lêzen.",
   "commits.noSource": "Gjin boarne oanfinkt. Kies in tûke yn it boarnemenu hjirûnder.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commits oer {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commits oer {n} refs."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commits oer {n} ref, gearfoege út {rows} rigen omdat de refs skiednis diele.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commits oer {n} refs, gearfoege út {rows} rigen omdat de refs skiednis diele."
   },
   "commits.column.date": "Datum",
@@ -185,18 +209,30 @@
   "feed.noSource": "Gjin boarne oanfinkt. Kies in repository yn it boarnemenu hjirûnder.",
   "feed.noMirror": "Gjin lokale spegel, dus der is gjin boarnelist om út te lêzen.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} fan {total} yn dit finster, oer {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} fan {total} yn dit finster, oer {n} repositories."
   },
   "feed.failed": "GitHub antwurde {status}.",
   "feed.anError": "mei in flater",
   "loader.loading": "Lade …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Folgjende fernijing oer {n} sekonde",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Folgjende fernijing oer {n} sekonden"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "De lêste fernijing is oerslein om it GitHub-kwotum te sparjen; folgjende besykjen oer {n} sekonde",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "De lêste fernijing is oerslein om it GitHub-kwotum te sparjen; folgjende besykjen oer {n} sekonden"
   },
   "loader.menu.hint": "rjochtsklik foar opsjes foar opnij laden",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Alle runs, no",
   "loader.menu.interval": "Automatysk opnij freegje",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "elke {n} sekonde",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "elke {n} sekonden"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "elke {n} minút",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "elke {n} minuten"
   },
   "loader.menu.off": "nea",
@@ -218,7 +262,11 @@
   "loader.menu.page": "De side opnij lade",
   "loader.overview.title": "Lade",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} dwaande",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} dwaande"
   },
   "loader.overview.none": "Der is noch neat laden.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Tûke",
   "feed.filter.clear": "Filters wiskje",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} bliuwt oer nei de filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} bliuwe oer nei de filters."
   },
   "security.source.advisories": "Advyzen",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "warskôging",
   "warnings.level.notice": "melding",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Oer {n} run: {failure} flaters, {warning} warskôgings, {notice} meldingen.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Oer {n} runs: {failure} flaters, {warning} warskôgings, {notice} meldingen."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} fan {n} job lêzen.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} fan {n} jobs lêzen."
   },
   "warnings.noRun": "Gjin fan de oanfinkte tûken hat in workflow-run.",
@@ -294,7 +354,11 @@
   "security.state.refused": "gjin tagong",
   "security.state.failed": "mislearre",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} iepen fynsten yn {n} repository. It is de hjoeddeiske tastân, dus it tiidsfinster jildt net.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} iepen fynsten yn {n} repositories. It is de hjoeddeiske tastân, dus it tiidsfinster jildt net."
   },
   "security.withheld": "Dizze tsjinner lient syn token net út foar Dependabot-, koadescan- en geheimscanwarskôgingen, omdat elke besiker se sjen soe; elk tal keppelet ynstee nei GitHub. In privee ynstânsje kin {flag} ynstelle.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub hat foar dizze oere gjin fersiken mear, dus der koene gjin tûkelinen tekene wurde. It forknetwurk hjirboppe is folslein. Foegje in token ta yn it filterpaniel, of set de tûkelinen út yn it uterlikpaniel om it budzjet allinnich oan it netwurk te besteegjen.",
   "fork.refusedOther": "GitHub antwurde {status} foar de commitskiednissen, dus der koene gjin tûkelinen tekene wurde. It forknetwurk hjirboppe is folslein.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} fan {n} tag pleatst.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} fan {n} tags pleatst."
   },
   "fork.tagsOrphaned": "In tag draacht gjin datum, dus de rest soe elk in fersyk kostje dêr't it oerbleaune oerekwotum net oan bestege wurdt.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Iepenje in repository om syn commitbanen en gearfoegingen te tekenjen; de as wurdt dan smeller ta dy skiednis.",
   "forks.reading": "{repo} lêze …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} direkte fork fan {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} direkte forks fan {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} dêrfan is wer forke; iepenje him om djipper te gean.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} dêrfan binne wer forke; iepenje der ien om djipper te gean."
   },
   "forks.leaves": "gjinien dêrfan is wer forke, dus dit is it hiele netwurk.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Oprinnend sortearje",
   "matrix.sortDesc": "Ôfrinnend sortearje",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Útklappe yn {n} gewoane kolom",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Útklappe yn {n} gewoane kolommen"
   },
   "matrix.unfoldAll": "Alle {n} útklappe ({rare} seldsum)",
@@ -367,24 +447,44 @@
   "matrix.constant": "konstant",
   "matrix.constantTitle": "Elke rol hat hjir deselde wearde",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rige",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} rigen"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} fan {total} rigen",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} fan {total} rigen"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} fan {all} kolommen.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} fan {all} kolommen."
   },
   "matrix.noteHelp": "Klik op in kop om te sortearjen, shift-klik om op mear as ien te sortearjen; sleep him om him te ferpleatsen, sleep syn râne om him breder te meitsjen; klik op in wearde om alles te lêzen, klik op in rol om syn kaart fêst te setten.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} útklappe yn syn {n} gewoane kaai",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} útklappe yn syn {n} gewoane kaaien"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} fan {n} rige hat in wearde",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} fan {n} rigen hawwe in wearde"
   },
   "matrix.columnMenu": "Kolommenu",
@@ -427,15 +527,27 @@
   "resources.title": "Helpboarnen",
   "resources.toggleTitle": "ûnthâld, opslach en pids wurde oer de tsjinsten optsjinne, cpu is it maksimum. Klik om se per tsjinst út te splitsen.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} tsjinst",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} tsjinsten"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} fariant fan {roles} rollen. In bân telt allinnich dêr't de fariant him ynskeakelt, dus in rige lit sjen wat dy fariant útrolt.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} farianten fan {roles} rollen. In bân telt allinnich dêr't de fariant him ynskeakelt, dus in rige lit sjen wat dy fariant útrolt."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} bân oer {roles} rollen.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} bannen oer {roles} rollen."
   },
   "bond.title": "Bânmatriks",
@@ -465,11 +577,19 @@
   "tests.code.run": "run",
   "tests.code.reading": "De suite wurdt lêzen…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} bestân mei {cases} gefallen.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} bestannen mei {cases} gefallen."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Run {run} rapportearre oer {n} dêrfan.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Run {run} rapportearre oer {n} dêrfan."
   },
   "tests.code.noCases": "Yn dit bestân is gjin gefal fûn.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "miskien yn dizze fariant",
   "tests.note.noSort": "Gjin INFINITO_DISCOVERY_SORT: keppelje de default.env fan de core-checkout (INFINITO_ENV_FILE) om op de útrolfolchoarder te sortearjen.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI-folchoarder hjir ôflaat út {n} ûntdekte rige, neffens INFINITO_DISCOVERY_SORT. By gelikensteand falt it werom op de rolnamme: de lêste kaai fan dy spesifikaasje is in nonce dy't core by elke run lûkt, en dy't neat reprodusearje kin.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI-folchoarder hjir ôflaat út {n} ûntdekte rigen, neffens INFINITO_DISCOVERY_SORT. By gelikensteand falt it werom op de rolnamme: de lêste kaai fan dy spesifikaasje is in nonce dy't core by elke run lûkt, en dy't neat reprodusearje kin."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "De {n} rige mei poarte {gate} wurdt toand.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "De {n} rigen mei poarte {gate} wurde toand."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-run oer {roles} rollen. Ien rige is ien run fan files/test/test.sh fan de rol neidat dy fariant útrold is. CLI-tests ferklearje gjin <NAME>_SERVICE_ENABLED-flaggen, dus gjin tsjinst skeakelet se út; de env-kolom listet wat de rol wol ferklearret.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-runs oer {roles} rollen. Ien rige is ien run fan files/test/test.sh fan de rol neidat dy fariant útrold is. CLI-tests ferklearje gjin <NAME>_SERVICE_ENABLED-flaggen, dus gjin tsjinst skeakelet se út; de env-kolom listet wat de rol wol ferklearret."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} testrun oer {roles} rollen. {runs} rinne. {never} rinne nea om't in poarte yn elke fariant út stiet, {skipped} wurde allinnich yn harren eigen fariant oerslein. {always} binne nea wis om't gjin fariant harren poarte beslút, {unknown} binne allinnich yn harren eigen fariant iepen. In rige is ien test yn ien fariant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} testruns oer {roles} rollen. {runs} rinne. {never} rinne nea om't in poarte yn elke fariant út stiet, {skipped} wurde allinnich yn harren eigen fariant oerslein. {always} binne nea wis om't gjin fariant harren poarte beslút, {unknown} binne allinnich yn harren eigen fariant iepen. In rige is ien test yn ien fariant."
   },
   "tests.card.skip": "Oerslaanpoarten",
@@ -518,7 +654,11 @@
   "tests.run.none": "gjin run",
   "tests.run.failed": "Koe de runs net lêze: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} fan {n} rige rûn yn run #{number}; de oaren binne dimmer makke.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} fan {n} rigen rûnen yn run #{number}; de oaren binne dimmer makke."
   },
   "tests.run.absent": "net yn dizze run",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Iepenje yn in nij ljepblêd",
   "filter.all": "alle",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after-stream: {n} rol, {edges} folchoarderrânen",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after-stream: {n} rollen, {edges} folchoarderrânen"
   },
   "views.missing": "{files} bestiet net op de keazen datum. Dizze werjefte lêst dêrút, dus hy soe de wurkkopy sjen litte ynstee fan dy steat.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Tests · {view}",
   "range.all": "alle",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} bestân ûntbrekt",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} bestannen ûntbrekke"
   },
   "range.missingTitle": "{date} is âlder as it hjoeddeiske skema: {files} ûntbrekt dêr. De werjeften dy't dêrút lêze binne griis makke, om't se oars de wurkkopy ûnder in âlde datum sjen litte soene."

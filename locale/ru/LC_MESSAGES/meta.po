@@ -1,0 +1,3391 @@
+# Russian translations for infinito-nexus.
+# Copyright (C) 2026 Kevin Veen-Birkenbach
+# This file is distributed under the licence of the repository that holds it.
+# Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>, 2026.
+# https://infinito.nexus
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: infinito-nexus VERSION\n"
+"Report-Msgid-Bugs-To: contact@infinito.nexus\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Language: ru\n"
+"Language-Team: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+# translated-by: unnamed
+msgctxt "meta:security.refused"
+msgid "\"no access\" means no token, a token without read permission for that alert type, or the feature is off for that repository."
+msgstr "«нет доступа» означает: нет токена, у токена нет права на чтение этого типа оповещений или функция отключена для этого репозитория."
+
+# translated-by: unnamed
+msgctxt "meta:token.classic"
+msgid "A classic token works as well: create one with no scope ticked at all. An empty scope still reads public data at the authenticated rate."
+msgstr "Классический токен тоже подойдёт: создайте его без отмеченных областей. Пустая область всё равно читает публичные данные с лимитом для аутентифицированных."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.capped"
+msgid "A source showing {n} findings may hold more; GitHub lists the rest."
+msgstr "Источник, показывающий находок: {n}, может содержать больше; остальные перечислены на GitHub."
+
+# translated-by: unnamed
+msgctxt "meta:fork.tagsOrphaned"
+msgid "A tag carries no date, so the rest would each cost a request that the hour's remaining quota is not spent on."
+msgstr "У тега нет даты, поэтому каждый из остальных стоил бы запроса, на который оставшаяся часовая квота не тратится."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#one"
+msgid "Across {n} run: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "За {n} запуск: {failure} ошибок, {warning} предупреждений, {notice} примечаний."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#few"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "За {n} запуска: {failure} ошибок, {warning} предупреждений, {notice} примечаний."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#many"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "За {n} запусков: {failure} ошибок, {warning} предупреждений, {notice} примечаний."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#other"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "За {n} запуска: {failure} ошибок, {warning} предупреждений, {notice} примечаний."
+
+#, python-brace-format
+msgctxt "meta:warnings.note#two"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.note#zero"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:view.actions"
+msgid "Actions"
+msgstr "Действия"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.label"
+msgid "Actions run"
+msgstr "Запуск Действий"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.addColumn"
+msgid "Add a column …"
+msgstr "Добавить столбец …"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexityTitle"
+msgid "Adds the complexity columns and orders the rows heaviest first."
+msgstr "Добавляет столбцы сложности и ставит самые тяжёлые строки первыми."
+
+# translated-by: unnamed
+msgctxt "meta:security.source.advisories"
+msgid "Advisories"
+msgstr "Рекомендации"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.alert"
+msgid "Alert"
+msgstr "Оповещение"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependencies"
+msgid "Application Dependencies"
+msgstr "Зависимости приложений"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependents"
+msgid "Application Dependents"
+msgstr "Зависимые приложения"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifact"
+msgid "Artifact {name}"
+msgstr "Артефакт {name}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifacts"
+msgid "Artifacts of run #{number}: {done} of {total}"
+msgstr "Артефакты запуска #{number}: {done} из {total}"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.interval"
+msgid "Ask again automatically"
+msgstr "Запрашивать снова автоматически"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.asked"
+msgid "Asked at {date}."
+msgstr "Запрошено {date}."
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.everything"
+msgid "Asking GitHub for every run"
+msgstr "Запрос к GitHub: все запуски"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.changes"
+msgid "Asking GitHub what changed"
+msgstr "Запрос к GitHub: что изменилось"
+
+# translated-by: unnamed
+msgctxt "meta:feed.asking"
+msgid "Asking GitHub …"
+msgstr "Запрос к GitHub …"
+
+# translated-by: unnamed
+msgctxt "meta:updates.reading"
+msgid "Asking every registry what it has newer…"
+msgstr "Спрашиваем каждый реестр, что у него есть новее…"
+
+# translated-by: unnamed
+msgctxt "meta:card.author"
+msgid "Author"
+msgstr "Автор"
+
+# translated-by: unnamed
+msgctxt "meta:filter.author"
+msgid "Author"
+msgstr "Автор"
+
+# translated-by: unnamed
+msgctxt "meta:design.languageAuto"
+msgid "Automatic (browser)"
+msgstr "Автоматически (браузер)"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axis"
+msgid "Axis: {from} to {to}"
+msgstr "Ось: от {from} до {to}"
+
+# translated-by: unnamed
+msgctxt "meta:design.opacity"
+msgid "Background transparency"
+msgstr "Прозрачность фона"
+
+# translated-by: unnamed
+msgctxt "meta:view.bond"
+msgid "Bond"
+msgstr "Связи"
+
+# translated-by: unnamed
+msgctxt "meta:bond.title"
+msgid "Bond matrix"
+msgstr "Матрица связей"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.branch"
+msgid "Branch"
+msgstr "Ветка"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.branch"
+msgid "Branch gates"
+msgstr "Условия ветвления"
+
+# translated-by: unnamed
+msgctxt "meta:design.branches"
+msgid "Branch lines in the fork plot"
+msgstr "Линии веток на графике форков"
+
+msgctxt "meta:tests.axis.ci"
+msgid "CI"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:view.warnings"
+msgid "CI Warnings"
+msgstr "CI Предупреждения"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.ci"
+msgid "CI chunk order"
+msgstr "порядок блоков CI"
+
+# translated-by: unnamed
+msgctxt "meta:tests.undeployed"
+msgid "CI discovery does not deploy this role and variant"
+msgstr "Обнаружение CI не развёртывает эту роль и вариант"
+
+msgctxt "meta:tests.ci.state.excluded"
+msgid "CI discovery leaves the role out"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#one"
+msgid "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Порядок CI выведен здесь из {n} найденной строки по INFINITO_DISCOVERY_SORT. При равенстве решает имя роли: последний ключ этой спецификации — nonce, который core выбирает на каждый запуск и который невозможно воспроизвести."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#few"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Порядок CI выведен здесь из {n} найденных строк по INFINITO_DISCOVERY_SORT. При равенстве решает имя роли: последний ключ этой спецификации — nonce, который core выбирает на каждый запуск и который невозможно воспроизвести."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#many"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Порядок CI выведен здесь из {n} найденных строк по INFINITO_DISCOVERY_SORT. При равенстве решает имя роли: последний ключ этой спецификации — nonce, который core выбирает на каждый запуск и который невозможно воспроизвести."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#other"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "Порядок CI выведен здесь из {n} найденной строки по INFINITO_DISCOVERY_SORT. При равенстве решает имя роли: последний ключ этой спецификации — nonce, который core выбирает на каждый запуск и который невозможно воспроизвести."
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#two"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#zero"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.rank"
+msgid "CI rank"
+msgstr "Ранг CI"
+
+msgctxt "meta:tests.card.ci"
+msgid "CI rows"
+msgstr ""
+
+msgctxt "meta:tests.ci.pick.branch"
+msgid "CI snapshot"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#one"
+msgid "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#few"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#many"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#other"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#two"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#zero"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.progress"
+msgid "CSP: {done} of {total} roles"
+msgstr "CSP: {done} из {total} ролей"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.clear"
+msgid "Clear the filters"
+msgstr "Сбросить фильтры"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.noteHelp"
+msgid "Click a heading to sort, shift-click to sort by more than one; drag it to move it, drag its edge to widen it; click a value to read all of it, click a role to pin its card."
+msgstr "Щёлкните заголовок для сортировки, Shift+щелчок для сортировки по нескольким; перетащите его, чтобы переместить, перетащите край, чтобы расширить; щёлкните значение, чтобы прочесть его целиком, щёлкните роль, чтобы закрепить её карточку."
+
+# translated-by: unnamed
+msgctxt "meta:forks.lazy"
+msgid "Click a repository to show its branches beneath it on the same time axis."
+msgstr "Щёлкните репозиторий, чтобы показать его ветки под ним на той же оси времени."
+
+# translated-by: unnamed
+msgctxt "meta:card.close"
+msgid "Close"
+msgstr "Закрыть"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.codeScanning"
+msgid "Code scanning"
+msgstr "Сканирование кода"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.columnMenu"
+msgid "Column menu"
+msgstr "Меню столбца"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.columnsButton"
+msgid "Columns {shown}/{all} ▾"
+msgstr "Столбцы {shown}/{all} ▾"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.comfort"
+msgid "Comfort"
+msgstr "Просторно"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.commit"
+msgid "Commit"
+msgstr "Коммит"
+
+# translated-by: unnamed
+msgctxt "meta:view.commits"
+msgid "Commits"
+msgstr "Коммиты"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.compact"
+msgid "Compact"
+msgstr "Компактно"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexity"
+msgid "Complexity"
+msgstr "Сложность"
+
+# translated-by: unnamed
+msgctxt "meta:view.graph"
+msgid "Cosmos"
+msgstr "Космос"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.failed"
+msgid "Could not read the test suites: {message}"
+msgstr "Не удалось прочитать наборы тестов: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.createLink"
+msgid "Create a token"
+msgstr "Создать токен"
+
+# translated-by: unnamed
+msgctxt "meta:token.create"
+msgid "Create one"
+msgstr "Создать токен"
+
+# translated-by: unnamed
+msgctxt "meta:filter.data"
+msgid "Data"
+msgstr "Данные"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.date"
+msgid "Date"
+msgstr "Дата"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeDay"
+msgid "Day"
+msgstr "День"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.default"
+msgid "Default"
+msgstr "По умолчанию"
+
+msgctxt "meta:security.source.dependabot"
+msgid "Dependabot"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:filter.mode"
+msgid "Deploy mode"
+msgstr "Режим развёртывания"
+
+# translated-by: unnamed
+msgctxt "meta:panel.design"
+msgid "Design"
+msgstr "Оформление"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.directive"
+msgid "Directive"
+msgstr "Директива"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.csvTitle"
+msgid "Download the rows and columns shown, in their order"
+msgstr "Скачать показанные строки и столбцы в их порядке"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.loadingArtifact"
+msgid "Downloading the artifact …"
+msgstr "Загрузка артефакта …"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.dragToWiden"
+msgid "Drag to widen"
+msgstr "Перетащите, чтобы расширить"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.view"
+msgid "Drawing {view}"
+msgstr "Отрисовка: {view}"
+
+# translated-by: unnamed
+msgctxt "meta:forks.forget"
+msgid "Drop the cache and the token"
+msgstr "Удалить кэш и токен"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.duration"
+msgid "Duration"
+msgstr "Длительность"
+
+# translated-by: unnamed
+msgctxt "meta:edges.title"
+msgid "Edges"
+msgstr "Рёбра"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.ended"
+msgid "Ended"
+msgstr "Завершено"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.flags"
+msgid "Env flags"
+msgstr "Флаги env"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.event"
+msgid "Event"
+msgstr "Событие"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constantTitle"
+msgid "Every role carries the same value here"
+msgstr "У каждой роли здесь одно и то же значение"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.all"
+msgid "Every run, now"
+msgstr "Все запуски, сейчас"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.kind"
+msgid "Exception"
+msgstr "Исключение"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.external"
+msgid "External"
+msgstr "Внешние"
+
+# translated-by: unnamed
+msgctxt "meta:panel.filter"
+msgid "Filter"
+msgstr "Фильтр"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.filterColumns"
+msgid "Filter columns …"
+msgstr "Фильтр столбцов …"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.foldInto"
+msgid "Fold into {parent}"
+msgstr "Свернуть в {parent}"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeSystem"
+msgid "Follow the system"
+msgstr "Как в системе"
+
+# translated-by: unnamed
+msgctxt "meta:design.font"
+msgid "Font"
+msgstr "Шрифт"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSize"
+msgid "Font size"
+msgstr "Размер шрифта"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.cache"
+msgid "Forget the cached GitHub answers"
+msgstr "Забыть кэшированные ответы GitHub"
+
+# translated-by: unnamed
+msgctxt "meta:design.tagsHelp"
+msgid "Free from the local mirror. Without it a tag carries no date, so each one outside the fetched commits costs its own request."
+msgstr "Бесплатно из локального зеркала. Без него у тега нет даты, поэтому каждый тег вне загруженных коммитов стоит отдельного запроса."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.galaxy"
+msgid "Galaxy"
+msgstr "Галактика"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gate"
+msgid "Gate"
+msgstr "Условие"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.step5"
+msgid "Generate, then copy the {token} value. GitHub shows it exactly once."
+msgstr "Сгенерируйте, затем скопируйте значение {token}. GitHub показывает его ровно один раз."
+
+# translated-by: unnamed
+msgctxt "meta:view.alerts"
+msgid "GitHub Alerts"
+msgstr "GitHub Оповещения"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refusedOther"
+msgid "GitHub answered {status} for the commit histories, so no branch lines could be drawn. The fork network above is complete."
+msgstr "GitHub ответил {status} на запрос истории коммитов, поэтому линии веток нарисовать не удалось. Сеть форков выше полна."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.failed"
+msgid "GitHub answered {status}."
+msgstr "GitHub ответил {status}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.answered"
+msgid "GitHub answered {status}: {message}"
+msgstr "GitHub ответил {status}: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.intro"
+msgid "GitHub answers 60 requests an hour to an address that sends no token. A full fork tree costs around 32, so the second visit runs dry. A token lifts the ceiling to 5000 an hour."
+msgstr "GitHub отвечает на 60 запросов в час с адреса, который не отправляет токен. Полное дерево форков стоит около 32, поэтому на втором визите лимит кончается. Токен поднимает потолок до 5000 в час."
+
+# translated-by: unnamed
+msgctxt "meta:fork.refusedExhausted"
+msgid "GitHub is out of requests for this hour, so no branch lines could be drawn. The fork network above is complete. Add a token in the filter panel, or turn the branch lines off in the design panel to spend the budget on the network alone."
+msgstr "У GitHub закончились запросы на этот час, поэтому линии веток нарисовать не удалось. Сеть форков выше полна. Добавьте токен на панели фильтра или отключите линии веток на панели оформления, чтобы тратить лимит только на сеть."
+
+# translated-by: unnamed
+msgctxt "meta:forks.exhausted"
+msgid "GitHub is out of requests for this hour. Add a token in the filter panel to raise the limit from 60 to 5000, or come back after the hour turns."
+msgstr "У GitHub закончились запросы на этот час. Добавьте токен на панели фильтра, чтобы поднять лимит с 60 до 5000, или вернитесь после смены часа."
+
+#, python-brace-format
+msgctxt "meta:loader.task.github"
+msgid "GitHub {path}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:card.homepage"
+msgid "Homepage"
+msgstr "Сайт"
+
+# translated-by: unnamed
+msgctxt "meta:range.from"
+msgid "How far back commits are pulled"
+msgstr "Как далеко в прошлое загружаются коммиты"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.image"
+msgid "Image"
+msgstr "Образ"
+
+msgctxt "meta:tests.card.coverage"
+msgid "In CI"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.failed"
+msgid "Initialization failed: {message}"
+msgstr "Ошибка инициализации: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.integration"
+msgid "Integration"
+msgstr "Интеграционные"
+
+# translated-by: unnamed
+msgctxt "meta:legend.internal"
+msgid "Internal"
+msgstr "Внутренний"
+
+# translated-by: unnamed
+msgctxt "meta:graph.interval"
+msgid "Interval"
+msgstr "Интервал"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.stays"
+msgid "It stays in this browser under the key {key} and travels only to {host}. It is never written into the address bar, so a link you share carries the view and not the credential. The button below the field erases it again together with the cache."
+msgstr "Он хранится в этом браузере под ключом {key} и отправляется только на {host}. Он никогда не записывается в адресную строку, поэтому ссылка, которой вы делитесь, несёт представление, а не учётные данные. Кнопка под полем снова удаляет его вместе с кэшем."
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.item"
+msgid "Item"
+msgstr "Элемент"
+
+# translated-by: unnamed
+msgctxt "meta:view.items"
+msgid "Items"
+msgstr "Элементы"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.itemsWith"
+msgid "Items · {view}"
+msgstr "Элементы · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.jsError"
+msgid "JS error: {message}"
+msgstr "Ошибка JS: {message}"
+
+msgctxt "meta:tests.language.javascript"
+msgid "JavaScript"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.job"
+msgid "Job"
+msgstr "Задача"
+
+# translated-by: unnamed
+msgctxt "meta:design.language"
+msgid "Language"
+msgstr "Язык"
+
+# translated-by: unnamed
+msgctxt "meta:legend.leaf"
+msgid "Leaf"
+msgstr "Лист"
+
+# translated-by: unnamed
+msgctxt "meta:token.step4"
+msgid "Leave every permission untouched. Public repository metadata needs none of them."
+msgstr "Не трогайте ни одно разрешение. Публичным метаданным репозитория ни одно из них не нужно."
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.level"
+msgid "Level"
+msgstr "Уровень"
+
+# translated-by: unnamed
+msgctxt "meta:card.license"
+msgid "License"
+msgstr "Лицензия"
+
+# translated-by: unnamed
+msgctxt "meta:filter.lifecycle"
+msgid "Lifecycle"
+msgstr "Жизненный цикл"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.retry"
+msgid "Load again"
+msgstr "Загрузить снова"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.title"
+msgid "Loading"
+msgstr "Загрузка"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#one"
+msgid "Loading meta of {n} role ..."
+msgstr "Загрузка метаданных {n} роли ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#few"
+msgid "Loading meta of {n} roles ..."
+msgstr "Загрузка метаданных {n} ролей ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#many"
+msgid "Loading meta of {n} roles ..."
+msgstr "Загрузка метаданных {n} ролей ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#other"
+msgid "Loading meta of {n} roles ..."
+msgstr "Загрузка метаданных {n} роли ..."
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#two"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#zero"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingProgress"
+msgid "Loading meta {done}/{total} ..."
+msgstr "Загрузка метаданных {done}/{total} ..."
+
+# translated-by: unnamed
+msgctxt "meta:loader.loading"
+msgid "Loading …"
+msgstr "Загрузка …"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.kind"
+msgid "Marker"
+msgstr "Маркер"
+
+# translated-by: unnamed
+msgctxt "meta:view.matrix"
+msgid "Matrix"
+msgstr "Матрица"
+
+# translated-by: unnamed
+msgctxt "meta:design.matrixColumns"
+msgid "Matrix columns"
+msgstr "Столбцы матрицы"
+
+# translated-by: unnamed
+msgctxt "meta:card.maximize"
+msgid "Maximize"
+msgstr "Развернуть"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memLimit"
+msgid "Mem limit"
+msgstr "Лимит пам."
+
+# translated-by: unnamed
+msgctxt "meta:resources.memRes"
+msgid "Mem res."
+msgstr "Пам. рез."
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.message"
+msgid "Message"
+msgstr "Сообщение"
+
+# translated-by: unnamed
+msgctxt "meta:card.minimize"
+msgid "Minimize"
+msgstr "Свернуть"
+
+# translated-by: unnamed
+msgctxt "meta:card.modes"
+msgid "Modes"
+msgstr "Режимы"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontMono"
+msgid "Mono"
+msgstr "Моноширинный"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.network"
+msgid "Network"
+msgstr "Сеть"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.newer"
+msgid "Newer"
+msgstr "Новее"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.latest"
+msgid "Newest"
+msgstr "Новейший"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#one"
+msgid "Next refresh in {n} second"
+msgstr "Следующее обновление через {n} секунду"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#few"
+msgid "Next refresh in {n} seconds"
+msgstr "Следующее обновление через {n} секунды"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#many"
+msgid "Next refresh in {n} seconds"
+msgstr "Следующее обновление через {n} секунд"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#other"
+msgid "Next refresh in {n} seconds"
+msgstr "Следующее обновление через {n} секунды"
+
+#, python-brace-format
+msgctxt "meta:loader.next#two"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.next#zero"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:design.themeNight"
+msgid "Night"
+msgstr "Ночь"
+
+# translated-by: unnamed
+msgctxt "meta:tests.note.noSort"
+msgid "No INFINITO_DISCOVERY_SORT: mount the core checkout's default.env (INFINITO_ENV_FILE) to sort by the deploy order."
+msgstr "Нет INFINITO_DISCOVERY_SORT: смонтируйте default.env из checkout core (INFINITO_ENV_FILE), чтобы сортировать по порядку развёртывания."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refused404"
+msgid "No branch lines: {message}. A 404 here is either a branch that does not exist or a path the server proxy does not carry; the fork network above is complete either way."
+msgstr "Нет линий веток: {message}. 404 здесь означает либо несуществующую ветку, либо путь, который прокси сервера не пропускает; сеть форков выше в любом случае полна."
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.noCases"
+msgid "No case was found in this file."
+msgstr "В этом файле не найдено ни одного случая."
+
+# translated-by: unnamed
+msgctxt "meta:feed.noMirror"
+msgid "No local mirror, so there is no source list to read from."
+msgstr "Нет локального зеркала, поэтому списка источников нет."
+
+# translated-by: unnamed
+msgctxt "meta:commits.noMirror"
+msgid "No local mirror, so there is nothing to read commits from."
+msgstr "Нет локального зеркала, поэтому коммиты читать неоткуда."
+
+# translated-by: unnamed
+msgctxt "meta:commits.noSource"
+msgid "No source ticked. Pick a branch in the sources menu below."
+msgstr "Не отмечен ни один источник. Выберите ветку в меню источников ниже."
+
+# translated-by: unnamed
+msgctxt "meta:feed.noSource"
+msgid "No source ticked. Pick a repository in the sources menu below."
+msgstr "Не отмечен ни один источник. Выберите репозиторий в меню источников ниже."
+
+# translated-by: unnamed
+msgctxt "meta:warnings.noRun"
+msgid "None of the ticked branches has a workflow run."
+msgstr "Ни у одной из отмеченных веток нет запуска рабочего процесса."
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.none"
+msgid "Nothing has loaded yet."
+msgstr "Пока ничего не загружено."
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.older"
+msgid "Older"
+msgstr "Старше"
+
+# translated-by: unnamed
+msgctxt "meta:design.branchesHelp"
+msgid "One request per repository. Turn it off to spend the hourly budget on the fork network alone."
+msgstr "Один запрос на репозиторий. Отключите, чтобы тратить часовой лимит только на сеть форков."
+
+# translated-by: unnamed
+msgctxt "meta:todos.capped"
+msgid "Only the first of them are listed."
+msgstr "Перечислены только первые из них."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.changes"
+msgid "Only what changed, now"
+msgstr "Только то, что изменилось, сейчас"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.open"
+msgid "Open"
+msgstr "Открыть"
+
+# translated-by: unnamed
+msgctxt "meta:token.step1"
+msgid "Open Settings, Developer settings, Personal access tokens, Fine-grained tokens, then Generate new token."
+msgstr "Откройте Settings, Developer settings, Personal access tokens, Fine-grained tokens, затем Generate new token."
+
+# translated-by: unnamed
+msgctxt "meta:tests.viewer.open"
+msgid "Open in a new tab"
+msgstr "Открыть в новой вкладке"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.openFirst"
+msgid "Open the matrix once to list its columns."
+msgstr "Откройте матрицу один раз, чтобы увидеть её столбцы."
+
+# translated-by: unnamed
+msgctxt "meta:token.persist"
+msgid "Or persist it in .env"
+msgstr "Или сохраните его в .env"
+
+# translated-by: unnamed
+msgctxt "meta:tests.order"
+msgid "Order"
+msgstr "Порядок"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.overview"
+msgid "Overview"
+msgstr "Обзор"
+
+# translated-by: unnamed
+msgctxt "meta:resources.pids"
+msgid "PIDs"
+msgstr "PID"
+
+msgctxt "meta:feed.pulls.number"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:updates.column.pull"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:view.pulls"
+msgid "PR"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.page"
+msgid "Page {page} of {pages}"
+msgstr "Страница {page} из {pages}"
+
+# translated-by: unnamed
+msgctxt "meta:fork.parents"
+msgid "Parents"
+msgstr "Родители"
+
+# translated-by: unnamed
+msgctxt "meta:token.paste"
+msgid "Paste it into the field"
+msgstr "Вставьте его в поле"
+
+# translated-by: unnamed
+msgctxt "meta:legend.pending"
+msgid "Pending ⏳ (auto-expanding)"
+msgstr "Ожидание ⏳ (раскрывается автоматически)"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.performance"
+msgid "Performance"
+msgstr "Производительность"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.version"
+msgid "Pinned"
+msgstr "Закреплён"
+
+msgctxt "meta:tests.kind.playwright"
+msgid "Playwright"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.playwright"
+msgid "Playwright suite of this run"
+msgstr "Набор Playwright этого запуска"
+
+# translated-by: unnamed
+msgctxt "meta:card.provides"
+msgid "Provides"
+msgstr "Предоставляет"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.title"
+msgid "Pull requests"
+msgstr "Запросы на слияние"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.persistHow"
+msgid "Put the token into the {env} file of the server that hosts this page, beside {port}:"
+msgstr "Поместите токен в файл {env} сервера, на котором размещена эта страница, рядом с {port}:"
+
+msgctxt "meta:tests.language.python"
+msgid "Python"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:token.limitsLink"
+msgid "Rate limits"
+msgstr "Ограничения запросов"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenHelp"
+msgid "Read-only, public scope. Kept in this browser, never put in the URL."
+msgstr "Только чтение, публичная область. Хранится в этом браузере, никогда не попадает в URL."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.reading"
+msgid "Reading every meta/*.yml …"
+msgstr "Чтение всех meta/*.yml …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.reading"
+msgid "Reading every role’s meta/csp.yml…"
+msgstr "Читается meta/csp.yml каждой роли…"
+
+# translated-by: unnamed
+msgctxt "meta:tests.reading"
+msgid "Reading every role’s test suite…"
+msgstr "Чтение набора тестов каждой роли…"
+
+# translated-by: unnamed
+msgctxt "meta:commits.reading"
+msgid "Reading the mirror …"
+msgstr "Чтение зеркала …"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.boot"
+msgid "Reading the roles and their meta"
+msgstr "Чтение ролей и их метаданных"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.reading"
+msgid "Reading the suite…"
+msgstr "Чтение набора…"
+
+# translated-by: unnamed
+msgctxt "meta:todos.reading"
+msgid "Reading what the repository still owes itself…"
+msgstr "Читается, что репозиторий всё ещё должен самому себе…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.reading"
+msgid "Reading {repo} …"
+msgstr "Чтение {repo} …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.reason"
+msgid "Reason"
+msgstr "Причина"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.ref"
+msgid "Ref"
+msgstr "Ссылка"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.regression"
+msgid "Regression"
+msgstr "Регрессионные"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.title"
+msgid "Reload"
+msgstr "Перезагрузка"
+
+# translated-by: unnamed
+msgctxt "meta:graph.reload"
+msgid "Reload Graph"
+msgstr "Перезагрузить граф"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.page"
+msgid "Reload the page"
+msgstr "Перезагрузить страницу"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.remove"
+msgid "Remove this column"
+msgstr "Удалить этот столбец"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.report"
+msgid "Report"
+msgstr "Отчёт"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.repository"
+msgid "Repository"
+msgstr "Репозиторий"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.repository"
+msgid "Repository"
+msgstr "Репозиторий"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.repository"
+msgid "Repository"
+msgstr "Репозиторий"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repository"
+msgid "Repository"
+msgstr "Репозиторий"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.repository"
+msgid "Repository"
+msgstr "Репозиторий"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.repository"
+msgid "Repository"
+msgstr "Репозиторий"
+
+#, python-brace-format
+msgctxt "meta:token.step3"
+msgid "Repository access: {scope}."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:token.step2"
+msgid "Resource owner: your own account. Expiration: any date, the tree needs nothing long lived."
+msgstr "Resource owner: ваша собственная учётная запись. Expiration: любая дата, дереву не нужно ничего долговечного."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.ressources"
+msgid "Ressources"
+msgstr "Ресурсы"
+
+# translated-by: unnamed
+msgctxt "meta:resources.title"
+msgid "Ressources"
+msgstr "Ресурсы"
+
+# translated-by: unnamed
+msgctxt "meta:design.resources"
+msgid "Ressources in the role card"
+msgstr "Ресурсы в карточке роли"
+
+# translated-by: unnamed
+msgctxt "meta:card.restore"
+msgid "Restore"
+msgstr "Восстановить"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.result"
+msgid "Result"
+msgstr "Результат"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.role"
+msgid "Role"
+msgstr "Роль"
+
+# translated-by: unnamed
+msgctxt "meta:filter.role"
+msgid "Role"
+msgstr "Роль"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.role"
+msgid "Role"
+msgstr "Роль"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-deps"
+msgid "Role Dependencies"
+msgstr "Зависимости ролей"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-dependents"
+msgid "Role Dependents"
+msgstr "Зависимые роли"
+
+# translated-by: unnamed
+msgctxt "meta:design.roleNames"
+msgid "Role names"
+msgstr "Имена ролей"
+
+# translated-by: unnamed
+msgctxt "meta:view.roles"
+msgid "Roles"
+msgstr "Роли"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.rolesWith"
+msgid "Roles · {view}"
+msgstr "Роли · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:bond.help"
+msgid "Row to column above, column to row below. A bond of 0 is the page, 1 is its opposite. Hover crosses the pair in yellow, a click locks it in violet until the next click. Read only; run the infinito bond CLI to edit."
+msgstr "Сверху строка к столбцу, снизу столбец к строке. Связь 0 означает страницу, 1 её противоположность. Наведение выделяет пару жёлтым, щелчок фиксирует её фиолетовым до следующего щелчка. Только чтение; для правки используйте CLI infinito bond."
+
+msgctxt "meta:tests.language.ruby"
+msgid "Ruby"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.run"
+msgid "Run"
+msgstr "Запуск"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.run"
+msgid "Run"
+msgstr "Запуск"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.run"
+msgid "Run #{number}"
+msgstr "Запуск #{number}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#few"
+msgid "Run {run} reported on {n} of them."
+msgstr "Запуск {run} сообщил о {n} из них."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#many"
+msgid "Run {run} reported on {n} of them."
+msgstr "Запуск {run} сообщил о {n} из них."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#one"
+msgid "Run {run} reported on {n} of them."
+msgstr "Запуск {run} сообщил о {n} из них."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#other"
+msgid "Run {run} reported on {n} of them."
+msgstr "Запуск {run} сообщил о {n} из них."
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#two"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#zero"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:edges.run-after"
+msgid "Run-after flow"
+msgstr "Поток run-after"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSans"
+msgid "Sans"
+msgstr "Без засечек"
+
+# translated-by: unnamed
+msgctxt "meta:status.scanning"
+msgid "Scanning roles ..."
+msgstr "Сканирование ролей ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.scanningAt"
+msgid "Scanning roles at {date} ..."
+msgstr "Сканирование ролей на {date} ..."
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.search"
+msgid "Search"
+msgstr "Поиск"
+
+# translated-by: unnamed
+msgctxt "meta:filter.searchRole"
+msgid "Search Role"
+msgstr "Поиск роли"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.search"
+msgid "Search the visible columns …"
+msgstr "Поиск по видимым столбцам …"
+
+# translated-by: unnamed
+msgctxt "meta:graph.seconds"
+msgid "Seconds"
+msgstr "Секунды"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.secretScanning"
+msgid "Secret scanning"
+msgstr "Сканирование секретов"
+
+# translated-by: unnamed
+msgctxt "meta:view.security"
+msgid "Security"
+msgstr "Безопасность"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.securityWith"
+msgid "Security · {view}"
+msgstr "Безопасность · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:legend.selected"
+msgid "Selected"
+msgstr "Выбрано"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSerif"
+msgid "Serif"
+msgstr "С засечками"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.service"
+msgid "Service"
+msgstr "Сервис"
+
+# translated-by: unnamed
+msgctxt "meta:card.services"
+msgid "Services"
+msgstr "Сервисы"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.severity"
+msgid "Severity"
+msgstr "Серьёзность"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.shared"
+msgid "Shared harness"
+msgstr "Общая обвязка"
+
+# translated-by: unnamed
+msgctxt "meta:edges.visible"
+msgid "Show connection lines"
+msgstr "Показывать линии связей"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbolsTitle"
+msgid "Show role names as symbols"
+msgstr "Показывать имена ролей символами"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.textTitle"
+msgid "Show role names as text"
+msgstr "Показывать имена ролей текстом"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.pick"
+msgid "Show this run's tests"
+msgstr "Показать тесты этого запуска"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#one"
+msgid "Showing the {n} row gated {gate}."
+msgstr "Показана {n} строка с условием {gate}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#few"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Показаны {n} строки с условием {gate}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#many"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Показаны {n} строк с условием {gate}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#other"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Показаны {n} строки с условием {gate}."
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#two"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#zero"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.column.since"
+msgid "Since"
+msgstr "С момента"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.skip"
+msgid "Skip gates"
+msgstr "Условия пропуска"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortAsc"
+msgid "Sort ascending"
+msgstr "По возрастанию"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortDesc"
+msgid "Sort descending"
+msgstr "По убыванию"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sortBy"
+msgid "Sort rows by"
+msgstr "Сортировать строки по"
+
+# translated-by: unnamed
+msgctxt "meta:bottom.source"
+msgid "Source"
+msgstr "Источник"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.source"
+msgid "Source"
+msgstr "Источник"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.source"
+msgid "Source"
+msgstr "Источник"
+
+# translated-by: unnamed
+msgctxt "meta:range.sources"
+msgid "Sources"
+msgstr "Источники"
+
+msgctxt "meta:tests.card.spec"
+msgid "Spec"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.start"
+msgid "Start node"
+msgstr "Начальный узел"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.started"
+msgid "Started"
+msgstr "Начато"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.state"
+msgid "State"
+msgstr "Состояние"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.state"
+msgid "State"
+msgstr "Состояние"
+
+# translated-by: unnamed
+msgctxt "meta:resources.storage"
+msgid "Storage"
+msgstr "Хранилище"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.subject"
+msgid "Subject"
+msgstr "Тема"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.summary"
+msgid "Summary"
+msgstr "Сводка"
+
+# translated-by: unnamed
+msgctxt "meta:card.tags"
+msgid "Tags"
+msgstr "Теги"
+
+# translated-by: unnamed
+msgctxt "meta:design.tags"
+msgid "Tags on the timeline"
+msgstr "Теги на хронологии"
+
+# translated-by: unnamed
+msgctxt "meta:view.tests"
+msgid "Tests"
+msgstr "Тесты"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.testsWith"
+msgid "Tests · {view}"
+msgstr "Тесты · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#one"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} second"
+msgstr "Последнее обновление пропущено, чтобы сберечь квоту GitHub; следующая попытка через {n} секунду"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#few"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Последнее обновление пропущено, чтобы сберечь квоту GitHub; следующая попытка через {n} секунды"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#many"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Последнее обновление пропущено, чтобы сберечь квоту GitHub; следующая попытка через {n} секунд"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#other"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Последнее обновление пропущено, чтобы сберечь квоту GitHub; следующая попытка через {n} секунды"
+
+#, python-brace-format
+msgctxt "meta:loader.paused#two"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.paused#zero"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.actions.longest"
+msgid "The longest run shown took {duration} ({run})."
+msgstr "Самый долгий из показанных запусков длился {duration} ({run})."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "Зеркало не ответило: {message}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "Зеркало не ответило: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.unit"
+msgid "The repository’s own suites at this run"
+msgstr "Собственные наборы репозитория в этом запуске"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.failed"
+msgid "The runs could not be read: {message}"
+msgstr "Не удалось прочитать запуски: {message}"
+
+#, python-brace-format
+msgctxt "meta:tests.ci.drift"
+msgid "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.failed"
+msgid "The snapshot {name} could not be read: {message}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:range.to"
+msgid "The state every view reads"
+msgstr "Состояние, которое читает каждое представление"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.noTree"
+msgid "The tests tree is not served at {path}."
+msgstr "Дерево тестов не отдаётся по пути {path}."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.defaultTitle"
+msgid "The twelve default columns"
+msgstr "Двенадцать столбцов по умолчанию"
+
+# translated-by: unnamed
+msgctxt "meta:design.theme"
+msgid "Theme"
+msgstr "Тема"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenOwned"
+msgid "This instance carries its own token, so requests go through the server and the limit is 5000 an hour. Nothing to enter here."
+msgstr "У этого экземпляра есть собственный токен, поэтому запросы идут через сервер, а лимит составляет 5000 в час. Здесь ничего вводить не нужно."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.withheld"
+msgid "This server does not lend its token for Dependabot, code scanning and secret scanning alerts, because every visitor would see them; each count links to GitHub instead. A private instance can set {flag}."
+msgstr "Этот сервер не предоставляет свой токен для оповещений Dependabot, сканирования кода и сканирования секретов, потому что их увидел бы каждый посетитель; вместо этого каждое число ведёт на GitHub. Частный экземпляр может задать {flag}."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.view"
+msgid "This tab, now"
+msgstr "Это представление, сейчас"
+
+# translated-by: unnamed
+msgctxt "meta:view.forks"
+msgid "Timeline"
+msgstr "Хронология"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.timeout"
+msgid "Timeout"
+msgstr "Тайм-аут"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.subject"
+msgid "Title"
+msgstr "Заголовок"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.title"
+msgid "Title"
+msgstr "Заголовок"
+
+# translated-by: unnamed
+msgctxt "meta:view.todos"
+msgid "Todos"
+msgstr "Задачи"
+
+# translated-by: unnamed
+msgctxt "meta:forks.token"
+msgid "Token"
+msgstr "Токен"
+
+# translated-by: unnamed
+msgctxt "meta:filter.typeToFilter"
+msgid "Type to filter…"
+msgstr "Введите для фильтрации…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldAll"
+msgid "Unfold all {n} ({rare} rare)"
+msgstr "Развернуть все {n} ({rare} редких)"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#one"
+msgid "Unfold into {n} common column"
+msgstr "Развернуть в {n} общий столбец"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#few"
+msgid "Unfold into {n} common columns"
+msgstr "Развернуть в {n} общих столбца"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#many"
+msgid "Unfold into {n} common columns"
+msgstr "Развернуть в {n} общих столбцов"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#other"
+msgid "Unfold into {n} common columns"
+msgstr "Развернуть в {n} общего столбца"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#two"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#zero"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#one"
+msgid "Unfold {id} into its {n} common key"
+msgstr "Развернуть {id} в его {n} общий ключ"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#few"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Развернуть {id} в его {n} общих ключа"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#many"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Развернуть {id} в его {n} общих ключей"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#other"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Развернуть {id} в его {n} общего ключа"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#two"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#zero"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.unit"
+msgid "Unit"
+msgstr "Модульные"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.updated"
+msgid "Updated"
+msgstr "Обновлено"
+
+# translated-by: unnamed
+msgctxt "meta:view.updates"
+msgid "Updates"
+msgstr "Обновления"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.variant"
+msgid "Variant"
+msgstr "Вариант"
+
+# translated-by: unnamed
+msgctxt "meta:variants.off"
+msgid "Variant aware: off"
+msgstr "Учёт вариантов: выкл."
+
+# translated-by: unnamed
+msgctxt "meta:variants.on"
+msgid "Variant aware: on"
+msgstr "Учёт вариантов: вкл."
+
+# translated-by: unnamed
+msgctxt "meta:card.video"
+msgid "Video"
+msgstr "Видео"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.video"
+msgid "Video"
+msgstr "Видео"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.warnings"
+msgid "Warnings of this run"
+msgstr "Предупреждения этого запуска"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.warnings"
+msgid "Warnings: {done} of {total} jobs"
+msgstr "Предупреждения: {done} из {total} задач"
+
+# translated-by: unnamed
+msgctxt "meta:card.watchOnSite"
+msgid "Watch on site"
+msgstr "Смотреть на сайте"
+
+# translated-by: unnamed
+msgctxt "meta:card.weight"
+msgid "Weight"
+msgstr "Вес"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.where"
+msgid "Where"
+msgstr "Где"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.where"
+msgid "Where"
+msgstr "Где"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.why"
+msgid "Why"
+msgstr "Почему"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.workflow"
+msgid "Workflow"
+msgstr "Рабочий процесс"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.title"
+msgid "Workflow runs"
+msgstr "Запуски рабочих процессов"
+
+# translated-by: unnamed
+msgctxt "meta:design.zoom"
+msgid "Zoom"
+msgstr "Масштаб"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.skipped"
+msgid "a skip gate is off here; the test runs in another variant"
+msgstr "здесь условие пропуска выключено; тест выполняется в другом варианте"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.never"
+msgid "a skip gate is off in every variant, so this test never runs"
+msgstr "условие пропуска выключено во всех вариантах, поэтому этот тест никогда не выполняется"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.all"
+msgid "all"
+msgstr "все"
+
+# translated-by: unnamed
+msgctxt "meta:filter.all"
+msgid "all"
+msgstr "все"
+
+# translated-by: unnamed
+msgctxt "meta:range.all"
+msgid "all"
+msgstr "все"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.all"
+msgid "all"
+msgstr "все"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.all"
+msgid "all"
+msgstr "все"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.always"
+msgid "always maybe"
+msgstr "всегда возможно"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.proxy"
+msgid "and start it with {make}. The container then writes an nginx snippet that attaches the {header} header to a {path} proxy, so the browser calls its own origin and never receives the token. This field disappears and every visitor shares the one budget of 5000 an hour."
+msgstr "и запустите его командой {make}. Контейнер тогда записывает фрагмент nginx, который добавляет заголовок {header} к прокси {path}, так что браузер обращается к собственному источнику и никогда не получает токен. Это поле исчезает, и все посетители делят один лимит в 5000 в час."
+
+# translated-by: unnamed
+msgctxt "meta:legend.appDep"
+msgid "app dep"
+msgstr "завис. прил."
+
+# translated-by: unnamed
+msgctxt "meta:tests.base"
+msgid "base"
+msgstr "базовый"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.behind"
+msgid "behind"
+msgstr "отстаёт"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.cases"
+msgid "cases"
+msgstr "случаи"
+
+msgctxt "meta:tests.ci.pick.base"
+msgid "compared with"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constant"
+msgid "constant"
+msgstr "постоянно"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.critical"
+msgid "critical"
+msgstr "критическая"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.current"
+msgid "current"
+msgstr "актуален"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.error"
+msgid "error"
+msgstr "ошибка"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.failure"
+msgid "error"
+msgstr "ошибка"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.runs"
+msgid "every skip gate is on"
+msgstr "все условия пропуска включены"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#one"
+msgid "every {n} minute"
+msgstr "каждую {n} минуту"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#few"
+msgid "every {n} minutes"
+msgstr "каждые {n} минуты"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#many"
+msgid "every {n} minutes"
+msgstr "каждые {n} минут"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#other"
+msgid "every {n} minutes"
+msgstr "каждые {n} минуты"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#two"
+msgid "every {n} minutes"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#zero"
+msgid "every {n} minutes"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#one"
+msgid "every {n} second"
+msgstr "каждую {n} секунду"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#few"
+msgid "every {n} seconds"
+msgstr "каждые {n} секунды"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#many"
+msgid "every {n} seconds"
+msgstr "каждые {n} секунд"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#other"
+msgid "every {n} seconds"
+msgstr "каждые {n} секунды"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#two"
+msgid "every {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#zero"
+msgid "every {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.failed"
+msgid "failed"
+msgstr "сбой"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.failed"
+msgid "failed"
+msgstr "провален"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.failed"
+msgid "failed: {message}"
+msgstr "ошибка: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.file"
+msgid "file"
+msgstr "файл"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.folder"
+msgid "folder"
+msgstr "папка"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.high"
+msgid "high"
+msgstr "высокая"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.host"
+msgid "host"
+msgstr "узел"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.itsParent"
+msgid "its parent"
+msgstr "родителя"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.language"
+msgid "language"
+msgstr "язык"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.low"
+msgid "low"
+msgstr "низкая"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.unknown"
+msgid "maybe in this variant"
+msgstr "возможно в этом варианте"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.medium"
+msgid "medium"
+msgstr "средняя"
+
+# translated-by: unnamed
+msgctxt "meta:resources.toggleTitle"
+msgid "mem, storage and pids are summed over the services, cpu is the maximum. Click to break them down per service."
+msgstr "память, хранилище и pids суммируются по сервисам, cpu берётся по максимуму. Щёлкните, чтобы разбить по сервисам."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.off"
+msgid "never"
+msgstr "никогда"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.never"
+msgid "never"
+msgstr "никогда"
+
+# translated-by: unnamed
+msgctxt "meta:common.no"
+msgid "no"
+msgstr "нет"
+
+msgctxt "meta:tests.ci.none"
+msgid "no CI row deploys this role at this variant"
+msgstr ""
+
+msgctxt "meta:tests.ci.state.hole"
+msgid "no CI row runs it"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.refused"
+msgid "no access"
+msgstr "нет доступа"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.none"
+msgid "no run"
+msgstr "нет запуска"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.always"
+msgid "no variant settles this gate, so the test is never certain"
+msgstr "ни один вариант не решает это условие, поэтому тест никогда не определён"
+
+# translated-by: unnamed
+msgctxt "meta:forks.leaves"
+msgid "none of them are forked again, so this is the whole network."
+msgstr "ни один из них больше не форкнут, так что это вся сеть."
+
+msgctxt "meta:tests.ci.shape"
+msgid "not a variant_split snapshot: it lacks sweeps or rounds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.undiscovered"
+msgid "not discovered"
+msgstr "не обнаружен"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.notInArtifact"
+msgid "not in the artifact"
+msgstr "нет в артефакте"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.absent"
+msgid "not in this run"
+msgstr "не в этом запуске"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.skipped"
+msgid "not in this variant"
+msgstr "не в этом варианте"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.note"
+msgid "note"
+msgstr "примечание"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.notice"
+msgid "notice"
+msgstr "примечание"
+
+msgctxt "meta:tests.ci.state.maybe"
+msgid "only behind a gate the deployed closure settles"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.optional"
+msgid "optional"
+msgstr "необязательно"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenPlaceholder"
+msgid "optional, raises 60/h to 5000/h"
+msgstr "необязательно, поднимает 60/h до 5000/h"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repositoryPlaceholder"
+msgid "owner/name"
+msgstr "владелец/имя"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.passed"
+msgid "passed"
+msgstr "пройден"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:card.providedBy"
+msgid "provided by {provider}"
+msgstr "предоставляет {provider}"
+
+msgctxt "meta:tests.ci.state.lost"
+msgid "ran in the compared snapshot, runs less here"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.rank"
+msgid "rank"
+msgstr "ранг"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.hint"
+msgid "right-click for reload options"
+msgstr "нажмите правой кнопкой, чтобы открыть варианты перезагрузки"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.role"
+msgid "role"
+msgstr "роль"
+
+# translated-by: unnamed
+msgctxt "meta:legend.roleDep"
+msgid "role dep"
+msgstr "завис. роли"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.name"
+msgid "role name ▲"
+msgstr "имя роли ▲"
+
+# translated-by: unnamed
+msgctxt "meta:fork.root"
+msgid "root"
+msgstr "корень"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.run"
+msgid "run"
+msgstr "запуск"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.run"
+msgid "run"
+msgstr "запуск"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#one"
+msgid "run_after flow: {n} role, {edges} ordering edges"
+msgstr "поток run_after: {n} роль, {edges} рёбер порядка"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#few"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "поток run_after: {n} роли, {edges} рёбер порядка"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#many"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "поток run_after: {n} ролей, {edges} рёбер порядка"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#other"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "поток run_after: {n} роли, {edges} рёбер порядка"
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#two"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#zero"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.running"
+msgid "running"
+msgstr "выполняется"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.runs"
+msgid "runs"
+msgstr "выполняется"
+
+msgctxt "meta:tests.ci.state.covered"
+msgid "runs in a CI row"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.scheme"
+msgid "scheme"
+msgstr "схема"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.skipped"
+msgid "skipped"
+msgstr "пропущен"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.artifactFailed"
+msgid "the artifact could not be read: {message}"
+msgstr "не удалось прочитать артефакт: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.unknown"
+msgid "this variant leaves the gate open; another one settles it"
+msgstr "этот вариант оставляет условие открытым; другой его решает"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.server"
+msgid "through the server's token"
+msgstr "через токен сервера"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.none"
+msgid "unauthenticated"
+msgstr "без аутентификации"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.unknown"
+msgid "unknown"
+msgstr "неизвестно"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.floating"
+msgid "unpinned"
+msgstr "не закреплён"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.unknown"
+msgid "unrated"
+msgstr "без оценки"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.variant"
+msgid "variant"
+msgstr "вариант"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.warning"
+msgid "warning"
+msgstr "предупреждение"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.warning"
+msgid "warning"
+msgstr "предупреждение"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.wildcard"
+msgid "wildcard"
+msgstr "подстановка"
+
+# translated-by: unnamed
+msgctxt "meta:feed.anError"
+msgid "with an error"
+msgstr "с ошибкой"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.token"
+msgid "with your token"
+msgstr "с вашим токеном"
+
+# translated-by: unnamed
+msgctxt "meta:security.state.withheld"
+msgid "withheld"
+msgstr "скрыто"
+
+# translated-by: unnamed
+msgctxt "meta:common.yes"
+msgid "yes"
+msgstr "да"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisZoomed"
+msgid "{axis}, the window of the loaded commits and tags. Fork lines older than it are clamped to the left edge."
+msgstr "{axis}, окно загруженных коммитов и тегов. Более старые линии форков прижимаются к левому краю."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisWhole"
+msgid "{axis}. Open a repository to draw its commit lanes and merges; the axis then narrows to that history."
+msgstr "{axis}. Откройте репозиторий, чтобы нарисовать его дорожки коммитов и слияния; ось тогда сузится до этой истории."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#one"
+msgid "{commits} commits across {n} ref, merged from {rows} rows because the refs share history."
+msgstr "{commits} коммитов в {n} ссылке, объединено из {rows} строк, так как у ссылок общая история."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#one"
+msgid "{commits} commits across {n} ref."
+msgstr "{commits} коммитов в {n} ссылке."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#few"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} коммитов в {n} ссылках, объединено из {rows} строк, так как у ссылок общая история."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#many"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} коммитов в {n} ссылках, объединено из {rows} строк, так как у ссылок общая история."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#other"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} коммитов в {n} ссылки, объединено из {rows} строк, так как у ссылок общая история."
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#two"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#zero"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#few"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} коммитов в {n} ссылках."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#many"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} коммитов в {n} ссылках."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#other"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} коммитов в {n} ссылки."
+
+#, python-brace-format
+msgctxt "meta:commits.note#two"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#zero"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.bar"
+msgid "{consumer} -> {provider} via {service}"
+msgstr "{consumer} -> {provider} через {service}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missingTitle"
+msgid "{date} predates the current schema: {files} is missing there. The views that read from it are greyed out, because they would otherwise show the working copy under an old date."
+msgstr "{date} старше текущей схемы: там отсутствует {files}. Представления, которые читают из него, затенены, иначе они показали бы рабочую копию под старой датой."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:views.missing"
+msgid "{files} does not exist at the chosen date. This view reads from it, so it would show the working copy rather than that state."
+msgstr "{files} не существует на выбранную дату. Это представление читает из него, поэтому оно показало бы рабочую копию, а не то состояние."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#few"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{filled} из {n} строк имеют значение"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#many"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{filled} из {n} строк имеют значение"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#one"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{filled} из {n} строки имеют значение"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#other"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{filled} из {n} строки имеют значение"
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#two"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#zero"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#few"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} из {total} в этом окне, в {n} репозиториях."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#many"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} из {total} в этом окне, в {n} репозиториях."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#other"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} из {total} в этом окне, в {n} репозитория."
+
+#, python-brace-format
+msgctxt "meta:feed.note#two"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#zero"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#one"
+msgid "{inside} of {total} in this window, across {n} repository."
+msgstr "{inside} из {total} в этом окне, в {n} репозитории."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.undeclared"
+msgid "{key} is not declared"
+msgstr "{key} не объявлен"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.variable"
+msgid "{key} reads a role variable"
+msgstr "{key} читает переменную роли"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#one"
+msgid "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} запуск CLI в {roles} ролях. Одна строка — один запуск files/test/test.sh роли после развёртывания этого варианта. Тесты CLI не объявляют флагов <NAME>_SERVICE_ENABLED, поэтому ни один сервис их не отключает; столбец env показывает то, что роль всё же объявляет."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#few"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} запуска CLI в {roles} ролях. Одна строка — один запуск files/test/test.sh роли после развёртывания этого варианта. Тесты CLI не объявляют флагов <NAME>_SERVICE_ENABLED, поэтому ни один сервис их не отключает; столбец env показывает то, что роль всё же объявляет."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#many"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} запусков CLI в {roles} ролях. Одна строка — один запуск files/test/test.sh роли после развёртывания этого варианта. Тесты CLI не объявляют флагов <NAME>_SERVICE_ENABLED, поэтому ни один сервис их не отключает; столбец env показывает то, что роль всё же объявляет."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#other"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} запуска CLI в {roles} ролях. Одна строка — один запуск files/test/test.sh роли после развёртывания этого варианта. Тесты CLI не объявляют флагов <NAME>_SERVICE_ENABLED, поэтому ни один сервис их не отключает; столбец env показывает то, что роль всё же объявляет."
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#two"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#zero"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#few"
+msgid "{n} are left after the filters."
+msgstr "После фильтров осталось {n} запуска."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#many"
+msgid "{n} are left after the filters."
+msgstr "После фильтров осталось {n} запусков."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#other"
+msgid "{n} are left after the filters."
+msgstr "После фильтров осталось {n} запуска."
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#two"
+msgid "{n} are left after the filters."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#zero"
+msgid "{n} are left after the filters."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#one"
+msgid "{n} bond across {roles} roles."
+msgstr "{n} связь в {roles} ролях."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#few"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} связи в {roles} ролях."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#many"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} связей в {roles} ролях."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#other"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} связи в {roles} ролях."
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#two"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#zero"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#one"
+msgid "{n} direct fork of {repo}."
+msgstr "{n} прямой форк {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#few"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} прямых форка {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#many"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} прямых форков {repo}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#other"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} прямого форка {repo}."
+
+#, python-brace-format
+msgctxt "meta:forks.direct#two"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#zero"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#one"
+msgid "{n} exception to the default policy, declared by {roles} roles."
+msgstr "{n} исключение из политики по умолчанию, объявлено {roles} ролями."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#few"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} исключения из политики по умолчанию, объявлены {roles} ролями."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#many"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} исключений из политики по умолчанию, объявлены {roles} ролями."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#other"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} исключения из политики по умолчанию, объявлены {roles} ролями."
+
+#, python-brace-format
+msgctxt "meta:csp.note#two"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#zero"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#one"
+msgid "{n} file with {cases} cases."
+msgstr "{n} файл с {cases} случаями."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#few"
+msgid "{n} files with {cases} cases."
+msgstr "{n} файла с {cases} случаями."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#many"
+msgid "{n} files with {cases} cases."
+msgstr "{n} файлов с {cases} случаями."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#other"
+msgid "{n} files with {cases} cases."
+msgstr "{n} файла с {cases} случаями."
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#two"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#zero"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#one"
+msgid "{n} is left after the filters."
+msgstr "После фильтров остался {n} запуск."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.more"
+msgid "{n} more, type to narrow"
+msgstr "Ещё {n}, введите для уточнения"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#few"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "{n} из них снова форкнуты; откройте один, чтобы идти глубже."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#many"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "{n} из них снова форкнуты; откройте один, чтобы идти глубже."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#other"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "{n} из них снова форкнуты; откройте один, чтобы идти глубже."
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#two"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#zero"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#one"
+msgid "{n} of them is forked again; open it to walk deeper."
+msgstr "{n} из них снова форкнут; откройте его, чтобы идти глубже."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#few"
+msgid "{n} of {all} columns."
+msgstr "{n} из {all} столбцов."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#many"
+msgid "{n} of {all} columns."
+msgstr "{n} из {all} столбцов."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#one"
+msgid "{n} of {all} columns."
+msgstr "{n} из {all} столбцов."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#other"
+msgid "{n} of {all} columns."
+msgstr "{n} из {all} столбцов."
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#two"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#zero"
+msgid "{n} of {all} columns."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#one"
+msgid "{n} of {total} pinned images has a newer tag of its own shape."
+msgstr "У {n} из {total} закреплённых образов есть более новый тег своей формы."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#few"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "У {n} из {total} закреплённых образов есть более новый тег своей формы."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#many"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "У {n} из {total} закреплённых образов есть более новый тег своей формы."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#other"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "У {n} из {total} закреплённых образов есть более новый тег своей формы."
+
+#, python-brace-format
+msgctxt "meta:updates.note#two"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#zero"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#few"
+msgid "{n} of {total} rows"
+msgstr "{n} из {total} строк"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#many"
+msgid "{n} of {total} rows"
+msgstr "{n} из {total} строк"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#one"
+msgid "{n} of {total} rows"
+msgstr "{n} из {total} строк"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#other"
+msgid "{n} of {total} rows"
+msgstr "{n} из {total} строк"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#two"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#zero"
+msgid "{n} of {total} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#one"
+msgid "{n} open item across {files} files."
+msgstr "{n} открытый элемент в {files} файлах."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#few"
+msgid "{n} open items across {files} files."
+msgstr "{n} открытых элемента в {files} файлах."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#many"
+msgid "{n} open items across {files} files."
+msgstr "{n} открытых элементов в {files} файлах."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#other"
+msgid "{n} open items across {files} files."
+msgstr "{n} открытого элемента в {files} файлах."
+
+#, python-brace-format
+msgctxt "meta:todos.note#two"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#zero"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#one"
+msgid "{n} row"
+msgstr "{n} строка"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#few"
+msgid "{n} rows"
+msgstr "{n} строки"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#many"
+msgid "{n} rows"
+msgstr "{n} строк"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#other"
+msgid "{n} rows"
+msgstr "{n} строки"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#two"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#zero"
+msgid "{n} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#few"
+msgid "{n} running"
+msgstr "{n} выполняются"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#many"
+msgid "{n} running"
+msgstr "{n} выполняются"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#one"
+msgid "{n} running"
+msgstr "{n} выполняется"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#other"
+msgid "{n} running"
+msgstr "{n} выполняется"
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#two"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#zero"
+msgid "{n} running"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#one"
+msgid "{n} service"
+msgstr "{n} сервис"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#few"
+msgid "{n} services"
+msgstr "{n} сервиса"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#many"
+msgid "{n} services"
+msgstr "{n} сервисов"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#other"
+msgid "{n} services"
+msgstr "{n} сервиса"
+
+#, python-brace-format
+msgctxt "meta:resources.services#two"
+msgid "{n} services"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#zero"
+msgid "{n} services"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#one"
+msgid "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} запуск теста в {roles} ролях. Выполняются: {runs}. Никогда не выполняются, потому что условие выключено во всех вариантах: {never}; пропускаются только в своём варианте: {skipped}. Никогда не определены, потому что ни один вариант не решает их условие: {always}; открыты только в своём варианте: {unknown}. Строка — это один тест в одном варианте."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#few"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} запуска теста в {roles} ролях. Выполняются: {runs}. Никогда не выполняются, потому что условие выключено во всех вариантах: {never}; пропускаются только в своём варианте: {skipped}. Никогда не определены, потому что ни один вариант не решает их условие: {always}; открыты только в своём варианте: {unknown}. Строка — это один тест в одном варианте."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#many"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} запусков тестов в {roles} ролях. Выполняются: {runs}. Никогда не выполняются, потому что условие выключено во всех вариантах: {never}; пропускаются только в своём варианте: {skipped}. Никогда не определены, потому что ни один вариант не решает их условие: {always}; открыты только в своём варианте: {unknown}. Строка — это один тест в одном варианте."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#other"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} запуска теста в {roles} ролях. Выполняются: {runs}. Никогда не выполняются, потому что условие выключено во всех вариантах: {never}; пропускаются только в своём варианте: {skipped}. Никогда не определены, потому что ни один вариант не решает их условие: {always}; открыты только в своём варианте: {unknown}. Строка — это один тест в одном варианте."
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#two"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#zero"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#one"
+msgid "{n} test runs less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#few"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#many"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#other"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#two"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#zero"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#one"
+msgid "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} вариант из {roles} ролей. Связь учитывается только там, где вариант её включает, поэтому строка показывает, что развёртывает этот вариант."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#few"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} варианта из {roles} ролей. Связь учитывается только там, где вариант её включает, поэтому строка показывает, что развёртывает этот вариант."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#many"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} вариантов из {roles} ролей. Связь учитывается только там, где вариант её включает, поэтому строка показывает, что развёртывает этот вариант."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#other"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} варианта из {roles} ролей. Связь учитывается только там, где вариант её включает, поэтому строка показывает, что развёртывает этот вариант."
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#two"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#zero"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#few"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "Открытых находок: {open} в {n} репозиториях. Это текущее состояние, поэтому временное окно не применяется."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#many"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "Открытых находок: {open} в {n} репозиториях. Это текущее состояние, поэтому временное окно не применяется."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#other"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "Открытых находок: {open} в {n} репозитория. Это текущее состояние, поэтому временное окно не применяется."
+
+#, python-brace-format
+msgctxt "meta:security.note#two"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#zero"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#one"
+msgid "{open} open findings in {n} repository. They are the current state, so the time window does not apply."
+msgstr "Открытых находок: {open} в {n} репозитории. Это текущее состояние, поэтому временное окно не применяется."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.missing"
+msgid "{path} is not in the role's meta files"
+msgstr "{path} нет в метафайлах роли"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.closure"
+msgid "{path} settles on the deployed closure"
+msgstr "{path} определяется развёрнутым замыканием"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.noCategories"
+msgid "{path}/categories.yml is missing or has no roles mapping. Mount the infinito repository meta/ directory (INFINITO_META_DIR in .env) and recreate the stack with make up."
+msgstr "{path}/categories.yml отсутствует или не содержит сопоставления ролей. Смонтируйте каталог meta/ репозитория infinito (INFINITO_META_DIR в .env) и пересоздайте стек командой make up."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#one"
+msgid "{placed} of {n} tag placed."
+msgstr "Размещено {placed} из {n} тега."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#few"
+msgid "{placed} of {n} tags placed."
+msgstr "Размещено {placed} из {n} тегов."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#many"
+msgid "{placed} of {n} tags placed."
+msgstr "Размещено {placed} из {n} тегов."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#other"
+msgid "{placed} of {n} tags placed."
+msgstr "Размещено {placed} из {n} тега."
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#two"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#zero"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#one"
+msgid "{ran} of {n} line ran in run #{number}; the others are dimmed."
+msgstr "В запуске #{number} выполнено {ran} из {n} строки; остальные затемнены."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#few"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "В запуске #{number} выполнено {ran} из {n} строк; остальные затемнены."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#many"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "В запуске #{number} выполнено {ran} из {n} строк; остальные затемнены."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#other"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "В запуске #{number} выполнено {ran} из {n} строки; остальные затемнены."
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#two"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#zero"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.quota"
+msgid "{remaining} of {limit} requests left this hour, {scope}."
+msgstr "Осталось {remaining} из {limit} запросов в этом часе, {scope}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#one"
+msgid "{repo} {run}: {done} of {n} job read."
+msgstr "{repo} {run}: прочитана {done} из {n} задачи."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#few"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: прочитано {done} из {n} задач."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#many"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: прочитано {done} из {n} задач."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#other"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: прочитано {done} из {n} задачи."
+
+#, python-brace-format
+msgctxt "meta:warnings.run#two"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.run#zero"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.commitIn"
+msgid "{sha} in {repo}"
+msgstr "{sha} в {repo}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#one"
+msgid "⚠ {n} file missing"
+msgstr "⚠ Отсутствует {n} файл"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#few"
+msgid "⚠ {n} files missing"
+msgstr "⚠ Отсутствуют {n} файла"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#many"
+msgid "⚠ {n} files missing"
+msgstr "⚠ Отсутствуют {n} файлов"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#other"
+msgid "⚠ {n} files missing"
+msgstr "⚠ Отсутствуют {n} файла"
+
+#, python-brace-format
+msgctxt "meta:range.missing#two"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:range.missing#zero"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.never"
+msgid "⛔ never, in no variant"
+msgstr "⛔ никогда, ни в одном варианте"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.runs"
+msgid "✅ runs"
+msgstr "✅ выполняется"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.always"
+msgid "❓ always maybe, never certain"
+msgstr "❓ всегда возможно, никогда наверняка"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.unknown"
+msgid "❔ maybe in this variant"
+msgstr "❔ возможно в этом варианте"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.skipped"
+msgid "➖ not in this variant"
+msgstr "➖ не в этом варианте"
+
+# translated-by: unnamed
+msgctxt "meta:graph.flow"
+msgid "➡ Global run-after flow"
+msgstr "➡ Глобальный поток run-after"
+
+# translated-by: unnamed
+msgctxt "meta:token.title"
+msgid "🔑 GitHub token"
+msgstr "🔑 Токен GitHub"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbols"
+msgid "🔡 Symbols"
+msgstr "🔡 Символы"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.text"
+msgid "🔤 Text"
+msgstr "🔤 Текст"
+
+# translated-by: unnamed
+msgctxt "meta:variants.button"
+msgid "🧬 Variants"
+msgstr "🧬 Варианты"
+

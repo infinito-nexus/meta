@@ -28,7 +28,11 @@
   "csp.reading": "پرٛتھ کِردارُک meta/csp.yml پَرنہٕ یِوان …",
   "csp.progress": "CSP: {total} کِردارَن منٛزٕ {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "ڈیفالٹ پالِسی کٕنِز {n} اِستِثنا، {roles} کِردارَو کٕر اعلان۔",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "ڈیفالٹ پالِسی کٕنِز {n} اِستِثنا، {roles} کِردارَو کٕر اعلان۔"
   },
   "todos.column.kind": "نِشان",
@@ -43,7 +47,11 @@
   "todos.failed": "آینہٕ دِیُت نہٕ جَواب: {message}",
   "todos.capped": "صرف گۄڈنٕچ چھِ درج۔",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} فایلَن منٛز {n} کھُلہٕ چیز۔",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} فایلَن منٛز {n} کھُلہٕ چیزٕ۔"
   },
   "updates.column.state": "حالَت",
@@ -61,7 +69,11 @@
   "updates.failed": "آینہٕ دِیُت نہٕ جَواب: {message}",
   "updates.asked": "{date} پرٛژھنہٕ آمُت۔",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} پِن کٔرِتھ تصویٖرَو منٛز چھُ {n} ہَن پننہِ شکلہِ ہُنٛد نوٚو ٹیگ۔",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} پِن کٔرِتھ تصویٖرَو منٛز چھُ {n} ہَن پننہِ شکلہِ ہُنٛد نوٚو ٹیگ۔"
   },
   "panel.filter": "فِلٹَر",
@@ -147,7 +159,11 @@
   "status.scanning": "کِردار سکین کَرنہٕ یِوان ...",
   "status.scanningAt": "{date} پؠٹھ کِردار سکین کَرنہٕ یِوان ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} کِردارٕچ میٹا لوڈ گژھان ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} کِردارَن ہٕنز میٹا لوڈ گژھان ..."
   },
   "status.loadingProgress": "میٹا لوڈ گژھان {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "کانٛہہ مُقامی آینہٕ چھُنہٕ، لہٰذا چھُنہٕ کمِٹ پَرنہٕ خٲطرٕ کینٛہہ۔",
   "commits.noSource": "کانٛہہ ماخَذ ژٲرِتھ چھُنہٕ۔ بۄنِم ماخَذ مینیوٗ منٛزٕ ژٲرِو اکھ شاخ۔",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} حَوالَس منٛز {commits} کمِٹ۔",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} حَوالَن منٛز {commits} کمِٹ۔"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} حَوالَس منٛز {commits} کمِٹ، {rows} قطارَو منٛزٕ مِلٲوِتھ کیازِ حَوالَن ہٕنز تٲرِیخ چھےٚ مُشتَرکہٕ۔",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} حَوالَن منٛز {commits} کمِٹ، {rows} قطارَو منٛزٕ مِلٲوِتھ کیازِ حَوالَن ہٕنز تٲرِیخ چھےٚ مُشتَرکہٕ۔"
   },
   "commits.column.date": "تٲرِیخ",
@@ -185,18 +209,30 @@
   "feed.noSource": "کانٛہہ ماخَذ ژٲرِتھ چھُنہٕ۔ بۄنِم ماخَذ مینیوٗ منٛزٕ ژٲرِو اکھ ذخیرٕ۔",
   "feed.noMirror": "کانٛہہ مُقامی آینہٕ چھُنہٕ، لہٰذا چھُنہٕ پَرنہٕ خٲطرٕ کانٛہہ ماخَذ فہرِست۔",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "یَتھ وَقتہٕ دٲرِس منٛز {total} منٛزٕ {inside}، {n} ذخیرَس منٛز۔",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "یَتھ وَقتہٕ دٲرِس منٛز {total} منٛزٕ {inside}، {n} ذخیرَن منٛز۔"
   },
   "feed.failed": "GitHub دِیُت {status} جواب۔",
   "feed.anError": "غلطی سٟتؠ",
   "loader.loading": "لوڈ گژھان …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "نوٚو ریفریش {n} سیکَنڈَس منٛز",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "نوٚو ریفریش {n} سیکَنڈَن منٛز"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub کوٹا بچاونہٕ خٲطرٕ آو پٔتِم ریفریش ترٲوِتھ؛ نٔو کوشش {n} سیکَنڈَس منٛز",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub کوٹا بچاونہٕ خٲطرٕ آو پٔتِم ریفریش ترٲوِتھ؛ نٔو کوشش {n} سیکَنڈَن منٛز"
   },
   "loader.menu.hint": "ریلوڈ اختیارن خٲطرٕ دٔچھِن کلِک کٔرِو",
@@ -205,11 +241,19 @@
   "loader.menu.all": "سۄری چلُن، وۄنۍ",
   "loader.menu.interval": "پانہٕ پانے دوبارٕ پرٛژھِو",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ہر {n} سیکَنڈَس",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ہر {n} سیکَنڈَن"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ہر {n} مِنَٹَس",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ہر {n} مِنَٹَن"
   },
   "loader.menu.off": "زانٛہہ نہ",
@@ -218,7 +262,11 @@
   "loader.menu.page": "صفحہٕ دوبارٕ لوڈ کٔرِو",
   "loader.overview.title": "لوڈ گژھان",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} چلان",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} چلان"
   },
   "loader.overview.none": "وۄنۍ تام چھُنہٕ کینٛہہ لوڈ گومُت۔",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "شاخ",
   "feed.filter.clear": "فِلٹَر صاف کٔرِو",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "فِلٹَرَن پتہٕ چھُ {n} بچیومُت۔",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "فِلٹَرَن پتہٕ چھِ {n} بچیمٕتۍ۔"
   },
   "security.source.advisories": "مشورٕ",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "خَبَردٲری",
   "warnings.level.notice": "اِطلاع",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} چلنس منٛز: {failure} غلطی، {warning} خَبَردٲری، {notice} اِطلاع۔",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} چلنَن منٛز: {failure} غلطی، {warning} خَبَردٲری، {notice} اِطلاع۔"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} کامہٕ منٛزٕ {done} پۆر۔",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} کٲمَن منٛزٕ {done} پۆر۔"
   },
   "warnings.noRun": "نِشان کرنہٕ آمٕتؠن شاخَن منٛزٕ چھُنہٕ کانٛہہ ورک فلو چلُن ہاوان۔",
@@ -294,7 +354,11 @@
   "security.state.refused": "رَسٲیی نہٕ",
   "security.state.failed": "ناکام",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} ذخیرَس منٛز {open} کُھلہٕ نتیجہٕ۔ یِم چھِ موجودٕ حالَت، لہٰذا وَقتُک دٲر چھُنہٕ لاگوٗ گژھان۔",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} ذخیرَن منٛز {open} کُھلہٕ نتیجہٕ۔ یِم چھِ موجودٕ حالَت، لہٰذا وَقتُک دٲر چھُنہٕ لاگوٗ گژھان۔"
   },
   "security.withheld": "یہِ سَروَر چھُنہٕ پَنُن ٹوکَن Dependabot، کوڈ سکینِنگ تہٕ راز سکینِنگ انتباہَن خٲطرٕ دِوان، کیازِ پرٛتھ مہمان وُچھِہے تِم؛ یمیُک بدلہٕ چھُ پرٛتھ گِنتی GitHub کُن لِنک۔ اکھ نِجی اِنسٹینس ہیٚکہِ {flag} سیٹ کٔرِتھ۔",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub چھےٚ یَتھ گَنٹَس خٲطرٕ دَرخواستہٕ مُکمِژ، لہٰذا ہیٚکۍ نہ شاخَن ہٕنٛد کانٛہہ لیکھ کٔڈِتھ۔ پؠٹھِم فورک نیٹ ورک چھُ مُکمَل۔ فِلٹَر پینلَس منٛز کٔرِو ٹوکَن شٲمِل، یا بَجٹ صِرف نیٹ ورکَس پؠٹھ خَرچ کَرنہٕ خٲطرٕ کٔرِو ڈِزایِن پینلَس منٛز شاخَن ہٕنٛد لیکھ بنٛد۔",
   "fork.refusedOther": "GitHub دِیُت کمِٹ تٲرِیخَن خٲطرٕ {status} جواب، لہٰذا ہیٚکۍ نہ شاخَن ہٕنٛد کانٛہہ لیکھ کٔڈِتھ۔ پؠٹھِم فورک نیٹ ورک چھُ مُکمَل۔",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} ٹیگَس منٛزٕ {placed} تھوٚو۔",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} ٹیگَن منٛزٕ {placed} تھٲوِکھ۔"
   },
   "fork.tagsOrphaned": "ٹیگَس چھُنہٕ کانٛہہ تٲرِیخ، لہٰذا باقی پرٛتھ اَکھ مَنٛگہِ اکھ دَرخواست، تہٕ گَنٹٕچ باقی کوٹا چھےٚ نہ تِمَن پؠٹھ خَرچ گژھان۔",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}۔ کمِٹ وَتہٕ تہٕ مِلَن کَڈنہٕ خٲطرٕ مُژرٲوِو اکھ ذخیرٕ؛ پَتہٕ چھُ مِحوَر تَتھ تٲرِیخَس تام تَنٛگ گژھان۔",
   "forks.reading": "{repo} پَرنہٕ یِوان …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} ہُند {n} سیود فورک۔",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} ہٕنٛد {n} سیود فورک۔"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "تِمَو منٛزٕ چھُ {n} دوبارٕ فورک کوٚرمُت؛ گَہرٲیی منٛز گژھنہٕ خٲطرٕ مُژرٲوِو یہِ۔",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "تِمَو منٛزٕ چھِ {n} دوبارٕ فورک کٔرِمٕتۍ؛ گَہرٲیی منٛز گژھنہٕ خٲطرٕ مُژرٲوِو اکھ۔"
   },
   "forks.leaves": "تِمَو منٛزٕ چھُنہٕ کانٛہہ تہِ دوبارٕ فورک کوٚرمُت، لہٰذا یہِ چھُ مُکمَل نیٹ ورک۔",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "بَڑَن وٲلۍ ترتیب",
   "matrix.sortDesc": "کَم گژھن وٲلۍ ترتیب",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} عام کالَمَس منٛز کھولِو",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} عام کالَمَن منٛز کھولِو"
   },
   "matrix.unfoldAll": "سٲری {n} کھولِو ({rare} نایاب)",
@@ -367,24 +447,44 @@
   "matrix.constant": "مُستَقِل",
   "matrix.constantTitle": "یتہِ چھےٚ پرٛتھ کِردارٕچ قٲمَتھ اکھوے",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} قطار",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} قطارٕ"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} قطارَن منٛزٕ {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} قطارَن منٛزٕ {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} کالَمَن منٛزٕ {n}۔",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} کالَمَن منٛزٕ {n}۔"
   },
   "matrix.noteHelp": "ترتیب خٲطرٕ کٔرِو عُنوانَس پؠٹھ کلِک، اکہِ کھۄتہٕ زیادٕ خٲطرٕ shift سٟتؠ کلِک؛ جاے بَدلنہٕ خٲطرٕ کھٔنٛچِو، کھول کَرنہٕ خٲطرٕ کَنارٕ کھٔنٛچِو؛ پوٗرٕ پَرنہٕ خٲطرٕ قٲمتَس پؠٹھ کلِک کٔرِو، کارڈ ٹھیٚکراونہٕ خٲطرٕ کِردارَس پؠٹھ کلِک کٔرِو۔",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} امہِ کِس {n} عام کُنجہِ منٛز کھولِو",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} امہِ کیٚن {n} عام کُنجَن منٛز کھولِو"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} قطارَن منٛزٕ {filled} منٛز چھےٚ قٲمَتھ",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} قطارَن منٛزٕ {filled} منٛز چھےٚ قٲمَتھ"
   },
   "matrix.columnMenu": "کالَم مینیوٗ",
@@ -427,15 +527,27 @@
   "resources.title": "وَسایِل",
   "resources.toggleTitle": "میموری، ذخیرٕ جاے تہٕ pids چھِ خِدماتَن پؠٹھ جَمع کَرنہٕ یِوان، cpu چھُ زیادٕ کھۄتہٕ زیادٕ۔ پرٛتھ خِدمَتہٕ مُطٲبِق بٲگراونہٕ خٲطرٕ کلِک کٔرِو۔",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} خِدمَت",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} خِدمات"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} کِردارَن ہُند {n} قٕسم۔ رِشتہٕ چھُ صِرف تَتیٚن گَنٛزرنہٕ یِوان یتیٚن قٕسم امہِ فعال کَران چھُ، لہٰذا چھےٚ قطار ہاوان کیاہ سُہ قٕسم تعینات کَران چھُ۔",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} کِردارَن ہٕنٛد {n} قٕسمہٕ۔ رِشتہٕ چھُ صِرف تَتیٚن گَنٛزرنہٕ یِوان یتیٚن قٕسم امہِ فعال کَران چھُ، لہٰذا چھےٚ قطار ہاوان کیاہ سُہ قٕسم تعینات کَران چھُ۔"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} کِردارَن منٛز {n} رِشتہٕ۔",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} کِردارَن منٛز {n} رِشتہٕ۔"
   },
   "bond.title": "رِشتہٕ میٹرِکس",
@@ -451,7 +563,7 @@
   "tests.kind.unit": "یوٗنِٹ",
   "tests.kind.integration": "اِنٹیگریشَن",
   "tests.kind.external": "بیٚرونی",
-  "tests.kind.lint": "لِنٹ",
+  "tests.kind.lint": "Lint",
   "tests.kind.performance": "کارکردَگی",
   "tests.kind.regression": "رِگریشَن",
   "tests.language.python": "Python",
@@ -465,11 +577,19 @@
   "tests.code.run": "چلُن",
   "tests.code.reading": "سوٗٹ پَرنہٕ یِوان…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} فایِل، {cases} کیسَن سٟتؠ۔",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} فایِل، {cases} کیسَن سٟتؠ۔"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "چلنَن {run} کۆر تِمَن منٛزٕ {n} ہٕنٛز رپورٹ۔",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "چلنَن {run} کۆر تِمَن منٛزٕ {n} ہٕنٛز رپورٹ۔"
   },
   "tests.code.noCases": "یَتھ فایِلَس منٛز آو نہٕ کانٛہہ کیس لبنہٕ۔",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "یَتھ قٕسمَس منٛز شاید",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT چھُنہٕ: تعیناتی ترتیبہِ مُطٲبِق ترتیب دِنہٕ خٲطرٕ کٔرِو core چیک آوٗٹٕچ default.env (INFINITO_ENV_FILE) ماونٹ۔",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI ترتیب یتہِ {n} لبنہٕ آمژِ قطارِ پؠٹھٕ INFINITO_DISCOVERY_SORT ذٔریعہٕ کَڈنہٕ آمٕژ۔ برابر گژھنہٕ وِزِ چھُ کِردارُک ناو ورتاونہٕ یِوان: تَتھ سپیکٕچ آخری کُنجی چھےٚ اکھ nonce یۄسہٕ core پرٛتھ چلنَس منٛز ژاران چھُ، تہٕ کانٛہہ ہیٚکہِ نہ امہِ دوبارٕ بنٲوِتھ۔",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI ترتیب یتہِ {n} لبنہٕ آمژَن قطارَن پؠٹھٕ INFINITO_DISCOVERY_SORT ذٔریعہٕ کَڈنہٕ آمٕژ۔ برابر گژھنہٕ وِزِ چھُ کِردارُک ناو ورتاونہٕ یِوان: تَتھ سپیکٕچ آخری کُنجی چھےٚ اکھ nonce یۄسہٕ core پرٛتھ چلنَس منٛز ژاران چھُ، تہٕ کانٛہہ ہیٚکہِ نہ امہِ دوبارٕ بنٲوِتھ۔"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} گیٹ وٲلۍ {n} قطار ہاونہٕ یِوان۔",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} گیٹ وٲلۍ {n} قطارٕ ہاونہٕ یِوان۔"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} کِردارَن منٛز {n} CLI چلُن۔ اکھ قطار چھےٚ تَتھ قٕسمٕچ تعیناتی پَتہٕ کِردارٕچ files/test/test.sh ہُند اکھ چلُن۔ CLI ٹیسٹ چھِنہٕ کانٛہہ <NAME>_SERVICE_ENABLED جَھنٛڈٕ اِعلان کَران، لہٰذا چھُنہٕ کانٛہہ خِدمَت تِم بنٛد کَران؛ env کالَم چھُ تِم ہاوان یِم کِردار حَقیٖقَتَس منٛز اِعلان کَران چھُ۔",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} کِردارَن منٛز {n} CLI چلُن۔ اکھ قطار چھےٚ تَتھ قٕسمٕچ تعیناتی پَتہٕ کِردارٕچ files/test/test.sh ہُند اکھ چلُن۔ CLI ٹیسٹ چھِنہٕ کانٛہہ <NAME>_SERVICE_ENABLED جَھنٛڈٕ اِعلان کَران، لہٰذا چھُنہٕ کانٛہہ خِدمَت تِم بنٛد کَران؛ env کالَم چھُ تِم ہاوان یِم کِردار حَقیٖقَتَس منٛز اِعلان کَران چھُ۔"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} کِردارَن منٛز {n} ٹیسٹ چلُن۔ {runs} چلان۔ {never} چھِنہٕ زانٛہہ چلان کیازِ پرٛتھ قٕسمَس منٛز چھُ گیٹ بنٛد، {skipped} چھِ صِرف پَنٕنِس قٕسمَس منٛز ترٲونہٕ یِوان۔ {always} چھِنہٕ زانٛہہ یَقیٖنی کیازِ کانٛہہ قٕسم چھُنہٕ تِہُند گیٹ طےٚ کَران، {unknown} چھِ صِرف پَنٕنِس قٕسمَس منٛز کُھلۍ۔ اکھ قطار چھےٚ اکِس قٕسمَس منٛز اکھ ٹیسٹ۔",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} کِردارَن منٛز {n} ٹیسٹ چلُن۔ {runs} چلان۔ {never} چھِنہٕ زانٛہہ چلان کیازِ پرٛتھ قٕسمَس منٛز چھُ گیٹ بنٛد، {skipped} چھِ صِرف پَنٕنِس قٕسمَس منٛز ترٲونہٕ یِوان۔ {always} چھِنہٕ زانٛہہ یَقیٖنی کیازِ کانٛہہ قٕسم چھُنہٕ تِہُند گیٹ طےٚ کَران، {unknown} چھِ صِرف پَنٕنِس قٕسمَس منٛز کُھلۍ۔ اکھ قطار چھےٚ اکِس قٕسمَس منٛز اکھ ٹیسٹ۔"
   },
   "tests.card.skip": "ترٲوِو گیٹ",
@@ -518,7 +654,11 @@
   "tests.run.none": "کانٛہہ چلُن نہ",
   "tests.run.failed": "چلُن ہیٚکۍ نہ پٔرِتھ: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "چلُن #{number} منٛز چَلیوو {n} قطارٕ منٛزٕ {ran}؛ باقی چھےٚ مَدھم۔",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "چلُن #{number} منٛز چَلےٚ {n} قطارَن منٛزٕ {ran}؛ باقی چھےٚ مَدھم۔"
   },
   "tests.run.absent": "یَتھ چلنس منٛز نہ",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "نٔوِس ٹیبس منٛز کھولِو",
   "filter.all": "سٲری",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after بَہاو: {n} کِردار، {edges} ترتیب کَنارٕ",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after بَہاو: {n} کِردار، {edges} ترتیب کَنارٕ"
   },
   "views.missing": "ژٲرِمٕژِ تٲرِیخہِ پؠٹھ چھُنہٕ {files} موجوٗد۔ یہِ منظَر چھُ امہِ منٛزٕ پَران، لہٰذا ہاوِ یہِ تَتھ حالَتہِ بجاے کٲم کَرن وٲلۍ کاپی۔",
@@ -565,7 +717,11 @@
   "view.testsWith": "ٹیسٹ · {view}",
   "range.all": "سٲری",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} فائل غٲیِب",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} فائلہٕ غٲیِب"
   },
   "range.missingTitle": "{date} چھےٚ مَوجوٗدٕ سکیما کھۄتہٕ برونٛہہ: تتہِ چھُنہٕ {files}۔ یِم منظَر امہِ منٛزٕ پَران چھِ تِم چھِ سوٚرمٕتۍ، کیازِ نَتہٕ ہاوَن تِم پرٲنِس تٲرِیخَس تَل کٲم کَرن وٲلۍ کاپی۔"

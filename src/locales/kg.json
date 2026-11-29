@@ -28,7 +28,11 @@
   "csp.reading": "Ke tanga meta/csp.yml ya konso kisalu …",
   "csp.progress": "CSP: {done} na {total} bisalu",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Kuvambana {n} na nsiku ya kisika, bisalu {roles} me tuba yo.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Kuvambana {n} na nsiku ya kisika, bisalu {roles} me tuba yo."
   },
   "todos.column.kind": "Dimbu",
@@ -43,7 +47,11 @@
   "todos.failed": "Lumweno me vutula ve: {message}",
   "todos.capped": "Kaka ya ntete me sonama.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Diambu {n} ya kukanguka na bafisye {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Mambu {n} ya kukanguka na bafisye {files}."
   },
   "updates.column.state": "Mutindu",
@@ -61,7 +69,11 @@
   "updates.failed": "Lumweno me vutula ve: {message}",
   "updates.asked": "Bo yufulaka na {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} na {total} bifwanisu ya bo me kangama kele ti tag ya mpa ya mutindu na yo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} na {total} bifwanisu ya bo me kangama kele ti tag ya mpa ya mutindu na yo."
   },
   "panel.filter": "Nsungula",
@@ -147,7 +159,11 @@
   "status.scanning": "Ke tala bisalu ...",
   "status.scanningAt": "Ke tala bisalu na kilumbu {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ke nata meta ya kisalu {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ke nata meta ya bisalu {n} ..."
   },
   "status.loadingProgress": "Ke nata meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Lumweno lwa vava kele ve, yo yina kisika ya kutanga bakomiti kele ve.",
   "commits.noSource": "Kisina mosi ve me solama. Sola tavi mosi mu menu ya bisina na nsi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Bakomiti {commits} mu ref {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Bakomiti {commits} mu baref {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Bakomiti {commits} mu ref {n}, ya kuvukana mu milongo {rows} sambu baref ke kabana disolo mosi.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Bakomiti {commits} mu baref {n}, ya kuvukana mu milongo {rows} sambu baref ke kabana disolo mosi."
   },
   "commits.column.date": "Kilumbu",
@@ -185,18 +209,30 @@
   "feed.noSource": "Kisina mosi ve me solama. Sola nzo ya bima mosi mu menu ya bisina na nsi.",
   "feed.noMirror": "Lumweno lwa vava kele ve, yo yina lisiti ya bisina ya kutanga kele ve.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} na {total} mu ntangu yayi, mu nzo ya bima {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} na {total} mu ntangu yayi, mu banzo ya bima {n}."
   },
   "feed.failed": "GitHub me vutula {status}.",
   "feed.anError": "ti kifu",
   "loader.loading": "Ke nata …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Kuvuandisa diaka ya nkaka na sekonde {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Kuvuandisa diaka ya nkaka na sekonde {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Kuvuandisa diaka ya nsuka me katuka sambu na kubumba ndilu ya GitHub; kumeka ya nkaka na sekonde {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Kuvuandisa diaka ya nsuka me katuka sambu na kubumba ndilu ya GitHub; kumeka ya nkaka na sekonde {n}"
   },
   "loader.menu.hint": "fina na diboko ya kuyinama sambu na bansola ya kunata diaka",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Nsalulu yonso, ntangu yai",
   "loader.menu.interval": "Yufula diaka yo mosi",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "konso sekonde {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "konso sekonde {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "konso minuti {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "konso minuti {n}"
   },
   "loader.menu.off": "ata fioti ve",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Nata lukaya diaka",
   "loader.overview.title": "Ke nata",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ke sala",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ke sala"
   },
   "loader.overview.none": "Kima mosi me nata ntete ve.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Tavi",
   "feed.filter.clear": "Katula nsungula",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} me bikala na nima ya nsungula.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} me bikala na nima ya nsungula."
   },
   "security.source.advisories": "Malongi",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "kukebisa",
   "warnings.level.notice": "nsonuku",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Na nsalulu {n}: bifu {failure}, bikebisu {warning}, nsonuku {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Na bansalulu {n}: bifu {failure}, bikebisu {warning}, nsonuku {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} na {n} kisalu me tangama.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} na {n} bisalu me tangama."
   },
   "warnings.noRun": "Ata tavi mosi ya bo sola kele ve ti nsalulu ya nzila ya kisalu.",
@@ -294,7 +354,11 @@
   "security.state.refused": "nzila ve",
   "security.state.failed": "me konda",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Bima {open} ya me zibuka mu nzo ya bima {n}. Yo kele mutindu ya ntangu yayi, yo yina ntangu ya kutala ke tala yo ve.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Bima {open} ya me zibuka mu banzo ya bima {n}. Yo kele mutindu ya ntangu yayi, yo yina ntangu ya kutala ke tala yo ve."
   },
   "security.withheld": "Sevele yayi ke defisa ve tokeni na yo sambu na malukebisu ya Dependabot, kutala kodi mpi kutala bima ya kinsweki, sambu bankaya yonso ta mona yo; na kisika ya yo, konso ntalu ke nata na GitHub. Kima ya kinsweki lenda tula {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub me manisa bandombolo ya ngunga yayi, yo yina nsinga ya matavi me sonama ve. Dikanda dya nkabu na zulu kele ya mvimba. Yika tokeni mu kitini kya nsungula, to zima nsinga ya matavi mu kitini kya mbandu sambu na kusadila ndilu kaka mu dikanda.",
   "fork.refusedOther": "GitHub me vutula {status} sambu na disolo dya bakomiti, yo yina nsinga ya matavi me sonama ve. Dikanda dya nkabu na zulu kele ya mvimba.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} na kitiketi {n} me tulama.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} na bitiketi {n} me tulama."
   },
   "fork.tagsOrphaned": "Kitiketi ke na kilumbu ve, yo yina konso kitiketi ya me bikala zolaka kufuta ndombolo mosi, mpi ndilu ya me bikala ya ngunga ke sadilwa kuna ve.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Kangula nzo ya bima sambu na kusonika nzila ya bakomiti ti bivukisa bya yo; na nima nsinga ya ntangu ke kuluka tii na disolo yina.",
   "forks.reading": "Ke tanga {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Nkabu {n} ya ntete ya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Minkabu {n} ya ntete ya {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} mu yawu me kabuka diaka; kangula yo sambu na kukwenda na ntama.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} mu yawu me kabuka diaka; kangula mosi sambu na kukwenda na ntama."
   },
   "forks.leaves": "ata mosi ve mu yawu me kabuka diaka, yo yina yayi kele dikanda ya mvimba.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Tula na ndonga ya kumata",
   "matrix.sortDesc": "Tula na ndonga ya kukulumuka",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Yalumuna na kolone {n} ya konso ntangu",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Yalumuna na bakolone {n} ya konso ntangu"
   },
   "matrix.unfoldAll": "Yalumuna yonso {n} ({rare} ya kumonana fioti)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ke soba ve",
   "matrix.constantTitle": "Konso kisalu kele na ntalu mosi awa",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "Mulongo {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "Milongo {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "Mulongo {n} na {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "Milongo {n} na {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "Kolone {n} na {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "Bakolone {n} na {all}."
   },
   "matrix.noteHelp": "Bula ntu ya kolone sambu na kutula na ndonga, shift-bula sambu na ndonga na bakolone mingi; benda yo sambu na kusobisa kisika, benda nsuka na yo sambu na kuyika mbalu; bula ntalu sambu na kutanga yo ya mvimba, bula kisalu sambu na kukanga kalati na yo.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Yalumuna {id} na nsapi {n} ya konso ntangu",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Yalumuna {id} na minsapi {n} ya konso ntangu"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} na mulongo {n} kele na ntalu",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} na milongo {n} kele na ntalu"
   },
   "matrix.columnMenu": "Menu ya kolone",
@@ -427,15 +527,27 @@
   "resources.title": "Bima bya kusadila",
   "resources.toggleTitle": "memwale, kisika kya kubumba ti pids ke vukisama mu masadisu yonso, cpu kele ya nene kuluta. Bula sambu na kukabula yawu na konso lusadisu.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "Lusadisu {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "Masadisu {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Mpila {n} ya bisalu {roles}. Nkangu ke tangama kaka kuna mpila ke pelisa yo, yo yina mulongo ke songa kima mpila yina ke tula.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Mpila {n} ya bisalu {roles}. Nkangu ke tangama kaka kuna mpila ke pelisa yo, yo yina mulongo ke songa kima mpila yina ke tula."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Nkangu {n} mu bisalu {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Minkangu {n} mu bisalu {roles}."
   },
   "bond.title": "Tabelo ya minkangu",
@@ -465,11 +577,19 @@
   "tests.code.run": "nsalulu",
   "tests.code.reading": "Ke tanga bimeka…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Mukanda {n} ti mambu {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Mikanda {n} ti mambu {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Nsalulu {run} ta zabisa {n} na kati na yo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Nsalulu {run} ta zabisa {n} na kati na yo."
   },
   "tests.code.noCases": "Diambu mosi ve me monana na mukanda yai.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ziku mu mpila yayi",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT kele ve: kangisa default.env ya core (INFINITO_ENV_FILE) sambu na kutula na ndonga ya kutula.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Ndonga ya CI me basika awa na mulongo {n} ya me monana, na INFINITO_DISCOVERY_SORT. Kana yawu kele kiteso mosi, zina ya kisalu ke zengisa: nsapi ya nsuka ya spek yina kele nonce yina core ke bonga na konso nsalulu, mpi kima ata mosi ve lenda kuvutukila yo.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Ndonga ya CI me basika awa na milongo {n} ya me monana, na INFINITO_DISCOVERY_SORT. Kana yawu kele kiteso mosi, zina ya kisalu ke zengisa: nsapi ya nsuka ya spek yina kele nonce yina core ke bonga na konso nsalulu, mpi kima ata mosi ve lenda kuvutukila yo."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ke songa mulongo {n} ti kielo {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ke songa milongo {n} ti kielo {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Nsalulu {n} ya CLI mu bisalu {roles}. Mulongo mosi kele nsalulu mosi ya files/test/test.sh ya kisalu na nima ya kutula mpila yina. Bimeka bya CLI ke songa ve ata dilapi mosi ya <NAME>_SERVICE_ENABLED, yo yina lusadisu ata mosi ve ke zima yawu; kolone ya env ke songa kima kisalu ke songa.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Nsalulu {n} ya CLI mu bisalu {roles}. Mulongo mosi kele nsalulu mosi ya files/test/test.sh ya kisalu na nima ya kutula mpila yina. Bimeka bya CLI ke songa ve ata dilapi mosi ya <NAME>_SERVICE_ENABLED, yo yina lusadisu ata mosi ve ke zima yawu; kolone ya env ke songa kima kisalu ke songa."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Nsalulu {n} ya bimeka mu bisalu {roles}. {runs} ke sala. {never} ke sala ve ata fioti sambu kielo kele ya kuzima mu konso mpila, {skipped} ke simbuka kaka mu mpila na yawu mosi. {always} kele kieleka ve ata fioti sambu mpila ata mosi ve ke zabisa kielo na yawu, {unknown} kele ya kukangula kaka mu mpila na yawu mosi. Mulongo mosi kele kimeka mosi mu mpila mosi.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Nsalulu {n} ya bimeka mu bisalu {roles}. {runs} ke sala. {never} ke sala ve ata fioti sambu kielo kele ya kuzima mu konso mpila, {skipped} ke simbuka kaka mu mpila na yawu mosi. {always} kele kieleka ve ata fioti sambu mpila ata mosi ve ke zabisa kielo na yawu, {unknown} kele ya kukangula kaka mu mpila na yawu mosi. Mulongo mosi kele kimeka mosi mu mpila mosi."
   },
   "tests.card.skip": "Bielo bya kusimbuka",
@@ -518,7 +654,11 @@
   "tests.run.none": "nsalulu ve",
   "tests.run.failed": "Kutanga nsalulu me konda: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Nlongo {ran} na {n} me sala na nsalulu #{number}; yina ya nkaka me kuma ya mpimpa fioti.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Milongo {ran} na {n} me sala na nsalulu #{number}; yina ya nkaka me kuma ya mpimpa fioti."
   },
   "tests.run.absent": "ve na nsalulu yai",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Kangula na kumonisa ya mpa",
   "filter.all": "yonso",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "nkuluka ya run_after: kisalu {n}, nsinga {edges} ya ndonga",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "nkuluka ya run_after: bisalu {n}, nsinga {edges} ya ndonga"
   },
   "views.missing": "{files} kele ve na kilumbu ya me solama. Kumonisa yayi ke tanga na yo, yo yina yo zolaka kusonga kopi ya kisalu na kisika ya mutindu yina.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Bimeka · {view}",
   "range.all": "yonso",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ fisye {n} kele ve",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ bafisye {n} kele ve"
   },
   "range.missingTitle": "{date} kele na ntwala ya nsoniku ya ntangu yayi: {files} kele ve kuna. Bamonisa yina ke tanga na yo me kuma ya mpembe-mpembe, sambu kukonda yo bo zolaka kusonga kopi ya kisalu na nsi ya kilumbu ya ntama."

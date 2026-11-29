@@ -28,7 +28,11 @@
   "csp.reading": "Har bir rolning meta/csp.yml fayli o'qilmoqda…",
   "csp.progress": "CSP: {total} roldan {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Standart siyosatga {n} istisno, {roles} rol tomonidan e'lon qilingan.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Standart siyosatga {n} istisno, {roles} rol tomonidan e'lon qilingan."
   },
   "todos.column.kind": "Belgi",
@@ -43,7 +47,11 @@
   "todos.failed": "Oyna javob bermadi: {message}",
   "todos.capped": "Faqat birinchilari ro'yxatlangan.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} faylda {n} ochiq element.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} faylda {n} ochiq element."
   },
   "updates.column.state": "Holat",
@@ -61,7 +69,11 @@
   "updates.failed": "Oyna javob bermadi: {message}",
   "updates.asked": "{date} da so‘ralgan.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} ta mahkamlangan obrazdan {n} tasida o‘z shaklidagi yangiroq teg bor.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} ta mahkamlangan obrazdan {n} tasida o‘z shaklidagi yangiroq teg bor."
   },
   "panel.filter": "Filtr",
@@ -147,7 +159,11 @@
   "status.scanning": "Rollar skanerlanmoqda ...",
   "status.scanningAt": "Rollar {date} holatiga ko‘ra skanerlanmoqda ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} ta rolning metama’lumotlari yuklanmoqda ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} ta rolning metama’lumotlari yuklanmoqda ..."
   },
   "status.loadingProgress": "Meta yuklanmoqda {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Mahalliy ko‘zgu yo‘q, shuning uchun kommitlarni o‘qish uchun manba yo‘q.",
   "commits.noSource": "Hech qanday manba belgilanmagan. Quyidagi manbalar menyusidan tarmoq tanlang.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} ta ref bo‘ylab {commits} ta kommit.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} ta ref bo‘ylab {commits} ta kommit."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} ta ref bo‘ylab {commits} ta kommit; reflar umumiy tarixga ega bo‘lgani uchun {rows} ta qatordan birlashtirildi.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} ta ref bo‘ylab {commits} ta kommit; reflar umumiy tarixga ega bo‘lgani uchun {rows} ta qatordan birlashtirildi."
   },
   "commits.column.date": "Sana",
@@ -185,18 +209,30 @@
   "feed.noSource": "Hech qanday manba belgilanmagan. Quyidagi manbalar menyusidan repozitoriy tanlang.",
   "feed.noMirror": "Mahalliy ko‘zgu yo‘q, shuning uchun o‘qiladigan manbalar ro‘yxati yo‘q.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "Bu oynada {total} tadan {inside} ta, {n} ta repozitoriy bo‘ylab.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "Bu oynada {total} tadan {inside} ta, {n} ta repozitoriy bo‘ylab."
   },
   "feed.failed": "GitHub {status} deb javob berdi.",
   "feed.anError": "xato bilan",
   "loader.loading": "Yuklanmoqda …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Keyingi yangilash {n} soniyadan so‘ng",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Keyingi yangilash {n} soniyadan so‘ng"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub kvotasini tejash uchun oxirgi yangilash o‘tkazib yuborildi; keyingi urinish {n} soniyadan so‘ng",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub kvotasini tejash uchun oxirgi yangilash o‘tkazib yuborildi; keyingi urinish {n} soniyadan so‘ng"
   },
   "loader.menu.hint": "qayta yuklash parametrlari uchun o‘ng tugmani bosing",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Barcha ishga tushirishlar, hozir",
   "loader.menu.interval": "Avtomatik qayta so‘rash",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "har {n} soniyada",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "har {n} soniyada"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "har {n} daqiqada",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "har {n} daqiqada"
   },
   "loader.menu.off": "hech qachon",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Sahifani qayta yuklash",
   "loader.overview.title": "Yuklanmoqda",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ta bajarilmoqda",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ta bajarilmoqda"
   },
   "loader.overview.none": "Hali hech narsa yuklanmadi.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Tarmoq",
   "feed.filter.clear": "Filtrlarni tozalash",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Filtrlardan so‘ng {n} ta qoldi.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Filtrlardan so‘ng {n} ta qoldi."
   },
   "security.source.advisories": "Xavfsizlik bildirishnomalari",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "ogohlantirish",
   "warnings.level.notice": "eslatma",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} ta ishga tushirish bo‘yicha: {failure} ta xato, {warning} ta ogohlantirish, {notice} ta eslatma.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} ta ishga tushirish bo‘yicha: {failure} ta xato, {warning} ta ogohlantirish, {notice} ta eslatma."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} ta vazifadan {done} tasi o‘qildi.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} ta vazifadan {done} tasi o‘qildi."
   },
   "warnings.noRun": "Belgilangan tarmoqlarning hech birida ish oqimi ishga tushirilmagan.",
@@ -294,7 +354,11 @@
   "security.state.refused": "ruxsat yo‘q",
   "security.state.failed": "muvaffaqiyatsiz",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} ta repozitoriyda {open} ta ochiq topilma. Ular joriy holat, shuning uchun vaqt oynasi qo‘llanilmaydi.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} ta repozitoriyda {open} ta ochiq topilma. Ular joriy holat, shuning uchun vaqt oynasi qo‘llanilmaydi."
   },
   "security.withheld": "Bu server Dependabot, kodni skanerlash va maxfiy ma’lumotlarni skanerlash ogohlantirishlari uchun o‘z tokenini bermaydi, chunki ularni har bir tashrif buyuruvchi ko‘rardi; buning o‘rniga har bir son GitHub’ga havola qiladi. Shaxsiy nusxa {flag} ni o‘rnatishi mumkin.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub’da bu soat uchun so‘rovlar tugadi, shuning uchun tarmoq chiziqlarini chizib bo‘lmadi. Yuqoridagi fork tarmog‘i to‘liq. Filtr panelida token qo‘shing yoki limitni faqat tarmoqqa sarflash uchun dizayn panelida tarmoq chiziqlarini o‘chiring.",
   "fork.refusedOther": "GitHub kommit tarixi uchun {status} deb javob berdi, shuning uchun tarmoq chiziqlarini chizib bo‘lmadi. Yuqoridagi fork tarmog‘i to‘liq.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} ta tegdan {placed} tasi joylashtirildi.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} ta tegdan {placed} tasi joylashtirildi."
   },
   "fork.tagsOrphaned": "Tegda sana bo‘lmaydi, shuning uchun qolganlarining har biri alohida so‘rov talab qilardi, soatning qolgan kvotasi esa bunga sarflanmaydi.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Kommit yo‘laklari va birlashtirishlarni chizish uchun repozitoriyni oching; shunda o‘q o‘sha tarixga torayadi.",
   "forks.reading": "{repo} o‘qilmoqda …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} ning {n} ta to‘g‘ridan-to‘g‘ri forki.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} ning {n} ta to‘g‘ridan-to‘g‘ri forki."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Ulardan {n} tasi yana fork qilingan; chuqurroq borish uchun uni oching.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Ulardan {n} tasi yana fork qilingan; chuqurroq borish uchun birini oching."
   },
   "forks.leaves": "ularning hech biri yana fork qilinmagan, demak bu butun tarmoq.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "O‘sish tartibida saralash",
   "matrix.sortDesc": "Kamayish tartibida saralash",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} ta umumiy ustunga yoyish",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} ta umumiy ustunga yoyish"
   },
   "matrix.unfoldAll": "Hammasini yoyish: {n} ({rare} ta kam uchraydigan)",
@@ -367,24 +447,44 @@
   "matrix.constant": "doimiy",
   "matrix.constantTitle": "Bu yerda har bir rolning qiymati bir xil",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ta qator",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ta qator"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} ta qatordan {n} tasi",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} ta qatordan {n} tasi"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} ta ustundan {n} tasi.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} ta ustundan {n} tasi."
   },
   "matrix.noteHelp": "Saralash uchun sarlavhani bosing, bir nechta ustun bo‘yicha saralash uchun shift bilan bosing; ko‘chirish uchun sarlavhani, kengaytirish uchun uning chetini torting; to‘liq o‘qish uchun qiymatni, kartasini qadash uchun rolni bosing.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} ni uning {n} ta umumiy kalitiga yoyish",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ni uning {n} ta umumiy kalitiga yoyish"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} ta qatordan {filled} tasida qiymat bor",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} ta qatordan {filled} tasida qiymat bor"
   },
   "matrix.columnMenu": "Ustun menyusi",
@@ -427,15 +527,27 @@
   "resources.title": "Resurslar",
   "resources.toggleTitle": "xotira, disk va pid’lar xizmatlar bo‘yicha jamlanadi, cpu esa maksimum. Xizmatlar bo‘yicha ajratish uchun bosing.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ta xizmat",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ta xizmat"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} ta rolning {n} ta varianti. Bog‘lanish faqat variant uni yoqqan joyda hisoblanadi, shuning uchun qator o‘sha variant nimani joylashtirishini ko‘rsatadi.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} ta rolning {n} ta varianti. Bog‘lanish faqat variant uni yoqqan joyda hisoblanadi, shuning uchun qator o‘sha variant nimani joylashtirishini ko‘rsatadi."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} ta rol bo‘ylab {n} ta bog‘lanish.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} ta rol bo‘ylab {n} ta bog‘lanish."
   },
   "bond.title": "Bog‘lanish matritsasi",
@@ -465,11 +577,19 @@
   "tests.code.run": "ishga tushirish",
   "tests.code.reading": "To‘plam o‘qilmoqda…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} ta fayl, {cases} ta holat.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} ta fayl, {cases} ta holat."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} ishga tushirishi ulardan {n} tasi haqida xabar berdi.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} ishga tushirishi ulardan {n} tasi haqida xabar berdi."
   },
   "tests.code.noCases": "Bu faylda hech qanday holat topilmadi.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "bu variantda balki",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT yo‘q: joylashtirish tartibi bo‘yicha saralash uchun core checkout’ining default.env faylini ulang (INFINITO_ENV_FILE).",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI tartibi bu yerda INFINITO_DISCOVERY_SORT bo‘yicha {n} ta aniqlangan qatordan chiqarildi. Tenglikda rol nomi olinadi: o‘sha spetsifikatsiyaning oxirgi kaliti core har ishga tushirishda tanlaydigan nonce bo‘lib, uni hech narsa takrorlay olmaydi.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI tartibi bu yerda INFINITO_DISCOVERY_SORT bo‘yicha {n} ta aniqlangan qatordan chiqarildi. Tenglikda rol nomi olinadi: o‘sha spetsifikatsiyaning oxirgi kaliti core har ishga tushirishda tanlaydigan nonce bo‘lib, uni hech narsa takrorlay olmaydi."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} shartli {n} ta qator ko‘rsatilmoqda.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} shartli {n} ta qator ko‘rsatilmoqda."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} ta rol bo‘ylab {n} ta CLI ishga tushirish. Bitta qator o‘sha variant joylashtirilgandan keyin rolning files/test/test.sh faylining bir marta ishga tushirilishidir. CLI testlari hech qanday <NAME>_SERVICE_ENABLED bayrog‘ini e’lon qilmaydi, shuning uchun hech bir xizmat ularni o‘chirmaydi; env ustuni rol aslida nimani e’lon qilishini ko‘rsatadi.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} ta rol bo‘ylab {n} ta CLI ishga tushirish. Bitta qator o‘sha variant joylashtirilgandan keyin rolning files/test/test.sh faylining bir marta ishga tushirilishidir. CLI testlari hech qanday <NAME>_SERVICE_ENABLED bayrog‘ini e’lon qilmaydi, shuning uchun hech bir xizmat ularni o‘chirmaydi; env ustuni rol aslida nimani e’lon qilishini ko‘rsatadi."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} ta rol bo‘ylab {n} ta test ishga tushirish. {runs} tasi ishlaydi. {never} tasi hech qachon ishlamaydi, chunki shart har bir variantda o‘chirilgan, {skipped} tasi faqat o‘z variantida o‘tkazib yuboriladi. {always} tasi hech qachon aniq emas, chunki hech bir variant ularning shartini hal qilmaydi, {unknown} tasi faqat o‘z variantida ochiq. Bitta qator bitta variantdagi bitta test.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} ta rol bo‘ylab {n} ta test ishga tushirish. {runs} tasi ishlaydi. {never} tasi hech qachon ishlamaydi, chunki shart har bir variantda o‘chirilgan, {skipped} tasi faqat o‘z variantida o‘tkazib yuboriladi. {always} tasi hech qachon aniq emas, chunki hech bir variant ularning shartini hal qilmaydi, {unknown} tasi faqat o‘z variantida ochiq. Bitta qator bitta variantdagi bitta test."
   },
   "tests.card.skip": "Skip shartlari",
@@ -518,7 +654,11 @@
   "tests.run.none": "ishga tushirish yo‘q",
   "tests.run.failed": "Ishga tushirishlarni o‘qib bo‘lmadi: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "#{number} ishga tushirishda {n} ta qatordan {ran} tasi ishladi; qolganlari xiralashtirilgan.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "#{number} ishga tushirishda {n} ta qatordan {ran} tasi ishladi; qolganlari xiralashtirilgan."
   },
   "tests.run.absent": "bu ishga tushirishda emas",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Yangi varaqda ochish",
   "filter.all": "hammasi",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after oqimi: {n} ta rol, {edges} ta tartib qirrasi",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after oqimi: {n} ta rol, {edges} ta tartib qirrasi"
   },
   "views.missing": "{files} tanlangan sanada mavjud emas. Bu ko‘rinish undan o‘qiydi, shuning uchun o‘sha holat o‘rniga ishchi nusxani ko‘rsatgan bo‘lardi.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Testlar · {view}",
   "range.all": "hammasi",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ta fayl yo‘q",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ta fayl yo‘q"
   },
   "range.missingTitle": "{date} joriy sxemadan oldingi: u yerda {files} yo‘q. Undan o‘qiydigan ko‘rinishlar kulrang qilingan, chunki aks holda ular eski sana ostida ishchi nusxani ko‘rsatgan bo‘lardi."

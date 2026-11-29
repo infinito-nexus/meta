@@ -28,7 +28,11 @@
   "csp.reading": "O loo faitau le meta/csp.yml o matafaioi taitasi…",
   "csp.progress": "CSP: {done} mai le {total} matafaioi",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} tuusaunoaga i le faiga masani, na faailoa e matafaioi e {roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} tuusaunoaga i le faiga masani, na faailoa e matafaioi e {roles}."
   },
   "todos.column.kind": "Faailoga",
@@ -43,7 +47,11 @@
   "todos.failed": "E le'i tali mai le faaata: {message}",
   "todos.capped": "Ua na o mea muamua o loo lisi.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} mea matala i faila e {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} mea matala i faila e {files}."
   },
   "updates.column.state": "Tulaga",
@@ -61,7 +69,11 @@
   "updates.failed": "E le'i tali mai le faaata: {message}",
   "updates.asked": "Fesiligia i le {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} o ata faamauina e {total} o loo i ai se tag fou o lona lava foliga.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} o ata faamauina e {total} o loo i ai se tag fou o lona lava foliga."
   },
   "panel.filter": "Faamama",
@@ -147,7 +159,11 @@
   "status.scanning": "Suʻesuʻe matafaioi ...",
   "status.scanningAt": "Suʻesuʻe matafaioi i le {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Uta meta o le {n} matafaioi ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Uta meta o matafaioi e {n} ..."
   },
   "status.loadingProgress": "Uta meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "E leai se faata i le lotoifale, o lea e leai se mea e faitau ai commit.",
   "commits.noSource": "E leai se puna ua filifilia. Filifili se lala i le lisi o puna i lalo.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commit i le {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commit i ref e {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commit i le {n} ref, tuufaatasia mai laina e {rows} ona e tutusa le talafaasolopito o ref.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commit i ref e {n}, tuufaatasia mai laina e {rows} ona e tutusa le talafaasolopito o ref."
   },
   "commits.column.date": "Aso",
@@ -185,18 +209,30 @@
   "feed.noSource": "E leai se puna ua filifilia. Filifili se faleteu i le lisi o puna i lalo.",
   "feed.noMirror": "E leai se faata i le lotoifale, o lea e leai se lisi o puna e faitau ai.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} mai le {total} i lenei faamalama, i le {n} faleteu.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} mai le {total} i lenei faamalama, i faleteu e {n}."
   },
   "feed.failed": "Na tali mai GitHub {status}.",
   "feed.anError": "ma se sese",
   "loader.loading": "O loʻo uta …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "O le isi toe faafou i le {n} sekone",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "O le isi toe faafou i sekone e {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Na pasi le toe faafou mulimuli ina ia sefe ai le vaega a GitHub; o le isi taumafaiga i le {n} sekone",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Na pasi le toe faafou mulimuli ina ia sefe ai le vaega a GitHub; o le isi taumafaiga i sekone e {n}"
   },
   "loader.menu.hint": "kiliki taumatau mo filifiliga o le toe uta",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Tamoʻega uma, nei",
   "loader.menu.interval": "Toe fesili otometi",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "i le {n} sekone uma",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "i sekone uma e {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "i le {n} minute uma",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "i minute uma e {n}"
   },
   "loader.menu.off": "e leai lava",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Toe uta le itulau",
   "loader.overview.title": "O loʻo uta",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} o loʻo tamoʻe",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} o loʻo tamoʻe"
   },
   "loader.overview.none": "E leʻi uta lava se mea.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Lala",
   "feed.filter.clear": "Aveese faamama",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "E {n} le tamoʻega o totoe pe a maeʻa faamama.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "E {n} tamoʻega o totoe pe a maeʻa faamama."
   },
   "security.source.advisories": "Fautuaga",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "lapataiga",
   "warnings.level.notice": "faamatalaga",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "I le tamoʻega e {n}: sese e {failure}, lapataiga e {warning}, faamatalaga e {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "I tamoʻega e {n}: sese e {failure}, lapataiga e {warning}, faamatalaga e {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: ua faitauina le {done} mai le galuega e {n}.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: ua faitauina le {done} mai galuega e {n}."
   },
   "warnings.noRun": "E leai se lala ua faailogaina e iai sana tamoʻega workflow.",
@@ -294,7 +354,11 @@
   "security.state.refused": "leai se avanoa",
   "security.state.failed": "le manuia",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} mea na maua o loʻo tatala i le {n} faleteu. O le tulaga o iai nei, o lea e le faatatau ai le faamalama taimi.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} mea na maua o loʻo tatala i faleteu e {n}. O le tulaga o iai nei, o lea e le faatatau ai le faamalama taimi."
   },
   "security.withheld": "E le tuuina atu e lenei server lana token mo lapataiga a Dependabot, suʻesuʻeina o le code ma suʻesuʻeina o mealilo, auā o le a vaʻaia e tagata asiasi uma; o numera taitasi e fesootai atu i GitHub. E mafai e se faatinoga patino ona seti {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Ua uma talosaga a GitHub mo lenei itula, o lea e le mafai ona tusi ni laina o lala. E atoatoa le fesootaiga fork i luga. Faaopoopo se token i le vaega faamama, pe tape laina o lala i le vaega mamanu ina ia faaalu le tupe na o le fesootaiga.",
   "fork.refusedOther": "Na tali mai GitHub {status} mo talafaasolopito o commit, o lea e le mafai ona tusi ni laina o lala. E atoatoa le fesootaiga fork i luga.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} mai le {n} faailoilo ua tuu.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} mai faailoilo e {n} ua tuu."
   },
   "fork.tagsOrphaned": "E leai se aso o se faailoilo, o lea e tofu le mea o totoe ma se talosaga, ma e le faaaluina ai le vaega o totoe o le itula.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Tatala se faleteu e tusi ai ona ala commit ma tuufaatasiga; ona faavaapiapi ai lea o le laina i lena talafaasolopito.",
   "forks.reading": "Faitau {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork tuusaʻo o {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork tuusaʻo o {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} o i latou ua toe fork; tatala e alu loloto atu.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} o i latou ua toe fork; tatala se tasi e alu loloto atu."
   },
   "forks.leaves": "e leai se tasi o i latou ua toe fork, o lea o le fesootaiga atoa lenei.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Faasolo i luga",
   "matrix.sortDesc": "Faasolo i lalo",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Tatala i le {n} koluma masani",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Tatala i koluma masani e {n}"
   },
   "matrix.unfoldAll": "Tatala uma e {n} ({rare} seasea)",
@@ -367,24 +447,44 @@
   "matrix.constant": "tumau",
   "matrix.constantTitle": "E tutusa le tau o matafaioi uma iinei",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} laina",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "laina e {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} mai laina e {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} mai laina e {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} mai koluma e {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} mai koluma e {all}."
   },
   "matrix.noteHelp": "Kiliki se ulutala e faasolo ai, shift-kiliki e faasolo i le sili atu i le tasi; toso e sii ai, toso lona pito e faalautele ai; kiliki se tau e faitau atoa ai, kiliki se matafaioi e faamau ai lona kata.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Tatala {id} i lona {n} ki masani",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Tatala {id} i ona ki masani e {n}"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} mai le {n} laina e iai se tau",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} mai laina e {n} e iai se tau"
   },
   "matrix.columnMenu": "Lisi o le koluma",
@@ -427,15 +527,27 @@
   "resources.title": "Punaoa",
   "resources.toggleTitle": "o manatu, teuga ma pid e aofai i auaunaga uma, o le cpu o le mea sili ona maualuga. Kiliki e vaevae i auaunaga taʻitasi.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} auaunaga",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "auaunaga e {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} ituaiga o matafaioi e {roles}. E faitau se sootaga na o le mea e faaola ai e le ituaiga, o lea e faaali e se laina le mea e faatulaga e lena ituaiga.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "ituaiga e {n} o matafaioi e {roles}. E faitau se sootaga na o le mea e faaola ai e le ituaiga, o lea e faaali e se laina le mea e faatulaga e lena ituaiga."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} sootaga i matafaioi e {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "sootaga e {n} i matafaioi e {roles}."
   },
   "bond.title": "Laulau o sootaga",
@@ -465,11 +577,19 @@
   "tests.code.run": "tamoʻega",
   "tests.code.reading": "Faitau le suʻega…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Faila e {n} ma mataupu e {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Faila e {n} ma mataupu e {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Na lipotia e le tamoʻega {run} le {n} o ia mea.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Na lipotia e le tamoʻega {run} le {n} o ia mea."
   },
   "tests.code.noCases": "E leai se mataupu na maua i lenei faila.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "atonu i lenei ituaiga",
   "tests.note.noSort": "E leai se INFINITO_DISCOVERY_SORT: faapipii le default.env o le checkout core (INFINITO_ENV_FILE) e faasolo ai i le faasologa o le faatulagaina.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "O le faasologa CI iinei e maua mai le {n} laina ua maua, e ala i le INFINITO_DISCOVERY_SORT. O mea e tutusa e toe foi i le igoa o le matafaioi: o le ki mulimuli o lena faamatalaga o se nonce e tosoina e core i tamoʻega taʻitasi, e le mafai e se mea ona toe faia.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "O le faasologa CI iinei e maua mai laina e {n} ua maua, e ala i le INFINITO_DISCOVERY_SORT. O mea e tutusa e toe foi i le igoa o le matafaioi: o le ki mulimuli o lena faamatalaga o se nonce e tosoina e core i tamoʻega taʻitasi, e le mafai e se mea ona toe faia."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Faaali le {n} laina ma le faitotoa {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Faaali laina e {n} ma le faitotoa {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} tamoʻega CLI i matafaioi e {roles}. O le tasi laina o le tasi tamoʻega o files/test/test.sh a le matafaioi pe a uma ona faatulaga lena ituaiga. E le taʻuina e suʻega CLI ni faailo <NAME>_SERVICE_ENABLED, o lea e leai se auaunaga e tape ai; o le koluma env e lisi ai mea e taʻuina e le matafaioi.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "tamoʻega CLI e {n} i matafaioi e {roles}. O le tasi laina o le tasi tamoʻega o files/test/test.sh a le matafaioi pe a uma ona faatulaga lena ituaiga. E le taʻuina e suʻega CLI ni faailo <NAME>_SERVICE_ENABLED, o lea e leai se auaunaga e tape ai; o le koluma env e lisi ai mea e taʻuina e le matafaioi."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} tamoʻega suʻega i matafaioi e {roles}. {runs} e tamoʻe. {never} e le tamoʻe lava ona ua tape se faitotoa i ituaiga uma, {skipped} e misi na o lo latou lava ituaiga. {always} e le mautinoa lava ona e leai se ituaiga e faamautu lo latou faitotoa, {unknown} e tatala na o lo latou lava ituaiga. O le tasi laina o le tasi suʻega i le tasi ituaiga.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "tamoʻega suʻega e {n} i matafaioi e {roles}. {runs} e tamoʻe. {never} e le tamoʻe lava ona ua tape se faitotoa i ituaiga uma, {skipped} e misi na o lo latou lava ituaiga. {always} e le mautinoa lava ona e leai se ituaiga e faamautu lo latou faitotoa, {unknown} e tatala na o lo latou lava ituaiga. O le tasi laina o le tasi suʻega i le tasi ituaiga."
   },
   "tests.card.skip": "Faitotoa faamisi",
@@ -518,7 +654,11 @@
   "tests.run.none": "leai se tamoʻega",
   "tests.run.failed": "Sa le mafai ona faitau tamoʻega: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} mai le {n} laina na tamoʻe i le tamoʻega #{number}; ua faapogisaina isi.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} mai laina e {n} na tamoʻe i le tamoʻega #{number}; ua faapogisaina isi."
   },
   "tests.run.absent": "e le o i lenei tamoʻega",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Tatala i se tab fou",
   "filter.all": "uma",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "tafe run_after: {n} matafaioi, {edges} laina faasologa",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "tafe run_after: matafaioi e {n}, {edges} laina faasologa"
   },
   "views.missing": "E le o iai {files} i le aso ua filifilia. E faitau mai ai lenei vaaiga, o lea o le a faaali ai le kopi galue nai lo lena tulaga.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Suʻega · {view}",
   "range.all": "uma",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} faila ua leiloa",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ faila e {n} ua leiloa"
   },
   "range.missingTitle": "O le {date} e muamua atu i le faatulagaga o nei: e leai {files} iina. Ua faaefuefu vaaiga e faitau mai ai, aua a leai o le a latou faaali le kopi galue i lalo o se aso tuai."

@@ -1,0 +1,3314 @@
+# Faroese translations for infinito-nexus.
+# Copyright (C) 2026 Kevin Veen-Birkenbach
+# This file is distributed under the licence of the repository that holds it.
+# Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>, 2026.
+# https://infinito.nexus
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: infinito-nexus VERSION\n"
+"Report-Msgid-Bugs-To: contact@infinito.nexus\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Language: fo\n"
+"Language-Team: Kevin Veen-Birkenbach <kevinveenbirkenbach@infinito.nexus>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+# translated-by: unnamed
+msgctxt "meta:security.refused"
+msgid "\"no access\" means no token, a token without read permission for that alert type, or the feature is off for that repository."
+msgstr "\"eingin atgongd\" merkir eingin lykil, ein lykil uttan lesiloyvi til tað ávaringarslagið, ella at funkan er slökt fyri ta goymsluna."
+
+# translated-by: unnamed
+msgctxt "meta:token.classic"
+msgid "A classic token works as well: create one with no scope ticked at all. An empty scope still reads public data at the authenticated rate."
+msgstr "Ein klassiskur lykil riggar eisini: stovna ein uttan at velja nakran karm. Ein tómur karmur lesur framvegis almennar dátur við váttaðu ferðini."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.capped"
+msgid "A source showing {n} findings may hold more; GitHub lists the rest."
+msgstr "Ein kelda, sum vísir {n} funn, kann hava fleiri; GitHub listar restina."
+
+# translated-by: unnamed
+msgctxt "meta:fork.tagsOrphaned"
+msgid "A tag carries no date, so the rest would each cost a request that the hour's remaining quota is not spent on."
+msgstr "Eitt merki ber ongan dag, so hini høvdu hvørt kostað eina umbøn, sum eftirverandi kvota tímans ikki verður brúkt til."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#one"
+msgid "Across {n} run: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "Yvir {n} koyring: {failure} villur, {warning} ávaringar, {notice} viðmerkingar."
+
+#, python-brace-format
+msgctxt "meta:warnings.note#few"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.note#many"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.note#other"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr "Yvir {n} koyringar: {failure} villur, {warning} ávaringar, {notice} viðmerkingar."
+
+#, python-brace-format
+msgctxt "meta:warnings.note#two"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.note#zero"
+msgid "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:view.actions"
+msgid "Actions"
+msgstr "Gerðir"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.label"
+msgid "Actions run"
+msgstr "Koyring av Gerðum"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.addColumn"
+msgid "Add a column …"
+msgstr "Legg ein teig afturat …"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexityTitle"
+msgid "Adds the complexity columns and orders the rows heaviest first."
+msgstr "Leggur flóknisteigarnar afturat og skipar røðini við tí tyngsta fyrst."
+
+# translated-by: unnamed
+msgctxt "meta:security.source.advisories"
+msgid "Advisories"
+msgstr "Trygdarráð"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.alert"
+msgid "Alert"
+msgstr "Ávaring"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependencies"
+msgid "Application Dependencies"
+msgstr "Nýtsluskipanarheftingar"
+
+# translated-by: unnamed
+msgctxt "meta:edges.dependents"
+msgid "Application Dependents"
+msgstr "Heftar nýtsluskipanir"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifact"
+msgid "Artifact {name}"
+msgstr "Artefakt {name}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.artifacts"
+msgid "Artifacts of run #{number}: {done} of {total}"
+msgstr "Artefaktir úr koyring #{number}: {done} av {total}"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.interval"
+msgid "Ask again automatically"
+msgstr "Spyr aftur sjálvvirkandi"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.asked"
+msgid "Asked at {date}."
+msgstr "Spurt {date}."
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.everything"
+msgid "Asking GitHub for every run"
+msgstr "Spyr GitHub eftir hvørjari koyring"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.changes"
+msgid "Asking GitHub what changed"
+msgstr "Spyr GitHub, hvat er broytt"
+
+# translated-by: unnamed
+msgctxt "meta:feed.asking"
+msgid "Asking GitHub …"
+msgstr "Spyr GitHub …"
+
+# translated-by: unnamed
+msgctxt "meta:updates.reading"
+msgid "Asking every registry what it has newer…"
+msgstr "Spyrji hvørja skrá, hvat hon hevur nýggjari…"
+
+# translated-by: unnamed
+msgctxt "meta:card.author"
+msgid "Author"
+msgstr "Høvundur"
+
+# translated-by: unnamed
+msgctxt "meta:filter.author"
+msgid "Author"
+msgstr "Høvundur"
+
+# translated-by: unnamed
+msgctxt "meta:design.languageAuto"
+msgid "Automatic (browser)"
+msgstr "Sjálvvirkið (kagi)"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axis"
+msgid "Axis: {from} to {to}"
+msgstr "Ás: {from} til {to}"
+
+# translated-by: unnamed
+msgctxt "meta:design.opacity"
+msgid "Background transparency"
+msgstr "Gjøgnumskygni á bakgrundini"
+
+# translated-by: unnamed
+msgctxt "meta:view.bond"
+msgid "Bond"
+msgstr "Band"
+
+# translated-by: unnamed
+msgctxt "meta:bond.title"
+msgid "Bond matrix"
+msgstr "Bandmatrisa"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.branch"
+msgid "Branch"
+msgstr "Grein"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.branch"
+msgid "Branch gates"
+msgstr "Greinaliðir"
+
+# translated-by: unnamed
+msgctxt "meta:design.branches"
+msgid "Branch lines in the fork plot"
+msgstr "Greinalinjur í avgreiningarmyndini"
+
+msgctxt "meta:tests.axis.ci"
+msgid "CI"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:view.warnings"
+msgid "CI Warnings"
+msgstr "CI Ávaringar"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.ci"
+msgid "CI chunk order"
+msgstr "CI-partaraðfylgja"
+
+# translated-by: unnamed
+msgctxt "meta:tests.undeployed"
+msgid "CI discovery does not deploy this role and variant"
+msgstr "CI-leitingin útbreiðir ikki henda leiklut og variant"
+
+msgctxt "meta:tests.ci.state.excluded"
+msgid "CI discovery leaves the role out"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#one"
+msgid "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "CI-raðfylgja útleidd her úr {n} funnum rað, eftir INFINITO_DISCOVERY_SORT. Javnstøða fellur aftur á leiklutanavnið: seinasti lykilin í teirri lýsingini er ein nonce, sum core dregur fyri hvørja koyring, og sum eingin kann endurgera."
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#few"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#many"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#other"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr "CI-raðfylgja útleidd her úr {n} funnum røðum, eftir INFINITO_DISCOVERY_SORT. Javnstøða fellur aftur á leiklutanavnið: seinasti lykilin í teirri lýsingini er ein nonce, sum core dregur fyri hvørja koyring, og sum eingin kann endurgera."
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#two"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.ciSort#zero"
+msgid "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.rank"
+msgid "CI rank"
+msgstr "CI-støða"
+
+msgctxt "meta:tests.card.ci"
+msgid "CI rows"
+msgstr ""
+
+msgctxt "meta:tests.ci.pick.branch"
+msgid "CI snapshot"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#one"
+msgid "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#few"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#many"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#other"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#two"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.note#zero"
+msgid "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.progress"
+msgid "CSP: {done} of {total} roles"
+msgstr "CSP: {done} av {total} leiklutum"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.clear"
+msgid "Clear the filters"
+msgstr "Strika síurnar"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.noteHelp"
+msgid "Click a heading to sort, shift-click to sort by more than one; drag it to move it, drag its edge to widen it; click a value to read all of it, click a role to pin its card."
+msgstr "Trýst á eitt yvirskrift fyri at skipa, shift-trýst fyri at skipa eftir fleiri enn einum; drag tað fyri at flyta tað, drag kantin fyri at breiðka tað; trýst á eitt virði fyri at lesa alt, trýst á ein leiklut fyri at festa kortið."
+
+# translated-by: unnamed
+msgctxt "meta:forks.lazy"
+msgid "Click a repository to show its branches beneath it on the same time axis."
+msgstr "Trýst á eina goymslu fyri at vísa greinar hennara undir henni á somu tíðarás."
+
+# translated-by: unnamed
+msgctxt "meta:card.close"
+msgid "Close"
+msgstr "Lat aftur"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.codeScanning"
+msgid "Code scanning"
+msgstr "Skanning av kotu"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.columnMenu"
+msgid "Column menu"
+msgstr "Teigamenu"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.columnsButton"
+msgid "Columns {shown}/{all} ▾"
+msgstr "Teigar {shown}/{all} ▾"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.comfort"
+msgid "Comfort"
+msgstr "Makligt"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.commit"
+msgid "Commit"
+msgstr "Innlegging"
+
+# translated-by: unnamed
+msgctxt "meta:view.commits"
+msgid "Commits"
+msgstr "Innleggingar"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.density.compact"
+msgid "Compact"
+msgstr "Tætt"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.complexity"
+msgid "Complexity"
+msgstr "Flókni"
+
+# translated-by: unnamed
+msgctxt "meta:view.graph"
+msgid "Cosmos"
+msgstr "Alheimur"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.failed"
+msgid "Could not read the test suites: {message}"
+msgstr "Kundi ikki lesa royndarsøvnini: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.createLink"
+msgid "Create a token"
+msgstr "Stovna ein lykil"
+
+# translated-by: unnamed
+msgctxt "meta:token.create"
+msgid "Create one"
+msgstr "Stovna ein"
+
+# translated-by: unnamed
+msgctxt "meta:filter.data"
+msgid "Data"
+msgstr "Dáta"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.date"
+msgid "Date"
+msgstr "Dagfesting"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeDay"
+msgid "Day"
+msgstr "Dagur"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.default"
+msgid "Default"
+msgstr "Vanligt"
+
+msgctxt "meta:security.source.dependabot"
+msgid "Dependabot"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:filter.mode"
+msgid "Deploy mode"
+msgstr "Útbreiðsluháttur"
+
+# translated-by: unnamed
+msgctxt "meta:panel.design"
+msgid "Design"
+msgstr "Útsjónd"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.directive"
+msgid "Directive"
+msgstr "Fyriskipan"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.csvTitle"
+msgid "Download the rows and columns shown, in their order"
+msgstr "Tak niður vístu røðini og teigarnar í teirra raðfylgju"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.loadingArtifact"
+msgid "Downloading the artifact …"
+msgstr "Tekur artefaktið niður…"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.dragToWiden"
+msgid "Drag to widen"
+msgstr "Drag fyri at breiðka"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.view"
+msgid "Drawing {view}"
+msgstr "Teknar {view}"
+
+# translated-by: unnamed
+msgctxt "meta:forks.forget"
+msgid "Drop the cache and the token"
+msgstr "Strika fyribilsgoymsluna og lykilin"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.duration"
+msgid "Duration"
+msgstr "Longd"
+
+# translated-by: unnamed
+msgctxt "meta:edges.title"
+msgid "Edges"
+msgstr "Kantar"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.ended"
+msgid "Ended"
+msgstr "Endað"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.flags"
+msgid "Env flags"
+msgstr "Env-fløgg"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.event"
+msgid "Event"
+msgstr "Hending"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constantTitle"
+msgid "Every role carries the same value here"
+msgstr "Hvør leiklutur hevur sama virði her"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.all"
+msgid "Every run, now"
+msgstr "Hvør koyring, nú"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.kind"
+msgid "Exception"
+msgstr "Undantak"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.external"
+msgid "External"
+msgstr "Uttanhýsis"
+
+# translated-by: unnamed
+msgctxt "meta:panel.filter"
+msgid "Filter"
+msgstr "Sía"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.filterColumns"
+msgid "Filter columns …"
+msgstr "Sía teigar …"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.foldInto"
+msgid "Fold into {parent}"
+msgstr "Fald inn í {parent}"
+
+# translated-by: unnamed
+msgctxt "meta:design.themeSystem"
+msgid "Follow the system"
+msgstr "Fylg skipanini"
+
+# translated-by: unnamed
+msgctxt "meta:design.font"
+msgid "Font"
+msgstr "Stavsnið"
+
+# translated-by: unnamed
+msgctxt "meta:design.fontSize"
+msgid "Font size"
+msgstr "Stavastødd"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.cache"
+msgid "Forget the cached GitHub answers"
+msgstr "Gloym GitHub-svarini í fyribilsgoymsluni"
+
+# translated-by: unnamed
+msgctxt "meta:design.tagsHelp"
+msgid "Free from the local mirror. Without it a tag carries no date, so each one outside the fetched commits costs its own request."
+msgstr "Ókeypis úr staðbundna speglinum. Uttan hann ber eitt merki ongan dag, so hvørt merki uttan fyri heintaðu innleggingarnar kostar sína egnu umbøn."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.galaxy"
+msgid "Galaxy"
+msgstr "Vetrarbreyt"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gate"
+msgid "Gate"
+msgstr "Liður"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.step5"
+msgid "Generate, then copy the {token} value. GitHub shows it exactly once."
+msgstr "Stovna, og avrita síðan {token}-virðið. GitHub vísir tað bara eina ferð."
+
+# translated-by: unnamed
+msgctxt "meta:view.alerts"
+msgid "GitHub Alerts"
+msgstr "GitHub Ávaringar"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refusedOther"
+msgid "GitHub answered {status} for the commit histories, so no branch lines could be drawn. The fork network above is complete."
+msgstr "GitHub svaraði {status} fyri innleggingarsøgurnar, so ongar greinalinjur kundu teknast. Avgreiningarnetið omanfyri er fullfíggjað."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.failed"
+msgid "GitHub answered {status}."
+msgstr "GitHub svaraði {status}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.answered"
+msgid "GitHub answered {status}: {message}"
+msgstr "GitHub svaraði {status}: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:token.intro"
+msgid "GitHub answers 60 requests an hour to an address that sends no token. A full fork tree costs around 32, so the second visit runs dry. A token lifts the ceiling to 5000 an hour."
+msgstr "GitHub svarar 60 umbønum um tíman til eina adressu, sum ongan lykil sendir. Eitt heilt avgreiningartræ kostar umleið 32, so onnur vitjanin rennur turr. Ein lykil hækkar loftið upp í 5000 um tíman."
+
+# translated-by: unnamed
+msgctxt "meta:fork.refusedExhausted"
+msgid "GitHub is out of requests for this hour, so no branch lines could be drawn. The fork network above is complete. Add a token in the filter panel, or turn the branch lines off in the design panel to spend the budget on the network alone."
+msgstr "GitHub hevur ongar umbønir eftir hendan tíman, so ongar greinalinjur kundu teknast. Avgreiningarnetið omanfyri er fullfíggjað. Legg ein lykil afturat í síuteiginum, ella slá greinalinjurnar frá í útsjóndarteiginum fyri at nýta kvotuna einans til netið."
+
+# translated-by: unnamed
+msgctxt "meta:forks.exhausted"
+msgid "GitHub is out of requests for this hour. Add a token in the filter panel to raise the limit from 60 to 5000, or come back after the hour turns."
+msgstr "GitHub hevur ongar umbønir eftir hendan tíman. Legg ein lykil afturat í síuteiginum fyri at hækka markið úr 60 upp í 5000, ella kom aftur, tá ið tíðin skiftir."
+
+#, python-brace-format
+msgctxt "meta:loader.task.github"
+msgid "GitHub {path}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:card.homepage"
+msgid "Homepage"
+msgstr "Heimasíða"
+
+# translated-by: unnamed
+msgctxt "meta:range.from"
+msgid "How far back commits are pulled"
+msgstr "Hvussu langt aftur innleggingar verða heintaðar"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.image"
+msgid "Image"
+msgstr "Mynd"
+
+msgctxt "meta:tests.card.coverage"
+msgid "In CI"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.failed"
+msgid "Initialization failed: {message}"
+msgstr "Byrjan miseydnaðist: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.integration"
+msgid "Integration"
+msgstr "Samanbinding"
+
+# translated-by: unnamed
+msgctxt "meta:legend.internal"
+msgid "Internal"
+msgstr "Innanhýsis"
+
+# translated-by: unnamed
+msgctxt "meta:graph.interval"
+msgid "Interval"
+msgstr "Millumbil"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.stays"
+msgid "It stays in this browser under the key {key} and travels only to {host}. It is never written into the address bar, so a link you share carries the view and not the credential. The button below the field erases it again together with the cache."
+msgstr "Hann verður verandi í hesum kaganum undir lyklinum {key} og fer bara til {host}. Hann verður ongantíð skrivaður í adressubjálkan, so eitt leinki, tú deilir, ber sýningina og ikki váttanina. Knøtturin undir teiginum strikar hann aftur saman við fyribilsgoymsluni."
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.item"
+msgid "Item"
+msgstr "Lutur"
+
+# translated-by: unnamed
+msgctxt "meta:view.items"
+msgid "Items"
+msgstr "Lutir"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.itemsWith"
+msgid "Items · {view}"
+msgstr "Lutir · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.jsError"
+msgid "JS error: {message}"
+msgstr "JS-villa: {message}"
+
+msgctxt "meta:tests.language.javascript"
+msgid "JavaScript"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.job"
+msgid "Job"
+msgstr "Arbeiði"
+
+# translated-by: unnamed
+msgctxt "meta:design.language"
+msgid "Language"
+msgstr "Mál"
+
+# translated-by: unnamed
+msgctxt "meta:legend.leaf"
+msgid "Leaf"
+msgstr "Blað"
+
+# translated-by: unnamed
+msgctxt "meta:token.step4"
+msgid "Leave every permission untouched. Public repository metadata needs none of them."
+msgstr "Lat hvørt loyvi vera óbroytt. Almenn goymslumetadáta krevur einki av teimum."
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.level"
+msgid "Level"
+msgstr "Stig"
+
+# translated-by: unnamed
+msgctxt "meta:card.license"
+msgid "License"
+msgstr "Loyvi"
+
+# translated-by: unnamed
+msgctxt "meta:filter.lifecycle"
+msgid "Lifecycle"
+msgstr "Lívsringrás"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.retry"
+msgid "Load again"
+msgstr "Innles aftur"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.title"
+msgid "Loading"
+msgstr "Innlesur"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#one"
+msgid "Loading meta of {n} role ..."
+msgstr "Innlesur meta fyri {n} leiklut ..."
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#few"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#many"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#other"
+msgid "Loading meta of {n} roles ..."
+msgstr "Innlesur meta fyri {n} leiklutir ..."
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#two"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:status.loadingMeta#zero"
+msgid "Loading meta of {n} roles ..."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.loadingProgress"
+msgid "Loading meta {done}/{total} ..."
+msgstr "Innlesur meta {done}/{total} ..."
+
+# translated-by: unnamed
+msgctxt "meta:loader.loading"
+msgid "Loading …"
+msgstr "Innlesur …"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.kind"
+msgid "Marker"
+msgstr "Merki"
+
+# translated-by: unnamed
+msgctxt "meta:view.matrix"
+msgid "Matrix"
+msgstr "Matrisa"
+
+# translated-by: unnamed
+msgctxt "meta:design.matrixColumns"
+msgid "Matrix columns"
+msgstr "Matrisuteigar"
+
+# translated-by: unnamed
+msgctxt "meta:card.maximize"
+msgid "Maximize"
+msgstr "Stórka"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memLimit"
+msgid "Mem limit"
+msgstr "Minnismark"
+
+# translated-by: unnamed
+msgctxt "meta:resources.memRes"
+msgid "Mem res."
+msgstr "Minni frátikið"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.message"
+msgid "Message"
+msgstr "Boð"
+
+# translated-by: unnamed
+msgctxt "meta:card.minimize"
+msgid "Minimize"
+msgstr "Minka"
+
+# translated-by: unnamed
+msgctxt "meta:card.modes"
+msgid "Modes"
+msgstr "Hættir"
+
+msgctxt "meta:design.fontMono"
+msgid "Mono"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.network"
+msgid "Network"
+msgstr "Net"
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.newer"
+msgid "Newer"
+msgstr "Nýggjari"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.latest"
+msgid "Newest"
+msgstr "Nýggjasta"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#one"
+msgid "Next refresh in {n} second"
+msgstr "Næsta dagføring um {n} sekund"
+
+#, python-brace-format
+msgctxt "meta:loader.next#few"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.next#many"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.next#other"
+msgid "Next refresh in {n} seconds"
+msgstr "Næsta dagføring um {n} sekund"
+
+#, python-brace-format
+msgctxt "meta:loader.next#two"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.next#zero"
+msgid "Next refresh in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:design.themeNight"
+msgid "Night"
+msgstr "Nátt"
+
+# translated-by: unnamed
+msgctxt "meta:tests.note.noSort"
+msgid "No INFINITO_DISCOVERY_SORT: mount the core checkout's default.env (INFINITO_ENV_FILE) to sort by the deploy order."
+msgstr "Eingin INFINITO_DISCOVERY_SORT: fest default.env úr core-avritinum (INFINITO_ENV_FILE) fyri at skipa eftir útbreiðsluraðfylgjuni."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.refused404"
+msgid "No branch lines: {message}. A 404 here is either a branch that does not exist or a path the server proxy does not carry; the fork network above is complete either way."
+msgstr "Ongar greinalinjur: {message}. Ein 404 her er antin ein grein, sum ikki er til, ella ein leið, sum proxy-ambætarin ikki ber; avgreiningarnetið omanfyri er fullfíggjað í øllum førum."
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.noCases"
+msgid "No case was found in this file."
+msgstr "Einki før varð funnið í hesi fíluni."
+
+# translated-by: unnamed
+msgctxt "meta:feed.noMirror"
+msgid "No local mirror, so there is no source list to read from."
+msgstr "Eingin staðbundin spegil, so eingin keldulisti er at lesa úr."
+
+# translated-by: unnamed
+msgctxt "meta:commits.noMirror"
+msgid "No local mirror, so there is nothing to read commits from."
+msgstr "Eingin staðbundin spegil, so einki er at lesa innleggingar úr."
+
+# translated-by: unnamed
+msgctxt "meta:commits.noSource"
+msgid "No source ticked. Pick a branch in the sources menu below."
+msgstr "Eingin kelda vald. Vel eina grein í keldumenuini niðanfyri."
+
+# translated-by: unnamed
+msgctxt "meta:feed.noSource"
+msgid "No source ticked. Pick a repository in the sources menu below."
+msgstr "Eingin kelda vald. Vel eina goymslu í keldumenuini niðanfyri."
+
+# translated-by: unnamed
+msgctxt "meta:warnings.noRun"
+msgid "None of the ticked branches has a workflow run."
+msgstr "Ongin av teimum valdu greinunum hevur eina arbeiðsgongd-koyring."
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.none"
+msgid "Nothing has loaded yet."
+msgstr "Einki er innlisið enn."
+
+# translated-by: unnamed
+msgctxt "meta:loader.overview.older"
+msgid "Older"
+msgstr "Eldri"
+
+# translated-by: unnamed
+msgctxt "meta:design.branchesHelp"
+msgid "One request per repository. Turn it off to spend the hourly budget on the fork network alone."
+msgstr "Ein umbøn fyri hvørja goymslu. Slá hetta frá fyri at nýta tímakvotuna einans til avgreiningarnetið."
+
+# translated-by: unnamed
+msgctxt "meta:todos.capped"
+msgid "Only the first of them are listed."
+msgstr "Bert tey fyrstu eru skrásett."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.changes"
+msgid "Only what changed, now"
+msgstr "Bara tað, sum er broytt, nú"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.open"
+msgid "Open"
+msgstr "Lat upp"
+
+# translated-by: unnamed
+msgctxt "meta:token.step1"
+msgid "Open Settings, Developer settings, Personal access tokens, Fine-grained tokens, then Generate new token."
+msgstr "Lat upp Settings, Developer settings, Personal access tokens, Fine-grained tokens og síðan Generate new token."
+
+# translated-by: unnamed
+msgctxt "meta:tests.viewer.open"
+msgid "Open in a new tab"
+msgstr "Lat upp í nýggjum teigi"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.openFirst"
+msgid "Open the matrix once to list its columns."
+msgstr "Lat matrisuna upp eina ferð fyri at lista teigarnar."
+
+# translated-by: unnamed
+msgctxt "meta:token.persist"
+msgid "Or persist it in .env"
+msgstr "Ella goym hann varandi í .env"
+
+# translated-by: unnamed
+msgctxt "meta:tests.order"
+msgid "Order"
+msgstr "Raðfylgja"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.overview"
+msgid "Overview"
+msgstr "Yvirlit"
+
+msgctxt "meta:resources.pids"
+msgid "PIDs"
+msgstr ""
+
+msgctxt "meta:feed.pulls.number"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:updates.column.pull"
+msgid "PR"
+msgstr ""
+
+msgctxt "meta:view.pulls"
+msgid "PR"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.page"
+msgid "Page {page} of {pages}"
+msgstr "Síða {page} av {pages}"
+
+# translated-by: unnamed
+msgctxt "meta:fork.parents"
+msgid "Parents"
+msgstr "Foreldur"
+
+# translated-by: unnamed
+msgctxt "meta:token.paste"
+msgid "Paste it into the field"
+msgstr "Set hann inn í teigin"
+
+# translated-by: unnamed
+msgctxt "meta:legend.pending"
+msgid "Pending ⏳ (auto-expanding)"
+msgstr "Bíðar ⏳ (víðkar seg sjálvt)"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.performance"
+msgid "Performance"
+msgstr "Avrik"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.version"
+msgid "Pinned"
+msgstr "Fest"
+
+msgctxt "meta:tests.kind.playwright"
+msgid "Playwright"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.playwright"
+msgid "Playwright suite of this run"
+msgstr "Playwright-royndarsavn hjá hesi koyringini"
+
+# translated-by: unnamed
+msgctxt "meta:card.provides"
+msgid "Provides"
+msgstr "Veitir"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.title"
+msgid "Pull requests"
+msgstr "Toga-umbønir"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.persistHow"
+msgid "Put the token into the {env} file of the server that hosts this page, beside {port}:"
+msgstr "Set lykilin í {env}-fíluna á ambætaranum, sum hýsir hesi síðuni, við síðuna av {port}:"
+
+msgctxt "meta:tests.language.python"
+msgid "Python"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:token.limitsLink"
+msgid "Rate limits"
+msgstr "Ferðarmørk"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenHelp"
+msgid "Read-only, public scope. Kept in this browser, never put in the URL."
+msgstr "Bara lesing, almennur karmur. Goymdur í hesum kaganum, ongantíð settur í URL."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.reading"
+msgid "Reading every meta/*.yml …"
+msgstr "Lesur hvørja meta/*.yml …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.reading"
+msgid "Reading every role’s meta/csp.yml…"
+msgstr "Lesi meta/csp.yml hjá hvørjum leikluti…"
+
+# translated-by: unnamed
+msgctxt "meta:tests.reading"
+msgid "Reading every role’s test suite…"
+msgstr "Lesur royndarsavn hvørs leikluts…"
+
+# translated-by: unnamed
+msgctxt "meta:commits.reading"
+msgid "Reading the mirror …"
+msgstr "Lesur spegilin …"
+
+# translated-by: unnamed
+msgctxt "meta:loader.task.boot"
+msgid "Reading the roles and their meta"
+msgstr "Lesur leiklutirnar og teirra meta"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.reading"
+msgid "Reading the suite…"
+msgstr "Lesur royndarsavnið…"
+
+# translated-by: unnamed
+msgctxt "meta:todos.reading"
+msgid "Reading what the repository still owes itself…"
+msgstr "Lesi hvat goymslan enn skuldar sær sjálvari…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.reading"
+msgid "Reading {repo} …"
+msgstr "Lesur {repo} …"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.reason"
+msgid "Reason"
+msgstr "Orsøk"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.ref"
+msgid "Ref"
+msgstr "Tilvísing"
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.regression"
+msgid "Regression"
+msgstr "Afturfall"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.title"
+msgid "Reload"
+msgstr "Innles aftur"
+
+# translated-by: unnamed
+msgctxt "meta:graph.reload"
+msgid "Reload Graph"
+msgstr "Innles myndina aftur"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.page"
+msgid "Reload the page"
+msgstr "Innles síðuna aftur"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.remove"
+msgid "Remove this column"
+msgstr "Tak henda teigin burtur"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.report"
+msgid "Report"
+msgstr "Frágreiðing"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.repository"
+msgid "Repository"
+msgstr "Goymsla"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.repository"
+msgid "Repository"
+msgstr "Goymsla"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.repository"
+msgid "Repository"
+msgstr "Goymsla"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repository"
+msgid "Repository"
+msgstr "Goymsla"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.repository"
+msgid "Repository"
+msgstr "Goymsla"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.repository"
+msgid "Repository"
+msgstr "Goymsla"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.step3"
+msgid "Repository access: {scope}."
+msgstr "Atgongd til goymslur: {scope}."
+
+# translated-by: unnamed
+msgctxt "meta:token.step2"
+msgid "Resource owner: your own account. Expiration: any date, the tree needs nothing long lived."
+msgstr "Eigari av tilfeinginum: tín egna konta. Gildistíð: hvør dagur sum helst, træið hevur einki langlívað brúk fyri."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.preset.ressources"
+msgid "Ressources"
+msgstr "Tilfeingi"
+
+# translated-by: unnamed
+msgctxt "meta:resources.title"
+msgid "Ressources"
+msgstr "Tilfeingi"
+
+# translated-by: unnamed
+msgctxt "meta:design.resources"
+msgid "Ressources in the role card"
+msgstr "Tilfeingi á leiklutakortinum"
+
+# translated-by: unnamed
+msgctxt "meta:card.restore"
+msgid "Restore"
+msgstr "Endurstovna"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.result"
+msgid "Result"
+msgstr "Úrslit"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.role"
+msgid "Role"
+msgstr "Leiklutur"
+
+# translated-by: unnamed
+msgctxt "meta:filter.role"
+msgid "Role"
+msgstr "Leiklutur"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.role"
+msgid "Role"
+msgstr "Leiklutur"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-deps"
+msgid "Role Dependencies"
+msgstr "Leiklutaheftingar"
+
+# translated-by: unnamed
+msgctxt "meta:edges.role-dependents"
+msgid "Role Dependents"
+msgstr "Heftir leiklutir"
+
+# translated-by: unnamed
+msgctxt "meta:design.roleNames"
+msgid "Role names"
+msgstr "Leiklutanøvn"
+
+# translated-by: unnamed
+msgctxt "meta:view.roles"
+msgid "Roles"
+msgstr "Leiklutir"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.rolesWith"
+msgid "Roles · {view}"
+msgstr "Leiklutir · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:bond.help"
+msgid "Row to column above, column to row below. A bond of 0 is the page, 1 is its opposite. Hover crosses the pair in yellow, a click locks it in violet until the next click. Read only; run the infinito bond CLI to edit."
+msgstr "Rað til teig omanfyri, teigur til rað niðanfyri. Eitt band á 0 er síðan, 1 er mótsetningurin. At sveima krossar parið í gulum, eitt trýst læsir tað í violettum til næsta trýst. Bara lesing; koyr infinito bond CLI fyri at broyta."
+
+msgctxt "meta:tests.language.ruby"
+msgid "Ruby"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.run"
+msgid "Run"
+msgstr "Koyring"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.run"
+msgid "Run"
+msgstr "Koyring"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.run"
+msgid "Run #{number}"
+msgstr "Koyring #{number}"
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#few"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#many"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#one"
+msgid "Run {run} reported on {n} of them."
+msgstr "Koyring {run} greindi frá {n} av teimum."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.held#other"
+msgid "Run {run} reported on {n} of them."
+msgstr "Koyring {run} greindi frá {n} av teimum."
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#two"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.held#zero"
+msgid "Run {run} reported on {n} of them."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:edges.run-after"
+msgid "Run-after flow"
+msgstr "Koyr-aftaná-streymur"
+
+msgctxt "meta:design.fontSans"
+msgid "Sans"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:status.scanning"
+msgid "Scanning roles ..."
+msgstr "Kannar leiklutir ..."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.scanningAt"
+msgid "Scanning roles at {date} ..."
+msgstr "Kannar leiklutir við {date} ..."
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.search"
+msgid "Search"
+msgstr "Leita"
+
+# translated-by: unnamed
+msgctxt "meta:filter.searchRole"
+msgid "Search Role"
+msgstr "Leita eftir leikluti"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.search"
+msgid "Search the visible columns …"
+msgstr "Leita í sjónligu teigunum …"
+
+# translated-by: unnamed
+msgctxt "meta:graph.seconds"
+msgid "Seconds"
+msgstr "Sekund"
+
+# translated-by: unnamed
+msgctxt "meta:security.source.secretScanning"
+msgid "Secret scanning"
+msgstr "Skanning av loyndarmálum"
+
+# translated-by: unnamed
+msgctxt "meta:view.security"
+msgid "Security"
+msgstr "Trygd"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.securityWith"
+msgid "Security · {view}"
+msgstr "Trygd · {view}"
+
+# translated-by: unnamed
+msgctxt "meta:legend.selected"
+msgid "Selected"
+msgstr "Valt"
+
+msgctxt "meta:design.fontSerif"
+msgid "Serif"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.service"
+msgid "Service"
+msgstr "Tænasta"
+
+# translated-by: unnamed
+msgctxt "meta:card.services"
+msgid "Services"
+msgstr "Tænastur"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.severity"
+msgid "Severity"
+msgstr "Álvarsemi"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.shared"
+msgid "Shared harness"
+msgstr "Felags royndarumhvørvi"
+
+# translated-by: unnamed
+msgctxt "meta:edges.visible"
+msgid "Show connection lines"
+msgstr "Vís sambandslinjur"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbolsTitle"
+msgid "Show role names as symbols"
+msgstr "Vís leiklutanøvn sum tekn"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.textTitle"
+msgid "Show role names as text"
+msgstr "Vís leiklutanøvn sum tekst"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.pick"
+msgid "Show this run's tests"
+msgstr "Vís royndirnar hjá hesi koyringini"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#one"
+msgid "Showing the {n} row gated {gate}."
+msgstr "Vísir tað {n} raðið við liðinum {gate}."
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#few"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#many"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#other"
+msgid "Showing the {n} rows gated {gate}."
+msgstr "Vísir tey {n} røðini við liðinum {gate}."
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#two"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.narrowed#zero"
+msgid "Showing the {n} rows gated {gate}."
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.column.since"
+msgid "Since"
+msgstr "Síðan"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.skip"
+msgid "Skip gates"
+msgstr "Leypiliðir"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortAsc"
+msgid "Sort ascending"
+msgstr "Skipa hækkandi"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.sortDesc"
+msgid "Sort descending"
+msgstr "Skipa lækkandi"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sortBy"
+msgid "Sort rows by"
+msgstr "Skipa røð eftir"
+
+# translated-by: unnamed
+msgctxt "meta:bottom.source"
+msgid "Source"
+msgstr "Kelda"
+
+# translated-by: unnamed
+msgctxt "meta:csp.column.source"
+msgid "Source"
+msgstr "Kelda"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.source"
+msgid "Source"
+msgstr "Kelda"
+
+# translated-by: unnamed
+msgctxt "meta:range.sources"
+msgid "Sources"
+msgstr "Keldur"
+
+msgctxt "meta:tests.card.spec"
+msgid "Spec"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.start"
+msgid "Start node"
+msgstr "Byrjanarknútur"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.started"
+msgid "Started"
+msgstr "Byrjað"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.state"
+msgid "State"
+msgstr "Støða"
+
+# translated-by: unnamed
+msgctxt "meta:updates.column.state"
+msgid "State"
+msgstr "Støða"
+
+# translated-by: unnamed
+msgctxt "meta:resources.storage"
+msgid "Storage"
+msgstr "Goymslupláss"
+
+# translated-by: unnamed
+msgctxt "meta:commits.column.subject"
+msgid "Subject"
+msgstr "Evni"
+
+# translated-by: unnamed
+msgctxt "meta:security.column.summary"
+msgid "Summary"
+msgstr "Samandráttur"
+
+# translated-by: unnamed
+msgctxt "meta:card.tags"
+msgid "Tags"
+msgstr "Merki"
+
+# translated-by: unnamed
+msgctxt "meta:design.tags"
+msgid "Tags on the timeline"
+msgstr "Merki á tíðarlinjuni"
+
+# translated-by: unnamed
+msgctxt "meta:view.tests"
+msgid "Tests"
+msgstr "Royndir"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:view.testsWith"
+msgid "Tests · {view}"
+msgstr "Royndir · {view}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#one"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} second"
+msgstr "Seinasta dagføringin varð leypt um fyri at spara GitHub-kvotuna; næsta roynd um {n} sekund"
+
+#, python-brace-format
+msgctxt "meta:loader.paused#few"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.paused#many"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.paused#other"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr "Seinasta dagføringin varð leypt um fyri at spara GitHub-kvotuna; næsta roynd um {n} sekund"
+
+#, python-brace-format
+msgctxt "meta:loader.paused#two"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.paused#zero"
+msgid "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.actions.longest"
+msgid "The longest run shown took {duration} ({run})."
+msgstr "Longsta vísta koyringin tók {duration} ({run})."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "Spegilin svaraði ikki: {message}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.failed"
+msgid "The mirror did not answer: {message}"
+msgstr "Spegilin svaraði ikki: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.unit"
+msgid "The repository’s own suites at this run"
+msgstr "Egnu royndarsøvnini hjá goymsluni í hesi koyringini"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.failed"
+msgid "The runs could not be read: {message}"
+msgstr "Kundi ikki lesa koyringarnar: {message}"
+
+#, python-brace-format
+msgctxt "meta:tests.ci.drift"
+msgid "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.failed"
+msgid "The snapshot {name} could not be read: {message}"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:range.to"
+msgid "The state every view reads"
+msgstr "Støðan, sum hvør sýning lesur"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.noTree"
+msgid "The tests tree is not served at {path}."
+msgstr "Royndartræið verður ikki borið fram á {path}."
+
+# translated-by: unnamed
+msgctxt "meta:matrix.defaultTitle"
+msgid "The twelve default columns"
+msgstr "Teir tólv vanligu teigarnir"
+
+# translated-by: unnamed
+msgctxt "meta:design.theme"
+msgid "Theme"
+msgstr "Tema"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenOwned"
+msgid "This instance carries its own token, so requests go through the server and the limit is 5000 an hour. Nothing to enter here."
+msgstr "Henda uppsetingin hevur sín egna lykil, so umbønir fara gjøgnum ambætaran og markið er 5000 um tíman. Einki at skriva her."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.withheld"
+msgid "This server does not lend its token for Dependabot, code scanning and secret scanning alerts, because every visitor would see them; each count links to GitHub instead. A private instance can set {flag}."
+msgstr "Hesin ambætarin lænir ikki sín lykil til ávaringar frá Dependabot, skanning av kotu og skanning av loyndarmálum, tí hvør vitjandi fór at sæð tær; hvør tala leinkjar í staðin til GitHub. Ein privat uppseting kann seta {flag}."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.view"
+msgid "This tab, now"
+msgstr "Hesin teigurin, nú"
+
+# translated-by: unnamed
+msgctxt "meta:view.forks"
+msgid "Timeline"
+msgstr "Tíðarlinja"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.timeout"
+msgid "Timeout"
+msgstr "Tíðarmark"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.subject"
+msgid "Title"
+msgstr "Heiti"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.title"
+msgid "Title"
+msgstr "Heiti"
+
+# translated-by: unnamed
+msgctxt "meta:view.todos"
+msgid "Todos"
+msgstr "Uppgávur"
+
+# translated-by: unnamed
+msgctxt "meta:forks.token"
+msgid "Token"
+msgstr "Lykil"
+
+# translated-by: unnamed
+msgctxt "meta:filter.typeToFilter"
+msgid "Type to filter…"
+msgstr "Skriva fyri at sía…"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldAll"
+msgid "Unfold all {n} ({rare} rare)"
+msgstr "Fald allar {n} út ({rare} sjáldsamar)"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#one"
+msgid "Unfold into {n} common column"
+msgstr "Fald út í {n} vanligan teig"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#few"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#many"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#other"
+msgid "Unfold into {n} common columns"
+msgstr "Fald út í {n} vanligar teigar"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#two"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldCommon#zero"
+msgid "Unfold into {n} common columns"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#one"
+msgid "Unfold {id} into its {n} common key"
+msgstr "Fald {id} út í sín {n} vanliga lykil"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#few"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#many"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#other"
+msgid "Unfold {id} into its {n} common keys"
+msgstr "Fald {id} út í sínar {n} vanligu lyklar"
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#two"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.unfoldTitle#zero"
+msgid "Unfold {id} into its {n} common keys"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.kind.unit"
+msgid "Unit"
+msgstr "Eind"
+
+# translated-by: unnamed
+msgctxt "meta:feed.pulls.updated"
+msgid "Updated"
+msgstr "Dagført"
+
+# translated-by: unnamed
+msgctxt "meta:view.updates"
+msgid "Updates"
+msgstr "Dagføringar"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.variant"
+msgid "Variant"
+msgstr "Variantur"
+
+# translated-by: unnamed
+msgctxt "meta:variants.off"
+msgid "Variant aware: off"
+msgstr "Variantvitandi: frá"
+
+# translated-by: unnamed
+msgctxt "meta:variants.on"
+msgid "Variant aware: on"
+msgstr "Variantvitandi: til"
+
+# translated-by: unnamed
+msgctxt "meta:card.video"
+msgid "Video"
+msgstr "Sjónband"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.video"
+msgid "Video"
+msgstr "Sjónband"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.jump.warnings"
+msgid "Warnings of this run"
+msgstr "Ávaringar hjá hesi koyringini"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.warnings"
+msgid "Warnings: {done} of {total} jobs"
+msgstr "Ávaringar: {done} av {total} arbeiðum"
+
+# translated-by: unnamed
+msgctxt "meta:card.watchOnSite"
+msgid "Watch on site"
+msgstr "Hygg á síðuni"
+
+# translated-by: unnamed
+msgctxt "meta:card.weight"
+msgid "Weight"
+msgstr "Vekt"
+
+# translated-by: unnamed
+msgctxt "meta:todos.column.where"
+msgid "Where"
+msgstr "Hvar"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.column.where"
+msgid "Where"
+msgstr "Hvar"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.why"
+msgid "Why"
+msgstr "Hví"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.workflow"
+msgid "Workflow"
+msgstr "Arbeiðsgongd"
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.title"
+msgid "Workflow runs"
+msgstr "Arbeiðsgongdarkoyringar"
+
+# translated-by: unnamed
+msgctxt "meta:design.zoom"
+msgid "Zoom"
+msgstr "Stødd"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.skipped"
+msgid "a skip gate is off here; the test runs in another variant"
+msgstr "ein leypiliður er frá her; royndin koyrir í øðrum varianti"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.never"
+msgid "a skip gate is off in every variant, so this test never runs"
+msgstr "ein leypiliður er frá í hvørjum varianti, so henda roynd koyrir ongantíð"
+
+# translated-by: unnamed
+msgctxt "meta:feed.filter.all"
+msgid "all"
+msgstr "øll"
+
+# translated-by: unnamed
+msgctxt "meta:filter.all"
+msgid "all"
+msgstr "øll"
+
+# translated-by: unnamed
+msgctxt "meta:range.all"
+msgid "all"
+msgstr "øll"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.all"
+msgid "all"
+msgstr "øll"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.all"
+msgid "all"
+msgstr "øll"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.always"
+msgid "always maybe"
+msgstr "altíð kanska"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:token.proxy"
+msgid "and start it with {make}. The container then writes an nginx snippet that attaches the {header} header to a {path} proxy, so the browser calls its own origin and never receives the token. This field disappears and every visitor shares the one budget of 5000 an hour."
+msgstr "og byrja við {make}. Hylkið skrivar tá eitt nginx-brot, sum festir {header}-høvdið á ein {path}-proxy, so kagin kallar sín egna uppruna og fær ongantíð lykilin. Hesin teigurin hvørvur, og hvør vitjandi deilir tí einu kvotuni á 5000 um tíman."
+
+# translated-by: unnamed
+msgctxt "meta:legend.appDep"
+msgid "app dep"
+msgstr "app-hefting"
+
+# translated-by: unnamed
+msgctxt "meta:tests.base"
+msgid "base"
+msgstr "grundarlag"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.behind"
+msgid "behind"
+msgstr "aftanfyri"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.cases"
+msgid "cases"
+msgstr "føri"
+
+msgctxt "meta:tests.ci.pick.base"
+msgid "compared with"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:matrix.constant"
+msgid "constant"
+msgstr "støðugt"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.critical"
+msgid "critical"
+msgstr "avgerandi"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.current"
+msgid "current"
+msgstr "dagførd"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.error"
+msgid "error"
+msgstr "villa"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.failure"
+msgid "error"
+msgstr "villa"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.runs"
+msgid "every skip gate is on"
+msgstr "hvør leypiliður er á"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#one"
+msgid "every {n} minute"
+msgstr "hvønn {n}. minutt"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#few"
+msgid "every {n} minutes"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#many"
+msgid "every {n} minutes"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#other"
+msgid "every {n} minutes"
+msgstr "hvønn {n}. minutt"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#two"
+msgid "every {n} minutes"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.minutes#zero"
+msgid "every {n} minutes"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#one"
+msgid "every {n} second"
+msgstr "hvørt {n}. sekund"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#few"
+msgid "every {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#many"
+msgid "every {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#other"
+msgid "every {n} seconds"
+msgstr "hvørt {n}. sekund"
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#two"
+msgid "every {n} seconds"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.menu.seconds#zero"
+msgid "every {n} seconds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.failed"
+msgid "failed"
+msgstr "miseydnaðist"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.failed"
+msgid "failed"
+msgstr "miseydnað"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.task.failed"
+msgid "failed: {message}"
+msgstr "miseydnaðist: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.file"
+msgid "file"
+msgstr "fíla"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.folder"
+msgid "folder"
+msgstr "mappa"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.high"
+msgid "high"
+msgstr "høg"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.host"
+msgid "host"
+msgstr "vertur"
+
+# translated-by: unnamed
+msgctxt "meta:matrix.itsParent"
+msgid "its parent"
+msgstr "foreldrið"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.language"
+msgid "language"
+msgstr "mál"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.low"
+msgid "low"
+msgstr "lág"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.unknown"
+msgid "maybe in this variant"
+msgstr "kanska í hesum variantinum"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.medium"
+msgid "medium"
+msgstr "miðal"
+
+# translated-by: unnamed
+msgctxt "meta:resources.toggleTitle"
+msgid "mem, storage and pids are summed over the services, cpu is the maximum. Click to break them down per service."
+msgstr "minni, goymslupláss og pids verða løgd saman yvir tænasturnar, cpu er hægsta virðið. Trýst fyri at býta tey sundur eftir tænastu."
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.off"
+msgid "never"
+msgstr "ongantíð"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.never"
+msgid "never"
+msgstr "ongantíð"
+
+# translated-by: unnamed
+msgctxt "meta:common.no"
+msgid "no"
+msgstr "nei"
+
+msgctxt "meta:tests.ci.none"
+msgid "no CI row deploys this role at this variant"
+msgstr ""
+
+msgctxt "meta:tests.ci.state.hole"
+msgid "no CI row runs it"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:security.state.refused"
+msgid "no access"
+msgstr "eingin atgongd"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.none"
+msgid "no run"
+msgstr "eingin koyring"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.always"
+msgid "no variant settles this gate, so the test is never certain"
+msgstr "eingin variantur avger henda lið, so royndin er ongantíð viss"
+
+# translated-by: unnamed
+msgctxt "meta:forks.leaves"
+msgid "none of them are forked again, so this is the whole network."
+msgstr "eingin av teimum er avgreind aftur, so hetta er alt netið."
+
+msgctxt "meta:tests.ci.shape"
+msgid "not a variant_split snapshot: it lacks sweeps or rounds"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.undiscovered"
+msgid "not discovered"
+msgstr "ikki funnið"
+
+# translated-by: unnamed
+msgctxt "meta:tests.card.notInArtifact"
+msgid "not in the artifact"
+msgstr "ikki í artefaktinum"
+
+# translated-by: unnamed
+msgctxt "meta:tests.run.absent"
+msgid "not in this run"
+msgstr "ikki í hesi koyringini"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.skipped"
+msgid "not in this variant"
+msgstr "ikki í hesum variantinum"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.note"
+msgid "note"
+msgstr "viðmerking"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.notice"
+msgid "notice"
+msgstr "viðmerking"
+
+msgctxt "meta:tests.ci.state.maybe"
+msgid "only behind a gate the deployed closure settles"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:legend.optional"
+msgid "optional"
+msgstr "valfrítt"
+
+# translated-by: unnamed
+msgctxt "meta:forks.tokenPlaceholder"
+msgid "optional, raises 60/h to 5000/h"
+msgstr "valfrítt, hækkar 60/h upp í 5000/h"
+
+# translated-by: unnamed
+msgctxt "meta:forks.repositoryPlaceholder"
+msgid "owner/name"
+msgstr "eigari/navn"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.passed"
+msgid "passed"
+msgstr "staðið"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:card.providedBy"
+msgid "provided by {provider}"
+msgstr "veitt av {provider}"
+
+msgctxt "meta:tests.ci.state.lost"
+msgid "ran in the compared snapshot, runs less here"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.rank"
+msgid "rank"
+msgstr "støða"
+
+# translated-by: unnamed
+msgctxt "meta:loader.menu.hint"
+msgid "right-click for reload options"
+msgstr "høgraklikk fyri valmøguleikar at innlesa aftur"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.role"
+msgid "role"
+msgstr "leiklutur"
+
+# translated-by: unnamed
+msgctxt "meta:legend.roleDep"
+msgid "role dep"
+msgstr "leiklutahefting"
+
+# translated-by: unnamed
+msgctxt "meta:tests.sort.name"
+msgid "role name ▲"
+msgstr "leiklutanavn ▲"
+
+# translated-by: unnamed
+msgctxt "meta:fork.root"
+msgid "root"
+msgstr "rót"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.run"
+msgid "run"
+msgstr "koyring"
+
+# translated-by: unnamed
+msgctxt "meta:tests.code.run"
+msgid "run"
+msgstr "koyring"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#one"
+msgid "run_after flow: {n} role, {edges} ordering edges"
+msgstr "run_after-streymur: {n} leiklutur, {edges} raðfylgjukantar"
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#few"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#many"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#other"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr "run_after-streymur: {n} leiklutir, {edges} raðfylgjukantar"
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#two"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:graph.flowStatus#zero"
+msgid "run_after flow: {n} roles, {edges} ordering edges"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:feed.actions.running"
+msgid "running"
+msgstr "koyrir"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gates.runs"
+msgid "runs"
+msgstr "koyrir"
+
+msgctxt "meta:tests.ci.state.covered"
+msgid "runs in a CI row"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.scheme"
+msgid "scheme"
+msgstr "skipan"
+
+# translated-by: unnamed
+msgctxt "meta:tests.result.skipped"
+msgid "skipped"
+msgstr "leypt um"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.card.artifactFailed"
+msgid "the artifact could not be read: {message}"
+msgstr "kundi ikki lesa artefaktið: {message}"
+
+# translated-by: unnamed
+msgctxt "meta:tests.status.unknown"
+msgid "this variant leaves the gate open; another one settles it"
+msgstr "hesin varianturin letur liðin standa opnan; ein annar avger hann"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.server"
+msgid "through the server's token"
+msgstr "gjøgnum lykil ambætarans"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.none"
+msgid "unauthenticated"
+msgstr "óváttað"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.unknown"
+msgid "unknown"
+msgstr "ókent"
+
+# translated-by: unnamed
+msgctxt "meta:updates.state.floating"
+msgid "unpinned"
+msgstr "ikki fest"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.unknown"
+msgid "unrated"
+msgstr "ómett"
+
+# translated-by: unnamed
+msgctxt "meta:tests.axis.variant"
+msgid "variant"
+msgstr "variantur"
+
+# translated-by: unnamed
+msgctxt "meta:security.severity.warning"
+msgid "warning"
+msgstr "ávaring"
+
+# translated-by: unnamed
+msgctxt "meta:warnings.level.warning"
+msgid "warning"
+msgstr "ávaring"
+
+# translated-by: unnamed
+msgctxt "meta:csp.kind.wildcard"
+msgid "wildcard"
+msgstr "villkort"
+
+# translated-by: unnamed
+msgctxt "meta:feed.anError"
+msgid "with an error"
+msgstr "við villu"
+
+# translated-by: unnamed
+msgctxt "meta:forks.scope.token"
+msgid "with your token"
+msgstr "við tínum lykli"
+
+# translated-by: unnamed
+msgctxt "meta:security.state.withheld"
+msgid "withheld"
+msgstr "hildið aftur"
+
+# translated-by: unnamed
+msgctxt "meta:common.yes"
+msgid "yes"
+msgstr "ja"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisZoomed"
+msgid "{axis}, the window of the loaded commits and tags. Fork lines older than it are clamped to the left edge."
+msgstr "{axis}, glugguin fyri innlisnu innleggingarnar og merkini. Avgreiningarlinjur, ið eru eldri, verða klemdar út í vinstru kantina."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.axisWhole"
+msgid "{axis}. Open a repository to draw its commit lanes and merges; the axis then narrows to that history."
+msgstr "{axis}. Lat upp eina goymslu fyri at tekna innleggingarbreytirnar og samanflættingarnar; ásin minkar tá til ta søguna."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#one"
+msgid "{commits} commits across {n} ref, merged from {rows} rows because the refs share history."
+msgstr "{commits} innleggingar yvir {n} tilvísing, samanlagdar úr {rows} røðum, tí tilvísingarnar deila søgu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#one"
+msgid "{commits} commits across {n} ref."
+msgstr "{commits} innleggingar yvir {n} tilvísing."
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#few"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#many"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#other"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr "{commits} innleggingar yvir {n} tilvísingar, samanlagdar úr {rows} røðum, tí tilvísingarnar deila søgu."
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#two"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.noteMerged#zero"
+msgid "{commits} commits across {n} refs, merged from {rows} rows because the refs share history."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#few"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#many"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:commits.note#other"
+msgid "{commits} commits across {n} refs."
+msgstr "{commits} innleggingar yvir {n} tilvísingar."
+
+#, python-brace-format
+msgctxt "meta:commits.note#two"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:commits.note#zero"
+msgid "{commits} commits across {n} refs."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.bar"
+msgid "{consumer} -> {provider} via {service}"
+msgstr "{consumer} -> {provider} gjøgnum {service}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missingTitle"
+msgid "{date} predates the current schema: {files} is missing there. The views that read from it are greyed out, because they would otherwise show the working copy under an old date."
+msgstr "{date} er undan núverandi skipanini: {files} vantar har. Sýningarnar, sum lesa úr tí, eru gráaðar, tí tær høvdu annars víst arbeiðsavritið undir einum gomlum degi."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:views.missing"
+msgid "{files} does not exist at the chosen date. This view reads from it, so it would show the working copy rather than that state."
+msgstr "{files} er ikki til á valda degnum. Henda sýningin lesur úr tí, so hon hevði víst arbeiðsavritið í staðin fyri ta støðuna."
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#few"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#many"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#one"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{filled} av {n} røðum hava eitt virði"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#other"
+msgid "{filled} of {n} rows carry a value"
+msgstr "{filled} av {n} røðum hava eitt virði"
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#two"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.fillTitle#zero"
+msgid "{filled} of {n} rows carry a value"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#few"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#many"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#other"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr "{inside} av {total} í hesum tíðarglugga, yvir {n} goymslur."
+
+#, python-brace-format
+msgctxt "meta:feed.note#two"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.note#zero"
+msgid "{inside} of {total} in this window, across {n} repositories."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.note#one"
+msgid "{inside} of {total} in this window, across {n} repository."
+msgstr "{inside} av {total} í hesum tíðarglugga, yvir {n} goymslu."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.undeclared"
+msgid "{key} is not declared"
+msgstr "{key} er ikki kunngjørdur"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.variable"
+msgid "{key} reads a role variable"
+msgstr "{key} lesur ein leiklutabroytil"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#one"
+msgid "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} CLI-koyring yvir {roles} leiklutir. Eitt rað er ein koyring av files/test/test.sh hjá leiklutinum, eftir at hasin varianturin er útbreiddur. CLI-royndir kunngera ongar <NAME>_SERVICE_ENABLED-fløgg, so eingin tænasta slær tær frá; env-teigurin listar tað, sum leikluturin veruliga kunngerð."
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#few"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#many"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.cli#other"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr "{n} CLI-koyringar yvir {roles} leiklutir. Eitt rað er ein koyring av files/test/test.sh hjá leiklutinum, eftir at hasin varianturin er útbreiddur. CLI-royndir kunngera ongar <NAME>_SERVICE_ENABLED-fløgg, so eingin tænasta slær tær frá; env-teigurin listar tað, sum leikluturin veruliga kunngerð."
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#two"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.cli#zero"
+msgid "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#few"
+msgid "{n} are left after the filters."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#many"
+msgid "{n} are left after the filters."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#other"
+msgid "{n} are left after the filters."
+msgstr "{n} eru eftir aftaná síurnar."
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#two"
+msgid "{n} are left after the filters."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#zero"
+msgid "{n} are left after the filters."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#one"
+msgid "{n} bond across {roles} roles."
+msgstr "{n} band yvir {roles} leiklutir."
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#few"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#many"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#other"
+msgid "{n} bonds across {roles} roles."
+msgstr "{n} bond yvir {roles} leiklutir."
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#two"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeBonds#zero"
+msgid "{n} bonds across {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#one"
+msgid "{n} direct fork of {repo}."
+msgstr "{n} beinleiðis avgreining av {repo}."
+
+#, python-brace-format
+msgctxt "meta:forks.direct#few"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#many"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.direct#other"
+msgid "{n} direct forks of {repo}."
+msgstr "{n} beinleiðis avgreiningar av {repo}."
+
+#, python-brace-format
+msgctxt "meta:forks.direct#two"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.direct#zero"
+msgid "{n} direct forks of {repo}."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#one"
+msgid "{n} exception to the default policy, declared by {roles} roles."
+msgstr "{n} undantak frá vanligu reglunum, lýst av {roles} leiklutum."
+
+#, python-brace-format
+msgctxt "meta:csp.note#few"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#many"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:csp.note#other"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr "{n} undantøk frá vanligu reglunum, lýst av {roles} leiklutum."
+
+#, python-brace-format
+msgctxt "meta:csp.note#two"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:csp.note#zero"
+msgid "{n} exceptions to the default policy, declared by {roles} roles."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#one"
+msgid "{n} file with {cases} cases."
+msgstr "{n} fíla við {cases} førum."
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#few"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#many"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.code.note#other"
+msgid "{n} files with {cases} cases."
+msgstr "{n} fílur við {cases} førum."
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#two"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.code.note#zero"
+msgid "{n} files with {cases} cases."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:feed.filter.shown#one"
+msgid "{n} is left after the filters."
+msgstr "{n} er eftir aftaná síurnar."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.more"
+msgid "{n} more, type to narrow"
+msgstr "{n} fleiri, skriva fyri at avmarka"
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#few"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#many"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#other"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr "{n} av teimum eru avgreindar aftur; lat eina upp fyri at fara djúpari."
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#two"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:forks.deeper#zero"
+msgid "{n} of them are forked again; open one to walk deeper."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.deeper#one"
+msgid "{n} of them is forked again; open it to walk deeper."
+msgstr "{n} av teimum er avgreind aftur; lat hana upp fyri at fara djúpari."
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#few"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#many"
+msgid "{n} of {all} columns."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#one"
+msgid "{n} of {all} columns."
+msgstr "{n} av {all} teigum."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#other"
+msgid "{n} of {all} columns."
+msgstr "{n} av {all} teigum."
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#two"
+msgid "{n} of {all} columns."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteColumns#zero"
+msgid "{n} of {all} columns."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#one"
+msgid "{n} of {total} pinned images has a newer tag of its own shape."
+msgstr "{n} av {total} festum myndum hevur eitt nýggjari merki í síni egnu líkan."
+
+#, python-brace-format
+msgctxt "meta:updates.note#few"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#many"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:updates.note#other"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr "{n} av {total} festum myndum hava eitt nýggjari merki í síni egnu líkan."
+
+#, python-brace-format
+msgctxt "meta:updates.note#two"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:updates.note#zero"
+msgid "{n} of {total} pinned images have a newer tag of their own shape."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#few"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#many"
+msgid "{n} of {total} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#one"
+msgid "{n} of {total} rows"
+msgstr "{n} av {total} røðum"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#other"
+msgid "{n} of {total} rows"
+msgstr "{n} av {total} røðum"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#two"
+msgid "{n} of {total} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRowsOf#zero"
+msgid "{n} of {total} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#one"
+msgid "{n} open item across {files} files."
+msgstr "{n} opin lutur í {files} fílum."
+
+#, python-brace-format
+msgctxt "meta:todos.note#few"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#many"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:todos.note#other"
+msgid "{n} open items across {files} files."
+msgstr "{n} opnir lutir í {files} fílum."
+
+#, python-brace-format
+msgctxt "meta:todos.note#two"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:todos.note#zero"
+msgid "{n} open items across {files} files."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#one"
+msgid "{n} row"
+msgstr "{n} rað"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#few"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#many"
+msgid "{n} rows"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#other"
+msgid "{n} rows"
+msgstr "{n} røð"
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#two"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:matrix.noteRows#zero"
+msgid "{n} rows"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#few"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#many"
+msgid "{n} running"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#one"
+msgid "{n} running"
+msgstr "{n} koyrir"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:loader.overview.running#other"
+msgid "{n} running"
+msgstr "{n} koyra"
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#two"
+msgid "{n} running"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:loader.overview.running#zero"
+msgid "{n} running"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#one"
+msgid "{n} service"
+msgstr "{n} tænasta"
+
+#, python-brace-format
+msgctxt "meta:resources.services#few"
+msgid "{n} services"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#many"
+msgid "{n} services"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:resources.services#other"
+msgid "{n} services"
+msgstr "{n} tænastur"
+
+#, python-brace-format
+msgctxt "meta:resources.services#two"
+msgid "{n} services"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:resources.services#zero"
+msgid "{n} services"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#one"
+msgid "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} roynd koyrd yvir {roles} leiklutir. {runs} koyra. {never} koyra ongantíð, tí ein liður er frá í hvørjum varianti, {skipped} verða bara leypt um í sínum egna varianti. {always} eru ongantíð vissar, tí eingin variantur avger lið teirra, {unknown} eru bara opnar í sínum egna varianti. Eitt rað er ein roynd í einum varianti."
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#few"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#many"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#other"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr "{n} royndir koyrdar yvir {roles} leiklutir. {runs} koyra. {never} koyra ongantíð, tí ein liður er frá í hvørjum varianti, {skipped} verða bara leypt um í sínum egna varianti. {always} eru ongantíð vissar, tí eingin variantur avger lið teirra, {unknown} eru bara opnar í sínum egna varianti. Eitt rað er ein roynd í einum varianti."
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#two"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.note.playwright#zero"
+msgid "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#one"
+msgid "{n} test runs less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#few"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#many"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#other"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#two"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.ci.lost#zero"
+msgid "{n} tests run less than in the compared snapshot (red, framed): {tests}"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#one"
+msgid "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} variantur av {roles} leiklutum. Eitt band telur bara har, sum varianturin loyvir tí, so eitt rað vísir, hvat hasin varianturin útbreiðir."
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#few"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#many"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#other"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr "{n} variantar av {roles} leiklutum. Eitt band telur bara har, sum varianturin loyvir tí, so eitt rað vísir, hvat hasin varianturin útbreiðir."
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#two"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:bond.scopeVariants#zero"
+msgid "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#few"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#many"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#other"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr "{open} opin funn í {n} goymslum. Tey eru núverandi støðan, so tíðargluggin er ikki galdandi."
+
+#, python-brace-format
+msgctxt "meta:security.note#two"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:security.note#zero"
+msgid "{open} open findings in {n} repositories. They are the current state, so the time window does not apply."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:security.note#one"
+msgid "{open} open findings in {n} repository. They are the current state, so the time window does not apply."
+msgstr "{open} opin funn í {n} goymslu. Tey eru núverandi støðan, so tíðargluggin er ikki galdandi."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.missing"
+msgid "{path} is not in the role's meta files"
+msgstr "{path} er ikki í metafílum leiklutsins"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.why.closure"
+msgid "{path} settles on the deployed closure"
+msgstr "{path} verður avgjørt á útbreidda umfarinum"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:status.noCategories"
+msgid "{path}/categories.yml is missing or has no roles mapping. Mount the infinito repository meta/ directory (INFINITO_META_DIR in .env) and recreate the stack with make up."
+msgstr "{path}/categories.yml manglar ella hevur onga roles-kortlegging. Fest meta/-mappuna í infinito-goymsluni (INFINITO_META_DIR í .env) og endurskapa stakkin við make up."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#one"
+msgid "{placed} of {n} tag placed."
+msgstr "{placed} av {n} merki sett."
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#few"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#many"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#other"
+msgid "{placed} of {n} tags placed."
+msgstr "{placed} av {n} merkjum sett."
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#two"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:fork.tagsPlaced#zero"
+msgid "{placed} of {n} tags placed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#one"
+msgid "{ran} of {n} line ran in run #{number}; the others are dimmed."
+msgstr "{ran} av {n} raði koyrdi í koyring #{number}; hini eru dempaði."
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#few"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#many"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:tests.run.ran#other"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr "{ran} av {n} røðum koyrdu í koyring #{number}; hini eru dempaði."
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#two"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:tests.run.ran#zero"
+msgid "{ran} of {n} lines ran in run #{number}; the others are dimmed."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:forks.quota"
+msgid "{remaining} of {limit} requests left this hour, {scope}."
+msgstr "{remaining} av {limit} umbønum eftir hendan tíman, {scope}."
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#one"
+msgid "{repo} {run}: {done} of {n} job read."
+msgstr "{repo} {run}: {done} av {n} arbeiði lisið."
+
+#, python-brace-format
+msgctxt "meta:warnings.run#few"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.run#many"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:warnings.run#other"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr "{repo} {run}: {done} av {n} arbeiðum lisin."
+
+#, python-brace-format
+msgctxt "meta:warnings.run#two"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:warnings.run#zero"
+msgid "{repo} {run}: {done} of {n} jobs read."
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:fork.commitIn"
+msgid "{sha} in {repo}"
+msgstr "{sha} í {repo}"
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#one"
+msgid "⚠ {n} file missing"
+msgstr "⚠ {n} fíla vantar"
+
+#, python-brace-format
+msgctxt "meta:range.missing#few"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:range.missing#many"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+# translated-by: unnamed
+#, python-brace-format
+msgctxt "meta:range.missing#other"
+msgid "⚠ {n} files missing"
+msgstr "⚠ {n} fílur vanta"
+
+#, python-brace-format
+msgctxt "meta:range.missing#two"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+#, python-brace-format
+msgctxt "meta:range.missing#zero"
+msgid "⚠ {n} files missing"
+msgstr ""
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.never"
+msgid "⛔ never, in no variant"
+msgstr "⛔ ongantíð, í ongum variantinum"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.runs"
+msgid "✅ runs"
+msgstr "✅ koyrir"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.always"
+msgid "❓ always maybe, never certain"
+msgstr "❓ altíð kanska, ongantíð víst"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.unknown"
+msgid "❔ maybe in this variant"
+msgstr "❔ kanska í hesum variantinum"
+
+# translated-by: unnamed
+msgctxt "meta:tests.gateOption.skipped"
+msgid "➖ not in this variant"
+msgstr "➖ ikki í hesum variantinum"
+
+# translated-by: unnamed
+msgctxt "meta:graph.flow"
+msgid "➡ Global run-after flow"
+msgstr "➡ Samlaður koyr-aftaná-streymur"
+
+# translated-by: unnamed
+msgctxt "meta:token.title"
+msgid "🔑 GitHub token"
+msgstr "🔑 GitHub-lykil"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.symbols"
+msgid "🔡 Symbols"
+msgstr "🔡 Tekn"
+
+# translated-by: unnamed
+msgctxt "meta:symbols.text"
+msgid "🔤 Text"
+msgstr "🔤 Tekstur"
+
+# translated-by: unnamed
+msgctxt "meta:variants.button"
+msgid "🧬 Variants"
+msgstr "🧬 Variantar"
+

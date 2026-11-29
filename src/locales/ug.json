@@ -28,7 +28,11 @@
   "csp.reading": "ھەر بىر رولنىڭ meta/csp.yml ھۆججىتى ئوقۇلۇۋاتىدۇ…",
   "csp.progress": "CSP: {total} رولدىن {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "كۆڭۈلدىكى سىياسەتكە {n} ئىستىسنا، {roles} رول ئېلان قىلغان.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "كۆڭۈلدىكى سىياسەتكە {n} ئىستىسنا، {roles} رول ئېلان قىلغان."
   },
   "todos.column.kind": "بەلگە",
@@ -43,7 +47,11 @@
   "todos.failed": "ئەينەك جاۋاب بەرمىدى: {message}",
   "todos.capped": "پەقەت ئالدىنقىلىرىلا كۆرسىتىلدى.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} ھۆججەتتە {n} ئوچۇق تۈر.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} ھۆججەتتە {n} ئوچۇق تۈر."
   },
   "updates.column.state": "ھالەت",
@@ -61,7 +69,11 @@
   "updates.failed": "ئەينەك جاۋاب بەرمىدى: {message}",
   "updates.asked": "{date} دا سورالدى.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "مۇقىملانغان {total} سۈرەتنىڭ {n} سىدە ئۆز شەكلىدىكى يېڭىراق خەتكۈچ بار.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "مۇقىملانغان {total} سۈرەتنىڭ {n} سىدە ئۆز شەكلىدىكى يېڭىراق خەتكۈچ بار."
   },
   "panel.filter": "سۈزگۈچ",
@@ -147,7 +159,11 @@
   "status.scanning": "روللار تەكشۈرۈلۈۋاتىدۇ ...",
   "status.scanningAt": "{date} دىكى روللار تەكشۈرۈلۈۋاتىدۇ ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} رولنىڭ مېتا ئۇچۇرى يۈكلىنىۋاتىدۇ ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} رولنىڭ مېتا ئۇچۇرى يۈكلىنىۋاتىدۇ ..."
   },
   "status.loadingProgress": "مېتا يۈكلىنىۋاتىدۇ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "يەرلىك ئەينەك يوق، شۇڭا تاپشۇرۇقلارنى ئوقۇيدىغان يەر يوق.",
   "commits.noSource": "ھېچقانداق مەنبە تاللانمىدى. تۆۋەندىكى مەنبە تىزىملىكىدىن بىر تارماق تاللاڭ.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} رېفتا {commits} تاپشۇرۇق.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} رېفتا {commits} تاپشۇرۇق."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} رېفتا {commits} تاپشۇرۇق، رېفلار تارىخنى ئورتاق ئىشلەتكەچكە {rows} قۇردىن بىرلەشتۈرۈلدى.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} رېفتا {commits} تاپشۇرۇق، رېفلار تارىخنى ئورتاق ئىشلەتكەچكە {rows} قۇردىن بىرلەشتۈرۈلدى."
   },
   "commits.column.date": "چېسلا",
@@ -185,18 +209,30 @@
   "feed.noSource": "ھېچقانداق مەنبە تاللانمىدى. تۆۋەندىكى مەنبە تىزىملىكىدىن بىر ئامبار تاللاڭ.",
   "feed.noMirror": "يەرلىك ئەينەك يوق، شۇڭا ئوقۇيدىغان مەنبە تىزىملىكى يوق.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "بۇ كۆزنەكتە {total} دىن {inside}، {n} ئامباردا.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "بۇ كۆزنەكتە {total} دىن {inside}، {n} ئامباردا."
   },
   "feed.failed": "GitHub {status} دەپ جاۋاب بەردى.",
   "feed.anError": "خاتالىق بىلەن",
   "loader.loading": "يۈكلىنىۋاتىدۇ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "كېيىنكى يېڭىلاش {n} سېكۇنتتىن كېيىن",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "كېيىنكى يېڭىلاش {n} سېكۇنتتىن كېيىن"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub نورمىسىنى تېجەش ئۈچۈن ئالدىنقى يېڭىلاش ئاتلاپ ئۆتۈلدى؛ كېيىنكى ئۇرۇنۇش {n} سېكۇنتتىن كېيىن",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub نورمىسىنى تېجەش ئۈچۈن ئالدىنقى يېڭىلاش ئاتلاپ ئۆتۈلدى؛ كېيىنكى ئۇرۇنۇش {n} سېكۇنتتىن كېيىن"
   },
   "loader.menu.hint": "قايتا يۈكلەش تاللانمىلىرى ئۈچۈن ئوڭ چېكىڭ",
@@ -205,11 +241,19 @@
   "loader.menu.all": "بارلىق ئىجرالار، ھازىر",
   "loader.menu.interval": "ئاپتوماتىك قايتا سوراش",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ھەر {n} سېكۇنتتا",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ھەر {n} سېكۇنتتا"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ھەر {n} مىنۇتتا",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ھەر {n} مىنۇتتا"
   },
   "loader.menu.off": "ھەرگىز",
@@ -218,7 +262,11 @@
   "loader.menu.page": "بەتنى قايتا يۈكلەش",
   "loader.overview.title": "يۈكلەش",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ئىجرا بولۇۋاتىدۇ",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ئىجرا بولۇۋاتىدۇ"
   },
   "loader.overview.none": "تېخى ھېچنېمە يۈكلەنمىدى.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "تارماق",
   "feed.filter.clear": "سۈزگۈچلەرنى تازىلاش",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "سۈزگۈچتىن كېيىن {n} قالدى.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "سۈزگۈچتىن كېيىن {n} قالدى."
   },
   "security.source.advisories": "بىخەتەرلىك ئۇقتۇرۇشلىرى",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "ئاگاھلاندۇرۇش",
   "warnings.level.notice": "ئىزاھ",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} ئىجرادا: {failure} خاتالىق، {warning} ئاگاھلاندۇرۇش، {notice} ئىزاھ.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} ئىجرادا: {failure} خاتالىق، {warning} ئاگاھلاندۇرۇش، {notice} ئىزاھ."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} ۋەزىپىدىن {done} ئوقۇلدى.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} ۋەزىپىدىن {done} ئوقۇلدى."
   },
   "warnings.noRun": "بەلگە قويۇلغان تارماقلارنىڭ ھېچقايسىسىدا خىزمەت ئېقىمى ئىجراسى يوق.",
@@ -294,7 +354,11 @@
   "security.state.refused": "زىيارەت ھوقۇقى يوق",
   "security.state.failed": "مەغلۇپ بولدى",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} ئامباردا {open} ئوچۇق بايقاش. بۇلار نۆۋەتتىكى ھالەت، شۇڭا ۋاقىت كۆزنىكى ئىشلىتىلمەيدۇ.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} ئامباردا {open} ئوچۇق بايقاش. بۇلار نۆۋەتتىكى ھالەت، شۇڭا ۋاقىت كۆزنىكى ئىشلىتىلمەيدۇ."
   },
   "security.withheld": "بۇ مۇلازىمېتىر Dependabot، كود تەكشۈرۈش ۋە مەخپىيەت تەكشۈرۈش ئاگاھلاندۇرۇشلىرى ئۈچۈن ئۆز ژېتونىنى ئارىيەت بەرمەيدۇ، چۈنكى ھەر بىر زىيارەتچى ئۇلارنى كۆرەتتى؛ ئۇنىڭ ئورنىغا ھەر بىر سان GitHub غا ئۇلىنىدۇ. شەخسىي مىسال {flag} نى تەڭشىيەلەيدۇ.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub نىڭ بۇ سائەتلىك ئىلتىماسى تۈگىدى، شۇڭا تارماق سىزىقلىرىنى سىزغىلى بولمىدى. ئۈستىدىكى ئايرىما تورى تولۇق. سۈزگۈچ تاختىسىغا ژېتون قوشۇڭ، ياكى خامچوتنى پەقەت تورغا سەرپ قىلىش ئۈچۈن لايىھە تاختىسىدا تارماق سىزىقلىرىنى تاقاڭ.",
   "fork.refusedOther": "GitHub تاپشۇرۇق تارىخلىرى ئۈچۈن {status} دەپ جاۋاب بەردى، شۇڭا تارماق سىزىقلىرىنى سىزغىلى بولمىدى. ئۈستىدىكى ئايرىما تورى تولۇق.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} خەتكۈچتىن {placed} ئورۇنلاشتۇرۇلدى.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} خەتكۈچتىن {placed} ئورۇنلاشتۇرۇلدى."
   },
   "fork.tagsOrphaned": "خەتكۈچنىڭ چېسلاسى يوق، شۇڭا قالغانلىرىنىڭ ھەر بىرى بىر ئىلتىماس سەرپ قىلاتتى، سائەتنىڭ قالغان نورمىسى بۇنىڭغا ئىشلىتىلمەيدۇ.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. تاپشۇرۇق يوللىرى ۋە بىرلەشتۈرۈشلىرىنى سىزىش ئۈچۈن بىر ئامبارنى ئېچىڭ؛ ئاندىن ئوق شۇ تارىخقا تارىيىدۇ.",
   "forks.reading": "{repo} ئوقۇلۇۋاتىدۇ …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} نىڭ {n} بىۋاسىتە ئايرىمىسى.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} نىڭ {n} بىۋاسىتە ئايرىمىسى."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "ئۇلاردىن {n} قايتا ئايرىلغان؛ چوڭقۇرلاش ئۈچۈن ئۇنى ئېچىڭ.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "ئۇلاردىن {n} قايتا ئايرىلغان؛ چوڭقۇرلاش ئۈچۈن بىرىنى ئېچىڭ."
   },
   "forks.leaves": "ئۇلارنىڭ ھېچبىرى قايتا ئايرىلمىغان، شۇڭا بۇ پۈتۈن تور.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "ئۆسۈش تەرتىپىدە تىزىش",
   "matrix.sortDesc": "كېمىيىش تەرتىپىدە تىزىش",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} ئورتاق ستونغا يېيىش",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} ئورتاق ستونغا يېيىش"
   },
   "matrix.unfoldAll": "ھەممە {n} نى يېيىش ({rare} ئاز ئۇچرايدىغان)",
@@ -367,24 +447,44 @@
   "matrix.constant": "تۇراقلىق",
   "matrix.constantTitle": "بۇ يەردە ھەر بىر رولنىڭ قىممىتى ئوخشاش",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} قۇر",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} قۇر"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} قۇردىن {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} قۇردىن {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} ستوندىن {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} ستوندىن {n}."
   },
   "matrix.noteHelp": "تىزىش ئۈچۈن ماۋزۇنى چېكىڭ، بىردىن كۆپ ستون بويىچە تىزىش ئۈچۈن shift بىلەن چېكىڭ؛ يۆتكەش ئۈچۈن سۆرەڭ، كەڭەيتىش ئۈچۈن گىرۋىكىنى سۆرەڭ؛ تولۇق ئوقۇش ئۈچۈن قىممەتنى چېكىڭ، كارتىسىنى مىقلاش ئۈچۈن رولنى چېكىڭ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} نى ئۇنىڭ {n} ئورتاق ئاچقۇچىغا يېيىش",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} نى ئۇنىڭ {n} ئورتاق ئاچقۇچىغا يېيىش"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} قۇردىن {filled} نىڭ قىممىتى بار",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} قۇردىن {filled} نىڭ قىممىتى بار"
   },
   "matrix.columnMenu": "ستون تىزىملىكى",
@@ -427,15 +527,27 @@
   "resources.title": "بايلىقلار",
   "resources.toggleTitle": "ئەسلەك، ساقلىغۇچ ۋە PID لار مۇلازىمەتلەر بويىچە قوشۇلىدۇ، CPU ئەڭ چوڭ قىممەت. ھەر بىر مۇلازىمەت بويىچە پارچىلاش ئۈچۈن چېكىڭ.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} مۇلازىمەت",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} مۇلازىمەت"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} رولنىڭ {n} ۋارىيانتى. باغلىنىش پەقەت ۋارىيانت قوزغاتقان يەردىلا ھېسابلىنىدۇ، شۇڭا بىر قۇر شۇ ۋارىيانت نېمىنى ئورۇنلاشتۇرىدىغانلىقىنى كۆرسىتىدۇ.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} رولنىڭ {n} ۋارىيانتى. باغلىنىش پەقەت ۋارىيانت قوزغاتقان يەردىلا ھېسابلىنىدۇ، شۇڭا بىر قۇر شۇ ۋارىيانت نېمىنى ئورۇنلاشتۇرىدىغانلىقىنى كۆرسىتىدۇ."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} رولدا {n} باغلىنىش.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} رولدا {n} باغلىنىش."
   },
   "bond.title": "باغلىنىش ماترىتسىسى",
@@ -465,11 +577,19 @@
   "tests.code.run": "ئىجرا",
   "tests.code.reading": "سىناق توپلىمى ئوقۇلۇۋاتىدۇ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} ھۆججەت، {cases} ئەھۋال.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} ھۆججەت، {cases} ئەھۋال."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "ئىجرا {run} ئۇلارنىڭ {n} ىنى مەلۇم قىلدى.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "ئىجرا {run} ئۇلارنىڭ {n} ىنى مەلۇم قىلدى."
   },
   "tests.code.noCases": "بۇ ھۆججەتتە ھېچقانداق ئەھۋال تېپىلمىدى.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "بۇ ۋارىيانتتا بەلكىم",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT يوق: ئورۇنلاشتۇرۇش تەرتىپى بويىچە تىزىش ئۈچۈن core نۇسخىسىنىڭ default.env (INFINITO_ENV_FILE) نى ئېگەرلەڭ.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI تەرتىپى بۇ يەردە {n} بايقالغان قۇردىن INFINITO_DISCOVERY_SORT بويىچە چىقىرىلدى. تەڭ بولغاندا رول نامى بويىچە ئايرىلىدۇ: ئۇ بەلگىلىمىنىڭ ئاخىرقى ئاچقۇچى core ھەر ئىجرادا تارتىدىغان nonce بولۇپ، ئۇنى ھېچنېمە قايتا ھاسىل قىلالمايدۇ.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI تەرتىپى بۇ يەردە {n} بايقالغان قۇردىن INFINITO_DISCOVERY_SORT بويىچە چىقىرىلدى. تەڭ بولغاندا رول نامى بويىچە ئايرىلىدۇ: ئۇ بەلگىلىمىنىڭ ئاخىرقى ئاچقۇچى core ھەر ئىجرادا تارتىدىغان nonce بولۇپ، ئۇنى ھېچنېمە قايتا ھاسىل قىلالمايدۇ."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} دەرۋازىلىق {n} قۇر كۆرسىتىلىۋاتىدۇ.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} دەرۋازىلىق {n} قۇر كۆرسىتىلىۋاتىدۇ."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} رولدا {n} CLI ئىجراسى. بىر قۇر شۇ ۋارىيانت ئورۇنلاشتۇرۇلغاندىن كېيىن رولنىڭ files/test/test.sh نىڭ بىر قېتىملىق ئىجراسى. CLI سىناقلىرى <NAME>_SERVICE_ENABLED بايراقلىرىنى ئېلان قىلمايدۇ، شۇڭا ھېچقانداق مۇلازىمەت ئۇلارنى تاقىمايدۇ؛ env ستونى رول ئېلان قىلغانلارنى تىزىدۇ.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} رولدا {n} CLI ئىجراسى. بىر قۇر شۇ ۋارىيانت ئورۇنلاشتۇرۇلغاندىن كېيىن رولنىڭ files/test/test.sh نىڭ بىر قېتىملىق ئىجراسى. CLI سىناقلىرى <NAME>_SERVICE_ENABLED بايراقلىرىنى ئېلان قىلمايدۇ، شۇڭا ھېچقانداق مۇلازىمەت ئۇلارنى تاقىمايدۇ؛ env ستونى رول ئېلان قىلغانلارنى تىزىدۇ."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} رولدا {n} سىناق ئىجراسى. ئىجرا بولىدۇ: {runs}. ھەر بىر ۋارىيانتتا دەرۋازا تاقاق بولغاچقا ھەرگىز ئىجرا بولمايدۇ: {never}؛ پەقەت ئۆز ۋارىيانتىدىلا ئاتلىنىدۇ: {skipped}. ھېچقانداق ۋارىيانت دەرۋازىسىنى بېكىتمىگەچكە ھەرگىز جەزملەشمەيدۇ: {always}؛ پەقەت ئۆز ۋارىيانتىدىلا ئوچۇق: {unknown}. بىر قۇر بىر ۋارىيانتتىكى بىر سىناق.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} رولدا {n} سىناق ئىجراسى. ئىجرا بولىدۇ: {runs}. ھەر بىر ۋارىيانتتا دەرۋازا تاقاق بولغاچقا ھەرگىز ئىجرا بولمايدۇ: {never}؛ پەقەت ئۆز ۋارىيانتىدىلا ئاتلىنىدۇ: {skipped}. ھېچقانداق ۋارىيانت دەرۋازىسىنى بېكىتمىگەچكە ھەرگىز جەزملەشمەيدۇ: {always}؛ پەقەت ئۆز ۋارىيانتىدىلا ئوچۇق: {unknown}. بىر قۇر بىر ۋارىيانتتىكى بىر سىناق."
   },
   "tests.card.skip": "ئاتلاش دەرۋازىلىرى",
@@ -518,7 +654,11 @@
   "tests.run.none": "ئىجرا يوق",
   "tests.run.failed": "ئىجرالارنى ئوقۇغىلى بولمىدى: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "#{number} ئىجرادا {n} قۇردىن {ran} ئىجرا بولدى؛ قالغانلىرى سۇسلاشتۇرۇلدى.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "#{number} ئىجرادا {n} قۇردىن {ran} ئىجرا بولدى؛ قالغانلىرى سۇسلاشتۇرۇلدى."
   },
   "tests.run.absent": "بۇ ئىجرادا ئەمەس",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "يېڭى بەتكۈچتە ئېچىش",
   "filter.all": "ھەممىسى",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ئېقىمى: {n} رول، {edges} تەرتىپ گىرۋىكى",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ئېقىمى: {n} رول، {edges} تەرتىپ گىرۋىكى"
   },
   "views.missing": "تاللانغان چېسلادا {files} مەۋجۇت ئەمەس. بۇ كۆرۈنۈش ئۇنىڭدىن ئوقۇيدۇ، شۇڭا ئۇ شۇ ھالەتنىڭ ئورنىغا خىزمەت نۇسخىسىنى كۆرسىتىدۇ.",
@@ -565,7 +717,11 @@
   "view.testsWith": "سىناقلار · {view}",
   "range.all": "ھەممىسى",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ھۆججەت يوق",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ھۆججەت يوق"
   },
   "range.missingTitle": "{date} ھازىرقى قېلىپتىن بۇرۇن: ئۇ يەردە {files} يوق. ئۇنىڭدىن ئوقۇيدىغان كۆرۈنۈشلەر كۈلرەڭلەشتۈرۈلدى، چۈنكى ئۇنداق قىلىنمىسا ئۇلار كونا چېسلا ئاستىدا خىزمەت نۇسخىسىنى كۆرسىتەتتى."

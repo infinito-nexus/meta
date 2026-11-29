@@ -28,7 +28,11 @@
   "csp.reading": "ప్రతి పాత్ర యొక్క meta/csp.yml చదువుతోంది…",
   "csp.progress": "CSP: {total} పాత్రలలో {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "డిఫాల్ట్ విధానానికి {n} మినహాయింపు, {roles} పాత్రలు ప్రకటించాయి.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "డిఫాల్ట్ విధానానికి {n} మినహాయింపులు, {roles} పాత్రలు ప్రకటించాయి."
   },
   "todos.column.kind": "గుర్తు",
@@ -43,7 +47,11 @@
   "todos.failed": "అద్దం సమాధానం ఇవ్వలేదు: {message}",
   "todos.capped": "వాటిలో మొదటివి మాత్రమే జాబితా చేయబడ్డాయి.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} ఫైళ్లలో {n} తెరిచిన అంశం.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} ఫైళ్లలో {n} తెరిచిన అంశాలు."
   },
   "updates.column.state": "స్థితి",
@@ -61,7 +69,11 @@
   "updates.failed": "అద్దం సమాధానం ఇవ్వలేదు: {message}",
   "updates.asked": "{date}న అడిగారు.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "పిన్ చేసిన {total} ఇమేజ్‌లలో {n}కి తమ ఆకారపు కొత్త ట్యాగ్ ఉంది.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "పిన్ చేసిన {total} ఇమేజ్‌లలో {n}కి తమ ఆకారపు కొత్త ట్యాగ్ ఉంది."
   },
   "panel.filter": "ఫిల్టర్",
@@ -147,7 +159,11 @@
   "status.scanning": "పాత్రలను స్కాన్ చేస్తోంది ...",
   "status.scanningAt": "{date} నాటి పాత్రలను స్కాన్ చేస్తోంది ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} పాత్ర మెటా లోడ్ అవుతోంది ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} పాత్రల మెటా లోడ్ అవుతోంది ..."
   },
   "status.loadingProgress": "మెటా లోడ్ అవుతోంది {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "స్థానిక మిర్రర్ లేదు, కాబట్టి కమిట్‌లను చదవడానికి ఏమీ లేదు.",
   "commits.noSource": "ఏ మూలమూ ఎంచుకోలేదు. క్రింది మూలాల మెనూలో ఒక బ్రాంచ్‌ను ఎంచుకోండి.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} రెఫ్‌లో {commits} కమిట్‌లు.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} రెఫ్‌లలో {commits} కమిట్‌లు."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} రెఫ్‌లో {commits} కమిట్‌లు, రెఫ్‌లు చరిత్రను పంచుకుంటున్నందున {rows} వరుసల నుండి విలీనం చేయబడ్డాయి.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} రెఫ్‌లలో {commits} కమిట్‌లు, రెఫ్‌లు చరిత్రను పంచుకుంటున్నందున {rows} వరుసల నుండి విలీనం చేయబడ్డాయి."
   },
   "commits.column.date": "తేదీ",
@@ -185,18 +209,30 @@
   "feed.noSource": "ఏ మూలమూ ఎంచుకోలేదు. క్రింది మూలాల మెనూలో ఒక రిపోజిటరీని ఎంచుకోండి.",
   "feed.noMirror": "స్థానిక మిర్రర్ లేదు, కాబట్టి చదవడానికి మూలాల జాబితా లేదు.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "ఈ విండోలో {total} లో {inside}, {n} రిపోజిటరీలో.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "ఈ విండోలో {total} లో {inside}, {n} రిపోజిటరీలలో."
   },
   "feed.failed": "GitHub {status} సమాధానం ఇచ్చింది.",
   "feed.anError": "లోపంతో",
   "loader.loading": "లోడ్ అవుతోంది …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "తదుపరి రిఫ్రెష్ {n} సెకనులో",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "తదుపరి రిఫ్రెష్ {n} సెకన్లలో"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub కోటాను ఆదా చేయడానికి చివరి రిఫ్రెష్ దాటవేయబడింది; తదుపరి ప్రయత్నం {n} సెకనులో",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub కోటాను ఆదా చేయడానికి చివరి రిఫ్రెష్ దాటవేయబడింది; తదుపరి ప్రయత్నం {n} సెకన్లలో"
   },
   "loader.menu.hint": "రీలోడ్ ఎంపికల కోసం కుడి-క్లిక్ చేయండి",
@@ -205,11 +241,19 @@
   "loader.menu.all": "అన్ని రన్‌లు, ఇప్పుడు",
   "loader.menu.interval": "స్వయంచాలకంగా మళ్లీ అడుగు",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ప్రతి {n} సెకనుకు",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ప్రతి {n} సెకన్లకు"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ప్రతి {n} నిమిషానికి",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ప్రతి {n} నిమిషాలకు"
   },
   "loader.menu.off": "ఎప్పుడూ కాదు",
@@ -218,7 +262,11 @@
   "loader.menu.page": "పేజీని మళ్లీ లోడ్ చేయి",
   "loader.overview.title": "లోడ్ అవుతోంది",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} నడుస్తోంది",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} నడుస్తున్నాయి"
   },
   "loader.overview.none": "ఇంకా ఏదీ లోడ్ కాలేదు.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "బ్రాంచ్",
   "feed.filter.clear": "ఫిల్టర్‌లను క్లియర్ చేయండి",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "ఫిల్టర్‌ల తర్వాత {n} మిగిలి ఉంది.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "ఫిల్టర్‌ల తర్వాత {n} మిగిలి ఉన్నాయి."
   },
   "security.source.advisories": "భద్రతా సలహాలు",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "హెచ్చరిక",
   "warnings.level.notice": "గమనిక",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} రన్‌లో: {failure} లోపాలు, {warning} హెచ్చరికలు, {notice} గమనికలు.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} రన్‌లలో: {failure} లోపాలు, {warning} హెచ్చరికలు, {notice} గమనికలు."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} జాబ్‌లో {done} చదవబడింది.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} జాబ్‌లలో {done} చదవబడ్డాయి."
   },
   "warnings.noRun": "టిక్ చేసిన బ్రాంచ్‌లలో దేనికీ వర్క్‌ఫ్లో రన్ లేదు.",
@@ -294,7 +354,11 @@
   "security.state.refused": "యాక్సెస్ లేదు",
   "security.state.failed": "విఫలమైంది",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} రిపోజిటరీలో {open} తెరిచి ఉన్న ఫలితాలు. ఇవి ప్రస్తుత స్థితి, కాబట్టి సమయ విండో వర్తించదు.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} రిపోజిటరీలలో {open} తెరిచి ఉన్న ఫలితాలు. ఇవి ప్రస్తుత స్థితి, కాబట్టి సమయ విండో వర్తించదు."
   },
   "security.withheld": "ప్రతి సందర్శకుడూ వాటిని చూస్తారు కాబట్టి, ఈ సర్వర్ Dependabot, కోడ్ స్కానింగ్ మరియు రహస్య స్కానింగ్ హెచ్చరికల కోసం తన టోకెన్‌ను ఇవ్వదు; బదులుగా ప్రతి సంఖ్య GitHub కు లింక్ చేస్తుంది. ప్రైవేట్ ఇన్‌స్టాన్స్ {flag} ను సెట్ చేయవచ్చు.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "ఈ గంటకు GitHub వద్ద అభ్యర్థనలు అయిపోయాయి, కాబట్టి బ్రాంచ్ రేఖలు గీయలేకపోయాం. పైన ఉన్న ఫోర్క్ నెట్‌వర్క్ పూర్తిగా ఉంది. ఫిల్టర్ ప్యానెల్‌లో టోకెన్ జోడించండి, లేదా బడ్జెట్‌ను నెట్‌వర్క్‌కే వాడటానికి రూపకల్పన ప్యానెల్‌లో బ్రాంచ్ రేఖలను ఆపివేయండి.",
   "fork.refusedOther": "కమిట్ చరిత్రలకు GitHub {status} సమాధానం ఇచ్చింది, కాబట్టి బ్రాంచ్ రేఖలు గీయలేకపోయాం. పైన ఉన్న ఫోర్క్ నెట్‌వర్క్ పూర్తిగా ఉంది.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} ట్యాగ్‌లో {placed} ఉంచబడింది.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} ట్యాగ్‌లలో {placed} ఉంచబడ్డాయి."
   },
   "fork.tagsOrphaned": "ట్యాగ్‌కు తేదీ ఉండదు, కాబట్టి మిగిలిన ప్రతి దానికి ఒక అభ్యర్థన ఖర్చవుతుంది, గంటలో మిగిలిన కోటా దానికి వెచ్చించబడదు.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. దాని కమిట్ లేన్‌లు మరియు విలీనాలను గీయడానికి ఒక రిపోజిటరీని తెరవండి; అప్పుడు అక్షం ఆ చరిత్రకు కుదించబడుతుంది.",
   "forks.reading": "{repo} ను చదువుతోంది …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} యొక్క {n} ప్రత్యక్ష ఫోర్క్.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} యొక్క {n} ప్రత్యక్ష ఫోర్క్‌లు."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "వాటిలో {n} మళ్లీ ఫోర్క్ చేయబడింది; లోతుగా వెళ్లడానికి దాన్ని తెరవండి.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "వాటిలో {n} మళ్లీ ఫోర్క్ చేయబడ్డాయి; లోతుగా వెళ్లడానికి ఒకదాన్ని తెరవండి."
   },
   "forks.leaves": "వాటిలో ఏదీ మళ్లీ ఫోర్క్ చేయబడలేదు, కాబట్టి ఇదే మొత్తం నెట్‌వర్క్.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "ఆరోహణ క్రమంలో",
   "matrix.sortDesc": "అవరోహణ క్రమంలో",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} సాధారణ నిలువు వరుసగా విప్పు",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} సాధారణ నిలువు వరుసలుగా విప్పు"
   },
   "matrix.unfoldAll": "మొత్తం {n} విప్పు ({rare} అరుదైనవి)",
@@ -367,24 +447,44 @@
   "matrix.constant": "స్థిరం",
   "matrix.constantTitle": "ఇక్కడ ప్రతి పాత్రకు ఒకే విలువ ఉంది",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} వరుస",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} వరుసలు"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} వరుసలలో {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} వరుసలలో {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} నిలువు వరుసలలో {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} నిలువు వరుసలలో {n}."
   },
   "matrix.noteHelp": "క్రమపరచడానికి శీర్షికపై క్లిక్ చేయండి, ఒకటి కంటే ఎక్కువ వాటితో క్రమపరచడానికి shift-క్లిక్ చేయండి; కదిలించడానికి దాన్ని లాగండి, వెడల్పు చేయడానికి దాని అంచును లాగండి; పూర్తిగా చదవడానికి విలువపై క్లిక్ చేయండి, కార్డును పిన్ చేయడానికి పాత్రపై క్లిక్ చేయండి.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} ను దాని {n} సాధారణ కీగా విప్పు",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ను దాని {n} సాధారణ కీలుగా విప్పు"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} వరుసలో {filled} కి విలువ ఉంది",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} వరుసలలో {filled} కి విలువ ఉంది"
   },
   "matrix.columnMenu": "నిలువు వరుస మెనూ",
@@ -427,15 +527,27 @@
   "resources.title": "వనరులు",
   "resources.toggleTitle": "మెమరీ, నిల్వ మరియు pids సేవలన్నింటిపై కూడబడతాయి, cpu గరిష్టం. సేవల వారీగా విభజించడానికి క్లిక్ చేయండి.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} సేవ",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} సేవలు"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} పాత్రల {n} వేరియంట్. వేరియంట్ ప్రారంభించిన చోట మాత్రమే బంధం లెక్కించబడుతుంది, కాబట్టి ఒక వరుస ఆ వేరియంట్ ఏమి డిప్లాయ్ చేస్తుందో చూపిస్తుంది.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} పాత్రల {n} వేరియంట్‌లు. వేరియంట్ ప్రారంభించిన చోట మాత్రమే బంధం లెక్కించబడుతుంది, కాబట్టి ఒక వరుస ఆ వేరియంట్ ఏమి డిప్లాయ్ చేస్తుందో చూపిస్తుంది."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} పాత్రల మధ్య {n} బంధం.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} పాత్రల మధ్య {n} బంధాలు."
   },
   "bond.title": "బంధ మాత్రిక",
@@ -465,11 +577,19 @@
   "tests.code.run": "రన్",
   "tests.code.reading": "సూట్ చదువుతోంది…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} కేసులతో {n} ఫైల్.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} కేసులతో {n} ఫైళ్లు."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "రన్ {run} వాటిలో {n} గురించి నివేదించింది.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "రన్ {run} వాటిలో {n} గురించి నివేదించింది."
   },
   "tests.code.noCases": "ఈ ఫైల్‌లో ఏ కేసూ కనుగొనబడలేదు.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ఈ వేరియంట్‌లో బహుశా",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT లేదు: డిప్లాయ్ క్రమం ప్రకారం క్రమపరచడానికి core చెక్అవుట్ యొక్క default.env ను (INFINITO_ENV_FILE) మౌంట్ చేయండి.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "INFINITO_DISCOVERY_SORT ప్రకారం, కనుగొన్న {n} వరుస నుండి CI క్రమం ఇక్కడ రూపొందించబడింది. సమానత్వంలో పాత్ర పేరుకు తిరిగి వెళ్తుంది: ఆ స్పెక్ యొక్క చివరి కీ core ప్రతి రన్‌కు తీసే nonce, దాన్ని ఏదీ పునరుత్పత్తి చేయలేదు.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "INFINITO_DISCOVERY_SORT ప్రకారం, కనుగొన్న {n} వరుసల నుండి CI క్రమం ఇక్కడ రూపొందించబడింది. సమానత్వంలో పాత్ర పేరుకు తిరిగి వెళ్తుంది: ఆ స్పెక్ యొక్క చివరి కీ core ప్రతి రన్‌కు తీసే nonce, దాన్ని ఏదీ పునరుత్పత్తి చేయలేదు."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} గేట్ ఉన్న {n} వరుసను చూపిస్తోంది.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} గేట్ ఉన్న {n} వరుసలను చూపిస్తోంది."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} పాత్రలలో {n} CLI రన్. ఒక వరుస అంటే ఆ వేరియంట్ డిప్లాయ్ అయిన తర్వాత పాత్ర యొక్క files/test/test.sh యొక్క ఒక రన్. CLI పరీక్షలు <NAME>_SERVICE_ENABLED ఫ్లాగ్‌లను ప్రకటించవు, కాబట్టి ఏ సేవా వాటిని ఆపదు; పాత్ర నిజంగా ప్రకటించేదాన్ని env నిలువు వరుస జాబితా చేస్తుంది.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} పాత్రలలో {n} CLI రన్‌లు. ఒక వరుస అంటే ఆ వేరియంట్ డిప్లాయ్ అయిన తర్వాత పాత్ర యొక్క files/test/test.sh యొక్క ఒక రన్. CLI పరీక్షలు <NAME>_SERVICE_ENABLED ఫ్లాగ్‌లను ప్రకటించవు, కాబట్టి ఏ సేవా వాటిని ఆపదు; పాత్ర నిజంగా ప్రకటించేదాన్ని env నిలువు వరుస జాబితా చేస్తుంది."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} పాత్రలలో {n} పరీక్ష రన్. {runs} నడుస్తాయి. ప్రతి వేరియంట్‌లో గేట్ ఆఫ్‌లో ఉన్నందున {never} ఎప్పుడూ నడవవు, {skipped} తమ సొంత వేరియంట్‌లో మాత్రమే దాటవేయబడతాయి. ఏ వేరియంట్ వాటి గేట్‌ను నిర్ణయించనందున {always} ఎప్పుడూ ఖచ్చితం కావు, {unknown} తమ సొంత వేరియంట్‌లో మాత్రమే తెరిచి ఉంటాయి. ఒక వరుస అంటే ఒక వేరియంట్‌లో ఒక పరీక్ష.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} పాత్రలలో {n} పరీక్ష రన్‌లు. {runs} నడుస్తాయి. ప్రతి వేరియంట్‌లో గేట్ ఆఫ్‌లో ఉన్నందున {never} ఎప్పుడూ నడవవు, {skipped} తమ సొంత వేరియంట్‌లో మాత్రమే దాటవేయబడతాయి. ఏ వేరియంట్ వాటి గేట్‌ను నిర్ణయించనందున {always} ఎప్పుడూ ఖచ్చితం కావు, {unknown} తమ సొంత వేరియంట్‌లో మాత్రమే తెరిచి ఉంటాయి. ఒక వరుస అంటే ఒక వేరియంట్‌లో ఒక పరీక్ష."
   },
   "tests.card.skip": "స్కిప్ గేట్‌లు",
@@ -518,7 +654,11 @@
   "tests.run.none": "రన్ లేదు",
   "tests.run.failed": "రన్‌లను చదవలేకపోయాం: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "రన్ #{number}లో {n} వరుసలో {ran} నడిచింది; మిగతావి మసకబారాయి.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "రన్ #{number}లో {n} వరుసలలో {ran} నడిచాయి; మిగతావి మసకబారాయి."
   },
   "tests.run.absent": "ఈ రన్‌లో కాదు",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "కొత్త ట్యాబ్‌లో తెరువు",
   "filter.all": "అన్నీ",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ప్రవాహం: {n} పాత్ర, {edges} క్రమ అంచులు",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ప్రవాహం: {n} పాత్రలు, {edges} క్రమ అంచులు"
   },
   "views.missing": "ఎంచుకున్న తేదీన {files} లేదు. ఈ వీక్షణ దాని నుండి చదువుతుంది, కాబట్టి అది ఆ స్థితికి బదులుగా వర్కింగ్ కాపీని చూపిస్తుంది.",
@@ -565,7 +717,11 @@
   "view.testsWith": "పరీక్షలు · {view}",
   "range.all": "అన్నీ",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ఫైల్ లేదు",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ఫైళ్లు లేవు"
   },
   "range.missingTitle": "{date} ప్రస్తుత స్కీమా కంటే ముందుది: అక్కడ {files} లేదు. దాని నుండి చదివే వీక్షణలు బూడిద రంగులో ఉన్నాయి, లేకుంటే అవి పాత తేదీ కింద వర్కింగ్ కాపీని చూపిస్తాయి."

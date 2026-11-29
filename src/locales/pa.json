@@ -28,7 +28,11 @@
   "csp.reading": "ਹਰ ਭੂਮਿਕਾ ਦੀ meta/csp.yml ਪੜ੍ਹੀ ਜਾ ਰਹੀ ਹੈ…",
   "csp.progress": "CSP: {total} ਭੂਮਿਕਾਵਾਂ ਵਿੱਚੋਂ {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "ਮੂਲ ਨੀਤੀ ਤੋਂ {n} ਛੋਟ, {roles} ਭੂਮਿਕਾਵਾਂ ਨੇ ਐਲਾਨੀ।",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "ਮੂਲ ਨੀਤੀ ਤੋਂ {n} ਛੋਟਾਂ, {roles} ਭੂਮਿਕਾਵਾਂ ਨੇ ਐਲਾਨੀਆਂ।"
   },
   "todos.column.kind": "ਨਿਸ਼ਾਨ",
@@ -43,7 +47,11 @@
   "todos.failed": "ਸ਼ੀਸ਼ੇ ਨੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ: {message}",
   "todos.capped": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਪਹਿਲੀਆਂ ਹੀ ਸੂਚੀਬੱਧ ਹਨ।",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} ਫ਼ਾਈਲਾਂ ਵਿੱਚ {n} ਖੁੱਲ੍ਹੀ ਇਕਾਈ।",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} ਫ਼ਾਈਲਾਂ ਵਿੱਚ {n} ਖੁੱਲ੍ਹੀਆਂ ਇਕਾਈਆਂ।"
   },
   "updates.column.state": "ਸਥਿਤੀ",
@@ -61,7 +69,11 @@
   "updates.failed": "ਸ਼ੀਸ਼ੇ ਨੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ: {message}",
   "updates.asked": "{date} ਨੂੰ ਪੁੱਛਿਆ ਗਿਆ।",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} ਪਿੰਨ ਕੀਤੀਆਂ ਇਮੇਜਾਂ ਵਿੱਚੋਂ {n} ਕੋਲ ਆਪਣੇ ਰੂਪ ਦਾ ਨਵਾਂ ਟੈਗ ਹੈ।",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} ਪਿੰਨ ਕੀਤੀਆਂ ਇਮੇਜਾਂ ਵਿੱਚੋਂ {n} ਕੋਲ ਆਪਣੇ ਰੂਪ ਦਾ ਨਵਾਂ ਟੈਗ ਹੈ।"
   },
   "panel.filter": "ਫਿਲਟਰ",
@@ -147,7 +159,11 @@
   "status.scanning": "ਭੂਮਿਕਾਵਾਂ ਸਕੈਨ ਕੀਤੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ ...",
   "status.scanningAt": "{date} ਦੀਆਂ ਭੂਮਿਕਾਵਾਂ ਸਕੈਨ ਕੀਤੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} ਭੂਮਿਕਾ ਦਾ ਮੈਟਾ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} ਭੂਮਿਕਾਵਾਂ ਦਾ ਮੈਟਾ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ ..."
   },
   "status.loadingProgress": "ਮੈਟਾ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "ਕੋਈ ਸਥਾਨਕ ਮਿਰਰ ਨਹੀਂ, ਇਸ ਲਈ ਕਮਿਟ ਪੜ੍ਹਨ ਲਈ ਕੁਝ ਵੀ ਨਹੀਂ।",
   "commits.noSource": "ਕੋਈ ਸਰੋਤ ਚੁਣਿਆ ਨਹੀਂ ਗਿਆ। ਹੇਠਾਂ ਸਰੋਤ ਮੀਨੂ ਵਿੱਚੋਂ ਇੱਕ ਬ੍ਰਾਂਚ ਚੁਣੋ।",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} ਰੈਫ਼ ਵਿੱਚ {commits} ਕਮਿਟ।",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} ਰੈਫ਼ਾਂ ਵਿੱਚ {commits} ਕਮਿਟ।"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} ਰੈਫ਼ ਵਿੱਚ {commits} ਕਮਿਟ, {rows} ਕਤਾਰਾਂ ਤੋਂ ਮਿਲਾਏ ਗਏ ਕਿਉਂਕਿ ਰੈਫ਼ਾਂ ਦਾ ਇਤਿਹਾਸ ਸਾਂਝਾ ਹੈ।",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} ਰੈਫ਼ਾਂ ਵਿੱਚ {commits} ਕਮਿਟ, {rows} ਕਤਾਰਾਂ ਤੋਂ ਮਿਲਾਏ ਗਏ ਕਿਉਂਕਿ ਰੈਫ਼ਾਂ ਦਾ ਇਤਿਹਾਸ ਸਾਂਝਾ ਹੈ।"
   },
   "commits.column.date": "ਤਾਰੀਖ",
@@ -185,18 +209,30 @@
   "feed.noSource": "ਕੋਈ ਸਰੋਤ ਚੁਣਿਆ ਨਹੀਂ ਗਿਆ। ਹੇਠਾਂ ਸਰੋਤ ਮੀਨੂ ਵਿੱਚੋਂ ਇੱਕ ਰਿਪੋਜ਼ਟਰੀ ਚੁਣੋ।",
   "feed.noMirror": "ਕੋਈ ਸਥਾਨਕ ਮਿਰਰ ਨਹੀਂ, ਇਸ ਲਈ ਪੜ੍ਹਨ ਲਈ ਕੋਈ ਸਰੋਤ ਸੂਚੀ ਨਹੀਂ।",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "ਇਸ ਸਮਾਂ-ਖਿੜਕੀ ਵਿੱਚ {total} ਵਿੱਚੋਂ {inside}, {n} ਰਿਪੋਜ਼ਟਰੀ ਵਿੱਚ।",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "ਇਸ ਸਮਾਂ-ਖਿੜਕੀ ਵਿੱਚ {total} ਵਿੱਚੋਂ {inside}, {n} ਰਿਪੋਜ਼ਟਰੀਆਂ ਵਿੱਚ।"
   },
   "feed.failed": "GitHub ਨੇ {status} ਜਵਾਬ ਦਿੱਤਾ।",
   "feed.anError": "ਗਲਤੀ ਨਾਲ",
   "loader.loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "ਅਗਲਾ ਰਿਫ੍ਰੈਸ਼ {n} ਸਕਿੰਟ ਵਿੱਚ",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "ਅਗਲਾ ਰਿਫ੍ਰੈਸ਼ {n} ਸਕਿੰਟ ਵਿੱਚ"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub ਕੋਟਾ ਬਚਾਉਣ ਲਈ ਪਿਛਲਾ ਰਿਫ੍ਰੈਸ਼ ਛੱਡ ਦਿੱਤਾ ਗਿਆ; ਅਗਲੀ ਕੋਸ਼ਿਸ਼ {n} ਸਕਿੰਟ ਵਿੱਚ",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub ਕੋਟਾ ਬਚਾਉਣ ਲਈ ਪਿਛਲਾ ਰਿਫ੍ਰੈਸ਼ ਛੱਡ ਦਿੱਤਾ ਗਿਆ; ਅਗਲੀ ਕੋਸ਼ਿਸ਼ {n} ਸਕਿੰਟ ਵਿੱਚ"
   },
   "loader.menu.hint": "ਮੁੜ ਲੋਡ ਕਰਨ ਦੇ ਵਿਕਲਪਾਂ ਲਈ ਸੱਜਾ-ਕਲਿੱਕ ਕਰੋ",
@@ -205,11 +241,19 @@
   "loader.menu.all": "ਹਰ ਦੌੜ, ਹੁਣੇ",
   "loader.menu.interval": "ਆਪਣੇ ਆਪ ਮੁੜ ਪੁੱਛੋ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ਹਰ {n} ਸਕਿੰਟ ਬਾਅਦ",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ਹਰ {n} ਸਕਿੰਟ ਬਾਅਦ"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ਹਰ {n} ਮਿੰਟ ਬਾਅਦ",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ਹਰ {n} ਮਿੰਟ ਬਾਅਦ"
   },
   "loader.menu.off": "ਕਦੇ ਨਹੀਂ",
@@ -218,7 +262,11 @@
   "loader.menu.page": "ਪੰਨਾ ਮੁੜ ਲੋਡ ਕਰੋ",
   "loader.overview.title": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ਚੱਲ ਰਹੀ ਹੈ",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ਚੱਲ ਰਹੀਆਂ ਹਨ"
   },
   "loader.overview.none": "ਹਾਲੇ ਤੱਕ ਕੁਝ ਵੀ ਲੋਡ ਨਹੀਂ ਹੋਇਆ।",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "ਬ੍ਰਾਂਚ",
   "feed.filter.clear": "ਫਿਲਟਰ ਹਟਾਓ",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "ਫਿਲਟਰਾਂ ਤੋਂ ਬਾਅਦ {n} ਦੌੜ ਬਾਕੀ ਹੈ।",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "ਫਿਲਟਰਾਂ ਤੋਂ ਬਾਅਦ {n} ਦੌੜਾਂ ਬਾਕੀ ਹਨ।"
   },
   "security.source.advisories": "ਸਲਾਹਾਂ",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "ਚੇਤਾਵਨੀ",
   "warnings.level.notice": "ਸੂਚਨਾ",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} ਦੌੜ ਵਿੱਚ: {failure} ਗਲਤੀਆਂ, {warning} ਚੇਤਾਵਨੀਆਂ, {notice} ਸੂਚਨਾਵਾਂ।",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} ਦੌੜਾਂ ਵਿੱਚ: {failure} ਗਲਤੀਆਂ, {warning} ਚੇਤਾਵਨੀਆਂ, {notice} ਸੂਚਨਾਵਾਂ।"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} ਕੰਮ ਵਿੱਚੋਂ {done} ਪੜ੍ਹਿਆ ਗਿਆ।",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} ਕੰਮਾਂ ਵਿੱਚੋਂ {done} ਪੜ੍ਹੇ ਗਏ।"
   },
   "warnings.noRun": "ਨਿਸ਼ਾਨ ਲਾਈਆਂ ਬ੍ਰਾਂਚਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਦੀ ਵੀ ਵਰਕਫਲੋ ਦੌੜ ਨਹੀਂ ਹੈ।",
@@ -294,7 +354,11 @@
   "security.state.refused": "ਪਹੁੰਚ ਨਹੀਂ",
   "security.state.failed": "ਅਸਫਲ",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} ਰਿਪੋਜ਼ਟਰੀ ਵਿੱਚ {open} ਖੁੱਲ੍ਹੀਆਂ ਖੋਜਾਂ। ਇਹ ਮੌਜੂਦਾ ਸਥਿਤੀ ਹਨ, ਇਸ ਲਈ ਸਮਾਂ-ਖਿੜਕੀ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦੀ।",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} ਰਿਪੋਜ਼ਟਰੀਆਂ ਵਿੱਚ {open} ਖੁੱਲ੍ਹੀਆਂ ਖੋਜਾਂ। ਇਹ ਮੌਜੂਦਾ ਸਥਿਤੀ ਹਨ, ਇਸ ਲਈ ਸਮਾਂ-ਖਿੜਕੀ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦੀ।"
   },
   "security.withheld": "ਇਹ ਸਰਵਰ Dependabot, ਕੋਡ ਸਕੈਨਿੰਗ ਅਤੇ ਗੁਪਤ ਸਕੈਨਿੰਗ ਅਲਰਟਾਂ ਲਈ ਆਪਣਾ ਟੋਕਨ ਨਹੀਂ ਦਿੰਦਾ, ਕਿਉਂਕਿ ਹਰ ਵਿਜ਼ਟਰ ਉਨ੍ਹਾਂ ਨੂੰ ਦੇਖ ਲਵੇਗਾ; ਇਸ ਦੀ ਬਜਾਏ ਹਰ ਗਿਣਤੀ GitHub ਨਾਲ ਲਿੰਕ ਹੁੰਦੀ ਹੈ। ਇੱਕ ਨਿੱਜੀ ਇੰਸਟੈਂਸ {flag} ਸੈੱਟ ਕਰ ਸਕਦਾ ਹੈ।",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "ਇਸ ਘੰਟੇ ਲਈ GitHub ਦੀਆਂ ਬੇਨਤੀਆਂ ਮੁੱਕ ਗਈਆਂ ਹਨ, ਇਸ ਲਈ ਕੋਈ ਬ੍ਰਾਂਚ ਰੇਖਾ ਨਹੀਂ ਖਿੱਚੀ ਜਾ ਸਕੀ। ਉੱਪਰਲਾ ਫੋਰਕ ਨੈੱਟਵਰਕ ਪੂਰਾ ਹੈ। ਫਿਲਟਰ ਪੈਨਲ ਵਿੱਚ ਟੋਕਨ ਜੋੜੋ, ਜਾਂ ਬਜਟ ਸਿਰਫ਼ ਨੈੱਟਵਰਕ ਉੱਤੇ ਖਰਚਣ ਲਈ ਡਿਜ਼ਾਈਨ ਪੈਨਲ ਵਿੱਚ ਬ੍ਰਾਂਚ ਰੇਖਾਵਾਂ ਬੰਦ ਕਰੋ।",
   "fork.refusedOther": "ਕਮਿਟ ਇਤਿਹਾਸਾਂ ਲਈ GitHub ਨੇ {status} ਜਵਾਬ ਦਿੱਤਾ, ਇਸ ਲਈ ਕੋਈ ਬ੍ਰਾਂਚ ਰੇਖਾ ਨਹੀਂ ਖਿੱਚੀ ਜਾ ਸਕੀ। ਉੱਪਰਲਾ ਫੋਰਕ ਨੈੱਟਵਰਕ ਪੂਰਾ ਹੈ।",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} ਵਿੱਚੋਂ {placed} ਟੈਗ ਰੱਖਿਆ ਗਿਆ।",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} ਵਿੱਚੋਂ {placed} ਟੈਗ ਰੱਖੇ ਗਏ।"
   },
   "fork.tagsOrphaned": "ਟੈਗ ਦੀ ਕੋਈ ਤਾਰੀਖ ਨਹੀਂ ਹੁੰਦੀ, ਇਸ ਲਈ ਬਾਕੀਆਂ ਵਿੱਚੋਂ ਹਰ ਇੱਕ ਲਈ ਇੱਕ ਬੇਨਤੀ ਲੱਗੇਗੀ, ਜਿਸ ਉੱਤੇ ਘੰਟੇ ਦਾ ਬਾਕੀ ਕੋਟਾ ਨਹੀਂ ਖਰਚਿਆ ਜਾਂਦਾ।",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}। ਕਮਿਟ ਲੇਨਾਂ ਅਤੇ ਮਿਲਾਪ ਖਿੱਚਣ ਲਈ ਇੱਕ ਰਿਪੋਜ਼ਟਰੀ ਖੋਲ੍ਹੋ; ਫਿਰ ਧੁਰਾ ਉਸ ਇਤਿਹਾਸ ਤੱਕ ਸੀਮਤ ਹੋ ਜਾਂਦਾ ਹੈ।",
   "forks.reading": "{repo} ਪੜ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} ਦਾ {n} ਸਿੱਧਾ ਫੋਰਕ।",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} ਦੇ {n} ਸਿੱਧੇ ਫੋਰਕ।"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {n} ਮੁੜ ਫੋਰਕ ਕੀਤਾ ਗਿਆ ਹੈ; ਡੂੰਘਾਈ ਵਿੱਚ ਜਾਣ ਲਈ ਇਸਨੂੰ ਖੋਲ੍ਹੋ।",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ {n} ਮੁੜ ਫੋਰਕ ਕੀਤੇ ਗਏ ਹਨ; ਡੂੰਘਾਈ ਵਿੱਚ ਜਾਣ ਲਈ ਇੱਕ ਖੋਲ੍ਹੋ।"
   },
   "forks.leaves": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਮੁੜ ਫੋਰਕ ਨਹੀਂ ਕੀਤਾ ਗਿਆ, ਇਸ ਲਈ ਇਹੀ ਪੂਰਾ ਨੈੱਟਵਰਕ ਹੈ।",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "ਵਧਦੇ ਕ੍ਰਮ ਵਿੱਚ ਛਾਂਟੋ",
   "matrix.sortDesc": "ਘਟਦੇ ਕ੍ਰਮ ਵਿੱਚ ਛਾਂਟੋ",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} ਆਮ ਕਾਲਮ ਵਿੱਚ ਖੋਲ੍ਹੋ",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} ਆਮ ਕਾਲਮਾਂ ਵਿੱਚ ਖੋਲ੍ਹੋ"
   },
   "matrix.unfoldAll": "ਸਾਰੇ {n} ਖੋਲ੍ਹੋ ({rare} ਦੁਰਲੱਭ)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ਸਥਿਰ",
   "matrix.constantTitle": "ਇੱਥੇ ਹਰ ਭੂਮਿਕਾ ਦਾ ਮੁੱਲ ਇੱਕੋ ਹੈ",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ਕਤਾਰ",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ਕਤਾਰਾਂ"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} ਵਿੱਚੋਂ {n} ਕਤਾਰ",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} ਵਿੱਚੋਂ {n} ਕਤਾਰਾਂ"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} ਵਿੱਚੋਂ {n} ਕਾਲਮ।",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} ਵਿੱਚੋਂ {n} ਕਾਲਮ।"
   },
   "matrix.noteHelp": "ਛਾਂਟਣ ਲਈ ਸਿਰਲੇਖ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, ਇੱਕ ਤੋਂ ਵੱਧ ਅਨੁਸਾਰ ਛਾਂਟਣ ਲਈ shift-ਕਲਿੱਕ ਕਰੋ; ਹਿਲਾਉਣ ਲਈ ਇਸਨੂੰ ਖਿੱਚੋ, ਚੌੜਾ ਕਰਨ ਲਈ ਇਸਦਾ ਕਿਨਾਰਾ ਖਿੱਚੋ; ਪੂਰਾ ਪੜ੍ਹਨ ਲਈ ਮੁੱਲ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, ਕਾਰਡ ਟਿਕਾਉਣ ਲਈ ਭੂਮਿਕਾ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ।",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} ਨੂੰ ਇਸਦੀ {n} ਆਮ ਕੁੰਜੀ ਵਿੱਚ ਖੋਲ੍ਹੋ",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ਨੂੰ ਇਸਦੀਆਂ {n} ਆਮ ਕੁੰਜੀਆਂ ਵਿੱਚ ਖੋਲ੍ਹੋ"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} ਵਿੱਚੋਂ {filled} ਕਤਾਰਾਂ ਵਿੱਚ ਮੁੱਲ ਹੈ",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} ਵਿੱਚੋਂ {filled} ਕਤਾਰਾਂ ਵਿੱਚ ਮੁੱਲ ਹੈ"
   },
   "matrix.columnMenu": "ਕਾਲਮ ਮੀਨੂ",
@@ -427,15 +527,27 @@
   "resources.title": "ਸਾਧਨ",
   "resources.toggleTitle": "ਮੈਮੋਰੀ, ਸਟੋਰੇਜ ਅਤੇ pids ਸੇਵਾਵਾਂ ਉੱਤੇ ਜੋੜੇ ਜਾਂਦੇ ਹਨ, cpu ਵੱਧ ਤੋਂ ਵੱਧ ਮੁੱਲ ਹੈ। ਹਰ ਸੇਵਾ ਅਨੁਸਾਰ ਵੰਡ ਦੇਖਣ ਲਈ ਕਲਿੱਕ ਕਰੋ।",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ਸੇਵਾ",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ਸੇਵਾਵਾਂ"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} ਭੂਮਿਕਾਵਾਂ ਦਾ {n} ਰੂਪ। ਬੰਧਨ ਸਿਰਫ਼ ਉੱਥੇ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ ਜਿੱਥੇ ਰੂਪ ਇਸਨੂੰ ਸਮਰੱਥ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਕਤਾਰ ਦਿਖਾਉਂਦੀ ਹੈ ਕਿ ਉਹ ਰੂਪ ਕੀ ਤੈਨਾਤ ਕਰਦਾ ਹੈ।",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} ਭੂਮਿਕਾਵਾਂ ਦੇ {n} ਰੂਪ। ਬੰਧਨ ਸਿਰਫ਼ ਉੱਥੇ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ ਜਿੱਥੇ ਰੂਪ ਇਸਨੂੰ ਸਮਰੱਥ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਕਤਾਰ ਦਿਖਾਉਂਦੀ ਹੈ ਕਿ ਉਹ ਰੂਪ ਕੀ ਤੈਨਾਤ ਕਰਦਾ ਹੈ।"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} ਭੂਮਿਕਾਵਾਂ ਵਿੱਚ {n} ਬੰਧਨ।",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} ਭੂਮਿਕਾਵਾਂ ਵਿੱਚ {n} ਬੰਧਨ।"
   },
   "bond.title": "ਬੰਧਨ ਮੈਟ੍ਰਿਕਸ",
@@ -451,7 +563,7 @@
   "tests.kind.unit": "ਯੂਨਿਟ",
   "tests.kind.integration": "ਏਕੀਕਰਨ",
   "tests.kind.external": "ਬਾਹਰੀ",
-  "tests.kind.lint": "ਲਿੰਟ",
+  "tests.kind.lint": "Lint",
   "tests.kind.performance": "ਕਾਰਗੁਜ਼ਾਰੀ",
   "tests.kind.regression": "ਰਿਗਰੈਸ਼ਨ",
   "tests.language.python": "Python",
@@ -465,11 +577,19 @@
   "tests.code.run": "ਦੌੜ",
   "tests.code.reading": "ਸੂਟ ਪੜ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} ਕੇਸਾਂ ਵਾਲੀ {n} ਫਾਈਲ।",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} ਕੇਸਾਂ ਵਾਲੀਆਂ {n} ਫਾਈਲਾਂ।"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "ਦੌੜ {run} ਨੇ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ {n} ਬਾਰੇ ਦੱਸਿਆ।",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "ਦੌੜ {run} ਨੇ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ {n} ਬਾਰੇ ਦੱਸਿਆ।"
   },
   "tests.code.noCases": "ਇਸ ਫਾਈਲ ਵਿੱਚ ਕੋਈ ਕੇਸ ਨਹੀਂ ਮਿਲਿਆ।",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ਇਸ ਰੂਪ ਵਿੱਚ ਸ਼ਾਇਦ",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ਨਹੀਂ: ਤੈਨਾਤੀ ਕ੍ਰਮ ਅਨੁਸਾਰ ਛਾਂਟਣ ਲਈ core ਚੈੱਕਆਊਟ ਦੀ default.env (INFINITO_ENV_FILE) ਮਾਊਂਟ ਕਰੋ।",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI ਕ੍ਰਮ ਇੱਥੇ {n} ਲੱਭੀ ਕਤਾਰ ਤੋਂ INFINITO_DISCOVERY_SORT ਅਨੁਸਾਰ ਕੱਢਿਆ ਗਿਆ। ਬਰਾਬਰੀ ਹੋਣ ਉੱਤੇ ਭੂਮਿਕਾ ਦਾ ਨਾਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ: ਉਸ ਸਪੈੱਕ ਦੀ ਆਖਰੀ ਕੁੰਜੀ ਇੱਕ nonce ਹੈ ਜੋ core ਹਰ ਦੌੜ ਵਿੱਚ ਕੱਢਦਾ ਹੈ, ਜਿਸਨੂੰ ਕੋਈ ਦੁਹਰਾ ਨਹੀਂ ਸਕਦਾ।",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI ਕ੍ਰਮ ਇੱਥੇ {n} ਲੱਭੀਆਂ ਕਤਾਰਾਂ ਤੋਂ INFINITO_DISCOVERY_SORT ਅਨੁਸਾਰ ਕੱਢਿਆ ਗਿਆ। ਬਰਾਬਰੀ ਹੋਣ ਉੱਤੇ ਭੂਮਿਕਾ ਦਾ ਨਾਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ: ਉਸ ਸਪੈੱਕ ਦੀ ਆਖਰੀ ਕੁੰਜੀ ਇੱਕ nonce ਹੈ ਜੋ core ਹਰ ਦੌੜ ਵਿੱਚ ਕੱਢਦਾ ਹੈ, ਜਿਸਨੂੰ ਕੋਈ ਦੁਹਰਾ ਨਹੀਂ ਸਕਦਾ।"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} ਗੇਟ ਵਾਲੀ {n} ਕਤਾਰ ਦਿਖਾਈ ਜਾ ਰਹੀ ਹੈ।",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} ਗੇਟ ਵਾਲੀਆਂ {n} ਕਤਾਰਾਂ ਦਿਖਾਈਆਂ ਜਾ ਰਹੀਆਂ ਹਨ।"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} ਭੂਮਿਕਾਵਾਂ ਵਿੱਚ {n} CLI ਦੌੜ। ਇੱਕ ਕਤਾਰ ਉਸ ਰੂਪ ਦੀ ਤੈਨਾਤੀ ਤੋਂ ਬਾਅਦ ਭੂਮਿਕਾ ਦੀ files/test/test.sh ਦੀ ਇੱਕ ਦੌੜ ਹੈ। CLI ਟੈਸਟ ਕੋਈ <NAME>_SERVICE_ENABLED ਝੰਡੇ ਘੋਸ਼ਿਤ ਨਹੀਂ ਕਰਦੇ, ਇਸ ਲਈ ਕੋਈ ਸੇਵਾ ਉਨ੍ਹਾਂ ਨੂੰ ਬੰਦ ਨਹੀਂ ਕਰਦੀ; env ਕਾਲਮ ਉਹ ਦਿਖਾਉਂਦਾ ਹੈ ਜੋ ਭੂਮਿਕਾ ਅਸਲ ਵਿੱਚ ਘੋਸ਼ਿਤ ਕਰਦੀ ਹੈ।",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} ਭੂਮਿਕਾਵਾਂ ਵਿੱਚ {n} CLI ਦੌੜਾਂ। ਇੱਕ ਕਤਾਰ ਉਸ ਰੂਪ ਦੀ ਤੈਨਾਤੀ ਤੋਂ ਬਾਅਦ ਭੂਮਿਕਾ ਦੀ files/test/test.sh ਦੀ ਇੱਕ ਦੌੜ ਹੈ। CLI ਟੈਸਟ ਕੋਈ <NAME>_SERVICE_ENABLED ਝੰਡੇ ਘੋਸ਼ਿਤ ਨਹੀਂ ਕਰਦੇ, ਇਸ ਲਈ ਕੋਈ ਸੇਵਾ ਉਨ੍ਹਾਂ ਨੂੰ ਬੰਦ ਨਹੀਂ ਕਰਦੀ; env ਕਾਲਮ ਉਹ ਦਿਖਾਉਂਦਾ ਹੈ ਜੋ ਭੂਮਿਕਾ ਅਸਲ ਵਿੱਚ ਘੋਸ਼ਿਤ ਕਰਦੀ ਹੈ।"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} ਭੂਮਿਕਾਵਾਂ ਵਿੱਚ {n} ਟੈਸਟ ਦੌੜ। {runs} ਚੱਲਦੇ ਹਨ। {never} ਕਦੇ ਨਹੀਂ ਚੱਲਦੇ ਕਿਉਂਕਿ ਹਰ ਰੂਪ ਵਿੱਚ ਗੇਟ ਬੰਦ ਹੈ, {skipped} ਸਿਰਫ਼ ਆਪਣੇ ਰੂਪ ਵਿੱਚ ਛੱਡੇ ਜਾਂਦੇ ਹਨ। {always} ਕਦੇ ਪੱਕੇ ਨਹੀਂ ਕਿਉਂਕਿ ਕੋਈ ਰੂਪ ਉਨ੍ਹਾਂ ਦਾ ਗੇਟ ਤੈਅ ਨਹੀਂ ਕਰਦਾ, {unknown} ਸਿਰਫ਼ ਆਪਣੇ ਰੂਪ ਵਿੱਚ ਖੁੱਲ੍ਹੇ ਹਨ। ਇੱਕ ਕਤਾਰ ਇੱਕ ਰੂਪ ਵਿੱਚ ਇੱਕ ਟੈਸਟ ਹੈ।",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} ਭੂਮਿਕਾਵਾਂ ਵਿੱਚ {n} ਟੈਸਟ ਦੌੜਾਂ। {runs} ਚੱਲਦੇ ਹਨ। {never} ਕਦੇ ਨਹੀਂ ਚੱਲਦੇ ਕਿਉਂਕਿ ਹਰ ਰੂਪ ਵਿੱਚ ਗੇਟ ਬੰਦ ਹੈ, {skipped} ਸਿਰਫ਼ ਆਪਣੇ ਰੂਪ ਵਿੱਚ ਛੱਡੇ ਜਾਂਦੇ ਹਨ। {always} ਕਦੇ ਪੱਕੇ ਨਹੀਂ ਕਿਉਂਕਿ ਕੋਈ ਰੂਪ ਉਨ੍ਹਾਂ ਦਾ ਗੇਟ ਤੈਅ ਨਹੀਂ ਕਰਦਾ, {unknown} ਸਿਰਫ਼ ਆਪਣੇ ਰੂਪ ਵਿੱਚ ਖੁੱਲ੍ਹੇ ਹਨ। ਇੱਕ ਕਤਾਰ ਇੱਕ ਰੂਪ ਵਿੱਚ ਇੱਕ ਟੈਸਟ ਹੈ।"
   },
   "tests.card.skip": "ਛੱਡ-ਗੇਟ",
@@ -518,7 +654,11 @@
   "tests.run.none": "ਕੋਈ ਦੌੜ ਨਹੀਂ",
   "tests.run.failed": "ਦੌੜਾਂ ਨਹੀਂ ਪੜ੍ਹੀਆਂ ਜਾ ਸਕੀਆਂ: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "ਦੌੜ #{number} ਵਿੱਚ {n} ਕਤਾਰ ਵਿੱਚੋਂ {ran} ਚੱਲੀ; ਬਾਕੀ ਧੁੰਦਲੀਆਂ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ।",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "ਦੌੜ #{number} ਵਿੱਚ {n} ਕਤਾਰਾਂ ਵਿੱਚੋਂ {ran} ਚੱਲੀਆਂ; ਬਾਕੀ ਧੁੰਦਲੀਆਂ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ।"
   },
   "tests.run.absent": "ਇਸ ਦੌੜ ਵਿੱਚ ਨਹੀਂ",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ",
   "filter.all": "ਸਾਰੇ",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ਪ੍ਰਵਾਹ: {n} ਭੂਮਿਕਾ, {edges} ਕ੍ਰਮ ਕਿਨਾਰੇ",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ਪ੍ਰਵਾਹ: {n} ਭੂਮਿਕਾਵਾਂ, {edges} ਕ੍ਰਮ ਕਿਨਾਰੇ"
   },
   "views.missing": "ਚੁਣੀ ਤਾਰੀਖ ਉੱਤੇ {files} ਮੌਜੂਦ ਨਹੀਂ। ਇਹ ਦ੍ਰਿਸ਼ ਉਸ ਤੋਂ ਪੜ੍ਹਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਉਸ ਸਥਿਤੀ ਦੀ ਥਾਂ ਕੰਮ ਕਰਨ ਵਾਲੀ ਕਾਪੀ ਦਿਖਾਏਗਾ।",
@@ -565,7 +717,11 @@
   "view.testsWith": "ਟੈਸਟ · {view}",
   "range.all": "ਸਾਰੇ",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ਫਾਈਲ ਗਾਇਬ",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ਫਾਈਲਾਂ ਗਾਇਬ"
   },
   "range.missingTitle": "{date} ਮੌਜੂਦਾ ਸਕੀਮਾ ਤੋਂ ਪਹਿਲਾਂ ਦੀ ਹੈ: ਉੱਥੇ {files} ਗਾਇਬ ਹੈ। ਇਸ ਤੋਂ ਪੜ੍ਹਨ ਵਾਲੇ ਦ੍ਰਿਸ਼ ਧੁੰਦਲੇ ਕੀਤੇ ਗਏ ਹਨ, ਕਿਉਂਕਿ ਨਹੀਂ ਤਾਂ ਉਹ ਪੁਰਾਣੀ ਤਾਰੀਖ ਹੇਠ ਕੰਮ ਕਰਨ ਵਾਲੀ ਕਾਪੀ ਦਿਖਾਉਣਗੇ।"

@@ -28,7 +28,11 @@
   "csp.reading": "Sapa ruwanap meta/csp.yml nisqanta ñawinchachkan …",
   "csp.progress": "CSP: {total} ruwanamanta {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} mana hina kaq ñawpaq kamachiymanta, {roles} ruwanakunam willarqan.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} mana hina kaqkuna ñawpaq kamachiymanta, {roles} ruwanakunam willarqan."
   },
   "todos.column.kind": "Unancha",
@@ -43,7 +47,11 @@
   "todos.failed": "Rirpuqa manam kutichirqachu: {message}",
   "todos.capped": "Ñawpaqkunallam qillqasqa.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} qillqanakunapi {n} kicharisqa kaq.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} qillqanakunapi {n} kicharisqa kaqkuna."
   },
   "updates.column.state": "Kaynin",
@@ -61,7 +69,11 @@
   "updates.failed": "Rirpuqa manam kutichirqachu: {message}",
   "updates.asked": "{date} tapusqa.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} takyachisqa rikchaykunamanta {n} kikin rikchayniyuq aswan musuq tag-niyuq.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} takyachisqa rikchaykunamanta {n} kikin rikchayniyuq aswan musuq tag-niyuq."
   },
   "panel.filter": "Suysuna",
@@ -147,7 +159,11 @@
   "status.scanning": "Ruwanakunata maskachkan ...",
   "status.scanningAt": "{date} p'unchawpi ruwanakunata maskachkan ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} ruwanaq metanta chaqnachkan ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} ruwanakunaq metanta chaqnachkan ..."
   },
   "status.loadingProgress": "Metata chaqnachkan {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Mana llaqta rirpu kanchu, chayrayku tikraykunata ñawinchanapaq mana imapas kanchu.",
   "commits.noSource": "Mana pukyu akllasqachu. Uraypi pukyu menupi huk k'allmata akllay.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} tikray {n} ref-pi.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} tikray {n} ref-kunapi."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} tikray {n} ref-pi, {rows} siqimanta hukllachasqa, ref-kuna huk willakuyta rakinakusqankurayku.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} tikray {n} ref-kunapi, {rows} siqimanta hukllachasqa, ref-kuna huk willakuyta rakinakusqankurayku."
   },
   "commits.column.date": "P'unchaw",
@@ -185,18 +209,30 @@
   "feed.noSource": "Mana pukyu akllasqachu. Uraypi pukyu menupi huk waqaychanata akllay.",
   "feed.noMirror": "Mana llaqta rirpu kanchu, chayrayku ñawinchanapaq mana pukyu sutisiqi kanchu.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{total} ukhumanta {inside} kay ventanapi, {n} waqaychanapi.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{total} ukhumanta {inside} kay ventanapi, {n} waqaychanakunapi."
   },
   "feed.failed": "GitHub {status} nispa kutichirqan.",
   "feed.anError": "pantaywan",
   "loader.loading": "Chaqnachkan …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Qatiq musuqchay {n} sikundupi",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Qatiq musuqchay {n} sikundupi"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Qhipa musuqchayqa mana ruwasqachu karqan GitHub mañakuykunata waqaychanapaq; qatiq kallpachakuy {n} sikundupi",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Qhipa musuqchayqa mana ruwasqachu karqan GitHub mañakuykunata waqaychanapaq; qatiq kallpachakuy {n} sikundupi"
   },
   "loader.menu.hint": "paña ñit'iy musuqmanta chaqnay akllanakunapaq",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Llapan puriykuna, kunan",
   "loader.menu.interval": "Kikillanmanta yapamanta tapuy",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sapa {n} sikundu",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "sapa {n} sikundu"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "sapa {n} minutu",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "sapa {n} minutu"
   },
   "loader.menu.off": "manan hayk'aqpas",
@@ -218,7 +262,11 @@
   "loader.menu.page": "P'anqata musuqmanta chaqnay",
   "loader.overview.title": "Chaqnachkan",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} purichkan",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} purichkan"
   },
   "loader.overview.none": "Manaraq imapas chaqnasqachu.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "K'allma",
   "feed.filter.clear": "Suysunakunata pichay",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Suysuykunamanta qhipaman {n} puchun.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Suysuykunamanta qhipaman {n} puchun."
   },
   "security.source.advisories": "Yuyaychaykuna",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "yuyarichiy",
   "warnings.level.notice": "qillqasqa",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} puriypi: {failure} pantay, {warning} yuyarichiy, {notice} qillqasqa.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} puriykunapi: {failure} pantay, {warning} yuyarichiy, {notice} qillqasqa."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} llamk'aymanta {done} ñawinchasqa.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} llamk'aykunamanta {done} ñawinchasqa."
   },
   "warnings.noRun": "Chimpusqa k'allmakunamanta mana mayqinpas llamk'ay puriyniyuqchu.",
@@ -294,7 +354,11 @@
   "security.state.refused": "mana yaykuy",
   "security.state.failed": "pantarqan",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} waqaychanapi {open} kichasqa tarisqakuna. Kunan kaqmi, chayrayku pacha ventanaqa mana kaypaqchu.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} waqaychanakunapi {open} kichasqa tarisqakuna. Kunan kaqmi, chayrayku pacha ventanaqa mana kaypaqchu."
   },
   "security.withheld": "Kay sirwidurqa tukinninta mana mañachinchu Dependabot, kudigu qhawariy, pakasqakuna qhawariy willakuykunapaq, llapa watukuqkuna rikunankuraykum; aswanpas sapa yupay GitHubman pusan. Sapallan instansyaqa {flag} churayta atin.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub-qa kay horapaq mañakuykunata tukurqunña, chayrayku mana k'allma siqikunata siq'iyta atikurqanchu. Hanaqpi rakisqa llikaqa hunt'am. Suysuna panelpi tukinta yapay, utaq rikch'ay panelpi k'allma siqikunata wañuchiy, qullqichaqta llikallapaq tukunaykipaq.",
   "fork.refusedOther": "GitHub-qa tikray willakuykunapaq {status} nispa kutichirqan, chayrayku mana k'allma siqikunata siq'iyta atikurqanchu. Hanaqpi rakisqa llikaqa hunt'am.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} sutichamanta {placed} churasqa.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} sutichakunamanta {placed} churasqa."
   },
   "fork.tagsOrphaned": "Sutichaqa mana p'unchawniyuqchu, chayrayku puchuqkunaqa sapankam huk mañakuyta mikhunkuman, horaq puchuq qullqichaqnintaq manan chaypaq tukusqachu.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Huk waqaychanata kichay tikray ñankunata hukllachaykunatawan siq'inaykipaq; chaymanta chawpi siqiqa chay willakuyman k'ichkiyan.",
   "forks.reading": "{repo}-ta ñawinchachkan …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo}-pa {n} chiqan rakisqan.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo}-pa {n} chiqan rakisqankuna."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Paykunamanta {n} musuqmanta rakisqa; aswan ukhuman rinaykipaq kichay.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Paykunamanta {n} musuqmanta rakisqa; aswan ukhuman rinaykipaq hukta kichay."
   },
   "forks.leaves": "mana mayqinpas musuqmanta rakisqachu, chayrayku kaymi llapan llika.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Wichay siqinchay",
   "matrix.sortDesc": "Uray siqinchay",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} sapsi sayaq siqiman mast'ay",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} sapsi sayaq siqikunaman mast'ay"
   },
   "matrix.unfoldAll": "Llapan {n}-ta mast'ay ({rare} mana sapa kutichu)",
@@ -367,24 +447,44 @@
   "matrix.constant": "mana tikraq",
   "matrix.constantTitle": "Llapan ruwanakunam kaypi kaq chaniyuq",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} siqi",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} siqikuna"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} siqimanta {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} siqimanta {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} sayaq siqimanta {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} sayaq siqimanta {n}."
   },
   "matrix.noteHelp": "Umanpi ñit'iy siqinchanaykipaq, shift-wan ñit'iy achkawan siqinchanaykipaq; aysay kuyuchinaykipaq, patanta aysay kinrayachinaykipaq; chanipi ñit'iy llapanta ñawinchanaykipaq, ruwanapi ñit'iy tarhetanta k'askachinaykipaq.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id}-ta {n} sapsi kichananman mast'ay",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id}-ta {n} sapsi kichanankunaman mast'ay"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} siqimanta {filled} chaniyuq",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} siqimanta {filled} chaniyuq"
   },
   "matrix.columnMenu": "Sayaq siqi menu",
@@ -427,15 +527,27 @@
   "resources.title": "Kapuykuna",
   "resources.toggleTitle": "mem, waqaychana kiti, pids-pas yanapaykunapi yapasqa kanku, cpu-qa aswan hatunmi. Ñit'iy sapa yanapaypaq rakinaykipaq.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} yanapay",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} yanapaykuna"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} ruwanakunaq {n} rikch'aqnin. Wataymi yupakun rikch'aq atichisqanllapi, chayrayku siqiqa chay rikch'aq churasqanta rikuchin.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} ruwanakunaq {n} rikch'aqninkuna. Wataymi yupakun rikch'aq atichisqanllapi, chayrayku siqiqa chay rikch'aq churasqanta rikuchin."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} ruwanakunapi {n} watay.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} ruwanakunapi {n} wataykuna."
   },
   "bond.title": "Watay matris",
@@ -465,11 +577,19 @@
   "tests.code.run": "puriy",
   "tests.code.reading": "Llanchiy huñuta ñawinchachkan…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} llanchiyniyuq {n} qillqa.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} llanchiyniyuq {n} qillqakuna."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} puriyqa paykunamanta {n} willarqan.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} puriyqa paykunamanta {n} willarqan."
   },
   "tests.code.noCases": "Kay qillqapi mana ima llanchiypas tarikurqanchu.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "icha kay rikch'aqpi",
   "tests.note.noSort": "Mana INFINITO_DISCOVERY_SORT kanchu: core checkout-pa default.env-ninta churay (INFINITO_ENV_FILE) churay siqinchaywan siqinchanaykipaq.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI siqinchayqa kaypi {n} tarisqa siqimanta hurqusqa, INFINITO_DISCOVERY_SORT-man hina. Kaqlla kaptinkuqa ruwanaq sutinwan: chay willakuypa qhipa kichananqa nonce-mi, core sapa puriypi hurqusqan, mana pipas kutichiy atisqan.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI siqinchayqa kaypi {n} tarisqa siqikunamanta hurqusqa, INFINITO_DISCOVERY_SORT-man hina. Kaqlla kaptinkuqa ruwanaq sutinwan: chay willakuypa qhipa kichananqa nonce-mi, core sapa puriypi hurqusqan, mana pipas kutichiy atisqan."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} punkuyuq {n} siqita rikuchichkan.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} punkuyuq {n} siqikunata rikuchichkan."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} ruwanakunapi {n} CLI puriy. Huk siqiqa ruwanaq files/test/test.sh-ninpa huk puriyninmi, chay rikch'aq churasqa kasqan qhipata. CLI llanchiykunaqa mana <NAME>_SERVICE_ENABLED unanchakunata willanchu, chayrayku mana ima yanapaypas wañuchinchu; env sayaq siqim ruwanaq willasqanta sutisiqin.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} ruwanakunapi {n} CLI puriykuna. Huk siqiqa ruwanaq files/test/test.sh-ninpa huk puriyninmi, chay rikch'aq churasqa kasqan qhipata. CLI llanchiykunaqa mana <NAME>_SERVICE_ENABLED unanchakunata willanchu, chayrayku mana ima yanapaypas wañuchinchu; env sayaq siqim ruwanaq willasqanta sutisiqin."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} ruwanakunapi {n} llanchiy puriy. {runs} purinku. {never} manan hayk'aqpas purinkuchu llapan rikch'aqkunapi punku wañusqa kasqanrayku, {skipped} kikin rikch'aqninkullapi pawasqa. {always} manan hayk'aqpas chiqaqchu mana ima rikch'aqpas punkunkuta sayachisqanrayku, {unknown} kikin rikch'aqninkullapi kichasqa. Huk siqiqa huk rikch'aqpi huk llanchiymi.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} ruwanakunapi {n} llanchiy puriykuna. {runs} purinku. {never} manan hayk'aqpas purinkuchu llapan rikch'aqkunapi punku wañusqa kasqanrayku, {skipped} kikin rikch'aqninkullapi pawasqa. {always} manan hayk'aqpas chiqaqchu mana ima rikch'aqpas punkunkuta sayachisqanrayku, {unknown} kikin rikch'aqninkullapi kichasqa. Huk siqiqa huk rikch'aqpi huk llanchiymi."
   },
   "tests.card.skip": "Pawana punkukuna",
@@ -518,7 +654,11 @@
   "tests.run.none": "mana puriy kanchu",
   "tests.run.failed": "Puriykunata mana ñawinchayta atikurqanchu: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{n} siqimanta {ran} puriy #{number}-pi purirqan; wakinkunaqa tutayachisqa kachkan.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{n} siqikunamanta {ran} puriy #{number}-pi purirqan; wakinkunaqa tutayachisqa kachkan."
   },
   "tests.run.absent": "mana kay puriypichu",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Musuq pestañapi kichay",
   "filter.all": "llapan",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after puriy: {n} ruwana, {edges} siqinchay chimpaykuna",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after puriy: {n} ruwanakuna, {edges} siqinchay chimpaykuna"
   },
   "views.missing": "{files} akllasqa p'unchawpi mana kanchu. Kay qhawayqa chaymanta ñawinchan, chayrayku chay kayninpa rantinpi llamk'ay copiata rikuchinman.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Llanchiykuna · {view}",
   "range.all": "llapan",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} qillqa pisin",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} qillqakuna pisin"
   },
   "range.missingTitle": "{date} kunan esquemamanta aswan ñawpaqmi: chaypi {files} pisin. Chaymanta ñawinchaq qhawaykunaqa uqi llimpisqa kanku, mana chayqa ñawpa p'unchaw uraypi llamk'ay copiata rikuchinkuman."

@@ -28,7 +28,11 @@
   "csp.reading": "Dji lé l' meta/csp.yml di tchaeke role …",
   "csp.progress": "CSP: {done} so {total} roles",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} esception al politike di dfôt, dijhowe pa {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} esceptions al politike di dfôt, dijhowes pa {roles} roles."
   },
   "todos.column.kind": "Mårke",
@@ -43,7 +47,11 @@
   "todos.failed": "Li mureu n' a nén responu: {message}",
   "todos.capped": "Seulmint les prumîs sont djhous.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} cayet drovou so {files} fitchîs.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} cayets drovous so {files} fitchîs."
   },
   "updates.column.state": "Estat",
@@ -61,7 +69,11 @@
   "updates.failed": "Li mureu n' a nén responu: {message}",
   "updates.asked": "Dimandé l' {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} imådje aclawêye so {total} a ene etiketete pus novele di s' prôpe cogne.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} imådjes aclawêyes so {total} ont ene etiketete pus novele di leu prôpe cogne."
   },
   "panel.filter": "Passete",
@@ -147,7 +159,11 @@
   "status.scanning": "Dji scane les roles ...",
   "status.scanningAt": "Dji scane les roles å {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Dji tchedje li meta d' {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Dji tchedje li meta d' {n} roles ..."
   },
   "status.loadingProgress": "Dji tchedje li meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Nou mureu locå, dabôrd i n' a rén po lére des candjmints.",
   "commits.noSource": "Nou sourdant d' tchoezi. Tchoezixhoz ene brantche e menu des sourdants chal pa dzo.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} candjmints so {n} referince.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} candjmints so {n} referinces."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} candjmints so {n} referince, rimetous eshonne a pårti di {rows} royes paski les referinces pårtixhèt l' istwere.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} candjmints so {n} referinces, rimetous eshonne a pårti di {rows} royes paski les referinces pårtixhèt l' istwere."
   },
   "commits.column.date": "Date",
@@ -185,18 +209,30 @@
   "feed.noSource": "Nou sourdant d' tchoezi. Tchoezixhoz on depo e menu des sourdants chal pa dzo.",
   "feed.noMirror": "Nou mureu locå, dabôrd i n' a nole djivêye di sourdants a lére.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} so {total} dins cisse finiesse ci, so {n} depo.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} so {total} dins cisse finiesse ci, so {n} depos."
   },
   "feed.failed": "GitHub a respondou {status}.",
   "feed.anError": "avou ene aroke",
   "loader.loading": "Dji tchedje …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Li shuvant ritchedjaedje dins {n} segonde",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Li shuvant ritchedjaedje dins {n} segondes"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Li dierin ritchedjaedje a stî passé po spågnî l' cote di GitHub; li shuvant côp dins {n} segonde",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Li dierin ritchedjaedje a stî passé po spågnî l' cote di GitHub; li shuvant côp dins {n} segondes"
   },
   "loader.menu.hint": "clitchî a droete po les tchûzes di ritchedjaedje",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Tos les enondaedjes, asteure",
   "loader.menu.interval": "Ridemander tot seu",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "totes les {n} segonde",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "totes les {n} segondes"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "totes les {n} munute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "totes les {n} munutes"
   },
   "loader.menu.off": "måy",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Ritcherdjî l' pådje",
   "loader.overview.title": "Dji tchedje",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} tot corant",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} tot corant"
   },
   "loader.overview.none": "Rén n' a co stî tchedjî.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Brantche",
   "feed.filter.clear": "Netyî les passetes",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} dimeure après les passetes.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} dimeurèt après les passetes."
   },
   "security.source.advisories": "Avertixhmints",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "adviertixhmint",
   "warnings.level.notice": "note",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "So {n} enondaedje: {failure} arokes, {warning} adviertixhmints, {notice} notes.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "So {n} enondaedjes: {failure} arokes, {warning} adviertixhmints, {notice} notes."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} so {n} bouye léjhowe.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} so {n} bouyes léjhowes."
   },
   "warnings.noRun": "Nole des coxhes tchoezeyes n' a èn enondaedje di workflow.",
@@ -294,7 +354,11 @@
   "security.state.refused": "nol accès",
   "security.state.failed": "fracassé",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} trovaedjes drovous so {n} depo. C' est l' estat d' asteure, dabôrd l' finiesse di tins n' conte nén.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} trovaedjes drovous so {n} depos. C' est l' estat d' asteure, dabôrd l' finiesse di tins n' conte nén."
   },
   "security.withheld": "Ci sierveu ci n' prusse nén s' djeton po les aletes di Dependabot, do scanaedje do côde et do scanaedje des secrets, pask' tos les vizeteus les veyrént; tchaeke conte loye pus vite a GitHub. Ene instance privêye pout mete {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub n' a pus d' dimandes po ciste eure ci, dabôrd nole roye di brantche n' a polou esse tracêye. Li rantoele des fork cial pa dzeu est etire. Radjoutez on djeton el panea del passete, oudonbén distindez les royes des brantches el panea d' aparence po dispinser l' budjet seulmint pol rantoele.",
   "fork.refusedOther": "GitHub a respondou {status} po les istweres des candjmints, dabôrd nole roye di brantche n' a polou esse tracêye. Li rantoele des fork cial pa dzeu est etire.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} so {n} etikete plaecî.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} so {n} etiketes plaecîs."
   },
   "fork.tagsOrphaned": "Ene etikete n' a nole date, dabôrd tchaeke des ôtes coûtreut ene dimande ki l' restant d' l' eure n' est nén dispinsé po.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Drovoz on depo po tracer ses vôyes di candjmints et ses maxhaedjes; l' ache si stroetixh adon a cisse istwere la.",
   "forks.reading": "Dji lé {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork direk di {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} forks directs di {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} d' zels est forké cor on côp; drovoz-l po dischinde pus lon.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} d' zels sont forkés cor on côp; drovoz-ent onk po dischinde pus lon."
   },
   "forks.leaves": "nouk d' zels n' est forké cor on côp, dabôrd c' est l' rantoele etire.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Rindjî e monttant",
   "matrix.sortDesc": "Rindjî e dischindant",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Disployî e {n} colone comune",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Disployî e {n} colones comunes"
   },
   "matrix.unfoldAll": "Disployî totes les {n} ({rare} råres)",
@@ -367,24 +447,44 @@
   "matrix.constant": "costant",
   "matrix.constantTitle": "Tos les roles ont l' minme valixhance chal",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} roye",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} royes"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} so {total} royes",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} so {total} royes"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} so {all} colones.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} so {all} colones."
   },
   "matrix.noteHelp": "Clitchîz so ene tiestire po rindjî, shift-clitchîz po rindjî sorlon pus d' onk; saetchîz-l po l' bodjî, saetchîz si boird po l' elårdji; clitchîz so ene valixhance po l' lére etire, clitchîz so on role po-z aclawer si divize.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Disployî {id} e s' {n} clé comune",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Disployî {id} e ses {n} clés comunes"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} so {n} roye ont ene valixhance",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} so {n} royes ont ene valixhance"
   },
   "matrix.columnMenu": "Menu del colone",
@@ -427,15 +527,27 @@
   "resources.title": "Rissoûces",
   "resources.toggleTitle": "memwere, wårdaedje et pids sont radjoutés so tos les siervices, cpu c' est l' macsimom. Clitchîz po les dispårti siervice pa siervice.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} siervice",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} siervices"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variante di {roles} roles. On loyén n' conte k' la wice ki l' variante l' mete en alaedje, dabôrd ene roye mostere çou ki cisse variante la disploye.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} variantes di {roles} roles. On loyén n' conte k' la wice ki l' variante l' mete en alaedje, dabôrd ene roye mostere çou ki cisse variante la disploye."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} loyén so {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} loyéns so {roles} roles."
   },
   "bond.title": "Matrice des loyéns",
@@ -465,11 +577,19 @@
   "tests.code.run": "enondaedje",
   "tests.code.reading": "Dji lét l' shuite…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fitchî avou {cases} cas.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fitchîs avou {cases} cas."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "L' enondaedje {run} a rapoirté {n} di zels.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "L' enondaedje {run} a rapoirté {n} di zels."
   },
   "tests.code.noCases": "Nou cas n' a stî trové dins ç' fitchî ci.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "motoit dins cisse variante ci",
   "tests.note.noSort": "Nou INFINITO_DISCOVERY_SORT: montez l' default.env do checkout core (INFINITO_ENV_FILE) po rindjî sorlon l' ôrde di disployaedje.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Ôrde CI tiré chal di {n} roye discovrowe, sorlon INFINITO_DISCOVERY_SORT. Po les egålités, on s' rabat so l' no do role: li dierinne clé di cisse spec la est on nonce ki core tire a tchaeke enondaedje, et ki rén n' pout ritrover.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Ôrde CI tiré chal di {n} royes discovrowes, sorlon INFINITO_DISCOVERY_SORT. Po les egålités, on s' rabat so l' no do role: li dierinne clé di cisse spec la est on nonce ki core tire a tchaeke enondaedje, et ki rén n' pout ritrover."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Dji mostere li {n} roye avou l' poite {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Dji mostere les {n} royes avou l' poite {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} enondaedje CLI so {roles} roles. Ene roye, c' est on enondaedje do files/test/test.sh do role après k' cisse variante la a stî disployeye. Les sayes CLI ni diclarèt nou drapea <NAME>_SERVICE_ENABLED, dabôrd nou siervice nes dismete; li colone env dene çou ki l' role diclare po do bon.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} enondaedjes CLI so {roles} roles. Ene roye, c' est on enondaedje do files/test/test.sh do role après k' cisse variante la a stî disployeye. Les sayes CLI ni diclarèt nou drapea <NAME>_SERVICE_ENABLED, dabôrd nou siervice nes dismete; li colone env dene çou ki l' role diclare po do bon."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} enondaedje di saye so {roles} roles. {runs} tournèt. {never} ni tournèt måy paski ene poite est dismetowe dins totes les variantes, {skipped} sont passés seulmint dins leu prôpe variante. {always} ni sont måy seurs paski nole variante ni decide leu poite, {unknown} sont douvrets seulmint dins leu prôpe variante. Ene roye, c' est on saye dins ene variante.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} enondaedjes di sayes so {roles} roles. {runs} tournèt. {never} ni tournèt måy paski ene poite est dismetowe dins totes les variantes, {skipped} sont passés seulmint dins leu prôpe variante. {always} ni sont måy seurs paski nole variante ni decide leu poite, {unknown} sont douvrets seulmint dins leu prôpe variante. Ene roye, c' est on saye dins ene variante."
   },
   "tests.card.skip": "Poites di passaedje",
@@ -518,7 +654,11 @@
   "tests.run.none": "nol enondaedje",
   "tests.run.failed": "Dji n' a savou lére les enondaedjes: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} so {n} roye a toûrné dins l' enondaedje #{number}; les ôtes sont pus pâles.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} so {n} royes ont toûrné dins l' enondaedje #{number}; les ôtes sont pus pâles."
   },
   "tests.run.absent": "nén dins cist enondaedje ci",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Drovi dins on novea onglet",
   "filter.all": "tos",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "coulaedje run_after: {n} role, {edges} boirds d' ôrde",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "coulaedje run_after: {n} roles, {edges} boirds d' ôrde"
   },
   "views.missing": "{files} n' egzistêye nén al date tchoezeye. Cisse vuwe ci lét dvins, dabôrd ele mostereut l' copeye d' ovraedje el plaece di cist estat la.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Sayes · {view}",
   "range.all": "tos",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fitchî manke",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fitchîs mankèt"
   },
   "range.missingTitle": "{date} est pus vî ki l' sistinme d' asteure: {files} manke la. Les vuwes ki lejhèt dvins sont gridjeyes, paski sinon eles mostereut l' copeye d' ovraedje pa dzo ene vîle date."

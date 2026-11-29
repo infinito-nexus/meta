@@ -28,7 +28,11 @@
   "csp.reading": "Ho balwa meta/csp.yml ya karolo ka nngwe…",
   "csp.progress": "CSP: {done} ho tswa dikarolong tse {total}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Kgethollo e {n} leanong le tlwaelehileng, e boletswe ke dikarolo tse {roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Dikgethollo tse {n} leanong le tlwaelehileng, di boletswe ke dikarolo tse {roles}."
   },
   "todos.column.kind": "Letshwao",
@@ -43,7 +47,11 @@
   "todos.failed": "Seipone ha se a araba: {message}",
   "todos.capped": "Ho thathamisitswe tsa pele feela.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Ntho e {n} e butswe difaeleng tse {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Dintho tse {n} di butswe difaeleng tse {files}."
   },
   "updates.column.state": "Boemo",
@@ -61,7 +69,11 @@
   "updates.failed": "Seipone ha se a araba: {message}",
   "updates.asked": "Ho botsitswe ka {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} ho ditshwantsho tse {total} tse tlamilweng di na le tag e ntjha ya sebopeho sa tsona.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ho ditshwantsho tse {total} tse tlamilweng di na le tag e ntjha ya sebopeho sa tsona."
   },
   "panel.filter": "Sefe",
@@ -147,7 +159,11 @@
   "status.scanning": "Ho hlahlojwa dikarolo ...",
   "status.scanningAt": "Ho hlahlojwa dikarolo ka {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ho kenngwa meta ya karolo e {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ho kenngwa meta ya dikarolo tse {n} ..."
   },
   "status.loadingProgress": "Ho kenngwa meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Ha ho seipone sa lehae, kahoo ha ho letho la ho bala diphetoho ho lona.",
   "commits.noSource": "Ha ho mohlodi o tshwailweng. Kgetha lekala lenaneng la mehlodi ka tlase.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Diphetoho tse {commits} ho ref e {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Diphetoho tse {commits} ho di-ref tse {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Diphetoho tse {commits} ho ref e {n}, di kopantswe ho tswa melang e {rows} hobane di-ref di arolelana nalane.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Diphetoho tse {commits} ho di-ref tse {n}, di kopantswe ho tswa melang e {rows} hobane di-ref di arolelana nalane."
   },
   "commits.column.date": "Letsatsi",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ha ho mohlodi o tshwailweng. Kgetha polokelo lenaneng la mehlodi ka tlase.",
   "feed.noMirror": "Ha ho seipone sa lehae, kahoo ha ho lenane la mehlodi la ho balwa.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ho {total} fensetereng ena, polokelong e {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ho {total} fensetereng ena, dipolokelong tse {n}."
   },
   "feed.failed": "GitHub e arabile {status}.",
   "feed.anError": "ka phoso",
   "loader.loading": "Ho kenngwa …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Ntjhafatso e latelang ka motsotswana o {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Ntjhafatso e latelang ka metsotswana e {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Ntjhafatso ya ho qetela e tlodilwe ho boloka kabelo ya GitHub; teko e latelang ka motsotswana o {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Ntjhafatso ya ho qetela e tlodilwe ho boloka kabelo ya GitHub; teko e latelang ka metsotswana e {n}"
   },
   "loader.menu.hint": "tobetsa ka ho le letona bakeng sa dikgetho tsa ho kenya hape",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ditsamaiso tsohle, jwale",
   "loader.menu.interval": "Botsa hape ka boiketsetso",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "motsotswana o mong le o mong o {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "metsotswana e meng le e meng e {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "motsotso o mong le o mong o {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "metsotso e meng le e meng e {n}"
   },
   "loader.menu.off": "le ka mohla",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Kenya leqephe hape",
   "loader.overview.title": "Ho kenngwa",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} e ntse e tsamaya",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} di ntse di tsamaya"
   },
   "loader.overview.none": "Ha ho letho le kentsweng hajwale.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Lekala",
   "feed.filter.clear": "Hlakola disefe",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Ho setse tsamaiso e {n} ka mora disefe.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Ho setse ditsamaiso tse {n} ka mora disefe."
   },
   "security.source.advisories": "Dikeletso",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "temoso",
   "warnings.level.notice": "ntlha",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Tsamaisong e {n}: diphoso {failure}, ditemoso {warning}, dintlha {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Ditsamaisong tse {n}: diphoso {failure}, ditemoso {warning}, dintlha {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: ho balwe {done} ho mosebetsi o {n}.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: ho balwe {done} ho mesebetsi e {n}."
   },
   "warnings.noRun": "Ha ho lekala le tshwailweng le nang le tsamaiso ya workflow.",
@@ -294,7 +354,11 @@
   "security.state.refused": "ha ho phihlello",
   "security.state.failed": "e hlolehile",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Diphumano tse {open} tse bulehileng polokelong e {n}. Ke boemo ba hajwale, kahoo nako e kgethilweng ha e sebetse.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Diphumano tse {open} tse bulehileng dipolokelong tse {n}. Ke boemo ba hajwale, kahoo nako e kgethilweng ha e sebetse."
   },
   "security.withheld": "Seva ena ha e adime tokene ya yona bakeng sa ditemoso tsa Dependabot, tsa ho hlahloba khoutu le tsa ho hlahloba makunutu, hobane moeti e mong le e mong o ne a tla di bona; palo ka nngwe e hokela ho GitHub sebakeng seo. Mohlala wa poraefete o ka seta {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub e felletswe ke dikopo horeng ena, kahoo ha ho mela ya makala e ileng ya taka. Marang-rang a difork ka hodimo a feletse. Eketsa tokene phanele ya sefe, kapa tima mela ya makala phanele ya moralo ho sebedisa tekanyetso marang-rang feela.",
   "fork.refusedOther": "GitHub e arabile {status} bakeng sa dinalane tsa diphetoho, kahoo ha ho mela ya makala e ileng ya taka. Marang-rang a difork ka hodimo a feletse.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} ho leibole le {n} le behilwe.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ho maibole a {n} a behilwe."
   },
   "fork.tagsOrphaned": "Leibole ha le na letsatsi, kahoo le leng le le leng la a setseng le ne le tla ja kopo eo kabelo e setseng ya hora e sa e sebedisetsweng.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Bula polokelo ho taka ditsela tsa diphetoho le dikopano tsa yona; axis e be e fokotseha ho nalane eo.",
   "forks.reading": "Ho balwa {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork e {n} e tobileng ya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Difork tse {n} tse tobileng tsa {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} ho tsona e forkilwe hape; e bule ho kena ka ho teba.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ho tsona di forkilwe hape; bula e nngwe ho kena ka ho teba."
   },
   "forks.leaves": "ha ho le e nngwe ya tsona e forkilweng hape, kahoo ana ke marang-rang ohle.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Hlophisa ho nyoloha",
   "matrix.sortDesc": "Hlophisa ho theoha",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Phutholla ho kholomo e {n} e tlwaelehileng",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Phutholla ho dikholomo tse {n} tse tlwaelehileng"
   },
   "matrix.unfoldAll": "Phutholla tsohle tse {n} ({rare} tse sa tlwaelehang)",
@@ -367,24 +447,44 @@
   "matrix.constant": "e sa fetoheng",
   "matrix.constantTitle": "Karolo e nngwe le e nngwe e na le boleng bo tshwanang mona",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "mola o {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "mela e {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ho mela e {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ho mela e {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ho dikholomo tse {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ho dikholomo tse {all}."
   },
   "matrix.noteHelp": "Tobetsa hlooho ho hlophisa, shift-tobetsa ho hlophisa ka tse fetang e le nngwe; e hule ho e sisinya, hula moedi wa yona ho e atolosa; tobetsa boleng ho bo bala bohle, tobetsa karolo ho kgomaretsa karete ya yona.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Phutholla {id} ho senotlolo sa sona se {n} se tlwaelehileng",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Phutholla {id} ho dinotlolo tsa sona tse {n} tse tlwaelehileng"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Mela e {filled} ho e {n} e na le boleng",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Mela e {filled} ho e {n} e na le boleng"
   },
   "matrix.columnMenu": "Lenane la kholomo",
@@ -427,15 +527,27 @@
   "resources.title": "Mehlodi",
   "resources.toggleTitle": "mohopolo, polokelo ya datha le pids di kopanngwa ditshebeletsong, cpu ke boholo ka ho fetisisa. Tobetsa ho di arola ka tshebeletso.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "tshebeletso e {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "ditshebeletso tse {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Mofuta o {n} wa dikarolo tse {roles}. Tlamo e balwa feela moo mofuta o e dumellang, kahoo mola o bontsha seo mofuta oo o se kenyang tshebetsong.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Mefuta e {n} ya dikarolo tse {roles}. Tlamo e balwa feela moo mofuta o e dumellang, kahoo mola o bontsha seo mofuta oo o se kenyang tshebetsong."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Tlamo e {n} dikarolong tse {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Ditlamo tse {n} dikarolong tse {roles}."
   },
   "bond.title": "Matrikse ya ditlamo",
@@ -465,11 +577,19 @@
   "tests.code.run": "tsamaiso",
   "tests.code.reading": "Ho balwa sehlopha sa diteko…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Faele e {n} e nang le mabaka a {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Difaele tse {n} tse nang le mabaka a {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Tsamaiso {run} e tlalehile ka {n} ho tsona.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Tsamaiso {run} e tlalehile ka {n} ho tsona."
   },
   "tests.code.noCases": "Ha ho lebaka le fumanweng faeleng ena.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "mohlomong mofuteng ona",
   "tests.note.noSort": "Ha ho INFINITO_DISCOVERY_SORT: kenya default.env ya checkout ya core (INFINITO_ENV_FILE) ho hlophisa ka tatellano ya ho kenya tshebetsong.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Tatellano ya CI e hlahisitswe mona ho tswa moleng o {n} o fumanweng, ka INFINITO_DISCOVERY_SORT. Ha di lekana ho sebediswa lebitso la karolo: senotlolo sa ho qetela sa tlhaloso eo ke nonce eo core e e kgethang tsamaisong ka nngwe, eo ho seng letho le ka e pheta.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Tatellano ya CI e hlahisitswe mona ho tswa melang e {n} e fumanweng, ka INFINITO_DISCOVERY_SORT. Ha di lekana ho sebediswa lebitso la karolo: senotlolo sa ho qetela sa tlhaloso eo ke nonce eo core e e kgethang tsamaisong ka nngwe, eo ho seng letho le ka e pheta."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ho bontshwa mola o {n} o nang le heke {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ho bontshwa mela e {n} e nang le heke {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Tsamaiso e {n} ya CLI dikarolong tse {roles}. Mola o le mong ke tsamaiso e le nngwe ya files/test/test.sh ya karolo kamora hore mofuta oo o kenngwe tshebetsong. Diteko tsa CLI ha di phatlalatse difolakga tsa <NAME>_SERVICE_ENABLED, kahoo ha ho tshebeletso e di timang; kholomo ya env e thathamisa seo karolo e se phatlalatsang.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Ditsamaiso tse {n} tsa CLI dikarolong tse {roles}. Mola o le mong ke tsamaiso e le nngwe ya files/test/test.sh ya karolo kamora hore mofuta oo o kenngwe tshebetsong. Diteko tsa CLI ha di phatlalatse difolakga tsa <NAME>_SERVICE_ENABLED, kahoo ha ho tshebeletso e di timang; kholomo ya env e thathamisa seo karolo e se phatlalatsang."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Tsamaiso e {n} ya teko dikarolong tse {roles}. Tse {runs} di a sebetsa. Tse {never} ha di sebetse le ka mohla hobane heke e timile mofuteng o mong le o mong, tse {skipped} di tlolwa feela mofuteng wa tsona. Tse {always} ha di na bonnete le ka mohla hobane ha ho mofuta o tiisang heke ya tsona, tse {unknown} di bulehile feela mofuteng wa tsona. Mola ke teko e le nngwe mofuteng o le mong.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Ditsamaiso tse {n} tsa diteko dikarolong tse {roles}. Tse {runs} di a sebetsa. Tse {never} ha di sebetse le ka mohla hobane heke e timile mofuteng o mong le o mong, tse {skipped} di tlolwa feela mofuteng wa tsona. Tse {always} ha di na bonnete le ka mohla hobane ha ho mofuta o tiisang heke ya tsona, tse {unknown} di bulehile feela mofuteng wa tsona. Mola ke teko e le nngwe mofuteng o le mong."
   },
   "tests.card.skip": "Diheke tsa ho tlola",
@@ -518,7 +654,11 @@
   "tests.run.none": "ha ho tsamaiso",
   "tests.run.failed": "Ho sitilwe ho bala ditsamaiso: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} ho mola o {n} o sebeditse tsamaisong #{number}; e meng e fifaditswe.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ho mela e {n} e sebeditse tsamaisong #{number}; e meng e fifaditswe."
   },
   "tests.run.absent": "eseng tsamaisong ena",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Bula thebong e ntjha",
   "filter.all": "tsohle",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "phallo ya run_after: karolo e {n}, dikgokahano tsa tatellano tse {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "phallo ya run_after: dikarolo tse {n}, dikgokahano tsa tatellano tse {edges}"
   },
   "views.missing": "{files} ha e yo ka letsatsi le kgethilweng. Ponahalo ena e bala ho yona, kahoo e ne e tla bontsha kopi ya mosebetsi ho ena le boemo boo.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Diteko · {view}",
   "range.all": "tsohle",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ faele e {n} e siyo",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ difaele tse {n} di siyo"
   },
   "range.missingTitle": "{date} e etella pele sebopeho sa hajwale: {files} ha e yo moo. Diponahalo tse balang ho yona di entswe putswa, hobane ho seng jwalo di ne di tla bontsha kopi ya mosebetsi tlasa letsatsi la kgale."

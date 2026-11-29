@@ -28,7 +28,11 @@
   "csp.reading": "Rid meta/csp.yml ijeiji rol …",
   "csp.progress": "CSP: {done} ijeiji {total} rol",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} eksepsen ijeiji polisi, {roles} rol ianga.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} eksepsen ijeiji polisi, {roles} rol ianga."
   },
   "todos.column.kind": "Mak",
@@ -43,7 +47,11 @@
   "todos.failed": "Mira eko amen: {message}",
   "todos.capped": "Etsi ekayae nomo.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} item obon ijeiji {files} fail.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} item obon ijeiji {files} fail."
   },
   "updates.column.state": "Tetet",
@@ -61,7 +69,11 @@
   "updates.failed": "Mira eko amen: {message}",
   "updates.asked": "Ianeiy {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} ian {total} iruwo pin ewon tag imim.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ian {total} iruwo pin ewon tag imim."
   },
   "panel.filter": "Pirta",
@@ -147,7 +159,11 @@
   "status.scanning": "Tkan rol ...",
   "status.scanningAt": "Tkan rol ijeiji {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Rod meta {n} rol ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Rod meta {n} rol ..."
   },
   "status.loadingProgress": "Rod meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Eko mira rokar, ma eko komit bwe rid.",
   "commits.noSource": "Eko tot. Tirek brenj ijeiji meniu tot ijeiji tan.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} komit ijeiji {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} komit ijeiji {n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} komit ijeiji {n} ref, mãj ijeiji {rows} ro bwe ref ian itori ãdo.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} komit ijeiji {n} ref, mãj ijeiji {rows} ro bwe ref ian itori ãdo."
   },
   "commits.column.date": "Det",
@@ -185,18 +209,30 @@
   "feed.noSource": "Eko tot. Tirek ribo ijeiji meniu tot ijeiji tan.",
   "feed.noMirror": "Eko mira rokar, ma eko ritet tot bwe rid.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ijeiji {total} ijeiji windo ñaga, {n} ribo.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ijeiji {total} ijeiji windo ñaga, {n} ribo."
   },
   "feed.failed": "GitHub ãnter {status}.",
   "feed.anError": "ma ero",
   "loader.loading": "Rod …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Rirod ãdo ijeiji {n} tekon",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Rirod ãdo ijeiji {n} tekon"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Rirod ubwe eko, bwe rimit GitHub; rirod ãdo ijeiji {n} tekon",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Rirod ubwe eko, bwe rimit GitHub; rirod ãdo ijeiji {n} tekon"
   },
   "loader.menu.hint": "kilik ijeiji mat ñaga tuwaijin rirod",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ran ot, enim",
   "loader.menu.interval": "Ekaiyo ubwe",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ijeiji {n} tekon ot",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ijeiji {n} tekon ot"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ijeiji {n} minit ot",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ijeiji {n} minit ot"
   },
   "loader.menu.off": "eko tugagin",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Rirod peij",
   "loader.overview.title": "Rod",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ũge ran",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ũge ran"
   },
   "loader.overview.none": "Eko ñaga rod.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Brenj",
   "feed.filter.clear": "Kakiren pirta",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} ran ekaŋ ijeiji pirta.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} ran ekaŋ ijeiji pirta."
   },
   "security.source.advisories": "Adbaij",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "waning",
   "warnings.level.notice": "notis",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Ijeiji {n} ran: {failure} ero, {warning} waning, {notice} notis.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Ijeiji {n} ran: {failure} ero, {warning} waning, {notice} notis."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} ijeiji {n} job rid.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} ijeiji {n} job rid."
   },
   "warnings.noRun": "Brenj eko ñaga iyo rue ran workflow.",
@@ -294,7 +354,11 @@
   "security.state.refused": "eko akses",
   "security.state.failed": "eko",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} fainding obwen ijeiji {n} ribo. Ñaga ian tete, ma windo taim eko ata.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} fainding obwen ijeiji {n} ribo. Ñaga ian tete, ma windo taim eko ata."
   },
   "security.withheld": "Tewa ñaga eko ãnter ian token ijeiji arat Dependabot, sukan kod ma sukan sikret, bwe dogin ro ita. Ijeiji rikwet, namba dogin ita GitHub. Intotanti pribet ata {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub eko rikwet ijeiji aua ñaga, ma eko rain brenj. Bok netwok ijeiji ãbo dogin. Beit token ijeiji panor pirta, me ramen rain brenj ijeiji panor dijãin bwe rimit ijeiji netwok ãmen.",
   "fork.refusedOther": "GitHub ãnter {status} ijeiji itori komit, ma eko rain brenj. Bok netwok ijeiji ãbo dogin.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} ijeiji {n} tak pret.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ijeiji {n} tak pret."
   },
   "fork.tagsOrphaned": "Tak eko det, ma tak dogin ãdo rikwet, ma rimit aua eko iyo.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Obwen ribo bwe dro rain komit ma mãj; aktit ijeiji itori ñaga.",
   "forks.reading": "Rid {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} bok direkt ijeiji {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} bok direkt ijeiji {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} bok ian bok; obwen bwe iyo dib.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} bok ian bok; obwen ãdo bwe iyo dib."
   },
   "forks.leaves": "bok dogin eko ian bok, ma netwok ñaga dogin.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Tot ãbo",
   "matrix.sortDesc": "Tot tan",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Obwen iyo {n} koram komon",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Obwen iyo {n} koram komon"
   },
   "matrix.unfoldAll": "Obwen dogin {n} ({rare} rea)",
@@ -367,24 +447,44 @@
   "matrix.constant": "kontant",
   "matrix.constantTitle": "Rol dogin ian barieu ãdo ñaga",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ro",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ro"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ijeiji {total} ro",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ijeiji {total} ro"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ijeiji {all} koram.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ijeiji {all} koram."
   },
   "matrix.noteHelp": "Kirik hed bwe tot, shift-kirik bwe tot ãro; dirag bwe mub, dirag eij bwe waid; kirik barieu bwe rid dogin, kirik rol bwe bin kat.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Obwen {id} iyo {n} ki komon",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Obwen {id} iyo {n} ki komon"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} ijeiji {n} ro ian barieu",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} ijeiji {n} ro ian barieu"
   },
   "matrix.columnMenu": "Meniu koram",
@@ -427,15 +527,27 @@
   "resources.title": "Ritot",
   "resources.toggleTitle": "mem, tetor ma pids ãdo ijeiji tabit dogin, cpu makitmum. Kirik bwe jo tabit ãdo ãdo.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} tabit",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} tabit"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} barien ijeiji {roles} rol. Bwond kaunt ijeiji barien ian ãmen, ma ro jo okaka barien ñaga diproi.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} barien ijeiji {roles} rol. Bwond kaunt ijeiji barien ian ãmen, ma ro jo okaka barien ñaga diproi."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} bwond ijeiji {roles} rol.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} bwond ijeiji {roles} rol."
   },
   "bond.title": "Metrik bwond",
@@ -465,11 +577,19 @@
   "tests.code.run": "ran",
   "tests.code.reading": "Rid teset…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fail ma {cases} kes.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fail ma {cases} kes."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Ran {run} ripot {n} ijeiji ier.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Ran {run} ripot {n} ijeiji ier."
   },
   "tests.code.noCases": "Eko kes iyo rue fail ñaga.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "mebi ijeiji barien ñaga",
   "tests.note.noSort": "Eko INFINITO_DISCOVERY_SORT: maunt default.env ijeiji core (INFINITO_ENV_FILE) bwe tot ma oda diproi.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Oda CI ñaga ijeiji {n} ro diktaba, ma INFINITO_DISCOVERY_SORT. Ro ãdo iyo nem rol: ki dudu ijeiji tbek ñaga nonce core ian ijeiji ran dogin, ma okaka dogin eko ribit.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Oda CI ñaga ijeiji {n} ro diktaba, ma INFINITO_DISCOVERY_SORT. Ro ãdo iyo nem rol: ki dudu ijeiji tbek ñaga nonce core ian ijeiji ran dogin, ma okaka dogin eko ribit."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Jo {n} ro ma get {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Jo {n} ro ma get {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} ran CLI ijeiji {roles} rol. Ro ãdo ran ãdo files/test/test.sh rol ijeiji diproi barien. Teset CLI eko diklea prak <NAME>_SERVICE_ENABLED, ma tabit eko ramen; koram env jo okaka rol diklea.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} ran CLI ijeiji {roles} rol. Ro ãdo ran ãdo files/test/test.sh rol ijeiji diproi barien. Teset CLI eko diklea prak <NAME>_SERVICE_ENABLED, ma tabit eko ramen; koram env jo okaka rol diklea."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} ran teset ijeiji {roles} rol. {runs} ran. {never} eko tugagin ran bwe get eko ijeiji barien dogin, {skipped} tkib ijeiji barien ãmen. {always} eko tetern bwe barien eko tetor get, {unknown} obwen ijeiji barien ãmen. Ro ãdo teset ãdo ijeiji barien ãdo.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} ran teset ijeiji {roles} rol. {runs} ran. {never} eko tugagin ran bwe get eko ijeiji barien dogin, {skipped} tkib ijeiji barien ãmen. {always} eko tetern bwe barien eko tetor get, {unknown} obwen ijeiji barien ãmen. Ro ãdo teset ãdo ijeiji barien ãdo."
   },
   "tests.card.skip": "Get tkib",
@@ -518,7 +654,11 @@
   "tests.run.none": "eko ran",
   "tests.run.failed": "Eko rid ran: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} ijeiji {n} ro ran ijeiji ran #{number}; ro iat ma dim.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ijeiji {n} ro ran ijeiji ran #{number}; ro iat ma dim."
   },
   "tests.run.absent": "eko ijeiji ran ñaga",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Obwen tab ae imim",
   "filter.all": "dogin",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "pro run_after: {n} rol, {edges} etj oda",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "pro run_after: {n} rol, {edges} etj oda"
   },
   "views.missing": "{files} eko ijeiji det tirek. Jo ñaga rid, ma jo kobi wok, eko tetet ñaga.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Teset · {view}",
   "range.all": "dogin",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} pail eko",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} pail eko"
   },
   "range.missingTitle": "{date} eken tkima omo: {files} eko ñaga. Jo bwe rid grei, bwe jo kobi wok ijeiji det eken."

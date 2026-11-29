@@ -28,7 +28,11 @@
   "csp.reading": "ഓരോ റോളിന്റെയും meta/csp.yml വായിക്കുന്നു …",
   "csp.progress": "CSP: {total} റോളുകളിൽ {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "സ്ഥിരം നയത്തിന് {n} ഒഴിവാക്കൽ, {roles} റോളുകൾ പ്രഖ്യാപിച്ചു.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "സ്ഥിരം നയത്തിന് {n} ഒഴിവാക്കലുകൾ, {roles} റോളുകൾ പ്രഖ്യാപിച്ചു."
   },
   "todos.column.kind": "അടയാളം",
@@ -43,7 +47,11 @@
   "todos.failed": "മിറർ മറുപടി നൽകിയില്ല: {message}",
   "todos.capped": "അവയിൽ ആദ്യത്തേവ മാത്രമേ പട്ടികപ്പെടുത്തിയിട്ടുള്ളൂ.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} ഫയലുകളിലായി {n} തുറന്ന ഇനം.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} ഫയലുകളിലായി {n} തുറന്ന ഇനങ്ങൾ."
   },
   "updates.column.state": "നില",
@@ -61,7 +69,11 @@
   "updates.failed": "മിറർ മറുപടി നൽകിയില്ല: {message}",
   "updates.asked": "{date}-ന് ചോദിച്ചു.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "പിൻ ചെയ്ത {total} ഇമേജുകളിൽ {n} എണ്ണത്തിന് സ്വന്തം രൂപത്തിലുള്ള പുതിയ ടാഗുണ്ട്.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "പിൻ ചെയ്ത {total} ഇമേജുകളിൽ {n} എണ്ണത്തിന് സ്വന്തം രൂപത്തിലുള്ള പുതിയ ടാഗുണ്ട്."
   },
   "panel.filter": "ഫിൽട്ടർ",
@@ -147,7 +159,11 @@
   "status.scanning": "റോളുകൾ സ്കാൻ ചെയ്യുന്നു ...",
   "status.scanningAt": "{date}-ലെ റോളുകൾ സ്കാൻ ചെയ്യുന്നു ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} റോളിന്റെ മെറ്റ ലോഡ് ചെയ്യുന്നു ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} റോളുകളുടെ മെറ്റ ലോഡ് ചെയ്യുന്നു ..."
   },
   "status.loadingProgress": "മെറ്റ ലോഡ് ചെയ്യുന്നു {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "പ്രാദേശിക മിറർ ഇല്ല, അതിനാൽ കമ്മിറ്റുകൾ വായിക്കാൻ ഒന്നുമില്ല.",
   "commits.noSource": "ഉറവിടമൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല. താഴെയുള്ള ഉറവിട മെനുവിൽ നിന്ന് ഒരു ബ്രാഞ്ച് തിരഞ്ഞെടുക്കുക.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} റെഫിലായി {commits} കമ്മിറ്റുകൾ.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} റെഫുകളിലായി {commits} കമ്മിറ്റുകൾ."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} റെഫിലായി {commits} കമ്മിറ്റുകൾ, റെഫുകൾ ചരിത്രം പങ്കിടുന്നതിനാൽ {rows} വരികളിൽ നിന്ന് ലയിപ്പിച്ചു.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} റെഫുകളിലായി {commits} കമ്മിറ്റുകൾ, റെഫുകൾ ചരിത്രം പങ്കിടുന്നതിനാൽ {rows} വരികളിൽ നിന്ന് ലയിപ്പിച്ചു."
   },
   "commits.column.date": "തീയതി",
@@ -185,18 +209,30 @@
   "feed.noSource": "ഉറവിടമൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല. താഴെയുള്ള ഉറവിട മെനുവിൽ നിന്ന് ഒരു റിപ്പോസിറ്ററി തിരഞ്ഞെടുക്കുക.",
   "feed.noMirror": "പ്രാദേശിക മിറർ ഇല്ല, അതിനാൽ വായിക്കാൻ ഉറവിട പട്ടികയില്ല.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "ഈ ജാലകത്തിൽ {total}-ൽ {inside}, {n} റിപ്പോസിറ്ററിയിലായി.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "ഈ ജാലകത്തിൽ {total}-ൽ {inside}, {n} റിപ്പോസിറ്ററികളിലായി."
   },
   "feed.failed": "GitHub {status} എന്ന് മറുപടി നൽകി.",
   "feed.anError": "ഒരു പിശകോടെ",
   "loader.loading": "ലോഡ് ചെയ്യുന്നു …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "അടുത്ത പുതുക്കൽ {n} സെക്കൻഡിനുള്ളിൽ",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "അടുത്ത പുതുക്കൽ {n} സെക്കൻഡിനുള്ളിൽ"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub പരിധി ലാഭിക്കാൻ അവസാനത്തെ പുതുക്കൽ ഒഴിവാക്കി; അടുത്ത ശ്രമം {n} സെക്കൻഡിനുള്ളിൽ",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub പരിധി ലാഭിക്കാൻ അവസാനത്തെ പുതുക്കൽ ഒഴിവാക്കി; അടുത്ത ശ്രമം {n} സെക്കൻഡിനുള്ളിൽ"
   },
   "loader.menu.hint": "വീണ്ടും ലോഡ് ചെയ്യാനുള്ള ഓപ്ഷനുകൾക്കായി വലത്-ക്ലിക്ക് ചെയ്യുക",
@@ -205,11 +241,19 @@
   "loader.menu.all": "എല്ലാ റണ്ണുകളും, ഇപ്പോൾ",
   "loader.menu.interval": "സ്വയമേവ വീണ്ടും ചോദിക്കുക",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ഓരോ {n} സെക്കൻഡിലും",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ഓരോ {n} സെക്കൻഡിലും"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ഓരോ {n} മിനിറ്റിലും",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ഓരോ {n} മിനിറ്റിലും"
   },
   "loader.menu.off": "ഒരിക്കലുമില്ല",
@@ -218,7 +262,11 @@
   "loader.menu.page": "പേജ് വീണ്ടും ലോഡ് ചെയ്യുക",
   "loader.overview.title": "ലോഡ് ചെയ്യുന്നു",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} പ്രവർത്തിക്കുന്നു",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} പ്രവർത്തിക്കുന്നു"
   },
   "loader.overview.none": "ഇതുവരെ ഒന്നും ലോഡ് ചെയ്തിട്ടില്ല.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "ബ്രാഞ്ച്",
   "feed.filter.clear": "ഫിൽട്ടറുകൾ മായ്ക്കുക",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "ഫിൽട്ടറുകൾക്ക് ശേഷം {n} റൺ ശേഷിക്കുന്നു.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "ഫിൽട്ടറുകൾക്ക് ശേഷം {n} റണ്ണുകൾ ശേഷിക്കുന്നു."
   },
   "security.source.advisories": "സുരക്ഷാ ഉപദേശങ്ങൾ",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "മുന്നറിയിപ്പ്",
   "warnings.level.notice": "അറിയിപ്പ്",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} റണ്ണിൽ: {failure} പിശകുകൾ, {warning} മുന്നറിയിപ്പുകൾ, {notice} അറിയിപ്പുകൾ.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} റണ്ണുകളിൽ: {failure} പിശകുകൾ, {warning} മുന്നറിയിപ്പുകൾ, {notice} അറിയിപ്പുകൾ."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} ജോലിയിൽ {done} എണ്ണം വായിച്ചു.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} ജോലികളിൽ {done} എണ്ണം വായിച്ചു."
   },
   "warnings.noRun": "ടിക്ക് ചെയ്ത ബ്രാഞ്ചുകളിൽ ഒന്നിനും വർക്ക്ഫ്ലോ റൺ ഇല്ല.",
@@ -294,7 +354,11 @@
   "security.state.refused": "ആക്സസ് ഇല്ല",
   "security.state.failed": "പരാജയപ്പെട്ടു",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} റിപ്പോസിറ്ററിയിൽ {open} തുറന്ന കണ്ടെത്തലുകൾ. ഇവ നിലവിലെ അവസ്ഥയാണ്, അതിനാൽ സമയ ജാലകം ബാധകമല്ല.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} റിപ്പോസിറ്ററികളിലായി {open} തുറന്ന കണ്ടെത്തലുകൾ. ഇവ നിലവിലെ അവസ്ഥയാണ്, അതിനാൽ സമയ ജാലകം ബാധകമല്ല."
   },
   "security.withheld": "ഓരോ സന്ദർശകനും കാണുമെന്നതിനാൽ, Dependabot, കോഡ് സ്കാനിംഗ്, രഹസ്യ സ്കാനിംഗ് അലേർട്ടുകൾക്കായി ഈ സെർവർ അതിന്റെ ടോക്കൺ നൽകുന്നില്ല; പകരം ഓരോ എണ്ണവും GitHub-ലേക്ക് ലിങ്ക് ചെയ്യുന്നു. ഒരു സ്വകാര്യ ഇൻസ്റ്റൻസിന് {flag} സജ്ജമാക്കാം.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "ഈ മണിക്കൂറിലെ GitHub അഭ്യർത്ഥനകൾ തീർന്നു, അതിനാൽ ബ്രാഞ്ച് വരകൾ വരയ്ക്കാനായില്ല. മുകളിലുള്ള ഫോർക്ക് ശൃംഖല പൂർണ്ണമാണ്. ഫിൽട്ടർ പാനലിൽ ഒരു ടോക്കൺ ചേർക്കുക, അല്ലെങ്കിൽ പരിധി ശൃംഖലയ്ക്ക് മാത്രം ചെലവഴിക്കാൻ ഡിസൈൻ പാനലിൽ ബ്രാഞ്ച് വരകൾ ഓഫാക്കുക.",
   "fork.refusedOther": "കമ്മിറ്റ് ചരിത്രങ്ങൾക്ക് GitHub {status} എന്ന് മറുപടി നൽകി, അതിനാൽ ബ്രാഞ്ച് വരകൾ വരയ്ക്കാനായില്ല. മുകളിലുള്ള ഫോർക്ക് ശൃംഖല പൂർണ്ണമാണ്.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} ടാഗിൽ {placed} എണ്ണം സ്ഥാപിച്ചു.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} ടാഗുകളിൽ {placed} എണ്ണം സ്ഥാപിച്ചു."
   },
   "fork.tagsOrphaned": "ടാഗിന് തീയതിയില്ല, അതിനാൽ ബാക്കിയുള്ളവയ്ക്ക് ഓരോന്നിനും ഒരു അഭ്യർത്ഥന വേണ്ടിവരും; മണിക്കൂറിലെ ശേഷിക്കുന്ന പരിധി അതിനായി ചെലവഴിക്കുന്നില്ല.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. ഒരു റിപ്പോസിറ്ററിയുടെ കമ്മിറ്റ് പാതകളും ലയനങ്ങളും വരയ്ക്കാൻ അത് തുറക്കുക; തുടർന്ന് അക്ഷം ആ ചരിത്രത്തിലേക്ക് ചുരുങ്ങും.",
   "forks.reading": "{repo} വായിക്കുന്നു …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo}-ന്റെ {n} നേരിട്ടുള്ള ഫോർക്ക്.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo}-ന്റെ {n} നേരിട്ടുള്ള ഫോർക്കുകൾ."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "അവയിൽ {n} എണ്ണം വീണ്ടും ഫോർക്ക് ചെയ്തിട്ടുണ്ട്; കൂടുതൽ ആഴത്തിൽ പോകാൻ അത് തുറക്കുക.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "അവയിൽ {n} എണ്ണം വീണ്ടും ഫോർക്ക് ചെയ്തിട്ടുണ്ട്; കൂടുതൽ ആഴത്തിൽ പോകാൻ ഒന്ന് തുറക്കുക."
   },
   "forks.leaves": "അവയിലൊന്നും വീണ്ടും ഫോർക്ക് ചെയ്തിട്ടില്ല, അതിനാൽ ഇതാണ് മുഴുവൻ ശൃംഖല.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "ആരോഹണ ക്രമത്തിൽ",
   "matrix.sortDesc": "അവരോഹണ ക്രമത്തിൽ",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} പൊതു നിരയായി വിടർത്തുക",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} പൊതു നിരകളായി വിടർത്തുക"
   },
   "matrix.unfoldAll": "എല്ലാ {n} എണ്ണവും വിടർത്തുക ({rare} അപൂർവം)",
@@ -367,24 +447,44 @@
   "matrix.constant": "സ്ഥിരം",
   "matrix.constantTitle": "എല്ലാ റോളുകൾക്കും ഇവിടെ ഒരേ മൂല്യമാണ്",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} വരി",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} വരികൾ"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} വരികളിൽ {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} വരികളിൽ {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} നിരകളിൽ {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} നിരകളിൽ {n}."
   },
   "matrix.noteHelp": "ക്രമീകരിക്കാൻ ഒരു തലക്കെട്ടിൽ ക്ലിക്ക് ചെയ്യുക, ഒന്നിലധികം അനുസരിച്ച് ക്രമീകരിക്കാൻ shift-ക്ലിക്ക്; നീക്കാൻ അത് വലിച്ചിടുക, വീതി കൂട്ടാൻ അതിന്റെ അരിക് വലിക്കുക; മുഴുവൻ വായിക്കാൻ ഒരു മൂല്യത്തിൽ ക്ലിക്ക് ചെയ്യുക, കാർഡ് പിൻ ചെയ്യാൻ ഒരു റോളിൽ ക്ലിക്ക് ചെയ്യുക.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} അതിന്റെ {n} പൊതു കീയായി വിടർത്തുക",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} അതിന്റെ {n} പൊതു കീകളായി വിടർത്തുക"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} വരികളിൽ {filled} എണ്ണത്തിന് മൂല്യമുണ്ട്",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} വരികളിൽ {filled} എണ്ണത്തിന് മൂല്യമുണ്ട്"
   },
   "matrix.columnMenu": "നിര മെനു",
@@ -427,15 +527,27 @@
   "resources.title": "വിഭവങ്ങൾ",
   "resources.toggleTitle": "മെമ്മറി, സംഭരണം, pid-കൾ എന്നിവ സേവനങ്ങളിലുടനീളം കൂട്ടുന്നു, cpu പരമാവധിയാണ്. സേവനം തിരിച്ച് വിഭജിക്കാൻ ക്ലിക്ക് ചെയ്യുക.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} സേവനം",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} സേവനങ്ങൾ"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} റോളുകളുടെ {n} വേരിയന്റ്. വേരിയന്റ് പ്രവർത്തനക്ഷമമാക്കുന്നിടത്ത് മാത്രമേ ബന്ധം കണക്കാക്കൂ, അതിനാൽ ഒരു വരി ആ വേരിയന്റ് വിന്യസിക്കുന്നത് കാണിക്കുന്നു.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} റോളുകളുടെ {n} വേരിയന്റുകൾ. വേരിയന്റ് പ്രവർത്തനക്ഷമമാക്കുന്നിടത്ത് മാത്രമേ ബന്ധം കണക്കാക്കൂ, അതിനാൽ ഒരു വരി ആ വേരിയന്റ് വിന്യസിക്കുന്നത് കാണിക്കുന്നു."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} റോളുകളിലായി {n} ബന്ധം.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} റോളുകളിലായി {n} ബന്ധങ്ങൾ."
   },
   "bond.title": "ബന്ധ മാട്രിക്സ്",
@@ -465,11 +577,19 @@
   "tests.code.run": "റൺ",
   "tests.code.reading": "സ്യൂട്ട് വായിക്കുന്നു…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} കേസുകളുള്ള {n} ഫയൽ.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} കേസുകളുള്ള {n} ഫയലുകൾ."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "റൺ {run} അവയിൽ {n} എണ്ണത്തെക്കുറിച്ച് റിപ്പോർട്ട് ചെയ്തു.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "റൺ {run} അവയിൽ {n} എണ്ണത്തെക്കുറിച്ച് റിപ്പോർട്ട് ചെയ്തു."
   },
   "tests.code.noCases": "ഈ ഫയലിൽ ഒരു കേസും കണ്ടെത്തിയില്ല.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ഈ വേരിയന്റിൽ ഒരുപക്ഷേ",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ഇല്ല: വിന്യാസ ക്രമത്തിൽ ക്രമീകരിക്കാൻ core ചെക്കൗട്ടിന്റെ default.env (INFINITO_ENV_FILE) മൗണ്ട് ചെയ്യുക.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "കണ്ടെത്തിയ {n} വരിയിൽ നിന്ന് INFINITO_DISCOVERY_SORT അനുസരിച്ച് ഇവിടെ നിർണ്ണയിച്ച CI ക്രമം. തുല്യനിലകൾ റോൾ പേരിലേക്ക് മടങ്ങുന്നു: ആ സ്പെക്കിന്റെ അവസാന കീ ഓരോ റണ്ണിലും core എടുക്കുന്ന ഒരു nonce ആണ്, അത് ഒന്നിനും പുനർനിർമ്മിക്കാനാവില്ല.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "കണ്ടെത്തിയ {n} വരികളിൽ നിന്ന് INFINITO_DISCOVERY_SORT അനുസരിച്ച് ഇവിടെ നിർണ്ണയിച്ച CI ക്രമം. തുല്യനിലകൾ റോൾ പേരിലേക്ക് മടങ്ങുന്നു: ആ സ്പെക്കിന്റെ അവസാന കീ ഓരോ റണ്ണിലും core എടുക്കുന്ന ഒരു nonce ആണ്, അത് ഒന്നിനും പുനർനിർമ്മിക്കാനാവില്ല."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} ഗേറ്റുള്ള {n} വരി കാണിക്കുന്നു.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} ഗേറ്റുള്ള {n} വരികൾ കാണിക്കുന്നു."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} റോളുകളിലായി {n} CLI റൺ. ഒരു വരി എന്നാൽ ആ വേരിയന്റ് വിന്യസിച്ച ശേഷം റോളിന്റെ files/test/test.sh-ന്റെ ഒരു റൺ. CLI ടെസ്റ്റുകൾ <NAME>_SERVICE_ENABLED ഫ്ലാഗുകൾ പ്രഖ്യാപിക്കുന്നില്ല, അതിനാൽ ഒരു സേവനവും അവയെ ഓഫാക്കുന്നില്ല; റോൾ യഥാർത്ഥത്തിൽ പ്രഖ്യാപിക്കുന്നവ env നിര പട്ടികപ്പെടുത്തുന്നു.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} റോളുകളിലായി {n} CLI റണ്ണുകൾ. ഒരു വരി എന്നാൽ ആ വേരിയന്റ് വിന്യസിച്ച ശേഷം റോളിന്റെ files/test/test.sh-ന്റെ ഒരു റൺ. CLI ടെസ്റ്റുകൾ <NAME>_SERVICE_ENABLED ഫ്ലാഗുകൾ പ്രഖ്യാപിക്കുന്നില്ല, അതിനാൽ ഒരു സേവനവും അവയെ ഓഫാക്കുന്നില്ല; റോൾ യഥാർത്ഥത്തിൽ പ്രഖ്യാപിക്കുന്നവ env നിര പട്ടികപ്പെടുത്തുന്നു."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} റോളുകളിലായി {n} ടെസ്റ്റ് റൺ. {runs} പ്രവർത്തിക്കുന്നു. എല്ലാ വേരിയന്റിലും ഗേറ്റ് ഓഫായതിനാൽ {never} ഒരിക്കലും പ്രവർത്തിക്കുന്നില്ല, {skipped} സ്വന്തം വേരിയന്റിൽ മാത്രം ഒഴിവാക്കപ്പെടുന്നു. ഒരു വേരിയന്റും ഗേറ്റ് തീർപ്പാക്കാത്തതിനാൽ {always} ഒരിക്കലും ഉറപ്പില്ല, {unknown} സ്വന്തം വേരിയന്റിൽ മാത്രം തുറന്നിരിക്കുന്നു. ഒരു വരി എന്നാൽ ഒരു വേരിയന്റിലെ ഒരു ടെസ്റ്റ്.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} റോളുകളിലായി {n} ടെസ്റ്റ് റണ്ണുകൾ. {runs} പ്രവർത്തിക്കുന്നു. എല്ലാ വേരിയന്റിലും ഗേറ്റ് ഓഫായതിനാൽ {never} ഒരിക്കലും പ്രവർത്തിക്കുന്നില്ല, {skipped} സ്വന്തം വേരിയന്റിൽ മാത്രം ഒഴിവാക്കപ്പെടുന്നു. ഒരു വേരിയന്റും ഗേറ്റ് തീർപ്പാക്കാത്തതിനാൽ {always} ഒരിക്കലും ഉറപ്പില്ല, {unknown} സ്വന്തം വേരിയന്റിൽ മാത്രം തുറന്നിരിക്കുന്നു. ഒരു വരി എന്നാൽ ഒരു വേരിയന്റിലെ ഒരു ടെസ്റ്റ്."
   },
   "tests.card.skip": "സ്കിപ്പ് ഗേറ്റുകൾ",
@@ -518,7 +654,11 @@
   "tests.run.none": "റൺ ഇല്ല",
   "tests.run.failed": "റണ്ണുകൾ വായിക്കാനായില്ല: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "റൺ #{number}-ൽ {n} വരിയിൽ {ran} എണ്ണം പ്രവർത്തിച്ചു; ബാക്കിയുള്ളവ മങ്ങിച്ചിരിക്കുന്നു.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "റൺ #{number}-ൽ {n} വരികളിൽ {ran} എണ്ണം പ്രവർത്തിച്ചു; ബാക്കിയുള്ളവ മങ്ങിച്ചിരിക്കുന്നു."
   },
   "tests.run.absent": "ഈ റണ്ണിൽ ഇല്ല",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "പുതിയ ടാബിൽ തുറക്കുക",
   "filter.all": "എല്ലാം",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after പ്രവാഹം: {n} റോൾ, {edges} ക്രമ എഡ്ജുകൾ",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after പ്രവാഹം: {n} റോളുകൾ, {edges} ക്രമ എഡ്ജുകൾ"
   },
   "views.missing": "തിരഞ്ഞെടുത്ത തീയതിയിൽ {files} നിലവിലില്ല. ഈ കാഴ്ച അതിൽ നിന്ന് വായിക്കുന്നു, അതിനാൽ ആ അവസ്ഥയ്ക്ക് പകരം വർക്കിംഗ് കോപ്പി കാണിക്കും.",
@@ -565,7 +717,11 @@
   "view.testsWith": "ടെസ്റ്റുകൾ · {view}",
   "range.all": "എല്ലാം",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ഫയൽ കാണുന്നില്ല",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ഫയലുകൾ കാണുന്നില്ല"
   },
   "range.missingTitle": "{date} നിലവിലെ സ്കീമയ്ക്ക് മുമ്പുള്ളതാണ്: അവിടെ {files} ഇല്ല. അതിൽ നിന്ന് വായിക്കുന്ന കാഴ്ചകൾ ചാരനിറമാക്കിയിരിക്കുന്നു, അല്ലെങ്കിൽ അവ പഴയ തീയതിയിൽ വർക്കിംഗ് കോപ്പി കാണിക്കും."

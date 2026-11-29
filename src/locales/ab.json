@@ -28,7 +28,11 @@
   "csp.reading": "Арол зегьы рҟны meta/csp.yml аԥхьара …",
   "csp.progress": "CSP: {total} рҟынтә {done} арол",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} иалкааз аполитика хадазы, {roles} арол ирыланаҵеит.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} иалкааз аполитика хадазы, {roles} арол ирыланаҵеит."
   },
   "todos.column.kind": "Адырга",
@@ -43,7 +47,11 @@
   "todos.failed": "Асаркьа ҭак ҟанаҵаӡеит: {message}",
   "todos.capped": "Актәиқәа мацара иаагоуп.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} иаарту ахәҭа {files} афаил аҟны.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} иаарту ахәҭа {files} афаилқәа рҟны."
   },
   "updates.column.state": "Аҭагылазаашьа",
@@ -61,7 +69,11 @@
   "updates.failed": "Асаркьа ҭак ҟанаҵаӡеит: {message}",
   "updates.asked": "Иазҵаан {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} {total} ирыӷәӷәоу асахьақәа рҟынтә иҿыцу атег рымоуп.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} {total} ирыӷәӷәоу асахьақәа рҟынтә иҿыцу атег рымоуп."
   },
   "panel.filter": "Афильтр",
@@ -147,7 +159,11 @@
   "status.scanning": "Аролқәа рхәаԥшра ...",
   "status.scanningAt": "{date} азы аролқәа рхәаԥшра ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} ароль аметадырқәа рыҭагалара ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} ароль рметадырқәа рыҭагалара ..."
   },
   "status.loadingProgress": "Аметадырқәа рыҭагалара {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Аҭыԥантәи асаркьа ыҟам, убри аҟнытә акоммитқәа ахьырԥхьаша ҭыԥк ыҟам.",
   "commits.noSource": "Ахыҵхырҭак алхым. Ҵаҟа ахыҵхырҭақәа рменю аҟны амахә иалх.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} акоммит {n} ахьарԥш аҟны.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} акоммит {n} ахьарԥш рҟны."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} акоммит {n} ахьарԥш аҟны, {rows} ацәаҳәа рҟынтә иеидҵоу, избанзар ахьарԥшқәа аҭоурых еицырзеиԥшуп.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} акоммит {n} ахьарԥш рҟны, {rows} ацәаҳәа рҟынтә иеидҵоу, избанзар ахьарԥшқәа аҭоурых еицырзеиԥшуп."
   },
   "commits.column.date": "Арыцхә",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ахыҵхырҭак алхым. Ҵаҟа ахыҵхырҭақәа рменю аҟны арепозиториа иалх.",
   "feed.noMirror": "Аҭыԥантәи асаркьа ыҟам, убри аҟнытә иԥхьатәу ахыҵхырҭақәа рыхьӡынҵа ыҟам.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{total} рҟынтә {inside} ари аамҭа аҟны, {n} арепозиториа аҟны.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{total} рҟынтә {inside} ари аамҭа аҟны, {n} арепозиториа рҟны."
   },
   "feed.failed": "GitHub аҭак ҟанаҵеит {status}.",
   "feed.anError": "агха ацны",
   "loader.loading": "Аҭагалара …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Анаҩстәи арҿыцра {n} секунд ашьҭахь",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Анаҩстәи арҿыцра {n} секунд ашьҭахь"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Иаҵыхәтәантәи арҿыцра ахыԥан GitHub аҳәарақәа рыхьчаразы; анаҩстәи аԥышәара {n} секунд ашьҭахь",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Иаҵыхәтәантәи арҿыцра ахыԥан GitHub аҳәарақәа рыхьчаразы; анаҩстәи аԥышәара {n} секунд ашьҭахь"
   },
   "loader.menu.hint": "арӷьа ақәыӷәӷәара — ҿыц аҭагалара апараметрқәа",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Аларшәарақәа зегьы, уажәы",
   "loader.menu.interval": "Автоматикала еиҭа азҵаара",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "{n} секунд ааҵыԥхьаӡа",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} секунд ааҵыԥхьаӡа"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "{n} минут ааҵыԥхьаӡа",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} минут ааҵыԥхьаӡа"
   },
   "loader.menu.off": "аамҭакгьы",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Адаҟьа ҿыц аҭагалара",
   "loader.overview.title": "Аҭагалара",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} имҩаԥысуеит",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} имҩаԥысуеит"
   },
   "loader.overview.none": "Макьана акгьы аҭагалам.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Амахә",
   "feed.filter.clear": "Афильтрқәа рыцқьара",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Афильтрқәа рышьҭахь {n} ааныжьуп.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Афильтрқәа рышьҭахь {n} ааныжьуп."
   },
   "security.source.advisories": "Агәаҽанҵарақәа",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "агәҽанҵара",
   "warnings.level.notice": "азгәаҭа",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} аларшәара аҟны: {failure} гха, {warning} гәҽанҵара, {notice} згәаҭа.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} аларшәара рҟны: {failure} гха, {warning} гәҽанҵара, {notice} згәаҭа."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} аусурантә {done} ԥхьоуп.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} аусурақәа рҟынтә {done} ԥхьоуп."
   },
   "warnings.noRun": "Иалху амахәқәа ирыдҳәаланы аусмҩа аларшәара ыҟаӡам.",
@@ -294,7 +354,11 @@
   "security.state.refused": "анеира ыҟам",
   "security.state.failed": "иақәымҿиеит",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} иаарту апроблемақәа {n} арепозиториа аҟны. Урҭ уажәтәи аҭагылазаашьа ауп, убри аҟнытә аамҭа аҳәаақәа урҭ ирыхәҭам.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} иаарту апроблемақәа {n} арепозиториа рҟны. Урҭ уажәтәи аҭагылазаашьа ауп, убри аҟнытә аамҭа аҳәаақәа урҭ ирыхәҭам."
   },
   "security.withheld": "Ари асервер атокен Dependabot, акод агәаҭара, амаӡақәа рыгәаҭара рагәаҽанҵарақәа рзы иаднаҵом, избанзар иаауа зегьы урҭ ирбоит; убри аҭыԥан арыцхәқәа зегьы GitHub ахь инаскьоит. Хатәы аекземпляр {flag} арҿиара алшоит.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ари асаат азы аҳәарақәа анҵәеит, убри аҟнытә амахәқәа рцәаҳәақәа аҭыхра ауам. Хыхь афоркқәа рсеть ихыркәшоуп. Афильтр апанель аҟны атокен иацҵа, мамзаргьы адизаин апанель аҟны амахәқәа рцәаҳәақәа иадырк, абиуџьет асеть мацара азы ахархәаразы.",
   "fork.refusedOther": "GitHub акоммитқәа рҭоурых азы {status} аҭак ҟанаҵеит, убри аҟнытә амахәқәа рцәаҳәақәа аҭыхра ауам. Хыхь афоркқәа рсеть ихыркәшоуп.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} атег аҟынтә {placed} ықәҵоуп.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} атег рҟынтә {placed} ықәҵоуп."
   },
   "fork.tagsOrphaned": "Атег арыцхә амам, убри аҟнытә иаанхаз рыҩнаҭа аҳәарак аҭахуп, асаат иаанхаз алимит уи азы ихархәам.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Арепозиториа иаарт, акоммитқәа рымҩақәеи аидҵарақәеи аҭыхразы; нас аось уи аҭоурых аҟынӡа иеиҵахоит.",
   "forks.reading": "{repo} аԥхьара …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} ишиашоу афорк {n}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} ишиашоу афоркқәа {n}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Урҭ рҟынтә {n} еиҭах ифоркуп; иаарт иҵаулаҟа уцаразы.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Урҭ рҟынтә {n} еиҭах ифоркуп; акы иаарт иҵаулаҟа уцаразы."
   },
   "forks.leaves": "урҭ рҟынтә акгьы еиҭах ифоркым, убри аҟнытә ари асеть зегьы ауп.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Ирҳауа ала аиҿкаара",
   "matrix.sortDesc": "Имаҷхауа ала аиҿкаара",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} азеиԥш колонка ахь аартра",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} азеиԥш колонка рахь аартра"
   },
   "matrix.unfoldAll": "Зегьы {n} раартра ({rare} имаҷу)",
@@ -367,24 +447,44 @@
   "matrix.constant": "иԥсахуам",
   "matrix.constantTitle": "Ара ароль зегьы аҵакы еиԥш ирымоуп",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ацәаҳәа",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ацәаҳәақәа"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} ацәаҳәа рҟынтә {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} ацәаҳәа рҟынтә {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} аколонка рҟынтә {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} аколонка рҟынтә {n}."
   },
   "matrix.noteHelp": "Аиҿкааразы ахы иақәыӷәӷәа, shift-ақәыӷәӷәара ала аколонка акы иреиҳаны еиҿкаауп; аиасразы уи иааха, иҭбаахаразы аҵыхәа иааха; иаҵакы зегьы аԥхьаразы аҵакы иақәыӷәӷәа, акарточка аидҳәаларазы ароль иақәыӷәӷәа.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} азеиԥш цаԥха {n} ахь аартра",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} азеиԥш цаԥхақәа {n} рахь аартра"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} ацәаҳәа аҟынтә {filled} аҵакы амоуп",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} ацәаҳәа рҟынтә {filled} аҵакы рымоуп"
   },
   "matrix.columnMenu": "Аколонка аменю",
@@ -427,15 +527,27 @@
   "resources.title": "Аресурсқәа",
   "resources.toggleTitle": "агәалашәара, аҵәахырҭа, PID-қәа амаҵзурақәа зегьы рзы еилацҵоуп, CPU иреиҳау ауп. Амаҵзура зегьы рзы ишеилыхуа абаразы иақәыӷәӷәа.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} амаҵзура",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} амаҵзурақәа"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} ароль рзы {n} авариант. Аимадара авариант иахьаанартуа аҟны мацара иԥхьаӡахоит, убри аҟнытә ацәаҳәа иаанарԥшуеит уи авариант иаргыло.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} ароль рзы {n} авариантқәа. Аимадара авариант иахьаанартуа аҟны мацара иԥхьаӡахоит, убри аҟнытә ацәаҳәа иаанарԥшуеит уи авариант иаргыло."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} ароль рыбжьара {n} аимадара.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} ароль рыбжьара {n} аимадарақәа."
   },
   "bond.title": "Аимадара аматрица",
@@ -451,7 +563,7 @@
   "tests.kind.unit": "Юнит",
   "tests.kind.integration": "Аинтеграциа",
   "tests.kind.external": "Адәныҟатәи",
-  "tests.kind.lint": "Линт",
+  "tests.kind.lint": "Lint",
   "tests.kind.performance": "Апроизводительность",
   "tests.kind.regression": "Арегрессиа",
   "tests.language.python": "Python",
@@ -465,11 +577,19 @@
   "tests.code.run": "аларшәара",
   "tests.code.reading": "Асуита аԥхьара…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} афаил {cases} акейсқәа рыла.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} афаилқәа {cases} акейсқәа рыла."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} аларшәара урҭ рҟынтә {n} иааирԥшит.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} аларшәара урҭ рҟынтә {n} иааирԥшит."
   },
   "tests.code.noCases": "Ари афаил аҟны акейс ԥшаӡам.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ари авариант аҟны акәзар ҟалоит",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ыҟам: core акопиа default.env (INFINITO_ENV_FILE) иадҳәал, аргылара аишьҭагылашьа ала аиҿкааразы.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI аишьҭагылашьа ара {n} иԥшаау ацәаҳәа аҟынтә ирыхоуп, INFINITO_DISCOVERY_SORT ала. Иеиҟароу ароль ахьӡ ала еиҿкаахоит: уи аспецификациа аҵыхәатәи ацаԥха core аларшәара зегьы аан иалнахуа знызатәи аҵакы ауп, уи еиҭаҟаҵара ауам.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI аишьҭагылашьа ара {n} иԥшаау ацәаҳәа рҟынтә ирыхоуп, INFINITO_DISCOVERY_SORT ала. Иеиҟароу ароль ахьӡ ала еиҿкаахоит: уи аспецификациа аҵыхәатәи ацаԥха core аларшәара зегьы аан иалнахуа знызатәи аҵакы ауп, уи еиҭаҟаҵара ауам."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} ашә змоу {n} ацәаҳәа аарԥшра.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} ашә змоу {n} ацәаҳәақәа раарԥшра."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} ароль рҟны CLI {n} аларшәара. Ацәаҳәа акы уи авариант анаргыла ашьҭахь ароль files/test/test.sh аларшәара акы ауп. CLI атестқәа <NAME>_SERVICE_ENABLED абираҟқәа ырбаӡом, убри аҟнытә амаҵзурак урҭ иадыркуам; env аколонка иаанарԥшуеит ароль иарбо.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} ароль рҟны CLI {n} аларшәарақәа. Ацәаҳәа акы уи авариант анаргыла ашьҭахь ароль files/test/test.sh аларшәара акы ауп. CLI атестқәа <NAME>_SERVICE_ENABLED абираҟқәа ырбаӡом, убри аҟнытә амаҵзурак урҭ иадыркуам; env аколонка иаанарԥшуеит ароль иарбо."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} ароль рҟны {n} атест аларшәара. {runs} иусуеит. {never} аамҭакгьы иусуам, избанзар ашә авариант зегьы рҟны иадыркуп, {skipped} рхаҭа рвариант аҟны мацара ирхыԥоит. {always} аамҭакгьы ишьақәырӷәӷәам, избанзар аварианткгьы рышә ишьақәнамырӷәӷәоит, {unknown} рхаҭа рвариант аҟны мацара иаартуп. Ацәаҳәа вариантк аҟны тестк ауп.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} ароль рҟны {n} атест аларшәарақәа. {runs} иусуеит. {never} аамҭакгьы иусуам, избанзар ашә авариант зегьы рҟны иадыркуп, {skipped} рхаҭа рвариант аҟны мацара ирхыԥоит. {always} аамҭакгьы ишьақәырӷәӷәам, избанзар аварианткгьы рышә ишьақәнамырӷәӷәоит, {unknown} рхаҭа рвариант аҟны мацара иаартуп. Ацәаҳәа вариантк аҟны тестк ауп."
   },
   "tests.card.skip": "Ахыԥара ашәқәа",
@@ -518,7 +654,11 @@
   "tests.run.none": "аларшәара ыҟаӡам",
   "tests.run.failed": "Аларшәарақәа раԥхьара ауам: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{n} ацәаҳәа рҟынтә {ran} аларшәара #{number} аҟны иусит; егьырҭ ҵаршәуп.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{n} ацәаҳәақәа рҟынтә {ran} аларшәара #{number} аҟны иусит; егьырҭ ҵаршәуп."
   },
   "tests.run.absent": "ари аларшәара аҟны иҟам",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Авкладка ҿыц аҟны аартра",
   "filter.all": "зегьы",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after аишьҭагылашьа: {n} ароль, {edges} аишьҭагылашьа ацәаҳәа",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after аишьҭагылашьа: {n} ароль, {edges} аишьҭагылашьа ацәаҳәақәа"
   },
   "views.missing": "Иалху арыцхә азы {files} ыҟам. Ари ахәаԥшра уи аҟынтә иԥхьоит, убри аҟнытә уи аҭагылазаашьа акәымкәа аусуратә копиа аанарԥшуан.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Атестқәа · {view}",
   "range.all": "зегьы",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} афаил ыҟам",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} афаилқәа ыҟам"
   },
   "range.missingTitle": "{date} уажәтәи асхема аасҭа иажәуп: абра {files} ыҟам. Уи аҟынтә иԥхьо ахәаԥшрақәа иадыркуп, избанзар акәымзар ажәытә арыцхә ала аусуратә копиа аанарԥшуан."

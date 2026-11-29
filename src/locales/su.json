@@ -28,6 +28,11 @@
   "csp.reading": "Maca meta/csp.yml unggal peran …",
   "csp.progress": "CSP: {done} ti {total} peran",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} iwal tina kawijakan baku, ditétélakeun ku {roles} peran."
   },
   "todos.column.kind": "Tanda",
@@ -42,6 +47,11 @@
   "todos.failed": "Eunteung teu ngajawab: {message}",
   "todos.capped": "Ngan anu munggaran anu didaptarkeun.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} item muka dina {files} koropak."
   },
   "updates.column.state": "Kaayaan",
@@ -59,6 +69,11 @@
   "updates.failed": "Eunteung teu ngajawab: {message}",
   "updates.asked": "Ditaroskeun dina {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ti {total} gambar anu disematkeun gaduh tag leuwih anyar dina wangun anu sami."
   },
   "panel.filter": "Saringan",
@@ -144,6 +159,11 @@
   "status.scanning": "Nyeken peran ...",
   "status.scanningAt": "Nyeken peran dina {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ngamuat meta {n} peran ..."
   },
   "status.loadingProgress": "Ngamuat meta {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "Teu aya eunteung lokal, jadi teu aya tempat pikeun maca komit.",
   "commits.noSource": "Teu aya sumber nu dicentang. Pilih cabang dina ménu sumber di handap.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} komit dina {n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} komit dina {n} ref, dihijikeun tina {rows} baris sabab ref-na babagi sajarah."
   },
   "commits.column.date": "Titimangsa",
@@ -179,15 +209,30 @@
   "feed.noSource": "Teu aya sumber nu dicentang. Pilih répositori dina ménu sumber di handap.",
   "feed.noMirror": "Teu aya eunteung lokal, jadi teu aya daptar sumber pikeun dibaca.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} tina {total} dina jandéla ieu, dina {n} répositori."
   },
   "feed.failed": "GitHub ngajawab {status}.",
   "feed.anError": "kalayan kasalahan",
   "loader.loading": "Ngamuat …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Nyegerkeun salajengna dina {n} detik"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Nyegerkeun pamungkas dilangkungan pikeun ngirit kuota GitHub; cobian salajengna dina {n} detik"
   },
   "loader.menu.hint": "klik katuhu pikeun pilihan muat deui",
@@ -196,9 +241,19 @@
   "loader.menu.all": "Sadaya pajalanan, ayeuna",
   "loader.menu.interval": "Tanya deui sacara otomatis",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "unggal {n} detik"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "unggal {n} menit"
   },
   "loader.menu.off": "moal pernah",
@@ -207,6 +262,11 @@
   "loader.menu.page": "Muat deui kaca",
   "loader.overview.title": "Ngamuat",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} keur jalan"
   },
   "loader.overview.none": "Can aya nu dimuat.",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "Cabang",
   "feed.filter.clear": "Hapus saringan",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Sésana {n} sanggeus disaring."
   },
   "security.source.advisories": "Piwuruk kaamanan",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "peringatan",
   "warnings.level.notice": "catetan",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Dina {n} pajalanan: {failure} kasalahan, {warning} peringatan, {notice} catetan."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} tina {n} pagawéan dibaca."
   },
   "warnings.noRun": "Teu aya cabang nu dicentang nu boga pajalanan workflow.",
@@ -279,6 +354,11 @@
   "security.state.refused": "teu aya aksés",
   "security.state.failed": "gagal",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} temuan kabuka dina {n} répositori. Éta kaayaan ayeuna, jadi jandéla waktu henteu lumaku."
   },
   "security.withheld": "Server ieu henteu nginjeumkeun tokenna pikeun peringatan Dependabot, pamindaian kode jeung pamindaian rusiah, sabab unggal nu nganjang bakal ningali éta; unggal jumlah malah numbu ka GitHub. Instansi pribadi bisa nyetél {flag}.",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "Paménta GitHub geus béak pikeun jam ieu, jadi garis cabang teu bisa digambar. Jaringan fork di luhur lengkep. Tambahkeun token dina panél saringan, atawa pareuman garis cabang dina panél desain pikeun ngagunakeun anggaran ngan pikeun jaringan.",
   "fork.refusedOther": "GitHub ngajawab {status} pikeun sajarah komit, jadi garis cabang teu bisa digambar. Jaringan fork di luhur lengkep.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} tina {n} tag geus diteundeun."
   },
   "fork.tagsOrphaned": "Tag teu boga titimangsa, jadi sésana masing-masing bakal butuh hiji paménta, sarta kuota jam ieu nu sésa henteu dipaké pikeun éta.",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}. Buka répositori pikeun ngagambar jalur komit jeung merge-na; sumbu lajeng heureutan kana sajarah éta.",
   "forks.reading": "Maca {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork langsung tina {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} di antarana di-fork deui; buka salah sahijina pikeun leuwih jero."
   },
   "forks.leaves": "euweuh nu di-fork deui, jadi ieu téh sakabéh jaringan.",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "Urutkeun naék",
   "matrix.sortDesc": "Urutkeun turun",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Mekarkeun jadi {n} kolom umum"
   },
   "matrix.unfoldAll": "Mekarkeun sadaya {n} ({rare} langka)",
@@ -347,19 +447,44 @@
   "matrix.constant": "konstan",
   "matrix.constantTitle": "Unggal peran mawa nilai nu sarua di dieu",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} baris"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} tina {total} baris"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} tina {all} kolom."
   },
   "matrix.noteHelp": "Klik judul pikeun ngurutkeun, shift-klik pikeun ngurutkeun dumasar leuwih ti hiji; séréd pikeun mindahkeun, séréd tungtungna pikeun ngalegaan; klik nilai pikeun maca sakabéhna, klik peran pikeun nyematkeun kartuna.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Mekarkeun {id} jadi {n} konci umumna"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} tina {n} baris mawa nilai"
   },
   "matrix.columnMenu": "Ménu kolom",
@@ -402,12 +527,27 @@
   "resources.title": "Sumber daya",
   "resources.toggleTitle": "mem, panyimpenan jeung pid dijumlahkeun tina layanan, cpu nyaéta maksimumna. Klik pikeun ngarincian per layanan.",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} layanan"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} varian tina {roles} peran. Beungkeut ngan diitung di mana varian ngaktipkeunana, jadi hiji baris némbongkeun naon nu disebarkeun ku varian éta."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} beungkeut dina {roles} peran."
   },
   "bond.title": "Matriks beungkeut",
@@ -437,9 +577,19 @@
   "tests.code.run": "pajalanan",
   "tests.code.reading": "Maca rangkéan…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} file kalawan {cases} kasus."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Pajalanan {run} ngalaporkeun {n} di antarana."
   },
   "tests.code.noCases": "Teu aya kasus nu kapanggih dina file ieu.",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "meureun dina varian ieu",
   "tests.note.noSort": "Euweuh INFINITO_DISCOVERY_SORT: pasang default.env tina checkout core (INFINITO_ENV_FILE) pikeun ngurutkeun dumasar urutan panyebaran.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Urutan CI diturunkeun di dieu tina {n} baris nu kapanggih, dumasar INFINITO_DISCOVERY_SORT. Lamun sarua, dipaké ngaran peran: konci pamungkas spésifikasi éta nyaéta nonce nu dicandak ku core unggal pajalanan, nu teu bisa dihasilkeun deui ku naon waé."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Némbongkeun {n} baris kalayan sarat {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} pajalanan CLI dina {roles} peran. Hiji baris nyaéta hiji pajalanan files/test/test.sh peran sanggeus varian éta disebarkeun. Tés CLI teu nyatakeun bandéra <NAME>_SERVICE_ENABLED, jadi euweuh layanan nu mareumanana; kolom env ngadaptarkeun naon nu memang dinyatakeun ku peran."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} pajalanan tés dina {roles} peran. {runs} jalan. {never} moal pernah jalan sabab sarat pareum dina unggal varian, {skipped} dilewat ngan dina varianna sorangan. {always} teu pernah pasti sabab euweuh varian nu nangtukeun saratna, {unknown} kabuka ngan dina varianna sorangan. Hiji baris nyaéta hiji tés dina hiji varian."
   },
   "tests.card.skip": "Sarat skip",
@@ -484,6 +654,11 @@
   "tests.run.none": "euweuh pajalanan",
   "tests.run.failed": "Teu bisa maca pajalanan: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} tina {n} baris jalan dina pajalanan #{number}; nu séjénna diremengkeun."
   },
   "tests.run.absent": "lain dina pajalanan ieu",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "Buka dina tab anyar",
   "filter.all": "sadayana",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "aliran run_after: {n} peran, {edges} sisi urutan"
   },
   "views.missing": "{files} teu aya dina tanggal nu dipilih. Tampilan ieu maca ti dinya, jadi bakal némbongkeun salinan gawé lain kaayaan éta.",
@@ -527,6 +717,11 @@
   "view.testsWith": "Tés · {view}",
   "range.all": "sadayana",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} file leungit"
   },
   "range.missingTitle": "{date} saméméh skéma ayeuna: {files} teu aya di dinya. Tampilan nu maca ti dinya diabu-abukeun, sabab upami henteu bakal némbongkeun salinan gawé dina tanggal heubeul."

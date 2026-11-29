@@ -28,6 +28,11 @@
   "csp.reading": "Nañu di jàng meta/csp.yml bu sas bu nekk…",
   "csp.progress": "CSP: {done} ci {total} sas",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} ràññeeku ci yoon wi ëpp, sas {roles} yi ko wax."
   },
   "todos.column.kind": "Màndarga",
@@ -42,6 +47,11 @@
   "todos.failed": "Seetu bi tontuwul: {message}",
   "todos.capped": "Ñu bind kese yi ci njëkk.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} mbir bu ubbeeku ci {files} dencukaay."
   },
   "updates.column.state": "Anam",
@@ -59,6 +69,11 @@
   "updates.failed": "Seetu bi tontuwul: {message}",
   "updates.asked": "Laaj nañu ko ci {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} ci {total} nataal yu ñu takk am nañu tag bu gën a bees ci seen melo."
   },
   "panel.filter": "Segg",
@@ -144,6 +159,11 @@
   "status.scanning": "Mi ngi seet sas yi ...",
   "status.scanningAt": "Mi ngi seet sas yi ci {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Mi ngi yeb meta bu {n} sas ..."
   },
   "status.loadingProgress": "Mi ngi yeb meta {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "Amul seetu bu fii, kon amul fu ñu mëna jànge komit yi.",
   "commits.noSource": "Tànnuñu benn cosaan. Tànnal benn car ci menuw cosaan yi ci suuf.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} komit ci {n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} komit ci {n} ref, boole nañu leen ci {rows} rëdd ndax ref yi bokk nañu benn jaar-jaar."
   },
   "commits.column.date": "Bés",
@@ -179,15 +209,30 @@
   "feed.noSource": "Tànnuñu benn cosaan. Tànnal benn dencukaay ci menuw cosaan yi ci suuf.",
   "feed.noMirror": "Amul seetu bu fii, kon amul limu cosaan yu ñu mëna jàng.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ci {total} ci diir bii, ci {n} dencukaay."
   },
   "feed.failed": "GitHub tontu na {status}.",
   "feed.anError": "ak njuumte",
   "loader.loading": "Mi ngi yeb …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Yeesal bi ci topp ci {n} segond"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Yeesal bi mujj dañu ko teggi ngir denc dayo bu GitHub; jéem bi ci topp ci {n} segond"
   },
   "loader.menu.hint": "bësal ndijoor ngir tànneefi yebaat",
@@ -196,9 +241,19 @@
   "loader.menu.all": "Doxin yépp, léegi",
   "loader.menu.interval": "Laajaat ci boppam",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} segond yu nekk"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} minit yu nekk"
   },
   "loader.menu.off": "mukk",
@@ -207,6 +262,11 @@
   "loader.menu.page": "Yebaat xët wi",
   "loader.overview.title": "Mi ngi yeb",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} mi ngi dox"
   },
   "loader.overview.none": "Dara yebbuwul ba léegi.",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "Car",
   "feed.filter.clear": "Dindi segg yi",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} des na ginnaaw segg yi."
   },
   "security.source.advisories": "Digle yi",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "artu",
   "warnings.level.notice": "bind",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Ci {n} dox: {failure} njuumte, {warning} artu, {notice} bind."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: jàng nañu {done} ci {n} liggéey."
   },
   "warnings.noRun": "Amul benn car bu ñu tanne bu am doxinu liggéey.",
@@ -279,6 +354,11 @@
   "security.state.refused": "amul ndigal",
   "security.state.failed": "antuwul",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} lu ñu gis lu ubbeeku ci {n} dencukaay. Ñoo di anam bi fi mu nekk, kon diir bi jëfandikuwul fi."
   },
   "security.withheld": "Serwëer bii du lebal tokeenam ngir artu yu Dependabot, saytu kood ak saytu mbóot, ndax ku nekk ku ñëw dina ko gis; lim bu nekk dafay yóbbu ci GitHub. Bii bu sutura mën na teg {flag}.",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "Laaj yu GitHub jeex nañu ci waxtu wii, kon mënuñu rëdd rëddi car yi. Caaxu xaaj yi ci kaw mat na. Yokkal tokeen ci panelu segg, walla feyal rëddi car yi ci panelu melo ngir jëfandikoo dayo bi ci caax bi rekk.",
   "fork.refusedOther": "GitHub tontu na {status} ci jaar-jaaru komit yi, kon mënuñu rëdd rëddi car yi. Caaxu xaaj yi ci kaw mat na.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ci {n} etiket lañu teg ci seen barab."
   },
   "fork.tagsOrphaned": "Etiket amul bés, kon bu nekk ci yi des dafay laaj benn laaj, te dayo bi des ci waxtu wi duñu ko jëfandikoo ci ñoom.",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}. Ubbil benn dencukaay ngir rëdd yooni komit ak boole yi; noonu diir bi dafay wàññiku ba jaar-jaar boobu.",
   "forks.reading": "Mi ngi jàng {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} xaaj yu jub ci {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ci ñoom am nañu xaaj yu bees; ubbil benn ngir gën a xóot."
   },
   "forks.leaves": "kenn ci ñoom amul xaaj bu bees, kon lii mooy caax bi yépp.",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "Toftal ci yéeg",
   "matrix.sortDesc": "Toftal ci wàcc",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Ubbi ko ci {n} kolon yu bari"
   },
   "matrix.unfoldAll": "Ubbi yépp {n} ({rare} yu néew)",
@@ -347,19 +447,44 @@
   "matrix.constant": "du soppiku",
   "matrix.constantTitle": "Bépp sas am na benn njég fii",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} rëdd"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ci {total} rëdd"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ci {all} kolon."
   },
   "matrix.noteHelp": "Bësal ci boppu kolon ngir toftal, shift-bës ngir toftal ci lu ëpp benn; xëccal ko ngir randal ko, xëccal wetam ngir yaatal ko; bësal ci njég ngir jàng ko yépp, bësal ci sas ngir takk kartam.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Ubbi {id} ci {n} caabi yu bari yu mu am"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} ci {n} rëdd am nañu njég"
   },
   "matrix.columnMenu": "Menuw kolon",
@@ -402,12 +527,27 @@
   "resources.title": "Jumtukaay yi",
   "resources.toggleTitle": "memwaar, denc ak pids dañu leen boole ci serwiis yi yépp, cpu mooy bi gën a kawe. Bësal ngir wone ko ci bépp serwiis.",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} serwiis"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} xeet ci {roles} sas. Lëkkaloo dañu koy lim fa xeet bi taal ko rekk, kon rëdd dafay wone li xeet boobu di samp."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} lëkkaloo ci {roles} sas."
   },
   "bond.title": "Tablou lëkkaloo",
@@ -437,9 +577,19 @@
   "tests.code.run": "dox",
   "tests.code.reading": "Mi ngi jàng natt yi…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fiise ak {cases} kaas."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Dox {run} wax na ci {n} ci ñoom."
   },
   "tests.code.noCases": "Amul benn kaas ci fiise bii.",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "xëyna ci xeet bii",
   "tests.note.noSort": "Amul INFINITO_DISCOVERY_SORT: takkal default.env bu core (INFINITO_ENV_FILE) ngir toftal ci tëralinu samp.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Tëralinu CI bu ñu génne fii ci {n} rëdd yu ñu gis, ci INFINITO_DISCOVERY_SORT. Bu ñu yamoo, turu sas bi moo dogal: caabi bu mujj bu spek boobu nonce la bu core di tànn ci bépp dox, te dara mënul koo defaat."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Mi ngi wone {n} rëdd yu am bunt {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} doxu CLI ci {roles} sas. Benn rëdd mooy benn doxu files/test/test.sh bu sas bi ginnaaw bi xeet boobu samp. Natti CLI biralluñu benn raaya <NAME>_SERVICE_ENABLED, kon benn serwiis du leen fey; kolonu env dafay wone li sas bi biral."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} doxu natt ci {roles} sas. {runs} dañuy dox. {never} duñu mukk dox ndax benn bunt dafa fey ci bépp xeet, {skipped} dañu leen jàll ci seen xeet rekk. {always} wóoruñu mukk ndax benn xeet dogalul seen bunt, {unknown} ubbiku nañu ci seen xeet rekk. Benn rëdd mooy benn natt ci benn xeet."
   },
   "tests.card.skip": "Buntu jàll",
@@ -484,6 +654,11 @@
   "tests.run.none": "amul dox",
   "tests.run.failed": "Mënuñu jàng dox yi: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ci {n} rëdd dox nañu ci dox #{number}; yeneen yi lëndëm nañu."
   },
   "tests.run.absent": "du ci dox bii",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "Ubbi ci tab bu bees",
   "filter.all": "lépp",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "tëralinu run_after: {n} sas, {edges} buumu tëralin"
   },
   "views.missing": "{files} amul ci bés bi nga tànn. Wone bii ci moom lay jànge, kon dafay wone kopi liggéey bi te du anam boobu.",
@@ -527,6 +717,11 @@
   "view.testsWith": "Natt yi · {view}",
   "range.all": "lépp",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fisye amul"
   },
   "range.missingTitle": "{date} jiitu na tegin wi fi mu nekk: {files} amul foofu. Wone yi ci moom di jànge dañu leen weexal, ndax su dul loolu dañuy wone kopi liggéey bi ci suufu bés bu yàgg."

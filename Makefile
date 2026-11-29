@@ -10,13 +10,13 @@ IMAGE ?= meta-infinite-graph:local
 # Param: MIG_CHROMIUM  path to a chromium binary, for hosts where playwright
 #   cannot install its own. Empty means playwright uses its bundled browser.
 MIG_CHROMIUM ?=
-# Param: LIBRETRANSLATE_URL  the LibreTranslate server make translate asks;
-#   LIBRETRANSLATE_API_KEY in the environment is sent along when set.
-LIBRETRANSLATE_URL ?= http://127.0.0.1:5000
+# Param: CORE  an Infinito.Nexus core checkout whose make i18n-extract merges
+#   locale/meta.yml into the gettext catalogs under locale/.
+CORE ?=
 # Param: PYTHON  the interpreter that holds the requirements.txt packages
 PYTHON ?= python3
 
-.PHONY: help up down logs rebuild e2e vendor test test-browser test-fast lint test-server translate image nginx-verify nginx-probe gh-status git-status git-route install-python mtu clean
+.PHONY: help up down logs rebuild e2e vendor test test-browser test-fast lint test-server i18n-extract catalogs image nginx-verify nginx-probe gh-status git-status git-route install-python mtu clean
 
 help:
 	@echo "Targets:"
@@ -31,7 +31,8 @@ help:
 	@echo "  make test-fast           Run the Playwright suite without installing"
 	@echo "  make lint                Run the repository lints under tests/lint and the type check"
 	@echo "  make test-server         Run the unit tests of the mig/ server code"
-	@echo "  make translate           Fill every missing catalogue entry through LibreTranslate"
+	@echo "  make i18n-extract CORE=  Merge locale/meta.yml into the catalogs, then rebuild src/locales"
+	@echo "  make catalogs            Rebuild src/locales/*.json from locale/"
 	@echo "  make image               Build the container image"
 	@echo "  make nginx-verify        Check the generated GitHub proxy config, with and without a token"
 	@echo "  make nginx-probe         Serve the image and probe the proxy routes"
@@ -96,8 +97,13 @@ lint: vendor .python-deps
 test-server: .python-deps
 	python3 -m pytest -q tests/mig tests/scripts
 
-translate:
-	LIBRETRANSLATE_URL=$(LIBRETRANSLATE_URL) node scripts/translate.js
+i18n-extract:
+	@: $${CORE:?CORE=<path of an infinito-nexus core checkout> required}
+	$(MAKE) -C $(CORE) i18n-extract root=$(CURDIR) domain=meta
+	$(MAKE) catalogs
+
+catalogs: .python-deps
+	$(PYTHON) scripts/catalogs.py
 
 image:
 	docker build -t $(IMAGE) .

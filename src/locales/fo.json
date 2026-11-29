@@ -28,7 +28,11 @@
   "csp.reading": "Lesi meta/csp.yml hjá hvørjum leikluti…",
   "csp.progress": "CSP: {done} av {total} leiklutum",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} undantak frá vanligu reglunum, lýst av {roles} leiklutum.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} undantøk frá vanligu reglunum, lýst av {roles} leiklutum."
   },
   "todos.column.kind": "Merki",
@@ -43,7 +47,11 @@
   "todos.failed": "Spegilin svaraði ikki: {message}",
   "todos.capped": "Bert tey fyrstu eru skrásett.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} opin lutur í {files} fílum.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} opnir lutir í {files} fílum."
   },
   "updates.column.state": "Støða",
@@ -61,7 +69,11 @@
   "updates.failed": "Spegilin svaraði ikki: {message}",
   "updates.asked": "Spurt {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} av {total} festum myndum hevur eitt nýggjari merki í síni egnu líkan.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} av {total} festum myndum hava eitt nýggjari merki í síni egnu líkan."
   },
   "panel.filter": "Sía",
@@ -147,7 +159,11 @@
   "status.scanning": "Kannar leiklutir ...",
   "status.scanningAt": "Kannar leiklutir við {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Innlesur meta fyri {n} leiklut ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Innlesur meta fyri {n} leiklutir ..."
   },
   "status.loadingProgress": "Innlesur meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Eingin staðbundin spegil, so einki er at lesa innleggingar úr.",
   "commits.noSource": "Eingin kelda vald. Vel eina grein í keldumenuini niðanfyri.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} innleggingar yvir {n} tilvísing.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} innleggingar yvir {n} tilvísingar."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} innleggingar yvir {n} tilvísing, samanlagdar úr {rows} røðum, tí tilvísingarnar deila søgu.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} innleggingar yvir {n} tilvísingar, samanlagdar úr {rows} røðum, tí tilvísingarnar deila søgu."
   },
   "commits.column.date": "Dagfesting",
@@ -185,18 +209,30 @@
   "feed.noSource": "Eingin kelda vald. Vel eina goymslu í keldumenuini niðanfyri.",
   "feed.noMirror": "Eingin staðbundin spegil, so eingin keldulisti er at lesa úr.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} av {total} í hesum tíðarglugga, yvir {n} goymslu.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} av {total} í hesum tíðarglugga, yvir {n} goymslur."
   },
   "feed.failed": "GitHub svaraði {status}.",
   "feed.anError": "við villu",
   "loader.loading": "Innlesur …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Næsta dagføring um {n} sekund",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Næsta dagføring um {n} sekund"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Seinasta dagføringin varð leypt um fyri at spara GitHub-kvotuna; næsta roynd um {n} sekund",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Seinasta dagføringin varð leypt um fyri at spara GitHub-kvotuna; næsta roynd um {n} sekund"
   },
   "loader.menu.hint": "høgraklikk fyri valmøguleikar at innlesa aftur",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Hvør koyring, nú",
   "loader.menu.interval": "Spyr aftur sjálvvirkandi",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "hvørt {n}. sekund",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "hvørt {n}. sekund"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "hvønn {n}. minutt",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "hvønn {n}. minutt"
   },
   "loader.menu.off": "ongantíð",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Innles síðuna aftur",
   "loader.overview.title": "Innlesur",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} koyrir",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} koyra"
   },
   "loader.overview.none": "Einki er innlisið enn.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Grein",
   "feed.filter.clear": "Strika síurnar",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} er eftir aftaná síurnar.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} eru eftir aftaná síurnar."
   },
   "security.source.advisories": "Trygdarráð",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "ávaring",
   "warnings.level.notice": "viðmerking",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Yvir {n} koyring: {failure} villur, {warning} ávaringar, {notice} viðmerkingar.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Yvir {n} koyringar: {failure} villur, {warning} ávaringar, {notice} viðmerkingar."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} av {n} arbeiði lisið.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} av {n} arbeiðum lisin."
   },
   "warnings.noRun": "Ongin av teimum valdu greinunum hevur eina arbeiðsgongd-koyring.",
@@ -294,7 +354,11 @@
   "security.state.refused": "eingin atgongd",
   "security.state.failed": "miseydnaðist",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} opin funn í {n} goymslu. Tey eru núverandi støðan, so tíðargluggin er ikki galdandi.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} opin funn í {n} goymslum. Tey eru núverandi støðan, so tíðargluggin er ikki galdandi."
   },
   "security.withheld": "Hesin ambætarin lænir ikki sín lykil til ávaringar frá Dependabot, skanning av kotu og skanning av loyndarmálum, tí hvør vitjandi fór at sæð tær; hvør tala leinkjar í staðin til GitHub. Ein privat uppseting kann seta {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub hevur ongar umbønir eftir hendan tíman, so ongar greinalinjur kundu teknast. Avgreiningarnetið omanfyri er fullfíggjað. Legg ein lykil afturat í síuteiginum, ella slá greinalinjurnar frá í útsjóndarteiginum fyri at nýta kvotuna einans til netið.",
   "fork.refusedOther": "GitHub svaraði {status} fyri innleggingarsøgurnar, so ongar greinalinjur kundu teknast. Avgreiningarnetið omanfyri er fullfíggjað.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} av {n} merki sett.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} av {n} merkjum sett."
   },
   "fork.tagsOrphaned": "Eitt merki ber ongan dag, so hini høvdu hvørt kostað eina umbøn, sum eftirverandi kvota tímans ikki verður brúkt til.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Lat upp eina goymslu fyri at tekna innleggingarbreytirnar og samanflættingarnar; ásin minkar tá til ta søguna.",
   "forks.reading": "Lesur {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} beinleiðis avgreining av {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} beinleiðis avgreiningar av {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} av teimum er avgreind aftur; lat hana upp fyri at fara djúpari.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} av teimum eru avgreindar aftur; lat eina upp fyri at fara djúpari."
   },
   "forks.leaves": "eingin av teimum er avgreind aftur, so hetta er alt netið.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Skipa hækkandi",
   "matrix.sortDesc": "Skipa lækkandi",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Fald út í {n} vanligan teig",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Fald út í {n} vanligar teigar"
   },
   "matrix.unfoldAll": "Fald allar {n} út ({rare} sjáldsamar)",
@@ -367,24 +447,44 @@
   "matrix.constant": "støðugt",
   "matrix.constantTitle": "Hvør leiklutur hevur sama virði her",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} rað",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} røð"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} av {total} røðum",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} av {total} røðum"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} av {all} teigum.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} av {all} teigum."
   },
   "matrix.noteHelp": "Trýst á eitt yvirskrift fyri at skipa, shift-trýst fyri at skipa eftir fleiri enn einum; drag tað fyri at flyta tað, drag kantin fyri at breiðka tað; trýst á eitt virði fyri at lesa alt, trýst á ein leiklut fyri at festa kortið.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Fald {id} út í sín {n} vanliga lykil",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Fald {id} út í sínar {n} vanligu lyklar"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} av {n} røðum hava eitt virði",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} av {n} røðum hava eitt virði"
   },
   "matrix.columnMenu": "Teigamenu",
@@ -427,15 +527,27 @@
   "resources.title": "Tilfeingi",
   "resources.toggleTitle": "minni, goymslupláss og pids verða løgd saman yvir tænasturnar, cpu er hægsta virðið. Trýst fyri at býta tey sundur eftir tænastu.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} tænasta",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} tænastur"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variantur av {roles} leiklutum. Eitt band telur bara har, sum varianturin loyvir tí, so eitt rað vísir, hvat hasin varianturin útbreiðir.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} variantar av {roles} leiklutum. Eitt band telur bara har, sum varianturin loyvir tí, so eitt rað vísir, hvat hasin varianturin útbreiðir."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} band yvir {roles} leiklutir.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} bond yvir {roles} leiklutir."
   },
   "bond.title": "Bandmatrisa",
@@ -465,11 +577,19 @@
   "tests.code.run": "koyring",
   "tests.code.reading": "Lesur royndarsavnið…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fíla við {cases} førum.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fílur við {cases} førum."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Koyring {run} greindi frá {n} av teimum.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Koyring {run} greindi frá {n} av teimum."
   },
   "tests.code.noCases": "Einki før varð funnið í hesi fíluni.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "kanska í hesum variantinum",
   "tests.note.noSort": "Eingin INFINITO_DISCOVERY_SORT: fest default.env úr core-avritinum (INFINITO_ENV_FILE) fyri at skipa eftir útbreiðsluraðfylgjuni.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI-raðfylgja útleidd her úr {n} funnum rað, eftir INFINITO_DISCOVERY_SORT. Javnstøða fellur aftur á leiklutanavnið: seinasti lykilin í teirri lýsingini er ein nonce, sum core dregur fyri hvørja koyring, og sum eingin kann endurgera.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI-raðfylgja útleidd her úr {n} funnum røðum, eftir INFINITO_DISCOVERY_SORT. Javnstøða fellur aftur á leiklutanavnið: seinasti lykilin í teirri lýsingini er ein nonce, sum core dregur fyri hvørja koyring, og sum eingin kann endurgera."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Vísir tað {n} raðið við liðinum {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Vísir tey {n} røðini við liðinum {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-koyring yvir {roles} leiklutir. Eitt rað er ein koyring av files/test/test.sh hjá leiklutinum, eftir at hasin varianturin er útbreiddur. CLI-royndir kunngera ongar <NAME>_SERVICE_ENABLED-fløgg, so eingin tænasta slær tær frá; env-teigurin listar tað, sum leikluturin veruliga kunngerð.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-koyringar yvir {roles} leiklutir. Eitt rað er ein koyring av files/test/test.sh hjá leiklutinum, eftir at hasin varianturin er útbreiddur. CLI-royndir kunngera ongar <NAME>_SERVICE_ENABLED-fløgg, so eingin tænasta slær tær frá; env-teigurin listar tað, sum leikluturin veruliga kunngerð."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} roynd koyrd yvir {roles} leiklutir. {runs} koyra. {never} koyra ongantíð, tí ein liður er frá í hvørjum varianti, {skipped} verða bara leypt um í sínum egna varianti. {always} eru ongantíð vissar, tí eingin variantur avger lið teirra, {unknown} eru bara opnar í sínum egna varianti. Eitt rað er ein roynd í einum varianti.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} royndir koyrdar yvir {roles} leiklutir. {runs} koyra. {never} koyra ongantíð, tí ein liður er frá í hvørjum varianti, {skipped} verða bara leypt um í sínum egna varianti. {always} eru ongantíð vissar, tí eingin variantur avger lið teirra, {unknown} eru bara opnar í sínum egna varianti. Eitt rað er ein roynd í einum varianti."
   },
   "tests.card.skip": "Leypiliðir",
@@ -518,7 +654,11 @@
   "tests.run.none": "eingin koyring",
   "tests.run.failed": "Kundi ikki lesa koyringarnar: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} av {n} raði koyrdi í koyring #{number}; hini eru dempaði.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} av {n} røðum koyrdu í koyring #{number}; hini eru dempaði."
   },
   "tests.run.absent": "ikki í hesi koyringini",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Lat upp í nýggjum teigi",
   "filter.all": "øll",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after-streymur: {n} leiklutur, {edges} raðfylgjukantar",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after-streymur: {n} leiklutir, {edges} raðfylgjukantar"
   },
   "views.missing": "{files} er ikki til á valda degnum. Henda sýningin lesur úr tí, so hon hevði víst arbeiðsavritið í staðin fyri ta støðuna.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Royndir · {view}",
   "range.all": "øll",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fíla vantar",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fílur vanta"
   },
   "range.missingTitle": "{date} er undan núverandi skipanini: {files} vantar har. Sýningarnar, sum lesa úr tí, eru gráaðar, tí tær høvdu annars víst arbeiðsavritið undir einum gomlum degi."

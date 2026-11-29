@@ -28,7 +28,11 @@
   "csp.reading": "Ifunda i-meta/csp.yml yendima nganye…",
   "csp.progress": "CSP: {done} kweendima ezingu-{total}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Isihlukaniso esingu-{n} emthethweni ojayelekileko, sibikwe ziindima ezingu-{roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Izihlukaniso ezingu-{n} emthethweni ojayelekileko, zibikwe ziindima ezingu-{roles}."
   },
   "todos.column.kind": "Uphawu",
@@ -43,7 +47,11 @@
   "todos.failed": "Isibuko asikaphenduli: {message}",
   "todos.capped": "Kudzwiwe kwaphela ezokuthoma.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Into engu-{n} evulekileko kumafayela angu-{files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Izinto ezingu-{n} ezivulekileko kumafayela angu-{files}."
   },
   "updates.column.state": "Isimo",
@@ -61,7 +69,11 @@
   "updates.failed": "Isibuko asikaphenduli: {message}",
   "updates.asked": "Kubuzwe ngo-{date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} kweenthombe ezi-{total} ezibethelweko zinethegi etjha yesimo sazo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} kweenthombe ezi-{total} ezibethelweko zinethegi etjha yesimo sazo."
   },
   "panel.filter": "Isihlungi",
@@ -147,7 +159,11 @@
   "status.scanning": "Kuhlolwa iindima ...",
   "status.scanningAt": "Kuhlolwa iindima ngo-{date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Kulayishwa imeta: indima {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Kulayishwa imeta: iindima {n} ..."
   },
   "status.loadingProgress": "Kulayishwa imeta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Asikho isibuko sendawo, ngalokho akukho lapho kungafundwa khona iikhomiti.",
   "commits.noSource": "Awukho umthombo okhethiweko. Khetha igatja emenyini yemithombo ngezansi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Iikhomiti {commits} ereferensini {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Iikhomiti {commits} eereferensini {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Iikhomiti {commits} ereferensini {n}, zihlanganiswe kusukela kumarowu {rows} ngombana iireferensi zabelana ngomlando.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Iikhomiti {commits} eereferensini {n}, zihlanganiswe kusukela kumarowu {rows} ngombana iireferensi zabelana ngomlando."
   },
   "commits.column.date": "Ilanga",
@@ -185,18 +209,30 @@
   "feed.noSource": "Awukho umthombo okhethiweko. Khetha isigcino emenyini yemithombo ngezansi.",
   "feed.noMirror": "Asikho isibuko sendawo, ngalokho alikho irhelo lemithombo lokufunda.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ku-{total} efesidereni le, esigcinweni {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ku-{total} efesidereni le, eengcinweni {n}."
   },
   "feed.failed": "I-GitHub iphendule nge-{status}.",
   "feed.anError": "ngephutha",
   "loader.loading": "Kuyalayishwa …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Ukuvuselelwa okulandelako kumzuzwana ongu-{n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Ukuvuselelwa okulandelako emizuzwaneni engu-{n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Ukuvuselelwa kokugcina kweqiwe ukuze konge isabelo se-GitHub; umzamo olandelako kumzuzwana ongu-{n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Ukuvuselelwa kokugcina kweqiwe ukuze konge isabelo se-GitHub; umzamo olandelako emizuzwaneni engu-{n}"
   },
   "loader.menu.hint": "qhwarhaza ngesidla ukuze uthole iinkhetho zokulayisha kabutjha",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Koke ukusetjenziswa, njenganje",
   "loader.menu.interval": "Buza godu ngokuzenzakalela",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "qobe mzuzwana ongu-{n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "qobe mizuzwana engu-{n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "qobe mzuzu ongu-{n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "qobe mizuzu engu-{n}"
   },
   "loader.menu.off": "akukho nanini",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Layisha kabutjha ikhasi",
   "loader.overview.title": "Kuyalayishwa",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} kusasebenza",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} kusasebenza"
   },
   "loader.overview.none": "Akukho okulayishiweko okwanje.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Igatja",
   "feed.filter.clear": "Susa iinhlungi",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Kusele {n} ngemva kweenhlungi.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Kusele {n} ngemva kweenhlungi."
   },
   "security.source.advisories": "Amacebiso",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "isiyeleliso",
   "warnings.level.notice": "isaziso",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Kukho ukusetjenziswa okuyi-{n}: amaphutha ayi-{failure}, amayeleliso ayi-{warning}, iimbiko ezizi-{notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Kukho ukusetjenziswa okuyi-{n}: amaphutha ayi-{failure}, amayeleliso ayi-{warning}, iimbiko ezizi-{notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: kufundwe {done} kumsebenzi oyi-{n}.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: kufundwe {done} kwemisebenzi eyi-{n}."
   },
   "warnings.noRun": "Akunalo igatja elikhethiweko elinokusetjenziswa kokugeleza komsebenzi.",
@@ -294,7 +354,11 @@
   "security.state.refused": "akukho ukungena",
   "security.state.failed": "kwehlulekile",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Okutholakeleko okuvulekileko okuyi-{open} esigcinweni {n}. Kusimo sanje, ngalokho isikhathi esikhethiweko asisebenzi.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Okutholakeleko okuvulekileko okuyi-{open} eengcinweni {n}. Kusimo sanje, ngalokho isikhathi esikhethiweko asisebenzi."
   },
   "security.withheld": "Iseva le ayibolekisi ngethokheni yayo iinsaziso ze-Dependabot, zokuhlola ikhowudi nezokuhlola iimfihlo, ngombana woke umvakatjhi bekazozibona; esikhundleni salokho inomboro ngayinye ikunikela ku-GitHub. Isibonelo esiyimfihlo singabeka {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "I-GitHub iphelelwe ziimbawo eworeni le, ngalokho ayikho imidwa yamagatja ekghone ukudwetjwa. Ithungelelwano leefoki ngaphezulu liphelele. Faka ithokheni ephanelini yesihlungi, namkha ucime imidwa yamagatja ephanelini yobujamo ukuze usebenzise isabelo ethungelelwaneni kwaphela.",
   "fork.refusedOther": "I-GitHub iphendule nge-{status} emlandweni weekhomiti, ngalokho ayikho imidwa yamagatja ekghone ukudwetjwa. Ithungelelwano leefoki ngaphezulu liphelele.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Kubekwe {placed} ethegini {n}.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Kubekwe {placed} emathegini {n}."
   },
   "fork.tagsOrphaned": "Ithegi ayinalanga, ngalokho ezinye bezingabiza isibawo ngayinye, esingasetjenziswa sabelo esiseleko sewora.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Vula isigcino ukuze udwebe iindlela zeekhomiti zaso nokuhlanganiswa kwazo; i-aksi ibe seyincipha ibe ngumlando loyo.",
   "forks.reading": "Kufundwa {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Ifoki eqondileko {n} ka-{repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Iifoki eziqondileko {n} zaka-{repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} kizo ifokwe godu; yivule ukuze uye ngaphasi khudlwana.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} kizo zifokwe godu; vula yinye ukuze uye ngaphasi khudlwana."
   },
   "forks.leaves": "akukho neyodwa kizo efokwe godu, ngalokho leli lithungelelwano loke.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Hlela ngokukhuphuka",
   "matrix.sortDesc": "Hlela ngokwehla",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Vula ibe yikholomu ejayelekileko {n}",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Vula ibe ziikholomu ezijayelekileko {n}"
   },
   "matrix.unfoldAll": "Vula zoke {n} ({rare} ezingajayelekanga)",
@@ -367,24 +447,44 @@
   "matrix.constant": "engatjhuguluki",
   "matrix.constantTitle": "Yoke indima inobungako obufanako lapha",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "irowu {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "amarowu {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} kumarowu {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} kumarowu {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} kiikholomu {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} kiikholomu {all}."
   },
   "matrix.noteHelp": "Chofoza isihloko ukuze uhlele, shift-chofoza ukuze uhlele ngaphezu kwesinye; sidose ukuze usisuse, dosa iphetho laso ukuze usenabise; chofoza ubungako ukuze ubufunde boke, chofoza indima ukuze unamathisele ikarada yayo.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Vula {id} ibe sihluthulelo saso esijayelekileko {n}",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Vula {id} ibe ziinhluthulelo zaso ezijayelekileko {n}"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} kumarowu {n} anobungako",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} kumarowu {n} anobungako"
   },
   "matrix.columnMenu": "Imenyu yekholomu",
@@ -427,15 +527,27 @@
   "resources.title": "Iinsiza",
   "resources.toggleTitle": "mem, isikhala sokugcina ne-pids kuhlanganiswe emisebenzini yoke, i-cpu iphezulu khulu. Chofoza ukuze uzihlukanise ngomsebenzi munye.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "umsebenzi {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "imisebenzi {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Uhlobo {n} lweendima {roles}. Isibopho sibalwa kwaphela lapho uhlobo lusivumela khona, ngalokho irowu itjengisa lokho uhlobo loko olukufakako.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Iinhlobo {n} zeendima {roles}. Isibopho sibalwa kwaphela lapho uhlobo lusivumela khona, ngalokho irowu itjengisa lokho uhlobo loko olukufakako."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Isibopho {n} eendimeni {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Iimbopho {n} eendimeni {roles}."
   },
   "bond.title": "Imatriksi yeembopho",
@@ -465,11 +577,19 @@
   "tests.code.run": "ukusetjenziswa",
   "tests.code.reading": "Kufundwa isethi…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Ifayela eli-{n} elinamacala ayi-{cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Amafayela ayi-{n} anamacala ayi-{cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Ukusetjenziswa {run} kubike nge-{n} kuwo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Ukusetjenziswa {run} kubike nge-{n} kuwo."
   },
   "tests.code.noCases": "Akukho cala elitholakeleko kulelifayela.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "mhlamunye kilolu hlobo",
   "tests.note.noSort": "Akukho INFINITO_DISCOVERY_SORT: hlanganisa i-default.env ye-core checkout (INFINITO_ENV_FILE) ukuze uhlele ngokulandelana kokufaka.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Ukulandelana kwe-CI kutholakele lapha erowini {n} etholakeleko, nge-INFINITO_DISCOVERY_SORT. Ukulingana kubuyela ebizweni lendima: isihluthulelo sokugcina sesipesifikheyitjhini leso yi-nonce i-core eyidosa ngokusebenza ngakunye, okungekho okungakubuyeleza.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Ukulandelana kwe-CI kutholakele lapha emarowini {n} atholakeleko, nge-INFINITO_DISCOVERY_SORT. Ukulingana kubuyela ebizweni lendima: isihluthulelo sokugcina sesipesifikheyitjhini leso yi-nonce i-core eyidosa ngokusebenza ngakunye, okungekho okungakubuyeleza."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Kutjengiswa irowu {n} enesango {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Kutjengiswa amarowu {n} anesango {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Ukusebenza kwe-CLI {n} eendimeni {roles}. Irowu yinye kukusebenza kanye kwe-files/test/test.sh yendima ngemva kokuthi uhlobo loko lufakiwe. Amalingo we-CLI awamemezeli iimfulegi ze-<NAME>_SERVICE_ENABLED, ngalokho akukho msebenzi owacimako; ikholomu ye-env irhela lokho indima ekumemezelako.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Ukusetjenziswa kwe-CLI {n} eendimeni {roles}. Irowu yinye kukusebenza kanye kwe-files/test/test.sh yendima ngemva kokuthi uhlobo loko lufakiwe. Amalingo we-CLI awamemezeli iimfulegi ze-<NAME>_SERVICE_ENABLED, ngalokho akukho msebenzi owacimako; ikholomu ye-env irhela lokho indima ekumemezelako."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Ilingo {n} elisetjenzisiweko eendimeni {roles}. {runs} ayasebenza. {never} akasebenzi nanini ngombana isango licinyiwe kizo zoke iinhlobo, {skipped} ayeqwa kwaphela ohlobweni lwawo. {always} akaqinisekanga nanini ngombana akukho uhlobo oluqunya isango lawo, {unknown} avulekile kwaphela ohlobweni lwawo. Irowu lilingo linye ohlobweni lunye.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Amalingo {n} asetjenzisiweko eendimeni {roles}. {runs} ayasebenza. {never} akasebenzi nanini ngombana isango licinyiwe kizo zoke iinhlobo, {skipped} ayeqwa kwaphela ohlobweni lwawo. {always} akaqinisekanga nanini ngombana akukho uhlobo oluqunya isango lawo, {unknown} avulekile kwaphela ohlobweni lwawo. Irowu lilingo linye ohlobweni lunye."
   },
   "tests.card.skip": "Amasango wokweqa",
@@ -518,7 +654,11 @@
   "tests.run.none": "akukho ukusetjenziswa",
   "tests.run.failed": "Ukusetjenziswa akhenge kukghone ukufundwa: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Irowu e-{ran} ku-{n} isetjenziswe ekusetjenzisweni #{number}; ezinye zifiphaliswe.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Amarowu a-{ran} ku-{n} asetjenziswe ekusetjenzisweni #{number}; amanye afiphaliswe."
   },
   "tests.run.absent": "ingasi kilokhu kusetjenziswa",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Vula ethebhini etjha",
   "filter.all": "koke",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "ukulandelana kwe-run_after: indima {n}, amaphetho wokulandelana {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "ukulandelana kwe-run_after: iindima {n}, amaphetho wokulandelana {edges}"
   },
   "views.missing": "{files} ayikho ngelanga elikhethiweko. Umbono lo ufunda kiyo, ngalokho bewuzokutjengisa ikopi yokusebenza esikhundleni sesimo leso.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Amalingo · {view}",
   "range.all": "koke",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ ifayili {n} ayikho",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ amafayili {n} awekho"
   },
   "range.missingTitle": "{date} yandulela isikimu samanje: {files} ayikho lapho. Imibono efunda kiyo ifiphalisiwe, ngombana ngaphandle kwalokho ibizokutjengisa ikopi yokusebenza ngaphasi kwelanga elidala."

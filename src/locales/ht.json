@@ -28,7 +28,11 @@
   "csp.reading": "N ap li meta/csp.yml chak wòl…",
   "csp.progress": "CSP: {done} sou {total} wòl",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} eksepsyon nan règ pa defo a, {roles} wòl deklare l.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} eksepsyon nan règ pa defo a, {roles} wòl deklare yo."
   },
   "todos.column.kind": "Makè",
@@ -43,7 +47,11 @@
   "todos.failed": "Glas la pa reponn: {message}",
   "todos.capped": "Se sèlman premye yo ki nan lis la.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} atik ouvè nan {files} fichye.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} atik ouvè nan {files} fichye."
   },
   "updates.column.state": "Eta",
@@ -61,7 +69,11 @@
   "updates.failed": "Glas la pa reponn: {message}",
   "updates.asked": "Mande nan {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} sou {total} imaj fikse gen yon tag ki pi nouvo nan menm fòm yo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} sou {total} imaj fikse gen yon tag ki pi nouvo nan menm fòm yo."
   },
   "panel.filter": "Filtè",
@@ -147,7 +159,11 @@
   "status.scanning": "Ap eskane wòl yo ...",
   "status.scanningAt": "Ap eskane wòl yo nan dat {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ap chaje meta {n} wòl ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ap chaje meta {n} wòl ..."
   },
   "status.loadingProgress": "Ap chaje meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Pa gen glas lokal, kidonk pa gen kote pou li komit yo.",
   "commits.noSource": "Pa gen okenn sous ki make. Chwazi yon branch nan meni sous yo anba a.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} komit sou {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} komit sou {n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} komit sou {n} ref, fizyone soti nan {rows} liy paske ref yo pataje menm istwa.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} komit sou {n} ref, fizyone soti nan {rows} liy paske ref yo pataje menm istwa."
   },
   "commits.column.date": "Dat",
@@ -185,18 +209,30 @@
   "feed.noSource": "Pa gen okenn sous ki make. Chwazi yon depo nan meni sous yo anba a.",
   "feed.noMirror": "Pa gen glas lokal, kidonk pa gen lis sous pou li.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} sou {total} nan fenèt sa a, nan {n} depo.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} sou {total} nan fenèt sa a, nan {n} depo."
   },
   "feed.failed": "GitHub reponn {status}.",
   "feed.anError": "ak yon erè",
   "loader.loading": "Ap chaje …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Pwochen rafrechisman nan {n} segonn",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Pwochen rafrechisman nan {n} segonn"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Dènye rafrechisman an te sote pou ekonomize kota GitHub la; pwochen esè nan {n} segonn",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Dènye rafrechisman an te sote pou ekonomize kota GitHub la; pwochen esè nan {n} segonn"
   },
   "loader.menu.hint": "klike adwat pou opsyon rechajman",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Tout egzekisyon, kounye a",
   "loader.menu.interval": "Mande ankò otomatikman",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "chak {n} segonn",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "chak {n} segonn"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "chak {n} minit",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "chak {n} minit"
   },
   "loader.menu.off": "janm",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Rechaje paj la",
   "loader.overview.title": "Ap chaje",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} an kou",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} an kou"
   },
   "loader.overview.none": "Poko gen anyen ki chaje.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Branch",
   "feed.filter.clear": "Efase filtè yo",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} rete apre filtè yo.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} rete apre filtè yo."
   },
   "security.source.advisories": "Avi sekirite",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "avètisman",
   "warnings.level.notice": "nòt",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Sou {n} egzekisyon: {failure} erè, {warning} avètisman, {notice} nòt.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Sou {n} egzekisyon: {failure} erè, {warning} avètisman, {notice} nòt."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} sou {n} travay li.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} sou {n} travay li."
   },
   "warnings.noRun": "Okenn nan branch ki make yo pa gen yon egzekisyon workflow.",
@@ -294,7 +354,11 @@
   "security.state.refused": "pa gen aksè",
   "security.state.failed": "echwe",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} rezilta ouvè nan {n} depo. Se eta aktyèl la, kidonk fenèt tan an pa aplike.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} rezilta ouvè nan {n} depo. Se eta aktyèl la, kidonk fenèt tan an pa aplike."
   },
   "security.withheld": "Sèvè sa a pa prete jeton li pou alèt Dependabot, analiz kòd ak analiz sekrè, paske chak vizitè ta wè yo; olye de sa, chak kantite mennen sou GitHub. Yon enstans prive ka mete {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub pa gen demann ankò pou èdtan sa a, kidonk pa t kapab trase okenn liy branch. Rezo fòk anlè a konplè. Ajoute yon jeton nan panèl filtè a, oswa fèmen liy branch yo nan panèl aparans lan pou depanse bidjè a sèlman sou rezo a.",
   "fork.refusedOther": "GitHub reponn {status} pou istwa komit yo, kidonk pa t kapab trase okenn liy branch. Rezo fòk anlè a konplè.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} sou {n} etikèt plase.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} sou {n} etikèt plase."
   },
   "fork.tagsOrphaned": "Yon etikèt pa gen dat, kidonk chak nan rès yo ta koute yon demann ke kota ki rete nan èdtan an pa depanse.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Louvri yon depo pou trase liy komit li yo ak fizyon yo; aks la ap retresi sou istwa sa a.",
   "forks.reading": "Ap li {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fòk dirèk {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fòk dirèk {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} ladan yo fòke ankò; louvri li pou desann pi fon.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ladan yo fòke ankò; louvri youn pou desann pi fon."
   },
   "forks.leaves": "okenn nan yo pa fòke ankò, kidonk sa a se tout rezo a.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Klase an monte",
   "matrix.sortDesc": "Klase an desann",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Devlope an {n} kolòn komen",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Devlope an {n} kolòn komen"
   },
   "matrix.unfoldAll": "Devlope tout {n} ({rare} ra)",
@@ -367,24 +447,44 @@
   "matrix.constant": "konstan",
   "matrix.constantTitle": "Chak wòl gen menm valè a isit la",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} liy",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} liy"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} sou {total} liy",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} sou {total} liy"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} sou {all} kolòn.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} sou {all} kolòn."
   },
   "matrix.noteHelp": "Klike sou yon tèt pou klase, shift-klike pou klase pa plis pase youn; trennen li pou deplase li, trennen bò li pou elaji li; klike sou yon valè pou li tout, klike sou yon wòl pou kloure kat li.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Devlope {id} an {n} kle komen li",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Devlope {id} an {n} kle komen li yo"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} sou {n} liy gen yon valè",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} sou {n} liy gen yon valè"
   },
   "matrix.columnMenu": "Meni kolòn",
@@ -427,15 +527,27 @@
   "resources.title": "Resous",
   "resources.toggleTitle": "memwa, estokaj ak PID yo adisyone sou tout sèvis yo, CPU se maksimòm nan. Klike pou separe yo pa sèvis.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} sèvis",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} sèvis"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} varyant nan {roles} wòl. Yon lyezon konte sèlman kote varyant lan aktive li, kidonk yon liy montre sa varyant sa a deplwaye.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} varyant nan {roles} wòl. Yon lyezon konte sèlman kote varyant lan aktive li, kidonk yon liy montre sa varyant sa a deplwaye."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} lyezon nan {roles} wòl.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} lyezon nan {roles} wòl."
   },
   "bond.title": "Matris lyezon",
@@ -465,11 +577,19 @@
   "tests.code.run": "egzekisyon",
   "tests.code.reading": "Y ap li seri a…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} fichye ak {cases} ka.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fichye ak {cases} ka."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Egzekisyon {run} rapòte {n} ladan yo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Egzekisyon {run} rapòte {n} ladan yo."
   },
   "tests.code.noCases": "Yo pa jwenn okenn ka nan fichye sa a.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "petèt nan varyant sa a",
   "tests.note.noSort": "Pa gen INFINITO_DISCOVERY_SORT: monte default.env checkout core a (INFINITO_ENV_FILE) pou klase dapre lòd deplwaman an.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Lòd CI a dedwi isit la apati {n} liy yo dekouvri, dapre INFINITO_DISCOVERY_SORT. Lè gen egalite, non wòl la deside: dènye kle espesifikasyon sa a se yon nonce core tire pou chak egzekisyon, ke pèsonn pa ka repwodui.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Lòd CI a dedwi isit la apati {n} liy yo dekouvri, dapre INFINITO_DISCOVERY_SORT. Lè gen egalite, non wòl la deside: dènye kle espesifikasyon sa a se yon nonce core tire pou chak egzekisyon, ke pèsonn pa ka repwodui."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ap montre {n} liy ak baryè {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ap montre {n} liy ak baryè {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} egzekisyon CLI nan {roles} wòl. Yon liy se yon egzekisyon files/test/test.sh wòl la apre varyant sa a fin deplwaye. Tès CLI yo pa deklare okenn drapo <NAME>_SERVICE_ENABLED, kidonk okenn sèvis pa fèmen yo; kolòn env la montre sa wòl la deklare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} egzekisyon CLI nan {roles} wòl. Yon liy se yon egzekisyon files/test/test.sh wòl la apre varyant sa a fin deplwaye. Tès CLI yo pa deklare okenn drapo <NAME>_SERVICE_ENABLED, kidonk okenn sèvis pa fèmen yo; kolòn env la montre sa wòl la deklare."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} egzekisyon tès nan {roles} wòl. {runs} kouri. {never} pa janm kouri paske yon baryè fèmen nan chak varyant, {skipped} sote sèlman nan pwòp varyant yo. {always} pa janm sèten paske okenn varyant pa deside baryè yo, {unknown} louvri sèlman nan pwòp varyant yo. Yon liy se yon tès nan yon varyant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} egzekisyon tès nan {roles} wòl. {runs} kouri. {never} pa janm kouri paske yon baryè fèmen nan chak varyant, {skipped} sote sèlman nan pwòp varyant yo. {always} pa janm sèten paske okenn varyant pa deside baryè yo, {unknown} louvri sèlman nan pwòp varyant yo. Yon liy se yon tès nan yon varyant."
   },
   "tests.card.skip": "Baryè sote",
@@ -518,7 +654,11 @@
   "tests.run.none": "pa gen egzekisyon",
   "tests.run.failed": "Pa t kapab li egzekisyon yo: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} sou {n} liy te kouri nan egzekisyon #{number}; lòt yo parèt pi pal.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} sou {n} liy te kouri nan egzekisyon #{number}; lòt yo parèt pi pal."
   },
   "tests.run.absent": "pa nan egzekisyon sa a",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Louvri nan yon nouvo onglè",
   "filter.all": "tout",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "koule run_after: {n} wòl, {edges} lyen lòd",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "koule run_after: {n} wòl, {edges} lyen lòd"
   },
   "views.missing": "{files} pa egziste nan dat ou chwazi a. Vi sa a li ladan li, kidonk li ta montre kopi travay la olye eta sa a.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Tès yo · {view}",
   "range.all": "tout",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} fichye manke",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fichye manke"
   },
   "range.missingTitle": "{date} pi ansyen pase chema aktyèl la: {files} manke la. Vi ki li ladan li yo vin gri, paske otreman yo ta montre kopi travay la anba yon ansyen dat."

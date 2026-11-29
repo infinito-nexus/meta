@@ -28,7 +28,11 @@
   "csp.reading": "Leger il meta/csp.yml da mintga rolla…",
   "csp.progress": "CSP: {done} da {total} rollas",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} excepziun da la directiva da standard, decleranda da {roles} rollas.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} excepziuns da la directiva da standard, decleradas da {roles} rollas."
   },
   "todos.column.kind": "Marca",
@@ -43,7 +47,11 @@
   "todos.failed": "Il spievel n'ha betg respundì: {message}",
   "todos.capped": "Mo ils emprims da quels èn inventarisads.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} element avert en {files} datotecas.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} elements averts en {files} datotecas."
   },
   "updates.column.state": "Stadi",
@@ -61,7 +69,11 @@
   "updates.failed": "Il spievel n'ha betg respundì: {message}",
   "updates.asked": "Dumandà ils {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} da {total} maletgs fixads ha in tag pli nov da sia atgna furma.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} da {total} maletgs fixads han in tag pli nov da lur atgna furma."
   },
   "panel.filter": "Filter",
@@ -147,7 +159,11 @@
   "status.scanning": "Las rollas vegnan scannadas ...",
   "status.scanningAt": "Las rollas vegnan scannadas al stadi dals {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "La meta da {n} rolla vegn chargiada ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "La meta da {n} rollas vegn chargiada ..."
   },
   "status.loadingProgress": "La meta vegn chargiada {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Nagin spievel local, perquai na datti nagut da leger commits.",
   "commits.noSource": "Nagina funtauna tschernida. Tscherna in rom en il menu da funtaunas sutvart.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commits en {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commits en {n} refs."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commits en {n} ref, fusiunads da {rows} lingias, perquai ch'ils refs partan l'istorgia.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commits en {n} refs, fusiunads da {rows} lingias, perquai ch'ils refs partan l'istorgia."
   },
   "commits.column.date": "Data",
@@ -185,18 +209,30 @@
   "feed.noSource": "Nagina funtauna tschernida. Tscherna in repository en il menu da funtaunas sutvart.",
   "feed.noMirror": "Nagin spievel local, perquai na datti nagina glista da funtaunas da leger.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} da {total} en questa fanestra, en {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} da {total} en questa fanestra, en {n} repositorys."
   },
   "feed.failed": "GitHub ha respundì {status}.",
   "feed.anError": "cun ina errur",
   "loader.loading": "Chargiar …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Proxima actualisaziun en {n} secunda",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Proxima actualisaziun en {n} secundas"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "L'ultima actualisaziun è vegnida surita per spargnar il contingent da GitHub; proxima emprova en {n} secunda",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "L'ultima actualisaziun è vegnida surita per spargnar il contingent da GitHub; proxima emprova en {n} secundas"
   },
   "loader.menu.hint": "clic dretg per las opziuns da chargiar da nov",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Mintga execuziun, ussa",
   "loader.menu.interval": "Dumandar puspè automaticamain",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "mintga {n} secunda",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "mintga {n} secundas"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "mintga {n} minuta",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "mintga {n} minutas"
   },
   "loader.menu.off": "mai",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Chargiar da nov la pagina",
   "loader.overview.title": "Chargiar",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} en execuziun",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} en execuziun"
   },
   "loader.overview.none": "Anc nagut n'è vegnì chargià.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Rom",
   "feed.filter.clear": "Stizzar ils filters",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Suenter ils filters resta {n}.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Suenter ils filters restan {n}."
   },
   "security.source.advisories": "Cussegls",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "avertiment",
   "warnings.level.notice": "remartga",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Sur {n} execuziun: {failure} errurs, {warning} avertiments, {notice} remartgas.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Sur {n} execuziuns: {failure} errurs, {warning} avertiments, {notice} remartgas."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} da {n} job legì.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} da {n} jobs legids."
   },
   "warnings.noRun": "Nagina da las rames marcadas ha ina execuziun da workflow.",
@@ -294,7 +354,11 @@
   "security.state.refused": "nagin access",
   "security.state.failed": "fallì",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} constataziuns avertas en {n} repository. Quai è il stadi actual, perquai na vala la fanestra da temp betg.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} constataziuns avertas en {n} repositorys. Quai è il stadi actual, perquai na vala la fanestra da temp betg."
   },
   "security.withheld": "Quest server na prestà betg ses token per alarms da Dependabot, d'analisa dal code e d'analisa da secrets, perquai che mintga visitader als vesess; mintga dumber maina empè a GitHub. Ina instanza privata po definir {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub n'ha nagina dumonda pli per quest'ura, perquai n'han las lingias da roms betg pudì vegnir dissegnadas. La rait da forks survart è cumpletta. Agiunscha in token en il panel da filter, u deactivescha las lingias da roms en il panel da design per duvrar il budget mo per la rait.",
   "fork.refusedOther": "GitHub ha respundì {status} per las istorgias da commits, perquai n'han las lingias da roms betg pudì vegnir dissegnadas. La rait da forks survart è cumpletta.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} da {n} tag plazzà.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} da {n} tags plazzads."
   },
   "fork.tagsOrphaned": "In tag n'ha nagina data, perquai custass mintga ulteriur ina dumonda per la quala il contingent restant da l'ura na vegn betg duvrà.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Avra in repository per dissegnar sias vias da commits e fusiuns; l'axa sa restrenscha lura a quella istorgia.",
   "forks.reading": "{repo} vegn legì …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork direct da {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} forks directs da {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} da quels è puspè forkà; avra el per ir pli profund.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} da quels èn puspè forkads; avra in per ir pli profund."
   },
   "forks.leaves": "nagin da quels n'è puspè forkà, uschia è quai l'entira rait.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Zavrar en urden creschent",
   "matrix.sortDesc": "Zavrar en urden decrescent",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Derasar en {n} colonna usitada",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Derasar en {n} colonnas usitadas"
   },
   "matrix.unfoldAll": "Derasar tut las {n} ({rare} raras)",
@@ -367,24 +447,44 @@
   "matrix.constant": "constant",
   "matrix.constantTitle": "Mintga rolla ha qua la medema valur",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} lingia",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} lingias"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} da {total} lingias",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} da {total} lingias"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} da {all} colonnas.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} da {all} colonnas."
   },
   "matrix.noteHelp": "Clicca sin in titel per zavrar, shift-clic per zavrar tenor pliras; tira el per al spustar, tira ses ur per al far pli lad; clicca sin ina valur per la leger cumplettamain, clicca sin ina rolla per fixar sia carta.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Derasar {id} en sia {n} clav usitada",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Derasar {id} en sias {n} clavs usitadas"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} da {n} lingias ha ina valur",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} da {n} lingias han ina valur"
   },
   "matrix.columnMenu": "Menu da la colonna",
@@ -427,15 +527,27 @@
   "resources.title": "Resursas",
   "resources.toggleTitle": "memoria, memoria da datas e pids vegnan summads sur ils servetschs, cpu è il maximum. Clicca per als repartir per servetsch.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} servetsch",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} servetschs"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} variant da {roles} rollas. Ina lianza dumbra mo nua che la variant l'activescha, uschia mussa ina lingia quai che quella variant installescha.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} variantas da {roles} rollas. Ina lianza dumbra mo nua che la variant l'activescha, uschia mussa ina lingia quai che quella variant installescha."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} lianza en {roles} rollas.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} lianzas en {roles} rollas."
   },
   "bond.title": "Matrix da lianzas",
@@ -465,11 +577,19 @@
   "tests.code.run": "execuziun",
   "tests.code.reading": "Leger la suite…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} datoteca cun {cases} cass.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} datotecas cun {cases} cass."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "L'execuziun {run} ha rapportà davart {n} da quels.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "L'execuziun {run} ha rapportà davart {n} da quels."
   },
   "tests.code.noCases": "Nagin cas è vegnì chattà en questa datoteca.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "forsa en questa variant",
   "tests.note.noSort": "Nagin INFINITO_DISCOVERY_SORT: montescha il default.env dal checkout core (INFINITO_ENV_FILE) per zavrar tenor l'urden d'installaziun.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Urden CI deducì qua da {n} lingia chattada, tenor INFINITO_DISCOVERY_SORT. En cas d'egualitad decida il num da la rolla: l'ultima clav da quella specificaziun è in nonce che core trai per mintga execuziun e che nagut na po reproducir.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Urden CI deducì qua da {n} lingias chattadas, tenor INFINITO_DISCOVERY_SORT. En cas d'egualitad decida il num da la rolla: l'ultima clav da quella specificaziun è in nonce che core trai per mintga execuziun e che nagut na po reproducir."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Mussa {n} lingia cun la cundiziun {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Mussa las {n} lingias cun la cundiziun {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} execuziun CLI en {roles} rollas. Ina lingia è ina execuziun dal files/test/test.sh da la rolla suenter che quella variant è vegnida installada. Tests CLI na declereschan nagins flags <NAME>_SERVICE_ENABLED, perquai na deactivescha nagin servetsch els; la colonna env mussa quai che la rolla declera propi.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} execuziuns CLI en {roles} rollas. Ina lingia è ina execuziun dal files/test/test.sh da la rolla suenter che quella variant è vegnida installada. Tests CLI na declereschan nagins flags <NAME>_SERVICE_ENABLED, perquai na deactivescha nagin servetsch els; la colonna env mussa quai che la rolla declera propi."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} execuziun da test en {roles} rollas. {runs} vegnan exequids. {never} na vegnan mai exequids perquai ch'ina cundiziun è deactivada en mintga variant, {skipped} vegnan sursiglids mo en lur atgna variant. {always} n'èn mai segirs perquai che nagina variant decida lur cundiziun, {unknown} èn averts mo en lur atgna variant. Ina lingia è in test en ina variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} execuziuns da test en {roles} rollas. {runs} vegnan exequids. {never} na vegnan mai exequids perquai ch'ina cundiziun è deactivada en mintga variant, {skipped} vegnan sursiglids mo en lur atgna variant. {always} n'èn mai segirs perquai che nagina variant decida lur cundiziun, {unknown} èn averts mo en lur atgna variant. Ina lingia è in test en ina variant."
   },
   "tests.card.skip": "Cundiziuns da sursiglir",
@@ -518,7 +654,11 @@
   "tests.run.none": "nagina execuziun",
   "tests.run.failed": "Impussibel da leger las execuziuns: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} da {n} lingia è vegnida exequida en l'execuziun #{number}; las autras èn stgirentadas.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} da {n} lingias èn vegnidas exequidas en l'execuziun #{number}; las autras èn stgirentadas."
   },
   "tests.run.absent": "betg en questa execuziun",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Avrir en in nov tab",
   "filter.all": "tuts",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "flux run_after: {n} rolla, {edges} urs d'urden",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "flux run_after: {n} rollas, {edges} urs d'urden"
   },
   "views.missing": "{files} n'exista betg a la data tschernida. Questa vista legia da là, perquai mussass ella la copia da lavur empè da quel stadi.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Tests · {view}",
   "range.all": "tut",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} datoteca manca",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} datotecas mancan"
   },
   "range.missingTitle": "{date} è pli vegl che la schema actuala: {files} manca là. Las vistas che legian da là èn grischas, perquai ch'ellas mussassan uschiglio la copia da lavur sut ina data veglia."

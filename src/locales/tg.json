@@ -28,7 +28,11 @@
   "csp.reading": "Хондани meta/csp.yml-и ҳар нақш…",
   "csp.progress": "CSP: {done} аз {total} нақш",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} истисно аз сиёсати пешфарз, ки аз ҷониби {roles} нақш эълон шудааст.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} истисно аз сиёсати пешфарз, ки аз ҷониби {roles} нақш эълон шудааст."
   },
   "todos.column.kind": "Аломат",
@@ -43,7 +47,11 @@
   "todos.failed": "Оина ҷавоб надод: {message}",
   "todos.capped": "Танҳо аввалинҳо номбар шудаанд.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} унсури кушода дар {files} файл.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} унсури кушода дар {files} файл."
   },
   "updates.column.state": "Ҳолат",
@@ -61,7 +69,11 @@
   "updates.failed": "Оина ҷавоб надод: {message}",
   "updates.asked": "{date} пурсида шуд.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Аз {total} тасвири мустаҳкамшуда {n} теги навтари шакли худро дорад.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "Аз {total} тасвири мустаҳкамшуда {n} теги навтари шакли худро дорад."
   },
   "panel.filter": "Филтр",
@@ -147,7 +159,11 @@
   "status.scanning": "Скан кардани нақшҳо ...",
   "status.scanningAt": "Скан кардани нақшҳо дар санаи {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Боркунии мета барои {n} нақш ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Боркунии мета барои {n} нақш ..."
   },
   "status.loadingProgress": "Боркунии мета {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Оинаи маҳаллӣ нест, бинобар ин коммитҳоро аз ҷое хондан намешавад.",
   "commits.noSource": "Ягон манбаъ интихоб нашудааст. Дар менюи манбаъҳои поён як шохаро интихоб кунед.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} коммит дар {n} истинод.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} коммит дар {n} истинод."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} коммит дар {n} истинод, аз {rows} сатр муттаҳид шудааст, зеро истинодҳо таърихи умумӣ доранд.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} коммит дар {n} истинод, аз {rows} сатр муттаҳид шудааст, зеро истинодҳо таърихи умумӣ доранд."
   },
   "commits.column.date": "Сана",
@@ -185,18 +209,30 @@
   "feed.noSource": "Ягон манбаъ интихоб нашудааст. Дар менюи манбаъҳои поён як махзанро интихоб кунед.",
   "feed.noMirror": "Оинаи маҳаллӣ нест, бинобар ин рӯйхати манбаъҳо барои хондан вуҷуд надорад.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} аз {total} дар ин давра, дар {n} махзан.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} аз {total} дар ин давра, дар {n} махзан."
   },
   "feed.failed": "GitHub бо {status} ҷавоб дод.",
   "feed.anError": "бо хато",
   "loader.loading": "Боркунӣ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Навсозии навбатӣ пас аз {n} сония",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Навсозии навбатӣ пас аз {n} сония"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Навсозии охирин барои сарфаи ҳадди GitHub гузаронида шуд; кӯшиши навбатӣ пас аз {n} сония",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Навсозии охирин барои сарфаи ҳадди GitHub гузаронида шуд; кӯшиши навбатӣ пас аз {n} сония"
   },
   "loader.menu.hint": "барои имконоти аз нав боркунӣ тугмаи ростро пахш кунед",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ҳамаи иҷроҳо, ҳозир",
   "loader.menu.interval": "Худкор аз нав пурсидан",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ҳар {n} сония",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ҳар {n} сония"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ҳар {n} дақиқа",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ҳар {n} дақиқа"
   },
   "loader.menu.off": "ҳеҷ гоҳ",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Саҳифаро аз нав бор кардан",
   "loader.overview.title": "Боркунӣ",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} дар иҷро",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} дар иҷро"
   },
   "loader.overview.none": "Ҳанӯз чизе бор нашудааст.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Шоха",
   "feed.filter.clear": "Тоза кардани филтрҳо",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Пас аз филтрҳо {n} боқӣ мемонад.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Пас аз филтрҳо {n} боқӣ мемонад."
   },
   "security.source.advisories": "Огоҳиномаҳо",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "огоҳӣ",
   "warnings.level.notice": "эзоҳ",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Дар {n} иҷро: {failure} хато, {warning} огоҳӣ, {notice} эзоҳ.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Дар {n} иҷро: {failure} хато, {warning} огоҳӣ, {notice} эзоҳ."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: аз {n} вазифа {done} хонда шуд.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: аз {n} вазифа {done} хонда шуд."
   },
   "warnings.noRun": "Ҳеҷ яке аз шохаҳои қайдшуда иҷрои раванди корӣ надорад.",
@@ -294,7 +354,11 @@
   "security.state.refused": "дастрасӣ нест",
   "security.state.failed": "ноком шуд",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} бозёфти кушода дар {n} махзан. Онҳо ҳолати ҷорӣ мебошанд, бинобар ин давраи вақт татбиқ намешавад.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} бозёфти кушода дар {n} махзан. Онҳо ҳолати ҷорӣ мебошанд, бинобар ин давраи вақт татбиқ намешавад."
   },
   "security.withheld": "Ин сервер токени худро барои огоҳиҳои Dependabot, санҷиши код ва санҷиши сирҳо намедиҳад, зеро ҳар як меҳмон онҳоро медид; ба ҷои ин ҳар шумора ба GitHub пайванд мекунад. Нусхаи хусусӣ метавонад {flag}-ро танзим кунад.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Дархостҳои GitHub дар ин соат тамом шуданд, бинобар ин хатҳои шоха кашида нашуданд. Шабакаи форкҳои боло пурра аст. Дар панели филтр токен илова кунед, ё дар панели намуд хатҳои шохаро хомӯш кунед, то ҳад танҳо ба шабака сарф шавад.",
   "fork.refusedOther": "GitHub барои таърихи коммитҳо бо {status} ҷавоб дод, бинобар ин хатҳои шоха кашида нашуданд. Шабакаи форкҳои боло пурра аст.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} аз {n} барчасп ҷойгир шуд.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} аз {n} барчасп ҷойгир шуданд."
   },
   "fork.tagsOrphaned": "Барчасп сана надорад, бинобар ин ҳар яке аз боқимондаҳо як дархост талаб мекард, ва ҳадди боқимондаи соат ба онҳо сарф намешавад.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Махзанеро кушоед, то роҳчаҳои коммит ва ҳамроҳсозиҳои онро кашед; он гоҳ меҳвар то ҳамон таърих танг мешавад.",
   "forks.reading": "Хондани {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} форки мустақими {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} форки мустақими {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n}-тои онҳо боз форк шудааст; барои амиқтар рафтан онро кушоед.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n}-тои онҳо боз форк шудаанд; барои амиқтар рафтан яке аз онҳоро кушоед."
   },
   "forks.leaves": "ҳеҷ кадоми онҳо боз форк нашудааст, пас ин тамоми шабака аст.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Мураттаб кардан аз хурд ба калон",
   "matrix.sortDesc": "Мураттаб кардан аз калон ба хурд",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Ба {n} сутуни умумӣ кушодан",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Ба {n} сутуни умумӣ кушодан"
   },
   "matrix.unfoldAll": "Ҳамаи {n}-ро кушодан ({rare} нодир)",
@@ -367,24 +447,44 @@
   "matrix.constant": "доимӣ",
   "matrix.constantTitle": "Дар ин ҷо ҳар нақш ҳамон як қиматро дорад",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} сатр",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} сатр"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} аз {total} сатр",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} аз {total} сатр"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} аз {all} сутун.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} аз {all} сутун."
   },
   "matrix.noteHelp": "Барои мураттаб кардан сарлавҳаро пахш кунед, барои мураттаб кардан аз рӯи якчанд сутун shift-пахш кунед; барои кӯчонидан онро кашед, барои васеъ кардан канорашро кашед; барои пурра хондан қиматро пахш кунед, барои часпондани корт нақшро пахш кунед.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id}-ро ба {n} калиди умумии он кушодан",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id}-ро ба {n} калиди умумии он кушодан"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} аз {n} сатр қимат дорад",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} аз {n} сатр қимат доранд"
   },
   "matrix.columnMenu": "Менюи сутун",
@@ -427,15 +527,27 @@
   "resources.title": "Захираҳо",
   "resources.toggleTitle": "хотира, нигоҳдорӣ ва pids барои ҳамаи хизматҳо ҷамъ карда мешаванд, cpu ҳадди аксар аст. Барои тақсим аз рӯи хизмат пахш кунед.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} хизмат",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} хизмат"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} варианти {roles} нақш. Пайванд танҳо дар ҷое ҳисоб мешавад, ки вариант онро фаъол мекунад, бинобар ин сатр нишон медиҳад, ки он вариант чиро ҷойгир мекунад.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} варианти {roles} нақш. Пайванд танҳо дар ҷое ҳисоб мешавад, ки вариант онро фаъол мекунад, бинобар ин сатр нишон медиҳад, ки он вариант чиро ҷойгир мекунад."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} пайванд дар {roles} нақш.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} пайванд дар {roles} нақш."
   },
   "bond.title": "Матритсаи пайвандҳо",
@@ -465,11 +577,19 @@
   "tests.code.run": "иҷро",
   "tests.code.reading": "Хондани маҷмӯи санҷишҳо…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} файл бо {cases} ҳолат.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} файл бо {cases} ҳолат."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Иҷрои {run} дар бораи {n}-тои онҳо хабар дод.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Иҷрои {run} дар бораи {n}-тои онҳо хабар дод."
   },
   "tests.code.noCases": "Дар ин файл ҳеҷ ҳолат ёфт нашуд.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "шояд дар ин вариант",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT нест: барои мураттаб кардан аз рӯи тартиби ҷойгиркунӣ default.env-и нусхаи core-ро (INFINITO_ENV_FILE) васл кунед.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Тартиби CI дар ин ҷо аз {n} сатри ёфтшуда тавассути INFINITO_DISCOVERY_SORT ҳосил шудааст. Ҳангоми баробарӣ номи нақш истифода мешавад: калиди охирини он мушаххасот nonce аст, ки core дар ҳар иҷро мекашад ва ҳеҷ чиз онро такрор карда наметавонад.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Тартиби CI дар ин ҷо аз {n} сатри ёфтшуда тавассути INFINITO_DISCOVERY_SORT ҳосил шудааст. Ҳангоми баробарӣ номи нақш истифода мешавад: калиди охирини он мушаххасот nonce аст, ки core дар ҳар иҷро мекашад ва ҳеҷ чиз онро такрор карда наметавонад."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Намоиши {n} сатр бо дарвозаи {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Намоиши {n} сатр бо дарвозаи {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} иҷрои CLI дар {roles} нақш. Як сатр як иҷрои files/test/test.sh-и нақш баъд аз ҷойгир шудани он вариант аст. Санҷишҳои CLI ягон парчами <NAME>_SERVICE_ENABLED эълон намекунанд, бинобар ин ягон хизмат онҳоро хомӯш намекунад; сутуни env он чиро нишон медиҳад, ки нақш эълон мекунад.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} иҷрои CLI дар {roles} нақш. Як сатр як иҷрои files/test/test.sh-и нақш баъд аз ҷойгир шудани он вариант аст. Санҷишҳои CLI ягон парчами <NAME>_SERVICE_ENABLED эълон намекунанд, бинобар ин ягон хизмат онҳоро хомӯш намекунад; сутуни env он чиро нишон медиҳад, ки нақш эълон мекунад."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} иҷрои санҷиш дар {roles} нақш. {runs} иҷро мешаванд. {never} ҳеҷ гоҳ иҷро намешаванд, зеро дарвоза дар ҳар вариант хомӯш аст, {skipped} танҳо дар варианти худ гузаронида мешаванд. {always} ҳеҷ гоҳ яқин нестанд, зеро ҳеҷ вариант дарвозаи онҳоро муайян намекунад, {unknown} танҳо дар варианти худ кушодаанд. Як сатр як санҷиш дар як вариант аст.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} иҷрои санҷиш дар {roles} нақш. {runs} иҷро мешаванд. {never} ҳеҷ гоҳ иҷро намешаванд, зеро дарвоза дар ҳар вариант хомӯш аст, {skipped} танҳо дар варианти худ гузаронида мешаванд. {always} ҳеҷ гоҳ яқин нестанд, зеро ҳеҷ вариант дарвозаи онҳоро муайян намекунад, {unknown} танҳо дар варианти худ кушодаанд. Як сатр як санҷиш дар як вариант аст."
   },
   "tests.card.skip": "Дарвозаҳои гузариш",
@@ -518,7 +654,11 @@
   "tests.run.none": "иҷро нест",
   "tests.run.failed": "Иҷроҳоро хондан нашуд: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} аз {n} сатр дар иҷрои #{number} иҷро шуд; дигарон хира карда шудаанд.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} аз {n} сатр дар иҷрои #{number} иҷро шуд; дигарон хира карда шудаанд."
   },
   "tests.run.absent": "на дар ин иҷро",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Дар варақаи нав кушодан",
   "filter.all": "ҳама",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "ҷараёни run_after: {n} нақш, {edges} қирраи тартиб",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "ҷараёни run_after: {n} нақш, {edges} қирраи тартиб"
   },
   "views.missing": "{files} дар санаи интихобшуда вуҷуд надорад. Ин намоиш аз он мехонад, бинобар ин ба ҷои он ҳолат нусхаи кориро нишон медод.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Санҷишҳо · {view}",
   "range.all": "ҳама",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} файл нест",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} файл нест"
   },
   "range.missingTitle": "{date} аз схемаи ҷорӣ пештар аст: {files} дар он ҷо нест. Намоишҳое, ки аз он мехонанд, хира карда шудаанд, зеро дар акси ҳол онҳо нусхаи кориро зери санаи кӯҳна нишон медоданд."

@@ -28,7 +28,11 @@
   "csp.reading": "meta/csp.yml gahee hundaa dubbisaa jira…",
   "csp.progress": "CSP: {total} keessaa {done} gahee",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Imaammata durtii irraa {n} addaa, gaheewwan {roles} labsan.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Imaammata durtii irraa {n} addaa, gaheewwan {roles} labsan."
   },
   "todos.column.kind": "Mallattoo",
@@ -43,7 +47,11 @@
   "todos.failed": "Daawitiin hin deebifne: {message}",
   "todos.capped": "Isaan keessaa kan jalqabaa qofatu tarreeffame.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Faayilii {files} keessatti wanta banaa {n}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Faayilii {files} keessatti wantoota banaa {n}."
   },
   "updates.column.state": "Haala",
@@ -61,7 +69,11 @@
   "updates.failed": "Daawitiin hin deebifne: {message}",
   "updates.asked": "{date} irratti gaafatame.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Fakkiiwwan qabaman {total} keessaa {n} mallattoo haaraa boca ofii qabu.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "Fakkiiwwan qabaman {total} keessaa {n} mallattoo haaraa boca ofii qabu."
   },
   "panel.filter": "Calaltuu",
@@ -147,7 +159,11 @@
   "status.scanning": "Gaheewwan sakatta'amaa jiru ...",
   "status.scanningAt": "Gaheewwan {date} irratti sakatta'amaa jiru ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Meetaan gahee {n} fe'amaa jira ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Meetaan gaheewwan {n} fe'amaa jira ..."
   },
   "status.loadingProgress": "Meetaan fe'amaa jira {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Calaqqeen naannoo hin jiru, kanaaf bakki komiitiiwwan itti dubbisan hin jiru.",
   "commits.noSource": "Maddi mallattaa'e hin jiru. Menuu maddoota armaan gadii keessaa damee tokko filadhu.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Komiitiiwwan {commits} wabii {n} keessatti.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Komiitiiwwan {commits} wabiilee {n} keessatti."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Komiitiiwwan {commits} wabii {n} keessatti, sababa wabiileen seenaa waliin qooddataniif tarreewwan {rows} irraa walitti makaman.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Komiitiiwwan {commits} wabiilee {n} keessatti, sababa wabiileen seenaa waliin qooddataniif tarreewwan {rows} irraa walitti makaman."
   },
   "commits.column.date": "Guyyaa",
@@ -185,18 +209,30 @@
   "feed.noSource": "Maddi mallattaa'e hin jiru. Menuu maddoota armaan gadii keessaa kuusaa tokko filadhu.",
   "feed.noMirror": "Calaqqeen naannoo hin jiru, kanaaf tarreen maddoota dubbifamu hin jiru.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{total} keessaa {inside} foddaa kana keessatti, kuusaa {n} keessatti.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{total} keessaa {inside} foddaa kana keessatti, kuusaawwan {n} keessatti."
   },
   "feed.failed": "GitHub {status} deebise.",
   "feed.anError": "dogoggora waliin",
   "loader.loading": "Fe'amaa jira …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Haaromsi itti aanu sekondii {n} keessatti",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Haaromsi itti aanu sekondiiwwan {n} keessatti"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Haaromsi dhumaa kootaa GitHub qusachuuf irra darbameera; yaaliin itti aanu sekondii {n} keessatti",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Haaromsi dhumaa kootaa GitHub qusachuuf irra darbameera; yaaliin itti aanu sekondiiwwan {n} keessatti"
   },
   "loader.menu.hint": "filannoowwan irra deebi'ii fe'uuf mirgaan cuqaasi",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Raawwii hunda, amma",
   "loader.menu.interval": "Ofumaan irra deebi'ii gaafadhu",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sekondii {n} hunda",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "sekondiiwwan {n} hunda"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "daqiiqaa {n} hunda",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "daqiiqaawwan {n} hunda"
   },
   "loader.menu.off": "gonkumaa",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Fuula irra deebi'ii fe'i",
   "loader.overview.title": "Fe'amaa jira",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} raawwatamaa jira",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} raawwatamaa jiru"
   },
   "loader.overview.none": "Ammaaf wanti fe'ame hin jiru.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Damee",
   "feed.filter.clear": "Calaltuuwwan haqi",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Calaltuu booda {n} hafe.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Calaltuu booda {n} hafan."
   },
   "security.source.advisories": "Gorsawwan",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "akeekkachiisa",
   "warnings.level.notice": "yaadannoo",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Raawwii {n} keessatti: dogoggora {failure}, akeekkachiisa {warning}, yaadannoo {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Raawwiilee {n} keessatti: dogoggora {failure}, akeekkachiisa {warning}, yaadannoo {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: hojii {n} keessaa {done} dubbifame.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: hojiiwwan {n} keessaa {done} dubbifaman."
   },
   "warnings.noRun": "Damee mallattaa'an keessaa tokkoyyuu raawwii hojii-yaa'insaa hin qabu.",
@@ -294,7 +354,11 @@
   "security.state.refused": "hayyama hin qabu",
   "security.state.failed": "hin milkoofne",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Argannoowwan banaa {open} kuusaa {n} keessatti. Isaan haala amma jiruudha, kanaaf yeroon filatame hin hojjetu.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Argannoowwan banaa {open} kuusaawwan {n} keessatti. Isaan haala amma jiruudha, kanaaf yeroon filatame hin hojjetu."
   },
   "security.withheld": "Sarvariin kun beeksisa Dependabot, sakatta'iinsa koodii fi sakatta'iinsa iccitiitiif tookenii isaa hin liqeessu, sababni isaas daawwataan hundi isaan arga; qooda kanaa lakkoofsi hundi GitHub wajjin wal qunnama. Fakkiin dhuunfaa {flag} qindeessuu danda'a.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub sa'aatii kanaaf gaaffiiwwan irraa dhumeera, kanaaf sararri dameewwanii kaafamuu hin dandeenye. Networkiin foorkii olii guutuu dha. Paanaalii calaltuu keessatti tookenii dabali, yookaan baajanni networkii qofaaf akka oolu paanaalii dizaayinii keessatti sararoota dameewwanii dhaami.",
   "fork.refusedOther": "GitHub seenaa komiitiiwwaniif {status} deebise, kanaaf sararri dameewwanii kaafamuu hin dandeenye. Networkiin foorkii olii guutuu dha.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Taagii {n} keessaa {placed} kaa'ame.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Taagiiwwan {n} keessaa {placed} kaa'aman."
   },
   "fork.tagsOrphaned": "Taagiin guyyaa hin qabu, kanaaf tokkoon tokkoon kan hafe gaaffii tokko gaafata, kootaan sa'aatii hafe immoo sanaaf hin oolu.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Karaalee komiitii fi walitti makamuu isaa kaasuuf kuusaa tokko bani; achiis aksisiin gara seenaa sanaatti dhiphata.",
   "forks.reading": "{repo} dubbifamaa jira …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Foorkii kallattii {n} kan {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Foorkiiwwan kallattii {n} kan {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Isaan keessaa {n} irra deebi'ee foorkii ta'eera; gad fagaachuuf bani.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Isaan keessaa {n} irra deebi'anii foorkii ta'aniiru; gad fagaachuuf tokko bani."
   },
   "forks.leaves": "isaan keessaa tokkollee irra deebi'ee foorkii hin taane, kanaaf kun networkii guutuu dha.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Ol-ol tartiibessi",
   "matrix.sortDesc": "Gad-gad tartiibessi",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Gara utubaa waliinii {n} tti bal'isi",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Gara utubaalee waliinii {n} tti bal'isi"
   },
   "matrix.unfoldAll": "Hunda {n} bal'isi ({rare} kan hin baramne)",
@@ -367,24 +447,44 @@
   "matrix.constant": "dhaabbataa",
   "matrix.constantTitle": "Gaheen hundi asitti gatii walfakkaataa qaba",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "tarree {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "tarreewwan {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "tarreewwan {total} keessaa {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "tarreewwan {total} keessaa {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "utubaalee {all} keessaa {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "utubaalee {all} keessaa {n}."
   },
   "matrix.noteHelp": "Tartiibessuuf mata-duree cuqaasi, tokkoo ol irratti tartiibessuuf shift-cuqaasi; socho'suuf harkisi, bal'isuuf qarqara isaa harkisi; guutummaatti dubbisuuf gatii cuqaasi, kaardii isaa qabachiisuuf gahee cuqaasi.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} gara furtuu waliinii isaa {n} tti bal'isi",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} gara furtuuwwan waliinii isaa {n} tti bal'isi"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Tarree {n} keessaa {filled} gatii qaba",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Tarreewwan {n} keessaa {filled} gatii qabu"
   },
   "matrix.columnMenu": "Menuu utubaa",
@@ -427,15 +527,27 @@
   "resources.title": "Qabeenya",
   "resources.toggleTitle": "mem, kuufamni fi pids tajaajiloota hunda irratti walitti ida'amu, cpu immoo isa guddaa dha. Tajaajila tokkoon tokkoon qooduuf cuqaasi.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "tajaajila {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "tajaajiloota {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Gosa {n} kan gaheewwan {roles}. Hidhanni bakka gosichi dandeessisetti qofa lakkaa'ama, kanaaf tarreen tokko waan gosni sun diriirsu agarsiisa.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Gosoota {n} kan gaheewwan {roles}. Hidhanni bakka gosichi dandeessisetti qofa lakkaa'ama, kanaaf tarreen tokko waan gosni sun diriirsu agarsiisa."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Hidhata {n} gaheewwan {roles} keessatti.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Hidhatawwan {n} gaheewwan {roles} keessatti."
   },
   "bond.title": "Maatriksii hidhataa",
@@ -465,11 +577,19 @@
   "tests.code.run": "raawwii",
   "tests.code.reading": "Qormaatota dubbisaa jira…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Faayilii {n} qormaatota {cases} qabu.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Faayiloota {n} qormaatota {cases} qaban."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Raawwiin {run} isaan keessaa {n} gabaase.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Raawwiin {run} isaan keessaa {n} gabaase."
   },
   "tests.code.noCases": "Faayilii kana keessatti qormaanni tokkoyyuu hin argamne.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "tarii gosa kana keessatti",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT hin jiru: tartiiba diriirsuutiin tartiibessuuf default.env checkout core (INFINITO_ENV_FILE) fe'i.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Tartiibni CI asitti tarree argame {n} irraa, INFINITO_DISCOVERY_SORT n baafame. Yeroo wal qixxaatan maqaa gaheetti deebi'a: furtuun dhumaa ibsa sanaa nonce core raawwii hundaaf baasu dha, kan homtuu irra deebi'ee uumuu hin dandeenye.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Tartiibni CI asitti tarreewwan argaman {n} irraa, INFINITO_DISCOVERY_SORT n baafame. Yeroo wal qixxaatan maqaa gaheetti deebi'a: furtuun dhumaa ibsa sanaa nonce core raawwii hundaaf baasu dha, kan homtuu irra deebi'ee uumuu hin dandeenye."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Tarree {n} kan karra {gate} qabu agarsiisaa jira.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Tarreewwan {n} kan karra {gate} qaban agarsiisaa jira."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Raawwii CLI {n} gaheewwan {roles} keessatti. Tarreen tokko raawwii files/test/test.sh gahee tokko erga gosni sun diriirfamee booda. Qormaatonni CLI mallattoolee <NAME>_SERVICE_ENABLED hin labsan, kanaaf tajaajilli tokkollee isaan hin dhaamu; utubaan env waan gaheen dhugumaan labsu tarreessa.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Raawwiiwwan CLI {n} gaheewwan {roles} keessatti. Tarreen tokko raawwii files/test/test.sh gahee tokko erga gosni sun diriirfamee booda. Qormaatonni CLI mallattoolee <NAME>_SERVICE_ENABLED hin labsan, kanaaf tajaajilli tokkollee isaan hin dhaamu; utubaan env waan gaheen dhugumaan labsu tarreessa."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Raawwii qormaataa {n} gaheewwan {roles} keessatti. {runs} ni hojjetu. {never} sababa karri gosa hunda keessatti dhaamaa ta'eef gonkumaa hin hojjetan, {skipped} gosa mataa isaanii qofa keessatti irra darbamu. {always} sababa gosni tokkollee karra isaanii hin murteessineef gonkumaa mirkanaa'oo miti, {unknown} gosa mataa isaanii qofa keessatti banaa dha. Tarreen tokko qormaata tokko gosa tokko keessatti.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Raawwiiwwan qormaataa {n} gaheewwan {roles} keessatti. {runs} ni hojjetu. {never} sababa karri gosa hunda keessatti dhaamaa ta'eef gonkumaa hin hojjetan, {skipped} gosa mataa isaanii qofa keessatti irra darbamu. {always} sababa gosni tokkollee karra isaanii hin murteessineef gonkumaa mirkanaa'oo miti, {unknown} gosa mataa isaanii qofa keessatti banaa dha. Tarreen tokko qormaata tokko gosa tokko keessatti."
   },
   "tests.card.skip": "Karrawwan irra-darbii",
@@ -518,7 +654,11 @@
   "tests.run.none": "raawwii hin jiru",
   "tests.run.failed": "Raawwiiwwan dubbisuun hin danda'amne: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Tarree {n} keessaa {ran} raawwii #{number} keessatti hojjete; kanneen biroo dukkaneeffamaniiru.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Tarreewwan {n} keessaa {ran} raawwii #{number} keessatti hojjetan; kanneen biroo dukkaneeffamaniiru."
   },
   "tests.run.absent": "raawwii kana keessatti miti",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Tab haaraa keessatti bani",
   "filter.all": "hunda",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "yaa'insa run_after: gahee {n}, qarqaroota tartiibaa {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "yaa'insa run_after: gaheewwan {n}, qarqaroota tartiibaa {edges}"
   },
   "views.missing": "{files} guyyaa filatame irratti hin jiru. Mul'annoon kun isa irraa dubbisa, kanaaf haala sana bakka koppii hojii agarsiisa ture.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Qormaatota · {view}",
   "range.all": "hunda",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ faayiliin {n} hin jiru",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ faayiloonni {n} hin jiran"
   },
   "range.missingTitle": "{date} skiimaa ammaa dura ture: {files} achitti hin jiru. Mul'annoowwan isa irraa dubbisan halluu daalachaa ta'aniiru, sababni isaas yoo kanaan ala ta'e koppii hojii guyyaa dulloomaa jalatti agarsiisu turan."

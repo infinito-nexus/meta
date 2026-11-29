@@ -28,7 +28,11 @@
   "csp.reading": "Her rolyň meta/csp.yml faýly okalýar…",
   "csp.progress": "CSP: {total} roldan {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Başlangyç syýasatdan {n} kadadan çykma, {roles} rol tarapyndan yglan edildi.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Başlangyç syýasatdan {n} kadadan çykma, {roles} rol tarapyndan yglan edildi."
   },
   "todos.column.kind": "Belgi",
@@ -43,7 +47,11 @@
   "todos.failed": "Aýna jogap bermedi: {message}",
   "todos.capped": "Diňe ilkinjileri sanalýar.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} faýlda {n} açyk element.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} faýlda {n} açyk element."
   },
   "updates.column.state": "Ýagdaý",
@@ -61,7 +69,11 @@
   "updates.failed": "Aýna jogap bermedi: {message}",
   "updates.asked": "{date} senesinde soraldy.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} berkidilen şekilden {n}-sinde öz görnüşindäki täzeräk teg bar.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} berkidilen şekilden {n}-sinde öz görnüşindäki täzeräk teg bar."
   },
   "panel.filter": "Süzgüç",
@@ -147,7 +159,11 @@
   "status.scanning": "Rollar gözden geçirilýär ...",
   "status.scanningAt": "{date} senesindäki rollar gözden geçirilýär ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} roluň meta maglumatlary ýüklenýär ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} roluň meta maglumatlary ýüklenýär ..."
   },
   "status.loadingProgress": "Meta ýüklenýär {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Ýerli aýna ýok, şonuň üçin kommitleri okar ýaly ýer ýok.",
   "commits.noSource": "Hiç bir çeşme bellenmedi. Aşakdaky çeşmeler menýusyndan şaha saýlaň.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} salgylanmada {commits} kommit.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} salgylanmada {commits} kommit."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} salgylanmada {commits} kommit, salgylanmalaryň umumy taryhy bolany üçin {rows} setirden birleşdirildi.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} salgylanmada {commits} kommit, salgylanmalaryň umumy taryhy bolany üçin {rows} setirden birleşdirildi."
   },
   "commits.column.date": "Sene",
@@ -185,18 +209,30 @@
   "feed.noSource": "Hiç bir çeşme bellenmedi. Aşakdaky çeşmeler menýusyndan repozitoriý saýlaň.",
   "feed.noMirror": "Ýerli aýna ýok, şonuň üçin okar ýaly çeşme sanawy ýok.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "Bu penjirede {total} sanydan {inside}, {n} repozitoriý boýunça.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "Bu penjirede {total} sanydan {inside}, {n} repozitoriý boýunça."
   },
   "feed.failed": "GitHub {status} jogabyny berdi.",
   "feed.anError": "ýalňyşlyk bilen",
   "loader.loading": "Ýüklenýär …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Indiki täzeleme {n} sekuntdan soň",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Indiki täzeleme {n} sekuntdan soň"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub kwotasyny tygşytlamak üçin soňky täzeleme ötürildi; indiki synanyşyk {n} sekuntdan soň",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub kwotasyny tygşytlamak üçin soňky täzeleme ötürildi; indiki synanyşyk {n} sekuntdan soň"
   },
   "loader.menu.hint": "täzeden ýüklemek opsiýalary üçin sag düwme bilen basyň",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ähli işledilişler, häzir",
   "loader.menu.interval": "Awtomatik gaýtadan sora",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "her {n} sekuntda",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "her {n} sekuntda"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "her {n} minutda",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "her {n} minutda"
   },
   "loader.menu.off": "hiç haçan",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Sahypany täzeden ýükle",
   "loader.overview.title": "Ýüklenýär",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} işleýär",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} işleýär"
   },
   "loader.overview.none": "Entek hiç zat ýüklenmedi.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Şaha",
   "feed.filter.clear": "Süzgüçleri arassala",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Süzgüçlerden soň {n} galdy.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Süzgüçlerden soň {n} galdy."
   },
   "security.source.advisories": "Howpsuzlyk maslahatlary",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "duýduryş",
   "warnings.level.notice": "bellik",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} işlediliş boýunça: {failure} ýalňyşlyk, {warning} duýduryş, {notice} bellik.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} işlediliş boýunça: {failure} ýalňyşlyk, {warning} duýduryş, {notice} bellik."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} işden {done} okaldy.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} işden {done} okaldy."
   },
   "warnings.noRun": "Bellenen şahalaryň hiç birinde iş akymynyň işledilişi ýok.",
@@ -294,7 +354,11 @@
   "security.state.refused": "elýeterlilik ýok",
   "security.state.failed": "şowsuz",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} repozitoriýde {open} açyk tapyndy. Olar häzirki ýagdaý, şonuň üçin wagt penjiresi degişli däl.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} repozitoriýde {open} açyk tapyndy. Olar häzirki ýagdaý, şonuň üçin wagt penjiresi degişli däl."
   },
   "security.withheld": "Bu serwer Dependabot, kod barlagy we gizlin maglumat barlagy duýduryşlary üçin öz tokenini bermeýär, sebäbi her bir myhman olary görerdi; munuň ýerine her san GitHub-a baglanýar. Hususy nusga {flag} goýup biler.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub-yň bu sagatdaky soraglary gutardy, şonuň üçin şaha çyzyklaryny çyzyp bolmady. Ýokardaky fork ulgamy doly. Süzgüç panelinde token goşuň ýa-da býudjeti diňe ulgama sarp etmek üçin dizaýn panelinde şaha çyzyklaryny öçüriň.",
   "fork.refusedOther": "GitHub kommit taryhlary üçin {status} jogabyny berdi, şonuň üçin şaha çyzyklaryny çyzyp bolmady. Ýokardaky fork ulgamy doly.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} tegden {placed} ýerleşdirildi.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} tegden {placed} ýerleşdirildi."
   },
   "fork.tagsOrphaned": "Tegiň senesi ýok, şonuň üçin galanlaryň her biri sagadyň galan kwotasynyň sarp edilmeýän aýratyn soragyny talap ederdi.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Kommit zolaklaryny we birleşmelerini çyzmak üçin repozitoriýni açyň; soňra ok şol taryha daralýar.",
   "forks.reading": "{repo} okalýar …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} repozitoriýsiniň {n} gönüden-göni forky.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} repozitoriýsiniň {n} gönüden-göni forky."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Olaryň {n} sanysy ýene forklandy; has çuňňur geçmek üçin ony açyň.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Olaryň {n} sanysy ýene forklandy; has çuňňur geçmek üçin birini açyň."
   },
   "forks.leaves": "olaryň hiç biri ýene forklanmady, diýmek bu tutuş ulgam.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Artýan tertipde tertiple",
   "matrix.sortDesc": "Kemelýän tertipde tertiple",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} umumy sütüne ýaz",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} umumy sütüne ýaz"
   },
   "matrix.unfoldAll": "Ähli {n} sütüni ýaz ({rare} seýrek)",
@@ -367,24 +447,44 @@
   "matrix.constant": "hemişelik",
   "matrix.constantTitle": "Bu ýerde her roluň bahasy birmeňzeş",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} setir",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} setir"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} setirden {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} setirden {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} sütünden {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} sütünden {n}."
   },
   "matrix.noteHelp": "Tertiplemek üçin sözbaşa basyň, birnäçe sütün boýunça tertiplemek üçin Shift bilen basyň; göçürmek üçin sözbaşyny süýräň, giňeltmek üçin onuň gyrasyny süýräň; doly okamak üçin baha basyň, kartyny berkitmek üçin rola basyň.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} sütünini onuň {n} umumy açaryna ýaz",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} sütünini onuň {n} umumy açaryna ýaz"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} setirden {filled} sanysynda baha bar",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} setirden {filled} sanysynda baha bar"
   },
   "matrix.columnMenu": "Sütün menýusy",
@@ -427,15 +527,27 @@
   "resources.title": "Resurslar",
   "resources.toggleTitle": "ýat, ammar we PID hyzmatlar boýunça jemlenýär, CPU iň ýokary bahasy. Hyzmat boýunça bölmek üçin basyň.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} hyzmat",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} hyzmat"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} roluň {n} warianty. Baglanyşyk diňe wariant ony açan ýerinde hasaplanýar, şonuň üçin setir şol wariantyň näme ýerleşdirýändigini görkezýär.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} roluň {n} warianty. Baglanyşyk diňe wariant ony açan ýerinde hasaplanýar, şonuň üçin setir şol wariantyň näme ýerleşdirýändigini görkezýär."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} rol arasynda {n} baglanyşyk.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} rol arasynda {n} baglanyşyk."
   },
   "bond.title": "Baglanyşyk matrisasy",
@@ -465,11 +577,19 @@
   "tests.code.run": "işlediliş",
   "tests.code.reading": "Toplum okalýar…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} faýl, {cases} ýagdaý.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} faýl, {cases} ýagdaý."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "{run} işledilişi olaryň {n} barada habar berdi.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "{run} işledilişi olaryň {n} barada habar berdi."
   },
   "tests.code.noCases": "Bu faýlda hiç hili ýagdaý tapylmady.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "bu wariantda belki",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ýok: ýerleşdiriş tertibi boýunça tertiplemek üçin core göçürmesiniň default.env faýlyny (INFINITO_ENV_FILE) birikdiriň.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI tertibi bu ýerde tapylan {n} setirden INFINITO_DISCOVERY_SORT boýunça çykaryldy. Deňlikde rol ady kesgitleýär: şol spesifikasiýanyň soňky açary core-yň her işledilişde saýlaýan nonce bahasy, ony hiç kim gaýtalap bilmeýär.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI tertibi bu ýerde tapylan {n} setirden INFINITO_DISCOVERY_SORT boýunça çykaryldy. Deňlikde rol ady kesgitleýär: şol spesifikasiýanyň soňky açary core-yň her işledilişde saýlaýan nonce bahasy, ony hiç kim gaýtalap bilmeýär."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} derwezeli {n} setir görkezilýär.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} derwezeli {n} setir görkezilýär."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} rol boýunça {n} CLI işledilişi. Bir setir şol wariant ýerleşdirilenden soň roluň files/test/test.sh faýlynyň bir işledilişi. CLI synaglary <NAME>_SERVICE_ENABLED baýdaklaryny yglan etmeýär, şonuň üçin hiç bir hyzmat olary öçürmeýär; env sütüni roluň näme yglan edýändigini görkezýär.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} rol boýunça {n} CLI işledilişi. Bir setir şol wariant ýerleşdirilenden soň roluň files/test/test.sh faýlynyň bir işledilişi. CLI synaglary <NAME>_SERVICE_ENABLED baýdaklaryny yglan etmeýär, şonuň üçin hiç bir hyzmat olary öçürmeýär; env sütüni roluň näme yglan edýändigini görkezýär."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} rol boýunça {n} synag işledilişi. {runs} işleýär. {never} hiç haçan işlemeýär, sebäbi derweze her wariantda öçük, {skipped} diňe öz wariantynda geçirilýär. {always} hiç haçan anyk däl, sebäbi olaryň derwezesini hiç bir wariant kesgitlemeýär, {unknown} diňe öz wariantynda açyk. Bir setir bir wariantdaky bir synag.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} rol boýunça {n} synag işledilişi. {runs} işleýär. {never} hiç haçan işlemeýär, sebäbi derweze her wariantda öçük, {skipped} diňe öz wariantynda geçirilýär. {always} hiç haçan anyk däl, sebäbi olaryň derwezesini hiç bir wariant kesgitlemeýär, {unknown} diňe öz wariantynda açyk. Bir setir bir wariantdaky bir synag."
   },
   "tests.card.skip": "Geçiriş derwezeleri",
@@ -518,7 +654,11 @@
   "tests.run.none": "işlediliş ýok",
   "tests.run.failed": "Işledilişleri okap bolmady: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "#{number} işledilişde {n} setirden {ran} işledi; beýlekiler öçükleşdirildi.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "#{number} işledilişde {n} setirden {ran} işledi; beýlekiler öçükleşdirildi."
   },
   "tests.run.absent": "bu işledilişde däl",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Täze salmada aç",
   "filter.all": "hemmesi",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after akymy: {n} rol, {edges} tertip gyrasy",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after akymy: {n} rol, {edges} tertip gyrasy"
   },
   "views.missing": "{files} saýlanan senede ýok. Bu görnüş ondan okaýar, şonuň üçin ol şol ýagdaýy däl-de, iş göçürmesini görkezerdi.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Synaglar · {view}",
   "range.all": "hemmesi",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} faýl ýok",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} faýl ýok"
   },
   "range.missingTitle": "{date} häzirki shemadan öň: ol ýerde {files} ýok. Ondan okaýan görnüşler çal reňkde görkezilýär, sebäbi olar başga ýagdaýda köne sene bilen iş göçürmesini görkezerdi."

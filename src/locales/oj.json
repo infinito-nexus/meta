@@ -28,7 +28,11 @@
   "csp.reading": "Agindaan endaso-anokiiwin meta/csp.yml …",
   "csp.progress": "CSP: {done} ogo {total} anokiiwinan",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} bakaan-izhiwebak imaa inaakonigewining, {roles} anokiiwinan gii-wiindaanaawaa.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} bakaan-izhiwebakoon imaa inaakonigewining, {roles} anokiiwinan gii-wiindaanaawaa."
   },
   "todos.column.kind": "Mazinaakizon",
@@ -43,7 +47,11 @@
   "todos.failed": "Gaawiin gii-nakwetanzii waabamoojichaagwaan: {message}",
   "todos.capped": "Nitam eta go ozhibii'igaadewan.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} gegoo eshkwaasing imaa {files} mazina'iganan.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} gegoonan eshkwaasingin imaa {files} mazina'iganan."
   },
   "updates.column.state": "Ezhiwebak",
@@ -61,7 +69,11 @@
   "updates.failed": "Gaawiin gii-nakwetanzii waabamoojichaagwaan: {message}",
   "updates.asked": "Gii-gagwedwem {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} imaa {total} mazinaakizonan dakobijigaadeg oshki tag ayaanaawaa.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} imaa {total} mazinaakizonan dakobijigaadeg oshki tag ayaanaawaa."
   },
   "panel.filter": "Zhaabobiiginigan",
@@ -147,7 +159,11 @@
   "status.scanning": "Nandawaabanjigaadewan anokiiwinan ...",
   "status.scanningAt": "{date} apii, nandawaabanjigaadewan anokiiwinan ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Biidoonjigaade meta {n} anokiiwin onji ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Biidoonjigaadewan meta {n} anokiiwinan onji ..."
   },
   "status.loadingProgress": "Biidoonjigaade meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Gaawiin omaa ayaasinoon waabamoojichaagwaan, mii iw gaawiin gegoo ji-ondinaman atoowinan.",
   "commits.noSource": "Gaawiin ondinigewin gikinawaajitoosiin. Onaabandan wadikwan imaa ondinigewin-mazina'iganensing dabazhish.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} atoowinan imaa {n} gikinoowizhiwewin.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} atoowinan imaa {n} gikinoowizhiwewinan."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} atoowinan imaa {n} gikinoowizhiwewin, gaa-maawanjitoong {rows} zhingishinan onji, onzaam naasaab dibaajimowin odayaanaawaa gikinoowizhiwewinan.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} atoowinan imaa {n} gikinoowizhiwewinan, gaa-maawanjitoong {rows} zhingishinan onji, onzaam naasaab dibaajimowin odayaanaawaa gikinoowizhiwewinan."
   },
   "commits.column.date": "Giizhigad",
@@ -185,18 +209,30 @@
   "feed.noSource": "Gaawiin ondinigewin gikinawaajitoosiin. Onaabandan asanjigowin imaa ondinigewin-mazina'iganensing dabazhish.",
   "feed.noMirror": "Gaawiin omaa ayaasinoon waabamoojichaagwaan, mii iw gaawiin ondinigewin-mazina'iganens ji-agindaman.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ogo {total} onji omaa apii, imaa {n} asanjigowin.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ogo {total} onji omaa apii, imaa {n} asanjigowinan."
   },
   "feed.failed": "GitHub gii-nakwetam {status}.",
   "feed.anError": "wanichigewin gaye",
   "loader.loading": "Biidoonjigaade …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Miinawaa da-biidoonjigaade {n} diba'iganensens apii",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Miinawaa da-biidoonjigaade {n} diba'iganensensan apii"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Gaawiin gii-biidoonjigaadesinoon ji-ganawendamang GitHub andotamaagewinan; miinawaa da-gagwejitoon {n} diba'iganensens apii",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Gaawiin gii-biidoonjigaadesinoon ji-ganawendamang GitHub andotamaagewinan; miinawaa da-gagwejitoon {n} diba'iganensensan apii"
   },
   "loader.menu.hint": "ninjiing badakiganezh ji-waabandaman miinawaa-biidoon onaabandamowinan",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Endaso-maajiibizowin, noongom",
   "loader.menu.interval": "Miinawaa gagwedwen iw-apii",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "endaso-{n} diba'iganensens",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "endaso-{n} diba'iganensensan"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "endaso-{n} diba'iganens",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "endaso-{n} diba'iganensan"
   },
   "loader.menu.off": "gaawiin wiikaa",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Miinawaa biidoon mazina'igan",
   "loader.overview.title": "Biidoonjigaade",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} noongom maajiibizo",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} noongom maajiibizowag"
   },
   "loader.overview.none": "Gaawiin gegoo biidoonjigaadesinoon.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Wadikwan",
   "feed.filter.clear": "Webinan zhaabobiiginiganan",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} maajiibizowin ayaa ishkwaa-zhaabobiiginigeng.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} maajiibizowinan ayaawan ishkwaa-zhaabobiiginigeng."
   },
   "security.source.advisories": "Gagiikwewinan",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "aakwa'amaagewin",
   "warnings.level.notice": "wiindamaagewin",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Imaa {n} maajiibizowin: {failure} wanichigewinan, {warning} aakwa'amaagewinan, {notice} wiindamaagewinan.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Imaa {n} maajiibizowinan: {failure} wanichigewinan, {warning} aakwa'amaagewinan, {notice} wiindamaagewinan."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} ogo {n} anokiiwin gii-agindaanan.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} ogo {n} anokiiwinan gii-agindaanan."
   },
   "warnings.noRun": "Gaawiin gegoo wadikwan gaa-onaabandang odayaanziin anokii-miikana maajiibizowin.",
@@ -294,7 +354,11 @@
   "security.state.refused": "gaawiin bagidinigewin",
   "security.state.failed": "gaawiin gii-onjisesinoon",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} mikigewinan baakisinoon imaa {n} asanjigowin. Mii ezhiwebak noongom, mii iw apii gaawiin inaabadasinoon.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} mikigewinan baakisinoon imaa {n} asanjigowinan. Mii ezhiwebak noongom, mii iw apii gaawiin inaabadasinoon."
   },
   "security.withheld": "O'ow miinigewi-mazinaabikiwebinigan gaawiin odawi'isiin obiindigewin Dependabot, ganawaabandamowin code miinawaa ganawaabandamowin giimoojiwinan wiindamaagewinan onji, gakina bemaadizijig da-waabandamoog; endaso-agindaasowin GitHub izhi-inaakonige. Wiin-ayaawin da-onji'aan {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub gaawiin andotamaagewinan odayaanziin o'ow diba'igan, mii iw gaawiin gii-ozhibii'igaadesinoon wadikwan-miikanensan. Baketawin-asab ishpiming giizhisemagad. Atoon biindigewin imaa zhaabobiiginigan-apishimonkaaning, gemaa gibaakwan wadikwan-miikanensan imaa izhinaagwak-apishimonkaaning, ji-aabajitooyan gibichii'igewin asab eta go.",
   "fork.refusedOther": "GitHub gii-nakwetam {status} atoowin-dibaajimowinan onji, mii iw gaawiin gii-ozhibii'igaadesinoon wadikwan-miikanensan. Baketawin-asab ishpiming giizhisemagad.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} {n} gikinawaajichigan onji gii-achigaade.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} {n} gikinawaajichiganan onji gii-achigaadewan."
   },
   "fork.tagsOrphaned": "Gikinawaajichigan gaawiin giizhigad odayaanziin, mii iw endaso gaa-ishkoseg bezhig andotamaagewin da-aabajitoon, miinawaa gaa-ishkoseg diba'igan gibichii'igewin gaawiin imaa aabajichigaadesinoon.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Baakinan asanjigowin ji-ozhibii'aman atoowin-miikanan miinawaa maawanjitoowinan; mii dash naawaatig agaashkaa imaa dibaajimowining.",
   "forks.reading": "Agindaan {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} gwayak baketawin {repo} onji.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} gwayak baketawinan {repo} onji."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} miinawaa gii-baketaa; baakinan ji-izhaayan nawaj biinjayi'ii.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} miinawaa gii-baketaawan; baakinan bezhig ji-izhaayan nawaj biinjayi'ii."
   },
   "forks.leaves": "gaawiin bezhig miinawaa gii-baketaasinoon, mii iw o'ow gakina asab.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Onaakonan ombiigiyaag",
   "matrix.sortDesc": "Onaakonan bangishinaag",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Baakinan imaa {n} maamawi-niibawin",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Baakinan imaa {n} maamawi-niibawinan"
   },
   "matrix.unfoldAll": "Baakinan gakina {n} ({rare} wiikaa-ayaag)",
@@ -367,24 +447,44 @@
   "matrix.constant": "gaawiin aanjisesinoon",
   "matrix.constantTitle": "Endaso-anokiiwin naasaab ezhi-apiitendaagwak omaa",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} zhingishin",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} zhingishinan"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} {total} zhingishinan onji",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} {total} zhingishinan onji"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} {all} niibawinan onji.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} {all} niibawinan onji."
   },
   "matrix.noteHelp": "Daanganan ishpiming-ozhibii'igan ji-onaakonaman, shift-daanganan ji-onaakonaman nawaj bezhig onji; odaabii'an ji-aanjisidooyan, odaabii'an agwajayi'ii ji-mangadeyaag; daanganan apiitendaagwak ji-agindaman gakina, daanganan anokiiwin ji-zagaakwa'aman omazina'iganens.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Baakinan {id} imaa {n} maamawi-aabaabika'igan",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Baakinan {id} imaa {n} maamawi-aabaabika'iganan"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} {n} zhingishin onji apiitendaagwak odayaan",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} {n} zhingishinan onji apiitendaagwak odayaanaawaa"
   },
   "matrix.columnMenu": "Niibawin-mazina'iganens",
@@ -427,15 +527,27 @@
   "resources.title": "Aabajichiganan",
   "resources.toggleTitle": "mikwendamowin, ganawenjigewin miinawaa pids maamawi-agindaasowag naadamaagewinan onji, cpu gichi-apiitaa. Daanganan ji-bakwewebinaman endaso-naadamaagewin.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} naadamaagewin",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} naadamaagewinan"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} bakaanigin {roles} anokiiwinan onji. Dakobijigewin agindaasoomagad eta go imaa bakaanigin gaa-baakinang, mii iw zhingishin owaabanda'iwen wegonen bakaanigin gaa-achigewaad.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} bakaaniginan {roles} anokiiwinan onji. Dakobijigewin agindaasoomagad eta go imaa bakaanigin gaa-baakinang, mii iw zhingishin owaabanda'iwen wegonen bakaanigin gaa-achigewaad."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} dakobijigewin {roles} anokiiwinan naawayi'ii.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} dakobijigewinan {roles} anokiiwinan naawayi'ii."
   },
   "bond.title": "Dakobijigewin-agindaasowin",
@@ -465,11 +577,19 @@
   "tests.code.run": "maajiibizowin",
   "tests.code.reading": "Agindaan gagwejitoowinan…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} mazina'igan gaye {cases} gagwejitoowinan.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} mazina'iganan gaye {cases} gagwejitoowinan."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Maajiibizowin {run} gii-dibaajimo {n} imaa.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Maajiibizowin {run} gii-dibaajimo {n} imaa."
   },
   "tests.code.noCases": "Gaawiin gegoo gagwejitoowin gii-mikigaadesinoon imaa o'ow mazina'iganing.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "gemaa o'ow bakaanigining",
   "tests.note.noSort": "Gaawiin INFINITO_DISCOVERY_SORT: dakobidoon core default.env (INFINITO_ENV_FILE) ji-onaakonaman ezhi-achigewin-onaakonigaadeg.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI onaakonigewin omaa ondinigaade {n} gaa-mikaming zhingishin onji, INFINITO_DISCOVERY_SORT aabajitood. Naasaab ayaamagak, anokiiwin-izhinikaazowin aabajichigaade: ishkwaaj aabaabika'igan i'iw bezhigwaa-apiitendaagwak core gaa-odaapinang endaso-maajiibizowin, gaawiin gegoo daa-aanji-ozhitoosiin.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI onaakonigewin omaa ondinigaade {n} gaa-mikaming zhingishinan onji, INFINITO_DISCOVERY_SORT aabajitood. Naasaab ayaamagak, anokiiwin-izhinikaazowin aabajichigaade: ishkwaaj aabaabika'igan i'iw bezhigwaa-apiitendaagwak core gaa-odaapinang endaso-maajiibizowin, gaawiin gegoo daa-aanji-ozhitoosiin."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Waabanda'iwe {n} zhingishin {gate} ishkwaandem.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Waabanda'iwe {n} zhingishinan {gate} ishkwaandem."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI maajiibizowin {roles} anokiiwinan onji. Bezhig zhingishin mii bezhig maajiibizowin anokiiwin files/test/test.sh ishkwaa-achigaadeg bakaanigin. CLI gagwejitoowinan gaawiin <NAME>_SERVICE_ENABLED gikinawaajichiganan ikidosiinan, mii iw gaawiin naadamaagewin gibaakwaasiin; env niibawin owaabanda'iwen wegonen anokiiwin gaa-ikidod.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI maajiibizowinan {roles} anokiiwinan onji. Bezhig zhingishin mii bezhig maajiibizowin anokiiwin files/test/test.sh ishkwaa-achigaadeg bakaanigin. CLI gagwejitoowinan gaawiin <NAME>_SERVICE_ENABLED gikinawaajichiganan ikidosiinan, mii iw gaawiin naadamaagewin gibaakwaasiin; env niibawin owaabanda'iwen wegonen anokiiwin gaa-ikidod."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} gagwejitoowin-maajiibizowin {roles} anokiiwinan onji. {runs} maajiibizowag. {never} gaawiin wiikaa maajiibizosiiwag onzaam ishkwaandem gibaakwaa endaso-bakaanigining, {skipped} gwaashkwanjigaadewag eta go wiinawaa obakaaniginiwaang. {always} gaawiin wiikaa debwewendaagozisiiwag onzaam gaawiin bakaanigin odishkwaandemiwaa gikendanziin, {unknown} baakaakonigaadewag eta go wiinawaa obakaaniginiwaang. Zhingishin mii bezhig gagwejitoowin bezhig bakaanigining.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} gagwejitoowin-maajiibizowinan {roles} anokiiwinan onji. {runs} maajiibizowag. {never} gaawiin wiikaa maajiibizosiiwag onzaam ishkwaandem gibaakwaa endaso-bakaanigining, {skipped} gwaashkwanjigaadewag eta go wiinawaa obakaaniginiwaang. {always} gaawiin wiikaa debwewendaagozisiiwag onzaam gaawiin bakaanigin odishkwaandemiwaa gikendanziin, {unknown} baakaakonigaadewag eta go wiinawaa obakaaniginiwaang. Zhingishin mii bezhig gagwejitoowin bezhig bakaanigining."
   },
   "tests.card.skip": "Gwaashkwani-ishkwaandeman",
@@ -518,7 +654,11 @@
   "tests.run.none": "gaawiin maajiibizowin",
   "tests.run.failed": "Gaawiin gii-agindanziin maajiibizowinan: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} ogo {n} zhingishin gii-maajiibizo imaa maajiibizowin #{number}; ikowaa dibikaawaaseyaa.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ogo {n} zhingishinan gii-maajiibizowag imaa maajiibizowin #{number}; ikowaa dibikaawaaseyaawan."
   },
   "tests.run.absent": "gaawiin o'ow maajiibizowining",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Baakinan imaa oshki-mazina'iganing",
   "filter.all": "gakina",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after bimijiwan: {n} anokiiwin, {edges} onaakonigewin-miikanensan",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after bimijiwan: {n} anokiiwinan, {edges} onaakonigewin-miikanensan"
   },
   "views.missing": "{files} gaawiin ayaasinoon imaa giizhigad gaa-onaabanjigaadeg. O'ow waabanjigan imaa onji-agindamaagemagad, mii iw da-waabanda'iwe anokiiwin-naasaabibii'igan, gaawiin i'iw ezhiwebak.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Gagwejitoowinan · {view}",
   "range.all": "gakina",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} mazina'igan wanishin",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} mazina'iganan wanishinoon"
   },
   "range.missingTitle": "{date} nitam ayaa noongom-onaakonigewin: {files} gaawiin imaa ayaasinoon. Waabanjiganan gaa-agindamaagegin imaa gibaakwaawan, onzaam da-waabanda'iwewan anokiiwin-naasaabibii'igan gete-giizhigad onji."

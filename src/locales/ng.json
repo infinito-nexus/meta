@@ -28,7 +28,11 @@
   "csp.reading": "Otaku leshwa meta/csp.yml yonkandangala kehe…",
   "csp.progress": "CSP: {done} moonkandangala {total}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} eyooloko lyompango yopaunene, lya tseyithwa koonkandangala {roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} omayooloko gompango yopaunene, ga tseyithwa koonkandangala {roles}."
   },
   "todos.column.kind": "Endhindhiliko",
@@ -43,7 +47,11 @@
   "todos.failed": "Okamono inaka yamukula: {message}",
   "todos.capped": "Oyitango ayike oyi li momusholondondo.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} oshinima sha patuluka miifayela {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} iinima ya patuluka miifayela {files}."
   },
   "updates.column.state": "Onkalo",
@@ -61,7 +69,11 @@
   "updates.failed": "Okamono inaka yamukula: {message}",
   "updates.asked": "Lya pulwa {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} momathano {total} ga kwatelwa oge na otag ompe yomukalo gwago.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} momathano {total} ga kwatelwa oge na otag ompe yomukalo gwago."
   },
   "panel.filter": "Oshihogololi",
@@ -147,7 +159,11 @@
   "status.scanning": "Tapu konakonwa oonkandangala ...",
   "status.scanningAt": "Tapu konakonwa oonkandangala dhopo {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Tapu etwa meta yonkandangala {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Tapu etwa meta yoonkandangala {n} ..."
   },
   "status.loadingProgress": "Tapu etwa meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Kaku na oshitalelo shopehala, onkee kaku na mpoka tapu leshwa oocommit.",
   "commits.noSource": "Kaku na onzo ya hogololwa. Hogolola oshitayi mokalandu koonzo kohi.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Oocommit {commits} mekwatelo {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Oocommit {commits} momakwatelo {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Oocommit {commits} mekwatelo {n}, dha hanganithwa okuza momisholondo {rows} molwaashoka omakwatelo oge na ondjokonona yimwe.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Oocommit {commits} momakwatelo {n}, dha hanganithwa okuza momisholondo {rows} molwaashoka omakwatelo oge na ondjokonona yimwe."
   },
   "commits.column.date": "Esiku",
@@ -185,18 +209,30 @@
   "feed.noSource": "Kaku na onzo ya hogololwa. Hogolola oshigandhi mokalandu koonzo kohi.",
   "feed.noMirror": "Kaku na oshitalelo shopehala, onkee kaku na okalandu koonzo taka leshwa.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} mu {total} mekende ndika, moshigandhi {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} mu {total} mekende ndika, miigandhi {n}."
   },
   "feed.failed": "GitHub ya yamukula {status}.",
   "feed.anError": "nepuko",
   "loader.loading": "Tapu etwa …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Etelo we tali landula mosekonde {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Etelo we tali landula moosekonde {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Etelo we lyahugunina olya pitwa po opo ku gamenwe omaindilo ga GitHub; ekendabalo tali landula mosekonde {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Etelo we lyahugunina olya pitwa po opo ku gamenwe omaindilo ga GitHub; ekendabalo tali landula moosekonde {n}"
   },
   "loader.menu.hint": "kliki kolulyo opo u mone omahogololo gokwetela we",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Omalongitho agehe, ngashingeyi",
   "loader.menu.interval": "Pula we kuye mwene",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "kehe sekonde {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "kehe oosekonde {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "kehe minute {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "kehe ominute {n}"
   },
   "loader.menu.off": "nando",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Etela we epandja",
   "loader.overview.title": "Tapu etwa",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} tali longwa",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} taya longwa"
   },
   "loader.overview.none": "Kaku na sha etwa natango.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Oshitayi",
   "feed.filter.clear": "Dhima iihogololi",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Elongitho {n} lya hupa konima yiihogololi.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Omalongitho {n} ga hupa konima yiihogololi."
   },
   "security.source.advisories": "Omayele",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "elondodho",
   "warnings.level.notice": "etseyitho",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Melongitho {n}: omapuko {failure}, omalondodho {warning}, omatseyitho {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Momalongitho {n}: omapuko {failure}, omalondodho {warning}, omatseyitho {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} mu oshilonga {n} osha leshwa.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} mu iilonga {n} oya leshwa."
   },
   "warnings.noRun": "Kapu na oshitayi shimwe mwaashoka sha hogololwa shi na elongitho londjila yiilonga.",
@@ -294,7 +354,11 @@
   "security.state.refused": "kaku na ompito",
   "security.state.failed": "inashi enda nawa",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Omauyelele {open} ga pamba moshigandhi {n}. Oyo onkalo yongashingeyi, onkee ethimbo kali na ko nasha.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Omauyelele {open} ga pamba miigandhi {n}. Oyo onkalo yongashingeyi, onkee ethimbo kali na ko nasha."
   },
   "security.withheld": "Oseva ndjika inayi hinga otokeni yayo komaetseyitho gaDependabot, gokukonakona ikoodi nogokukonakona iinima yi holekwa, oshoka kehe omutalelipo ota ke ga mona; ponkatu yaashono kehe omwaalu otagu ku kwatakanithile naGitHub. Oshitopolwa shopaumwene otashi vulu okutula {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ya hulithwa omaindilo mowili nguka, onkee kapu na oondjila dhiitayi dha vula okuthanekwa. Ekwatathano lyoofork pombanda olya gwana. Gwedha otokeni mopanela yoshihogololi, nenge dhima oondjila dhiitayi mopanela yomuthaleko opo obajeta yi longithwe owala mekwatathano.",
   "fork.refusedOther": "GitHub ya yamukula {status} kondjokonona yoocommit, onkee kapu na oondjila dhiitayi dha vula okuthanekwa. Ekwatathano lyoofork pombanda olya gwana.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Oshindhindhiliko {placed} mu {n} sha tulwa.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Iindhindhiliko {placed} mu {n} ya tulwa."
   },
   "fork.tagsOrphaned": "Oshindhindhiliko kashi na esiku, onkee kehe shimwe sha thigala nosha kala sha pumbwa eindilo, na shoka sha thigala mowili nguka kashi longithwa ko.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Egulula oshigandhi opo u thaneke oondjila dhoocommit nomahanganitho gasho; oshikondo shethimbo ohashi ka kala owala kondjokonona ndjoka.",
   "forks.reading": "Tapu leshwa {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Ofork {n} ya ukilila ya {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Oofork {n} dha ukilila dha {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} yomudho oya forkwa we; yi egulula opo u ye pevi we.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} yomudho odha forkwa we; egulula yimwe opo u ye pevi we."
   },
   "forks.leaves": "kapu na nando yimwe yomudho ya forkwa we, onkee ndika oekwatathano alihe.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Unganeka okuza pevi",
   "matrix.sortDesc": "Unganeka okuza pombanda",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Tandavalitha mekolomona {n} lyi hi adhika olundji",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Tandavalitha momakolomona {n} ngoka hagi adhika olundji"
   },
   "matrix.unfoldAll": "Tandavalitha ayihe {n} ({rare} ihaya adhika olundji)",
@@ -367,24 +447,44 @@
   "matrix.constant": "kali lunduluka",
   "matrix.constantTitle": "Onkandangala kehe oyi na ongushu yimwe mpaka",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "omusholondo {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "omisholondo {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "omusholondo {n} mu {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "omisholondo {n} mu {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "ekolomona {n} mu {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "omakolomona {n} mu {all}."
   },
   "matrix.noteHelp": "Thiminika komutse opo u unganeke, shift-thiminika opo u unganeke pa ga vulithe gumwe; gu hunganitha opo u gu tembudhe, hunganitha ongamba yago opo u gu nenepeke; thiminika kongushu opo u yi leshe ayihe, thiminika konkandangala opo u kwatelele okakaata kayo.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Tandavalitha {id} moshipatululi shasho {n} hashi adhika olundji",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Tandavalitha {id} miipatululi yasho {n} hayi adhika olundji"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Omusholondo {filled} mu {n} ogu na ongushu",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Omisholondo {filled} mu {n} odhi na ongushu"
   },
   "matrix.columnMenu": "Okalandu kekolomona",
@@ -427,15 +527,27 @@
   "resources.title": "Iiyemo",
   "resources.toggleTitle": "Uudhimbulukwe, oshikaleko nooPID ohayi gwedhwa kumwe momayakulo agehe, CPU oyo onene ya vula. Thiminika opo u yi topole keyakulo kehe.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "eyakulo {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "omayakulo {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Omukalo {n} gwoonkandangala {roles}. Ekangitho ohali valulwa owala mpoka omukalo tagu li pitike, onkee omusholondo otagu ulike shoka omukalo ngoka tagu tula miilonga.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Omikalo {n} dhoonkandangala {roles}. Ekangitho ohali valulwa owala mpoka omukalo tagu li pitike, onkee omusholondo otagu ulike shoka omukalo ngoka tagu tula miilonga."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Ekangitho {n} mokati koonkandangala {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Omakangitho {n} mokati koonkandangala {roles}."
   },
   "bond.title": "Omatriki gomakangitho",
@@ -465,11 +577,19 @@
   "tests.code.run": "elongitho",
   "tests.code.reading": "Tapu leshwa omakeshelo…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Ofayila {n} yi na iipotha {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Iifayila {n} yi na iipotha {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Elongitho {run} olya hokolola {n} mwaayo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Elongitho {run} olya hokolola {n} mwaayo."
   },
   "tests.code.noCases": "Kapwa monika oshipotha nando oshimwe mofayila ndjika.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "otashi vulika momukalo nguka",
   "tests.note.noSort": "Kaku na INFINITO_DISCOVERY_SORT: tula mo default.env yo-checkout ya core (INFINITO_ENV_FILE) opo u unganeke pamulandu gwokutula miilonga.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Omulandu gwaCI gwa zi mpaka momusholondo {n} gwa monika, pa INFINITO_DISCOVERY_SORT. Uuna ya faathana, edhina lyonkandangala olyo tali tokola: oshipatululi shahugunina shompango ndjoka ononce ndjoka core hayi hogolola pelongitho kehe, na kapu na sha tashi vulu oku yi galula po.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Omulandu gwaCI gwa zi mpaka momisholondo {n} dha monika, pa INFINITO_DISCOVERY_SORT. Uuna ya faathana, edhina lyonkandangala olyo tali tokola: oshipatululi shahugunina shompango ndjoka ononce ndjoka core hayi hogolola pelongitho kehe, na kapu na sha tashi vulu oku yi galula po."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Tapu ulikwa omusholondo {n} gwu na omweelo {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Tapu ulikwa omisholondo {n} dhi na omweelo {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Elongitho {n} lyaCLI moonkandangala {roles}. Omusholondo gumwe olyo elongitho limwe lyo files/test/test.sh yonkandangala konima sho omukalo ngoka gwa tulwa miilonga. Omakeshelo gaCLI ihaga holola oombendela dho <NAME>_SERVICE_ENABLED, onkee kapu na eyakulo hali ga dhimi; ekolomona lyenv otali ulike shoka onkandangala hayi holola.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Omalongitho {n} gaCLI moonkandangala {roles}. Omusholondo gumwe olyo elongitho limwe lyo files/test/test.sh yonkandangala konima sho omukalo ngoka gwa tulwa miilonga. Omakeshelo gaCLI ihaga holola oombendela dho <NAME>_SERVICE_ENABLED, onkee kapu na eyakulo hali ga dhimi; ekolomona lyenv otali ulike shoka onkandangala hayi holola."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Elongitho {n} lyekeshelo moonkandangala {roles}. {runs} otaga longwa. {never} ihaga longwa nando molwaashoka omweelo ogwa patwa momukalo kehe, {skipped} ohaga pitililwa owala momukalo gwawo yene. {always} kaga shilipalekwa nando molwaashoka kapu na omukalo hagu tokola omweelo gwawo, {unknown} oga patululwa owala momukalo gwawo yene. Omusholondo gumwe olyo ekeshelo limwe momukalo gumwe.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Omalongitho {n} gomakeshelo moonkandangala {roles}. {runs} otaga longwa. {never} ihaga longwa nando molwaashoka omweelo ogwa patwa momukalo kehe, {skipped} ohaga pitililwa owala momukalo gwawo yene. {always} kaga shilipalekwa nando molwaashoka kapu na omukalo hagu tokola omweelo gwawo, {unknown} oga patululwa owala momukalo gwawo yene. Omusholondo gumwe olyo ekeshelo limwe momukalo gumwe."
   },
   "tests.card.skip": "Omiyelo dhokupitilila",
@@ -518,7 +654,11 @@
   "tests.run.none": "kapu elongitho",
   "tests.run.failed": "Omalongitho inaga vula okuleshwa: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Omusholondo {ran} mu {n} ogwa longwa melongitho #{number}; ikwawo oya ningwa yi na uuyelele uushona.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Omisholondo {ran} mu {n} odha longwa melongitho #{number}; dhilwe odha ningwa dhi na uuyelele uushona."
   },
   "tests.run.absent": "kali li melongitho ndika",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Egulula mothebo ompe",
   "filter.all": "ayihe",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "omulandu gwa run_after: onkandangala {n}, omakwatathano {edges} gomulandu",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "omulandu gwa run_after: oonkandangala {n}, omakwatathano {edges} gomulandu"
   },
   "views.missing": "{files} kayi po pesiku lya hogololwa. Eulikilo ndika otali lesha mo, onkee otali ulike ekopi lyiilonga pehala lyonkalo ndjoka.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Omakeshelo · {view}",
   "range.all": "ayihe",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ ofaela {n} kayi po",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ oofaela {n} kadhi po"
   },
   "range.missingTitle": "{date} olya tetekela omukalo gwopaife: {files} kayi po mpoka. Omaulikilo ngoka taga lesha mo oga dhimwa po, molwaashoka ando otaga ulike ekopi lyiilonga kohi yesiku ekulu."

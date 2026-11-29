@@ -28,7 +28,11 @@
   "csp.reading": "ХӀора ролан meta/csp.yml деша до…",
   "csp.progress": "CSP: {total} роль юкъара {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Стандартан политикана {n} къастор, {roles} роло хьахийна.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Стандартан политикана {n} къастор, {roles} роло хьахийна."
   },
   "todos.column.kind": "Билгало",
@@ -43,7 +47,11 @@
   "todos.failed": "Куьзго жоп ца делла: {message}",
   "todos.capped": "Царах хьалхарнаш бен ца хьедина.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} файлехь {n} схьаделла хӀума.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} файлехь {n} схьаделла хӀума."
   },
   "updates.column.state": "Хьал",
@@ -61,7 +69,11 @@
   "updates.failed": "Куьзго жоп ца делла: {message}",
   "updates.asked": "{date} хаьттина.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} чӀагӀйинчу образах {n}-н шен кепара керла тег ю.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} чӀагӀйинчу образах {n}-н шен кепара керла тег ю."
   },
   "panel.filter": "Фильтр",
@@ -147,7 +159,11 @@
   "status.scanning": "Рольш толлуш ...",
   "status.scanningAt": "{date} терахьехь рольш толлуш ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} рольан мета чуйоккхуш ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} рольан мета чуйоккхуш ..."
   },
   "status.loadingProgress": "Мета чуйоккхуш {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Меттигера зеркало дац, цундела коммиташ схьадеша хӀумма а дац.",
   "commits.noSource": "Хьост харжина дац. Лахахь долчу хьостийн менюхь га харжа.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} референсехь {commits} коммит.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} референсашкахь {commits} коммит."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} референсехь {commits} коммит, {rows} могӀанах вовшахтоьхна, референсийн истори цхьаьна йолу дела.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} референсашкахь {commits} коммит, {rows} могӀанах вовшахтоьхна, референсийн истори цхьаьна йолу дела."
   },
   "commits.column.date": "Терахь",
@@ -185,18 +209,30 @@
   "feed.noSource": "Хьост харжина дац. Лахахь долчу хьостийн менюхь репозиторий харжа.",
   "feed.noMirror": "Меттигера зеркало дац, цундела деша хьостийн могӀам бац.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "ХӀокху корехь {total} чуьра {inside}, {n} репозиторехь.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "ХӀокху корехь {total} чуьра {inside}, {n} репозиторешкахь."
   },
   "feed.failed": "GitHub-о {status} жоп делла.",
   "feed.anError": "гӀалатца",
   "loader.loading": "Чуйолуш …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "РогӀера карлайаккхар {n} секунд даьлча",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "РогӀера карлайаккхар {n} секунд даьлча"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub-ан квота ларйан тӀаьххьара карлайаккхар тӀехдаьлла; рогӀера хьажар {n} секунд даьлча",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub-ан квота ларйан тӀаьххьара карлайаккхар тӀехдаьлла; рогӀера хьажар {n} секунд даьлча"
   },
   "loader.menu.hint": "юха чуяккхаран параметраш — аьтту кнопкица таӀаде",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Массо кхочушдар, хӀинца",
   "loader.menu.interval": "Автоматически юха хатта",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "хӀор {n} секундехь",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "хӀор {n} секундехь"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "хӀор {n} минотехь",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "хӀор {n} минотехь"
   },
   "loader.menu.off": "цкъа а",
@@ -218,7 +262,11 @@
   "loader.menu.page": "АгӀо юха чуяккха",
   "loader.overview.title": "Чуйолуш",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} кхочушйеш ю",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} кхочушйеш ю"
   },
   "loader.overview.none": "ХӀинца а цхьа а хӀума чуйоьллина дац.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Га",
   "feed.filter.clear": "Фильтраш цӀанбан",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Фильтрашна тӀаьхьа {n} дисина.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Фильтрашна тӀаьхьа {n} дисина."
   },
   "security.source.advisories": "Хьехамаш",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "дӀахьедар",
   "warnings.level.notice": "билгалдаккхар",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} кхочушдарехь: {failure} гӀалат, {warning} дӀахьедар, {notice} билгалдаккхар.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} кхочушдарехь: {failure} гӀалат, {warning} дӀахьедар, {notice} билгалдаккхар."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} балхах {done} дешна.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} балхах {done} дешна."
   },
   "warnings.noRun": "Хаьржинчу гӀаннех цхьаннахь а воркфлоун кхочушдар дац.",
@@ -294,7 +354,11 @@
   "security.state.refused": "тӀекхача йиш яц",
   "security.state.failed": "ца делира",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} репозиторехь {open} схьаелла карор. Уьш карара хьал ду, цундела хенан кор царна ца лелало.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} репозиторешкахь {open} схьаелла карор. Уьш карара хьал ду, цундела хенан кор царна ца лелало."
   },
   "security.withheld": "ХӀокху серверо шен токен Dependabot, кодан таллам а, къайленийн таллам а хаамашна ца лун, хӀунда аьлча уьш массо а веанчо гур бара; цуьнан метта хӀора терахь GitHub-е дӀахьажош ду. Шен инстанцино {flag} хӀотто мега.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "ХӀокху сахьтехь GitHub-ан дехарш чекхдевлла, цундела гаьнийн сизаш хьакха ца хилира. Лакхахь йолу форкийн сеть дуьззина ю. Фильтран панелехь токен тӀетоха, я бюджет сетана бен ца харжа дизайнан панелехь гаьнийн сизаш дӀаяйа.",
   "fork.refusedOther": "Коммитийн историна GitHub-о {status} жоп делла, цундела гаьнийн сизаш хьакха ца хилира. Лакхахь йолу форкийн сеть дуьззина ю.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} тегах {placed} дӀахӀоттийна.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} тегах {placed} дӀахӀоттийна."
   },
   "fork.tagsOrphaned": "Тегехь терахь ца хуьлу, цундела дисинчех хӀора цхьанна дехар оьшур дара, сахьтан дисина квота цунна ца харжа.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Цуьнан коммитийн некъаш а, вовшахтохарш а хьакха репозиторий схьаелла; тӀаккха ось оцу историна тӀе готло.",
   "forks.reading": "{repo} доьшуш …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} репозиторин {n} нийса форк.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} репозиторин {n} нийса форк."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Царах {n} юха форк йина; кӀорге ваха иза схьаелла.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Царах {n} юха форк йина; кӀорге ваха цхьаъ схьаелла."
   },
   "forks.leaves": "царах цхьа а юха форк йина яц, цундела хӀара дерриг сеть ю.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Хьалаойуш дӀанисде",
   "matrix.sortDesc": "Охьайоссуш дӀанисде",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} юкъара богӀаме схьаделла",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} юкъара богӀаме схьаделла"
   },
   "matrix.unfoldAll": "Дерриг {n} схьаделла ({rare} кӀезиг нисло)",
@@ -367,24 +447,44 @@
   "matrix.constant": "хийцалуш доцу",
   "matrix.constantTitle": "Кхузахь хӀора рольехь цхьа мах бу",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} могӀа",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} могӀа"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} могӀанах {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} могӀанах {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} богӀамах {n}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} богӀамах {n}."
   },
   "matrix.noteHelp": "ДӀанисдан коьрта тӀе тӀетаӀа, цхьаьнал сов дӀанисдан shift-тӀетаӀа; меттах баккха иза оза, шуьйра ба цуьнан йист оза; дерриг деша мах тӀе тӀетаӀа, цуьнан карточка тӀечӀагӀъян роль тӀе тӀетаӀа.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} цуьнан {n} юкъара догӀане схьаделла",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} цуьнан {n} юкъара догӀане схьаделла"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} могӀанах {filled} могӀанехь мах бу",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} могӀанах {filled} могӀанехь мах бу"
   },
   "matrix.columnMenu": "БогӀаман меню",
@@ -427,15 +527,27 @@
   "resources.title": "Ресурсаш",
   "resources.toggleTitle": "mem, storage а, pids а сервисашкахула вовшахтуху, cpu уггар лакхара мах бу. ХӀора сервисана дӀасадекъа тӀетаӀа.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} сервис",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} сервис"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} рольан {n} вариант. ЗӀе вариантО иза латийначохь бен ца лору, цундела могӀано и вариант дӀахӀоттош дерг гойту.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} рольан {n} вариант. ЗӀе вариантО иза латийначохь бен ца лору, цундела могӀано и вариант дӀахӀоттош дерг гойту."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} рольехь {n} зӀе.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} рольехь {n} зӀе."
   },
   "bond.title": "ЗӀенийн матрица",
@@ -451,7 +563,7 @@
   "tests.kind.unit": "Юнит",
   "tests.kind.integration": "Интеграци",
   "tests.kind.external": "Арахьара",
-  "tests.kind.lint": "Линт",
+  "tests.kind.lint": "Lint",
   "tests.kind.performance": "Чехкалла",
   "tests.kind.regression": "Регресси",
   "tests.language.python": "Python",
@@ -465,11 +577,19 @@
   "tests.code.run": "кхочушдар",
   "tests.code.reading": "Тоба йоьшуш ю…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} файлехь {cases} кейс.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} файлехь {cases} кейс."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Кхочушдаро {run} царах {n} хьокъехь хаам бина.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Кхочушдаро {run} царах {n} хьокъехь хаам бина."
   },
   "tests.code.noCases": "ХӀокху файлехь цхьа а кейс ца карийна.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "хӀокху вариантехь хила тарло",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT дац: дӀахӀотторан рогӀаллица дӀанисдан core-н копин default.env (INFINITO_ENV_FILE) тӀеозаде.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI рогӀалла кхузахь схьакарийначу {n} могӀанах INFINITO_DISCOVERY_SORT-ца схьаяьккхина. Цхьабосса болчу меттехь рольан цӀе лору: оцу спецификацин тӀаьххьара догӀа nonce ду, core-о хӀора кхочушдарехь схьаоьцуш, цундела цхьана а хӀумано иза юха кхолла ца мега.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI рогӀалла кхузахь схьакарийначу {n} могӀанах INFINITO_DISCOVERY_SORT-ца схьаяьккхина. Цхьабосса болчу меттехь рольан цӀе лору: оцу спецификацин тӀаьххьара догӀа nonce ду, core-о хӀора кхочушдарехь схьаоьцуш, цундела цхьана а хӀумано иза юха кхолла ца мега."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} ков долу {n} могӀа гойтуш.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} ков долу {n} могӀа гойтуш."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} рольехь {n} CLI кхочушдар. Цхьа могӀа: и вариант дӀахӀоттийначул тӀаьхьа рольан files/test/test.sh цкъа кхочушдар. CLI тесташа <NAME>_SERVICE_ENABLED байракхаш ца кхайкхайо, цундела цхьана а сервисо уьш дӀа ца яйо; env богӀамехь роло кхайкхийнарг гайтина.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} рольехь {n} CLI кхочушдар. Цхьа могӀа: и вариант дӀахӀоттийначул тӀаьхьа рольан files/test/test.sh цкъа кхочушдар. CLI тесташа <NAME>_SERVICE_ENABLED байракхаш ца кхайкхайо, цундела цхьана а сервисо уьш дӀа ца яйо; env богӀамехь роло кхайкхийнарг гайтина."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} рольехь {n} тест кхочушдар. {runs} кхочуш до. {never} цкъа а кхочуш ца до, хӀора вариантехь ков дӀаяйина дела, {skipped} шайн вариантехь бен тӀехдовлу. {always} цкъа а тешаме дац, цхьана а вариантО церан ков ца къастадо дела, {unknown} шайн вариантехь бен схьадиллина дац. Цхьа могӀа цхьана вариантехь цхьа тест ю.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} рольехь {n} тест кхочушдар. {runs} кхочуш до. {never} цкъа а кхочуш ца до, хӀора вариантехь ков дӀаяйина дела, {skipped} шайн вариантехь бен тӀехдовлу. {always} цкъа а тешаме дац, цхьана а вариантО церан ков ца къастадо дела, {unknown} шайн вариантехь бен схьадиллина дац. Цхьа могӀа цхьана вариантехь цхьа тест ю."
   },
   "tests.card.skip": "ТӀехдаларан кевнаш",
@@ -518,7 +654,11 @@
   "tests.run.none": "кхочушдар дац",
   "tests.run.failed": "Кхочушдарш деша ца делира: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{n} могӀанах {ran} кхочушдарехь #{number} кхочуш дина; кхиерш бодане бина.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{n} могӀанах {ran} кхочушдарехь #{number} кхочуш дина; кхиерш бодане бина."
   },
   "tests.run.absent": "хӀокху кхочушдарехь дац",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Керлачу вкладкехь схьаелла",
   "filter.all": "дерриг",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after некъ: {n} роль, {edges} рогӀаллин зӀе",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after некъ: {n} роль, {edges} рогӀаллин зӀе"
   },
   "views.missing": "Харжинчу терахьехь {files} дац. ХӀара хьажар цунах доьшу, цундела оцу хьолана метта болхбеш йолу копи гойтур яра.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Тесташ · {view}",
   "range.all": "дерриг",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} файл яц",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} файл яц"
   },
   "range.missingTitle": "{date} карарчу схемел хьалхара ду: цигахь {files} дац. Цунах доьшу хьажарш сира дина, кхечу кепара уьш шира терахьан кӀелахь болхбеш йолу копи гойтур яра."

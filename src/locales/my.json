@@ -28,6 +28,11 @@
   "csp.reading": "အခန်းကဏ္ဍတိုင်း၏ meta/csp.yml ကို ဖတ်နေသည်…",
   "csp.progress": "CSP: အခန်းကဏ္ဍ {total} အနက် {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "မူရင်းမူဝါဒအတွက် ခြွင်းချက် {n} ခု၊ အခန်းကဏ္ဍ {roles} ခုက ကြေညာထားသည်။"
   },
   "todos.column.kind": "အမှတ်အသား",
@@ -42,6 +47,11 @@
   "todos.failed": "မှန်က မဖြေကြားပါ: {message}",
   "todos.capped": "ပထမဆုံးများကိုသာ ဖော်ပြထားသည်။",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "ဖိုင် {files} ခုတွင် ပွင့်နေသော အချက် {n} ခု။"
   },
   "updates.column.state": "အခြေအနေ",
@@ -59,6 +69,11 @@
   "updates.failed": "မှန်က မဖြေကြားပါ: {message}",
   "updates.asked": "{date} တွင် မေးခဲ့သည်။",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "ချိတ်ထားသော ပုံ {total} ခုအနက် {n} ခုတွင် ပုံစံတူ tag အသစ်ရှိသည်။"
   },
   "panel.filter": "စစ်ထုတ်ရန်",
@@ -144,6 +159,11 @@
   "status.scanning": "အခန်းကဏ္ဍများ စစ်ဆေးနေသည် ...",
   "status.scanningAt": "{date} တွင် အခန်းကဏ္ဍများ စစ်ဆေးနေသည် ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "အခန်းကဏ္ဍ {n} ခု၏ မက်တာကို ဖွင့်နေသည် ..."
   },
   "status.loadingProgress": "မက်တာ ဖွင့်နေသည် {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "ဒေသတွင်း မှန်ကူး မရှိသဖြင့် ကွန်မစ်များကို ဖတ်စရာ မရှိပါ။",
   "commits.noSource": "ရင်းမြစ် မရွေးထားပါ။ အောက်ရှိ ရင်းမြစ်မီနူးတွင် ဘရန့်ချ်တစ်ခု ရွေးပါ။",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "ရက်ဖ် {n} ခုတွင် ကွန်မစ် {commits} ခု။"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "ရက်ဖ် {n} ခုတွင် ကွန်မစ် {commits} ခု၊ ရက်ဖ်များသည် မှတ်တမ်းကို မျှဝေသဖြင့် အတန်း {rows} ခုမှ ပေါင်းထားသည်။"
   },
   "commits.column.date": "ရက်စွဲ",
@@ -179,15 +209,30 @@
   "feed.noSource": "ရင်းမြစ် မရွေးထားပါ။ အောက်ရှိ ရင်းမြစ်မီနူးတွင် သိုလှောင်ရာတစ်ခု ရွေးပါ။",
   "feed.noMirror": "ဒေသတွင်း မှန်ကူး မရှိသဖြင့် ဖတ်စရာ ရင်းမြစ်စာရင်း မရှိပါ။",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "ဤကာလအတွင်း {total} ခုအနက် {inside} ခု၊ သိုလှောင်ရာ {n} ခုတွင်။"
   },
   "feed.failed": "GitHub က {status} ဖြင့် ပြန်ဖြေသည်။",
   "feed.anError": "အမှားတစ်ခုဖြင့်",
   "loader.loading": "ဖွင့်နေသည် …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "နောက်တစ်ကြိမ် ပြန်လည်ဆန်းသစ်ခြင်း {n} စက္ကန့်အတွင်း"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub ခွဲတမ်းကို ချွေတာရန် နောက်ဆုံး ပြန်လည်ဆန်းသစ်ခြင်းကို ကျော်ခဲ့သည်၊ နောက်တစ်ကြိမ် ကြိုးစားမှု {n} စက္ကန့်အတွင်း"
   },
   "loader.menu.hint": "ပြန်ဖွင့်ရန် ရွေးချယ်စရာများအတွက် ညာကလစ်နှိပ်ပါ",
@@ -196,9 +241,19 @@
   "loader.menu.all": "လည်ပတ်မှုအားလုံး၊ ယခု",
   "loader.menu.interval": "အလိုအလျောက် ပြန်မေးရန်",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} စက္ကန့်တိုင်း"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} မိနစ်တိုင်း"
   },
   "loader.menu.off": "ဘယ်တော့မှ",
@@ -207,6 +262,11 @@
   "loader.menu.page": "စာမျက်နှာကို ပြန်ဖွင့်ရန်",
   "loader.overview.title": "ဖွင့်နေသည်",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ခု လည်ပတ်နေဆဲ"
   },
   "loader.overview.none": "မည်သည့်အရာမျှ မဖွင့်ရသေးပါ။",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "ဘရန့်ချ်",
   "feed.filter.clear": "စစ်ထုတ်မှုများ ရှင်းရန်",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "စစ်ထုတ်ပြီးနောက် {n} ခု ကျန်သည်။"
   },
   "security.source.advisories": "အကြံပြုချက်များ",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "သတိပေးချက်",
   "warnings.level.notice": "မှတ်ချက်",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "လည်ပတ်မှု {n} ခုတွင်: အမှား {failure} ခု၊ သတိပေးချက် {warning} ခု၊ မှတ်ချက် {notice} ခု။"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: အလုပ် {n} ခုအနက် {done} ခုကို ဖတ်ပြီးပါပြီ။"
   },
   "warnings.noRun": "အမှန်ခြစ်ထားသော ဘရန့်ချ်များတွင် လုပ်ငန်းစဉ် လည်ပတ်မှု မရှိပါ။",
@@ -279,6 +354,11 @@
   "security.state.refused": "ဝင်ခွင့်မရှိ",
   "security.state.failed": "မအောင်မြင်",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "သိုလှောင်ရာ {n} ခုတွင် ဖွင့်ထားဆဲ တွေ့ရှိချက် {open} ခု။ ၎င်းတို့သည် လက်ရှိအခြေအနေဖြစ်သဖြင့် အချိန်ကာလ မသက်ဆိုင်ပါ။"
   },
   "security.withheld": "ဧည့်သည်တိုင်း မြင်နိုင်မည်ဖြစ်သဖြင့် ဤဆာဗာသည် Dependabot၊ ကုဒ် စကင်ဖတ်ခြင်းနှင့် လျှို့ဝှက်ချက် စကင်ဖတ်ခြင်း အချက်ပေးချက်များအတွက် ၎င်း၏တိုကင်ကို မငှားပါ။ ယင်းအစား အရေအတွက်တိုင်းသည် GitHub သို့ လင့်ခ်ချိတ်ထားသည်။ ကိုယ်ပိုင်စနစ်တစ်ခုသည် {flag} ကို သတ်မှတ်နိုင်သည်။",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "ဤနာရီအတွက် GitHub တောင်းဆိုမှု ကုန်သွားသဖြင့် ဘရန့်ချ်မျဉ်းများ မဆွဲနိုင်ပါ။ အပေါ်ရှိ ဖော့ခ်ကွန်ရက်မှာ ပြည့်စုံသည်။ စစ်ထုတ်ရန် အကန့်တွင် တိုကင်ထည့်ပါ၊ သို့မဟုတ် ဘတ်ဂျက်ကို ကွန်ရက်အတွက်သာ သုံးရန် ဒီဇိုင်းအကန့်တွင် ဘရန့်ချ်မျဉ်းများကို ပိတ်ပါ။",
   "fork.refusedOther": "ကွန်မစ်မှတ်တမ်းများအတွက် GitHub က {status} ဖြင့် ဖြေသဖြင့် ဘရန့်ချ်မျဉ်းများ မဆွဲနိုင်ပါ။ အပေါ်ရှိ ဖော့ခ်ကွန်ရက်မှာ ပြည့်စုံသည်။",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "တက်ဂ် {n} ခုအနက် {placed} ခု နေရာချပြီး။"
   },
   "fork.tagsOrphaned": "တက်ဂ်တွင် ရက်စွဲ မပါသဖြင့် ကျန်တစ်ခုစီသည် တောင်းဆိုမှုတစ်ခုစီ ကုန်ကျမည်ဖြစ်ပြီး ဤနာရီ၏ ကျန်ရှိ ခွဲတမ်းကို ၎င်းအတွက် မသုံးပါ။",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}။ ကွန်မစ်လမ်းကြောင်းများနှင့် ပေါင်းစည်းမှုများ ဆွဲရန် သိုလှောင်ရာတစ်ခု ဖွင့်ပါ၊ ထို့နောက် ဝင်ရိုးသည် ထိုမှတ်တမ်းသို့ ကျဉ်းသွားမည်။",
   "forks.reading": "{repo} ကို ဖတ်နေသည် …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} ၏ တိုက်ရိုက် ဖော့ခ် {n} ခု။"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "၎င်းတို့အနက် {n} ခုကို ထပ်မံ ဖော့ခ်လုပ်ထားသည်၊ ပိုနက်နက် သွားရန် တစ်ခုကို ဖွင့်ပါ။"
   },
   "forks.leaves": "၎င်းတို့ထဲမှ တစ်ခုမှ ထပ်မံ ဖော့ခ်မလုပ်ထားသဖြင့် ဤသည်မှာ ကွန်ရက်တစ်ခုလုံး ဖြစ်သည်။",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "ငယ်စဉ်ကြီးလိုက် စီရန်",
   "matrix.sortDesc": "ကြီးစဉ်ငယ်လိုက် စီရန်",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "အဖြစ်များသော ကော်လံ {n} ခုအဖြစ် ဖြန့်ရန်"
   },
   "matrix.unfoldAll": "{n} ခုလုံး ဖြန့်ရန် (ရှားပါး {rare} ခု)",
@@ -347,19 +447,44 @@
   "matrix.constant": "ကိန်းသေ",
   "matrix.constantTitle": "ဤနေရာတွင် အခန်းကဏ္ဍတိုင်း တန်ဖိုးတူသည်",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "အတန်း {n} ခု"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "အတန်း {total} ခုအနက် {n} ခု"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "ကော်လံ {all} ခုအနက် {n} ခု။"
   },
   "matrix.noteHelp": "စီရန် ခေါင်းစီးကို နှိပ်ပါ၊ တစ်ခုထက်ပို၍ စီရန် shift နှိပ်ပြီး ကလစ်ပါ၊ ရွှေ့ရန် ဆွဲပါ၊ ချဲ့ရန် ၎င်း၏ အစွန်းကို ဆွဲပါ၊ အပြည့်ဖတ်ရန် တန်ဖိုးကို နှိပ်ပါ၊ ကတ်ကို ပင်ထိုးရန် အခန်းကဏ္ဍကို နှိပ်ပါ။",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ကို ၎င်း၏ အဖြစ်များသော သော့ {n} ခုအဖြစ် ဖြန့်ရန်"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "အတန်း {n} ခုအနက် {filled} ခုတွင် တန်ဖိုး ရှိသည်"
   },
   "matrix.columnMenu": "ကော်လံ မီနူး",
@@ -402,12 +527,27 @@
   "resources.title": "အရင်းအမြစ်များ",
   "resources.toggleTitle": "မှတ်ဉာဏ်၊ သိုလှောင်မှုနှင့် PID များကို ဝန်ဆောင်မှုများအလိုက် ပေါင်းပြီး CPU မှာ အမြင့်ဆုံးတန်ဖိုး ဖြစ်သည်။ ဝန်ဆောင်မှုတစ်ခုစီအလိုက် ခွဲကြည့်ရန် နှိပ်ပါ။",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "ဝန်ဆောင်မှု {n} ခု"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "အခန်းကဏ္ဍ {roles} ခု၏ မူကွဲ {n} ခု။ မူကွဲက ခွင့်ပြုသည့်နေရာတွင်သာ ချိတ်ဆက်မှုကို ရေတွက်သဖြင့် အတန်းတစ်ခုသည် ထိုမူကွဲ ဖြန့်ချိသည့်အရာကို ပြသည်။"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "အခန်းကဏ္ဍ {roles} ခုတွင် ချိတ်ဆက်မှု {n} ခု။"
   },
   "bond.title": "ချိတ်ဆက်မှု မက်ထရစ်",
@@ -437,9 +577,19 @@
   "tests.code.run": "လည်ပတ်မှု",
   "tests.code.reading": "စမ်းသပ်မှုစုံကို ဖတ်နေသည်…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "ဖိုင် {n} ခု၊ ကိစ္စ {cases} ခု။"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "လည်ပတ်မှု {run} သည် ၎င်းတို့အနက် {n} ခုကို အစီရင်ခံခဲ့သည်။"
   },
   "tests.code.noCases": "ဤဖိုင်တွင် ကိစ္စ မတွေ့ပါ။",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "ဤမူကွဲတွင် ဖြစ်နိုင်",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT မရှိပါ: ဖြန့်ချိမှု အစီအစဉ်အတိုင်း စီရန် core checkout ၏ default.env (INFINITO_ENV_FILE) ကို mount လုပ်ပါ။",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "INFINITO_DISCOVERY_SORT အရ ရှာဖွေတွေ့ရှိသော အတန်း {n} ခုမှ ဤနေရာတွင် ထုတ်ယူထားသော CI အစီအစဉ်။ တူညီပါက အခန်းကဏ္ဍအမည်ဖြင့် ဆုံးဖြတ်သည်: ထို spec ၏ နောက်ဆုံးသော့မှာ core က လည်ပတ်မှုတိုင်း ဆွဲထုတ်သော nonce ဖြစ်ပြီး မည်သည့်အရာကမျှ ပြန်မထုတ်နိုင်ပါ။"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} ဂိတ်ရှိ အတန်း {n} ခုကို ပြနေသည်။"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "အခန်းကဏ္ဍ {roles} ခုတွင် CLI လည်ပတ်မှု {n} ခု။ အတန်းတစ်ခုသည် ထိုမူကွဲ ဖြန့်ချိပြီးနောက် အခန်းကဏ္ဍ၏ files/test/test.sh ကို တစ်ကြိမ် လည်ပတ်ခြင်း ဖြစ်သည်။ CLI စမ်းသပ်မှုများသည် <NAME>_SERVICE_ENABLED အလံများ မကြေညာသဖြင့် မည်သည့်ဝန်ဆောင်မှုကမျှ ၎င်းတို့ကို မပိတ်ပါ၊ env ကော်လံက အခန်းကဏ္ဍ ကြေညာသည့်အရာများကို ပြသည်။"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "အခန်းကဏ္ဍ {roles} ခုတွင် စမ်းသပ်မှု လည်ပတ်မှု {n} ခု။ လည်ပတ်သည်: {runs}။ မူကွဲတိုင်းတွင် ဂိတ်ပိတ်ထားသဖြင့် ဘယ်တော့မှ မလည်ပတ်: {never}၊ ကိုယ်ပိုင်မူကွဲတွင်သာ ကျော်သည်: {skipped}။ မည်သည့်မူကွဲကမျှ ဂိတ်ကို မဆုံးဖြတ်သဖြင့် ဘယ်တော့မှ မသေချာ: {always}၊ ကိုယ်ပိုင်မူကွဲတွင်သာ ဖွင့်ထားသည်: {unknown}။ အတန်းတစ်ခုသည် မူကွဲတစ်ခုရှိ စမ်းသပ်မှုတစ်ခု ဖြစ်သည်။"
   },
   "tests.card.skip": "ကျော်ဂိတ်များ",
@@ -484,6 +654,11 @@
   "tests.run.none": "လည်ပတ်မှု မရှိပါ",
   "tests.run.failed": "လည်ပတ်မှုများကို မဖတ်နိုင်ပါ: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "လည်ပတ်မှု #{number} တွင် အတန်း {n} ခုအနက် {ran} ခု လည်ပတ်ခဲ့သည်၊ ကျန်အတန်းများကို မှိန်ထားသည်။"
   },
   "tests.run.absent": "ဤလည်ပတ်မှုတွင် မပါ",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "တဘ်အသစ်တွင် ဖွင့်ရန်",
   "filter.all": "အားလုံး",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after စီးဆင်းမှု: အခန်းကဏ္ဍ {n} ခု၊ အစီအစဉ် အစွန်း {edges} ခု"
   },
   "views.missing": "ရွေးထားသော ရက်စွဲတွင် {files} မရှိပါ။ ဤမြင်ကွင်းသည် ၎င်းမှ ဖတ်သဖြင့် ထိုအခြေအနေအစား လက်ရှိ အလုပ်မိတ္တူကို ပြမည်။",
@@ -527,6 +717,11 @@
   "view.testsWith": "စမ်းသပ်မှုများ · {view}",
   "range.all": "အားလုံး",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ ဖိုင် {n} ခု မရှိပါ"
   },
   "range.missingTitle": "{date} သည် လက်ရှိ schema မတိုင်မီ ဖြစ်သည်: ထိုနေရာတွင် {files} မရှိပါ။ ၎င်းမှ ဖတ်သော မြင်ကွင်းများကို မီးခိုးရောင် ပြထားသည်၊ မဟုတ်ပါက ရက်စွဲဟောင်းအောက်တွင် လက်ရှိ အလုပ်မိတ္တူကို ပြမည်ဖြစ်သောကြောင့်။"

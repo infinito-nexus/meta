@@ -28,7 +28,11 @@
   "csp.reading": "خواندن meta/csp.yml هر نقش…",
   "csp.progress": "CSP: {done} از {total} نقش",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} استثنا بر سیاست پیش‌فرض، اعلام‌شده توسط {roles} نقش.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} استثنا بر سیاست پیش‌فرض، اعلام‌شده توسط {roles} نقش."
   },
   "todos.column.kind": "نشانه",
@@ -43,7 +47,11 @@
   "todos.failed": "آینه پاسخ نداد: {message}",
   "todos.capped": "تنها نخستین آن‌ها فهرست شده‌اند.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} مورد باز در {files} پرونده.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} مورد باز در {files} پرونده."
   },
   "updates.column.state": "وضعیت",
@@ -61,7 +69,11 @@
   "updates.failed": "آینه پاسخ نداد: {message}",
   "updates.asked": "پرسیده‌شده در {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} از {total} ایمیج سنجاق‌شده تگ تازه‌تری با همان شکل دارند.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} از {total} ایمیج سنجاق‌شده تگ تازه‌تری با همان شکل دارند."
   },
   "panel.filter": "فیلتر",
@@ -147,7 +159,11 @@
   "status.scanning": "در حال پویش نقش‌ها ...",
   "status.scanningAt": "در حال پویش نقش‌ها در {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "در حال بارگذاری فراداده‌های {n} نقش ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "در حال بارگذاری فراداده‌های {n} نقش ..."
   },
   "status.loadingProgress": "در حال بارگذاری فراداده {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "آینهٔ محلی وجود ندارد، پس جایی برای خواندن کامیت‌ها نیست.",
   "commits.noSource": "هیچ منبعی علامت نخورده است. در منوی منابع پایین یک شاخه انتخاب کنید.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} کامیت در {n} ارجاع.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} کامیت در {n} ارجاع."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} کامیت در {n} ارجاع، ادغام‌شده از {rows} ردیف چون ارجاع‌ها تاریخچهٔ مشترک دارند.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} کامیت در {n} ارجاع، ادغام‌شده از {rows} ردیف چون ارجاع‌ها تاریخچهٔ مشترک دارند."
   },
   "commits.column.date": "تاریخ",
@@ -185,18 +209,30 @@
   "feed.noSource": "هیچ منبعی علامت نخورده است. در منوی منابع پایین یک مخزن انتخاب کنید.",
   "feed.noMirror": "آینهٔ محلی وجود ندارد، پس فهرست منبعی برای خواندن نیست.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} از {total} در این بازه، در {n} مخزن.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} از {total} در این بازه، در {n} مخزن."
   },
   "feed.failed": "GitHub پاسخ داد {status}.",
   "feed.anError": "با خطا",
   "loader.loading": "در حال بارگذاری …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "تازه‌سازی بعدی تا {n} ثانیه دیگر",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "تازه‌سازی بعدی تا {n} ثانیه دیگر"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "آخرین تازه‌سازی برای صرفه‌جویی در سهمیهٔ GitHub رد شد؛ تلاش بعدی تا {n} ثانیه دیگر",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "آخرین تازه‌سازی برای صرفه‌جویی در سهمیهٔ GitHub رد شد؛ تلاش بعدی تا {n} ثانیه دیگر"
   },
   "loader.menu.hint": "برای گزینه‌های بارگذاری دوباره راست‌کلیک کنید",
@@ -205,11 +241,19 @@
   "loader.menu.all": "همهٔ اجراها، همین حالا",
   "loader.menu.interval": "پرسش دوبارهٔ خودکار",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "هر {n} ثانیه",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "هر {n} ثانیه"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "هر {n} دقیقه",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "هر {n} دقیقه"
   },
   "loader.menu.off": "هرگز",
@@ -218,7 +262,11 @@
   "loader.menu.page": "بارگذاری دوبارهٔ صفحه",
   "loader.overview.title": "در حال بارگذاری",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} در حال اجرا",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} در حال اجرا"
   },
   "loader.overview.none": "هنوز چیزی بارگذاری نشده است.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "شاخه",
   "feed.filter.clear": "پاک کردن فیلترها",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "پس از فیلترها {n} مورد باقی می‌ماند.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "پس از فیلترها {n} مورد باقی می‌ماند."
   },
   "security.source.advisories": "توصیه‌های امنیتی",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "هشدار",
   "warnings.level.notice": "یادداشت",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "در {n} اجرا: {failure} خطا، {warning} هشدار، {notice} یادداشت.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "در {n} اجرا: {failure} خطا، {warning} هشدار، {notice} یادداشت."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} از {n} کار خوانده شد.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} از {n} کار خوانده شد."
   },
   "warnings.noRun": "هیچ‌یک از شاخه‌های تیک‌خورده اجرای گردش کار ندارد.",
@@ -294,7 +354,11 @@
   "security.state.refused": "بدون دسترسی",
   "security.state.failed": "ناموفق",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} یافتهٔ باز در {n} مخزن. این‌ها وضعیت فعلی‌اند، پس بازهٔ زمانی بر آن‌ها اعمال نمی‌شود.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} یافتهٔ باز در {n} مخزن. این‌ها وضعیت فعلی‌اند، پس بازهٔ زمانی بر آن‌ها اعمال نمی‌شود."
   },
   "security.withheld": "این سرور توکن خود را برای هشدارهای Dependabot، اسکن کد و اسکن رازها قرض نمی‌دهد، چون هر بازدیدکننده‌ای آن‌ها را می‌دید؛ در عوض هر شمارش به GitHub پیوند دارد. یک نمونهٔ خصوصی می‌تواند {flag} را تنظیم کند.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "درخواست‌های GitHub برای این ساعت تمام شده است، پس هیچ خط شاخه‌ای کشیده نشد. شبکهٔ فورک بالا کامل است. در پنل فیلتر توکن بیفزایید، یا در پنل ظاهر خطوط شاخه را خاموش کنید تا سهمیه فقط صرف شبکه شود.",
   "fork.refusedOther": "GitHub برای تاریخچهٔ کامیت‌ها پاسخ داد {status}، پس هیچ خط شاخه‌ای کشیده نشد. شبکهٔ فورک بالا کامل است.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} از {n} برچسب جای‌گذاری شد.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} از {n} برچسب جای‌گذاری شد."
   },
   "fork.tagsOrphaned": "برچسب تاریخ ندارد، پس هر کدام از بقیه یک درخواست می‌خواهد و سهمیهٔ باقی‌ماندهٔ این ساعت صرف آن نمی‌شود.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. یک مخزن را باز کنید تا مسیرهای کامیت و ادغام‌هایش کشیده شوند؛ آن‌گاه محور به همان تاریخچه تنگ می‌شود.",
   "forks.reading": "در حال خواندن {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} فورک مستقیم از {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} فورک مستقیم از {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} مورد از آن‌ها دوباره فورک شده است؛ بازش کنید تا عمیق‌تر بروید.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} مورد از آن‌ها دوباره فورک شده‌اند؛ یکی را باز کنید تا عمیق‌تر بروید."
   },
   "forks.leaves": "هیچ‌کدام دوباره فورک نشده‌اند، پس این کل شبکه است.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "مرتب‌سازی صعودی",
   "matrix.sortDesc": "مرتب‌سازی نزولی",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "گشودن به {n} ستون رایج",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "گشودن به {n} ستون رایج"
   },
   "matrix.unfoldAll": "گشودن همهٔ {n} ({rare} کمیاب)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ثابت",
   "matrix.constantTitle": "همهٔ نقش‌ها اینجا مقدار یکسانی دارند",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ردیف",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ردیف"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} از {total} ردیف",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} از {total} ردیف"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} از {all} ستون.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} از {all} ستون."
   },
   "matrix.noteHelp": "برای مرتب‌سازی روی سرستون کلیک کنید، با Shift-کلیک بر اساس چند ستون مرتب کنید؛ سرستون را بکشید تا جابه‌جا شود، لبه‌اش را بکشید تا پهن شود؛ روی مقدار کلیک کنید تا کاملش را بخوانید، روی نقش کلیک کنید تا کارتش سنجاق شود.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "گشودن {id} به {n} کلید رایج آن",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "گشودن {id} به {n} کلید رایج آن"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} از {n} ردیف مقدار دارند",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} از {n} ردیف مقدار دارند"
   },
   "matrix.columnMenu": "منوی ستون",
@@ -427,15 +527,27 @@
   "resources.title": "منابع",
   "resources.toggleTitle": "حافظه، فضای ذخیره و PIDها روی سرویس‌ها جمع زده می‌شوند، CPU بیشینه است. برای تفکیک به ازای هر سرویس کلیک کنید.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} سرویس",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} سرویس"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} گونه از {roles} نقش. پیوند فقط جایی شمرده می‌شود که گونه آن را فعال کند، پس هر ردیف نشان می‌دهد آن گونه چه چیزی را مستقر می‌کند.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} گونه از {roles} نقش. پیوند فقط جایی شمرده می‌شود که گونه آن را فعال کند، پس هر ردیف نشان می‌دهد آن گونه چه چیزی را مستقر می‌کند."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} پیوند میان {roles} نقش.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} پیوند میان {roles} نقش."
   },
   "bond.title": "ماتریس پیوند",
@@ -451,7 +563,7 @@
   "tests.kind.unit": "واحد",
   "tests.kind.integration": "یکپارچگی",
   "tests.kind.external": "بیرونی",
-  "tests.kind.lint": "لینت",
+  "tests.kind.lint": "Lint",
   "tests.kind.performance": "کارایی",
   "tests.kind.regression": "بازگشتی",
   "tests.language.python": "Python",
@@ -465,11 +577,19 @@
   "tests.code.run": "اجرا",
   "tests.code.reading": "در حال خواندن مجموعه…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} پرونده با {cases} مورد.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} پرونده با {cases} مورد."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "اجرای {run} دربارهٔ {n} از آن‌ها گزارش داد.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "اجرای {run} دربارهٔ {n} از آن‌ها گزارش داد."
   },
   "tests.code.noCases": "در این پرونده هیچ موردی یافت نشد.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "شاید در این گونه",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT وجود ندارد: default.env نسخهٔ core را سوار کنید (INFINITO_ENV_FILE) تا بر اساس ترتیب استقرار مرتب شود.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "ترتیب CI در اینجا از {n} ردیف کشف‌شده بر اساس INFINITO_DISCOVERY_SORT به دست آمده است. در حالت برابری، نام نقش تعیین‌کننده است: آخرین کلید آن مشخصه یک مقدار یک‌بارمصرف است که core در هر اجرا می‌کشد و هیچ چیز نمی‌تواند آن را بازتولید کند.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "ترتیب CI در اینجا از {n} ردیف کشف‌شده بر اساس INFINITO_DISCOVERY_SORT به دست آمده است. در حالت برابری، نام نقش تعیین‌کننده است: آخرین کلید آن مشخصه یک مقدار یک‌بارمصرف است که core در هر اجرا می‌کشد و هیچ چیز نمی‌تواند آن را بازتولید کند."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "نمایش {n} ردیف با دروازهٔ {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "نمایش {n} ردیف با دروازهٔ {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} اجرای CLI در {roles} نقش. هر ردیف یک اجرای files/test/test.sh نقش پس از استقرار آن گونه است. آزمون‌های CLI هیچ پرچم <NAME>_SERVICE_ENABLED اعلام نمی‌کنند، پس هیچ سرویسی آن‌ها را خاموش نمی‌کند؛ ستون env آنچه را نقش اعلام می‌کند فهرست می‌کند.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} اجرای CLI در {roles} نقش. هر ردیف یک اجرای files/test/test.sh نقش پس از استقرار آن گونه است. آزمون‌های CLI هیچ پرچم <NAME>_SERVICE_ENABLED اعلام نمی‌کنند، پس هیچ سرویسی آن‌ها را خاموش نمی‌کند؛ ستون env آنچه را نقش اعلام می‌کند فهرست می‌کند."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} اجرای آزمون در {roles} نقش. {runs} اجرا می‌شوند. {never} هرگز اجرا نمی‌شوند چون یک دروازه در همهٔ گونه‌ها خاموش است، {skipped} فقط در گونهٔ خودشان رد می‌شوند. {always} هرگز قطعی نیستند چون هیچ گونه‌ای دروازه‌شان را تعیین نمی‌کند، {unknown} فقط در گونهٔ خودشان باز هستند. هر ردیف یک آزمون در یک گونه است.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} اجرای آزمون در {roles} نقش. {runs} اجرا می‌شوند. {never} هرگز اجرا نمی‌شوند چون یک دروازه در همهٔ گونه‌ها خاموش است، {skipped} فقط در گونهٔ خودشان رد می‌شوند. {always} هرگز قطعی نیستند چون هیچ گونه‌ای دروازه‌شان را تعیین نمی‌کند، {unknown} فقط در گونهٔ خودشان باز هستند. هر ردیف یک آزمون در یک گونه است."
   },
   "tests.card.skip": "دروازه‌های رد شدن",
@@ -518,7 +654,11 @@
   "tests.run.none": "بدون اجرا",
   "tests.run.failed": "اجراها خوانده نشدند: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} از {n} ردیف در اجرای #{number} اجرا شد؛ بقیه کم‌رنگ شده‌اند.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} از {n} ردیف در اجرای #{number} اجرا شد؛ بقیه کم‌رنگ شده‌اند."
   },
   "tests.run.absent": "نه در این اجرا",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "باز کردن در زبانهٔ جدید",
   "filter.all": "همه",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "جریان run_after: {n} نقش، {edges} یال ترتیب",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "جریان run_after: {n} نقش، {edges} یال ترتیب"
   },
   "views.missing": "{files} در تاریخ انتخاب‌شده وجود ندارد. این نما از آن می‌خواند، پس به جای آن وضعیت، نسخهٔ کاری را نشان می‌داد.",
@@ -565,7 +717,11 @@
   "view.testsWith": "آزمون‌ها · {view}",
   "range.all": "همه",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} پرونده موجود نیست",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} پرونده موجود نیست"
   },
   "range.missingTitle": "{date} پیش از طرح‌وارهٔ کنونی است: {files} در آن زمان وجود ندارد. نماهایی که از آن می‌خوانند خاکستری شده‌اند، چون در غیر این صورت نسخهٔ کاری را زیر تاریخی قدیمی نشان می‌دادند."

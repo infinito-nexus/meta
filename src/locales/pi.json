@@ -28,7 +28,11 @@
   "csp.reading": "सब्बेसं किच्चानं meta/csp.yml पठति…",
   "csp.progress": "CSP: {total} किच्चेसु {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "पकतिनीतिया {n} अपवादो, {roles} किच्चेहि पकासितो.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "पकतिनीतिया {n} अपवादा, {roles} किच्चेहि पकासिता."
   },
   "todos.column.kind": "सञ्ञा",
@@ -43,7 +47,11 @@
   "todos.failed": "आदासो न पटिवदति: {message}",
   "todos.capped": "पठमानि एव दस्सितानि.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{files} फाइलेसु {n} विवटं वत्थु.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{files} फाइलेसु {n} विवटानि वत्थूनि."
   },
   "updates.column.state": "अवत्था",
@@ -61,7 +69,11 @@
   "updates.failed": "आदासो न पटिवदति: {message}",
   "updates.asked": "{date} पुच्छितं।",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} थिरबिम्बेसु {n} सकरूपस्स नवतरं सञ्ञाणं धारेन्ति।",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} थिरबिम्बेसु {n} सकरूपस्स नवतरं सञ्ञाणं धारेन्ति।"
   },
   "panel.filter": "परिस्सावनं",
@@ -147,7 +159,11 @@
   "status.scanning": "किच्चानि उपपरिक्खीयन्ति ...",
   "status.scanningAt": "{date} तिथियं किच्चानि उपपरिक्खीयन्ति ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "{n} किच्चस्स meta आरोपीयति ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "{n} किच्चानं meta आरोपीयति ..."
   },
   "status.loadingProgress": "meta आरोपीयति {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "इधट्ठो आदासो नत्थि, तस्मा निक्खेपे पठितुं ठानं नत्थि।",
   "commits.noSource": "किञ्चि मूलं न सल्लक्खितं। हेट्ठा मूलसूचियं एकं साखं वरेहि।",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{n} सन्दस्सने {commits} निक्खेपा।",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{n} सन्दस्सनेसु {commits} निक्खेपा।"
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{n} सन्दस्सने {commits} निक्खेपा, {rows} पन्तीहि सम्मिस्सिता, यस्मा सन्दस्सनानि इतिहासं संविभजन्ति।",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{n} सन्दस्सनेसु {commits} निक्खेपा, {rows} पन्तीहि सम्मिस्सिता, यस्मा सन्दस्सनानि इतिहासं संविभजन्ति।"
   },
   "commits.column.date": "तिथि",
@@ -185,18 +209,30 @@
   "feed.noSource": "किञ्चि मूलं न सल्लक्खितं। हेट्ठा मूलसूचियं एकं भण्डागारं वरेहि।",
   "feed.noMirror": "इधट्ठो आदासो नत्थि, तस्मा पठितब्बा मूलसूची नत्थि।",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "इमस्मिं वातपाने {total} मध्ये {inside}, {n} भण्डागारे।",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "इमस्मिं वातपाने {total} मध्ये {inside}, {n} भण्डागारेसु।"
   },
   "feed.failed": "GitHub {status} इति पटिवदि।",
   "feed.anError": "दोसेन",
   "loader.loading": "आरोपीयति …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "अनन्तरं नवीकरणं {n} खणे",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "अनन्तरं नवीकरणं {n} खणेसु"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "GitHub याचनाभागं रक्खितुं पच्छिमं नवीकरणं अतिक्कन्तं; अनन्तरो वायामो {n} खणे",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "GitHub याचनाभागं रक्खितुं पच्छिमं नवीकरणं अतिक्कन्तं; अनन्तरो वायामो {n} खणेसु"
   },
   "loader.menu.hint": "पुन आरोपनविकप्पानं दक्खिणक्लिकं करोहि",
@@ -205,11 +241,19 @@
   "loader.menu.all": "सब्बानि पवत्तनानि, इदानि",
   "loader.menu.interval": "सयमेव पुन पुच्छ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "पच्चेकं {n} खणे",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "पच्चेकं {n} खणेसु"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "पच्चेकं {n} मुहुत्ते",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "पच्चेकं {n} मुहुत्तेसु"
   },
   "loader.menu.off": "न कदाचि",
@@ -218,7 +262,11 @@
   "loader.menu.page": "पिट्ठं पुन आरोपेहि",
   "loader.overview.title": "आरोपीयति",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} पवत्तति",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} पवत्तन्ति"
   },
   "loader.overview.none": "न किञ्चि ताव आरोपितं।",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "साखा",
   "feed.filter.clear": "परिस्सावनानि अपनेहि",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "परिस्सावनतो पच्छा {n} अवसिट्ठं।",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "परिस्सावनतो पच्छा {n} अवसिट्ठानि।"
   },
   "security.source.advisories": "ओवादा",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "सतिकरणं",
   "warnings.level.notice": "सञ्ञाणं",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} पवत्तने: दोसा {failure}, सतिकरणानि {warning}, सञ्ञाणानि {notice}।",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} पवत्तनेसु: दोसा {failure}, सतिकरणानि {warning}, सञ्ञाणानि {notice}।"
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} कम्मतो {done} पठितं।",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} कम्मेसु {done} पठितानि।"
   },
   "warnings.noRun": "सल्लक्खितासु साखासु एकाय पि कम्मपवाहपवत्तनं नत्थि।",
@@ -294,7 +354,11 @@
   "security.state.refused": "पवेसो नत्थि",
   "security.state.failed": "विफलो",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{n} भण्डागारे {open} विवटानि लद्धानि। तानि इदानि ठिति, तस्मा कालवातपानं न पयुज्जति।",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{n} भण्डागारेसु {open} विवटानि लद्धानि। तानि इदानि ठिति, तस्मा कालवातपानं न पयुज्जति।"
   },
   "security.withheld": "अयं सेवकयन्तो Dependabot-कोडपरिक्खण-रहस्सपरिक्खणआरोचनानं अत्तनो मुद्दं न देति, यस्मा सब्बे आगन्तुका तानि पस्सेय्युं; तस्स ठाने एकेका गणना GitHub सम्बन्धति। पच्चत्तिकं उदाहरणं {flag} ठपेतुं सक्कोति।",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "इमाय होराय GitHub याचना खीणा, तस्मा एकापि साखारेखा न लिखिता। उपरि फोर्कजालं परिपुण्णं। परिस्सावनफलके मुद्दं योजेहि, अथ वा परिब्बयं जालस्सेव वियोजेतुं रूपविधानफलके साखारेखा निवारेहि।",
   "fork.refusedOther": "निक्खेपइतिहासानं कते GitHub {status} इति पटिवदि, तस्मा एकापि साखारेखा न लिखिता। उपरि फोर्कजालं परिपुण्णं।",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{n} सञ्ञाणेसु {placed} ठपितं।",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{n} सञ्ञाणेसु {placed} ठपितानि।"
   },
   "fork.tagsOrphaned": "सञ्ञाणं तिथिं न धारेति, तस्मा अवसेसानि एकेकं याचनं अग्घेय्युं, यं होराय अवसिट्ठभागो न परिब्बयति।",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}। निक्खेपमग्गे सम्मिस्सनानि च लिखितुं एकं भण्डागारं विवराहि; ततो अक्खो तस्मिं इतिहासे सङ्खिप्पति।",
   "forks.reading": "{repo} पठीयति …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} स्स {n} उजुफोर्को।",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} स्स {n} उजुफोर्का।"
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "तेसु {n} पुन फोर्कितो; गम्भीरतरं गन्तुं तं विवराहि।",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "तेसु {n} पुन फोर्किता; गम्भीरतरं गन्तुं एकं विवराहि।"
   },
   "forks.leaves": "तेसु कोचिपि पुन न फोर्कितो, तस्मा इदं सकलं जालं।",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "आरोहनक्कमेन",
   "matrix.sortDesc": "अवरोहनक्कमेन",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "{n} साधारणथम्भं विवराहि",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "{n} साधारणथम्भेसु विवराहि"
   },
   "matrix.unfoldAll": "सब्बे {n} विवराहि ({rare} दुल्लभा)",
@@ -367,24 +447,44 @@
   "matrix.constant": "धुवं",
   "matrix.constantTitle": "इध सब्बं किच्चं समानं मूल्यं धारेति",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} पन्ति",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} पन्तियो"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} पन्तीसु {n}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} पन्तीसु {n}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} थम्भेसु {n}।",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} थम्भेसु {n}।"
   },
   "matrix.noteHelp": "अनुक्कमितुं सीसकं फुसाहि, अनेकेहि अनुक्कमितुं shift सहितं फुसाहि; चालेतुं तं आकड्ढाहि, वित्थारेतुं तस्स अन्तं आकड्ढाहि; सकलं पठितुं मूल्यं फुसाहि, पट्टं ठपेतुं किच्चं फुसाहि।",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} तस्स {n} साधारणकुञ्चिकाय विवराहि",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} तस्स {n} साधारणकुञ्चिकासु विवराहि"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} पन्तीसु {filled} मूल्यं धारेति",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} पन्तीसु {filled} मूल्यं धारेन्ति"
   },
   "matrix.columnMenu": "थम्भसूची",
@@ -427,15 +527,27 @@
   "resources.title": "सम्भारा",
   "resources.toggleTitle": "सति, निधानं pid च उपट्ठानेसु सङ्कलीयन्ति, cpu उत्तमं। एकेकउपट्ठानवसेन विभजितुं फुसाहि।",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} उपट्ठानं",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} उपट्ठानानि"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{roles} किच्चानं {n} भेदो। बन्धनं यत्थ भेदो तं विवरति तत्थेव गणीयति, तस्मा पन्ति सो भेदो यं पतिट्ठापेति तं दस्सेति।",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{roles} किच्चानं {n} भेदा। बन्धनं यत्थ भेदो तं विवरति तत्थेव गणीयति, तस्मा पन्ति सो भेदो यं पतिट्ठापेति तं दस्सेति।"
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{roles} किच्चेसु {n} बन्धनं।",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{roles} किच्चेसु {n} बन्धनानि।"
   },
   "bond.title": "बन्धनजालिका",
@@ -465,11 +577,19 @@
   "tests.code.run": "पवत्तनं",
   "tests.code.reading": "परिक्खासमूहो पठीयति…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{cases} उदाहरणेहि सह {n} पण्णं।",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{cases} उदाहरणेहि सह {n} पण्णानि।"
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "पवत्तनं {run} तेसु {n} आरोचेसि।",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "पवत्तनं {run} तेसु {n} आरोचेसि।"
   },
   "tests.code.noCases": "इमस्मिं पण्णे एकं पि उदाहरणं न लद्धं।",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "इमस्मिं भेदे सिया",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT नत्थि: पतिट्ठापनानुक्कमेन अनुक्कमितुं core checkout स्स default.env (INFINITO_ENV_FILE) आरोपेहि।",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI अनुक्कमो इध {n} दिट्ठपन्तितो INFINITO_DISCOVERY_SORT वसेन निब्बत्तितो। समेसु किच्चनामं निच्छिनाति: तस्स विवरणस्स पच्छिमा कुञ्चिका nonce होति यं core एकेकस्मिं पवत्तने आकड्ढति, यं किञ्चि पुन कातुं न सक्कोति।",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI अनुक्कमो इध {n} दिट्ठपन्तीहि INFINITO_DISCOVERY_SORT वसेन निब्बत्तितो। समेसु किच्चनामं निच्छिनाति: तस्स विवरणस्स पच्छिमा कुञ्चिका nonce होति यं core एकेकस्मिं पवत्तने आकड्ढति, यं किञ्चि पुन कातुं न सक्कोति।"
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{gate} द्वारिका {n} पन्ति दस्सीयति।",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{gate} द्वारिका {n} पन्तियो दस्सीयन्ति।"
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{roles} किच्चेसु {n} CLI पवत्तनं। एका पन्ति तस्मिं भेदे पतिट्ठापिते किच्चस्स files/test/test.sh स्स एकं पवत्तनं। CLI परिक्खा <NAME>_SERVICE_ENABLED धजं न पकासेन्ति, तस्मा किञ्चि उपट्ठानं ता न निवारेति; env थम्भो किच्चेन पकासितं सूचेति।",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{roles} किच्चेसु {n} CLI पवत्तनानि। एका पन्ति तस्मिं भेदे पतिट्ठापिते किच्चस्स files/test/test.sh स्स एकं पवत्तनं। CLI परिक्खा <NAME>_SERVICE_ENABLED धजं न पकासेन्ति, तस्मा किञ्चि उपट्ठानं ता न निवारेति; env थम्भो किच्चेन पकासितं सूचेति।"
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{roles} किच्चेसु {n} परिक्खापवत्तनं। {runs} पवत्तन्ति। {never} न कदाचि पवत्तन्ति यस्मा द्वारं सब्बेसु भेदेसु निवुतं, {skipped} अत्तनो भेदेयेव लङ्घीयन्ति। {always} न कदाचि निच्छिता यस्मा कोचि भेदो तेसं द्वारं न निच्छिनाति, {unknown} अत्तनो भेदेयेव विवटा। एका पन्ति एकस्मिं भेदे एका परिक्खा।",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{roles} किच्चेसु {n} परिक्खापवत्तनानि। {runs} पवत्तन्ति। {never} न कदाचि पवत्तन्ति यस्मा द्वारं सब्बेसु भेदेसु निवुतं, {skipped} अत्तनो भेदेयेव लङ्घीयन्ति। {always} न कदाचि निच्छिता यस्मा कोचि भेदो तेसं द्वारं न निच्छिनाति, {unknown} अत्तनो भेदेयेव विवटा। एका पन्ति एकस्मिं भेदे एका परिक्खा।"
   },
   "tests.card.skip": "लङ्घनद्वारानि",
@@ -518,7 +654,11 @@
   "tests.run.none": "पवत्तनं नत्थि",
   "tests.run.failed": "पवत्तनानि पठितुं न सक्का: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "पवत्तने #{number} {n} पन्तितो {ran} पवत्ता; अवसेसा मन्दीकता।",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "पवत्तने #{number} {n} पन्तीसु {ran} पवत्ता; अवसेसा मन्दीकता।"
   },
   "tests.run.absent": "इमस्मिं पवत्तने न",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "नवस्मिं पत्ते विवराहि",
   "filter.all": "सब्बानि",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after पवाहो: {n} किच्चं, {edges} अनुक्कमरेखा",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after पवाहो: {n} किच्चानि, {edges} अनुक्कमरेखा"
   },
   "views.missing": "वरिताय तिथियं {files} नत्थि। इदं दस्सनं ततो पठति, तस्मा तं अवत्थं अदस्सेत्वा कम्मपटिरूपं दस्सेय्य।",
@@ -565,7 +717,11 @@
   "view.testsWith": "परिक्खा · {view}",
   "range.all": "सब्बं",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} सञ्चिका नत्थि",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} सञ्चिका नत्थि"
   },
   "range.missingTitle": "{date} वत्तमानरूपरेखाय पुब्बे: तत्थ {files} नत्थि। ततो पठन्तानि दस्सनानि धूसरानि कतानि, अञ्ञथा हि तानि पुराणतिथिया हेट्ठा कम्मपटिरूपं दस्सेय्युं।"

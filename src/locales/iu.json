@@ -28,8 +28,11 @@
   "csp.reading": "ᐱᓕᕆᐊᒃᓴᐃᑦ ᐊᑕᐅᓯᐊᖅᑎᑐᑦ meta/csp.yml ᐅᖃᓕᒫᖅᑕᐅᔪᑦ…",
   "csp.progress": "CSP: {done} ᐊᒻᒪ {total} ᐱᓕᕆᐊᒃᓴᐃᑦ",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} ᐊᔾᔨᐅᙱᑦᑐᖅ ᐊᑐᐊᒐᕐᒥᑦ, {roles} ᐱᓕᕆᐊᒃᓴᓂᑦ ᓇᓗᓇᐃᖅᑕᐅᓯᒪᔪᖅ.",
     "two": "{n} ᐊᔾᔨᐅᙱᑦᑐᖅ ᐊᑐᐊᒐᕐᒥᑦ, {roles} ᐱᓕᕆᐊᒃᓴᓂᑦ ᓇᓗᓇᐃᖅᑕᐅᓯᒪᔪᖅ.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} ᐊᔾᔨᐅᙱᑦᑐᑦ ᐊᑐᐊᒐᕐᒥᑦ, {roles} ᐱᓕᕆᐊᒃᓴᓂᑦ ᓇᓗᓇᐃᖅᑕᐅᓯᒪᔪᑦ."
   },
   "todos.column.kind": "ᓇᓗᓇᐃᒃᑯᑕᖅ",
@@ -44,8 +47,11 @@
   "todos.failed": "ᑕᕐᕋᖅ ᑭᐅᓚᐅᖏᑦᑐᖅ: {message}",
   "todos.capped": "ᓯᕗᓪᓕᖅᐹᑦ ᑭᓯᐊᓂ ᑎᑎᕋᖅᓯᒪᔪᑦ.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} ᐅᒃᑯᐃᖓᔪᖅ ᐱᖁᑎ {files} ᑎᑎᖅᑲᓂ.",
     "two": "{n} ᐅᒃᑯᐃᖓᔪᖅ ᐱᖁᑎ {files} ᑎᑎᖅᑲᓂ.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} ᐅᒃᑯᐃᖓᔪᑦ ᐱᖁᑏᑦ {files} ᑎᑎᖅᑲᓂ."
   },
   "updates.column.state": "ᖃᓄᐃᓕᖓᓂᖓ",
@@ -63,8 +69,11 @@
   "updates.failed": "ᑕᕐᕋᖅ ᑭᐅᓚᐅᖏᑦᑐᖅ: {message}",
   "updates.asked": "ᐊᐱᖅᓱᖅᑕᐅᓯᒪᔪᖅ {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} {total}-ᓂᑦ ᐊᔾᔨᖑᐊᓂᑦ ᐊᑦᑕᑦᑎᖅᓯᒪᔪᓂᑦ ᓄᑖᖑᓂᖅᓴᒥᒃ ᑕᒡ-ᖃᖅᑐᑦ.",
     "two": "{n} {total}-ᓂᑦ ᐊᔾᔨᖑᐊᓂᑦ ᐊᑦᑕᑦᑎᖅᓯᒪᔪᓂᑦ ᓄᑖᖑᓂᖅᓴᒥᒃ ᑕᒡ-ᖃᖅᑐᑦ.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} {total}-ᓂᑦ ᐊᔾᔨᖑᐊᓂᑦ ᐊᑦᑕᑦᑎᖅᓯᒪᔪᓂᑦ ᓄᑖᖑᓂᖅᓴᒥᒃ ᑕᒡ-ᖃᖅᑐᑦ."
   },
   "panel.filter": "ᓴᓗᒻᒪᖅᓴᐃᒍᑎ",
@@ -150,8 +159,11 @@
   "status.scanning": "ᐱᓕᕆᐊᒃᓴᐃᑦ ᕿᒥᕐᕈᐊᖅᑕᐅᔪᑦ ...",
   "status.scanningAt": "ᐱᓕᕆᐊᒃᓴᐃᑦ {date} ᒥ ᕿᒥᕐᕈᐊᖅᑕᐅᔪᑦ ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "ᐱᓕᕆᐊᒃᓴᖅ {n} ᒦᑕᖓ ᐃᓕᐅᖅᑲᐃᔭᐅᔪᖅ ...",
     "two": "ᐱᓕᕆᐊᒃᓴᒃ {n} ᒦᑕᖏᒃ ᐃᓕᐅᖅᑲᐃᔭᐅᔪᒃ ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "ᐱᓕᕆᐊᒃᓴᐃᑦ {n} ᒦᑕᖏᑦ ᐃᓕᐅᖅᑲᐃᔭᐅᔪᑦ ..."
   },
   "status.loadingProgress": "ᒦᑕ ᐃᓕᐅᖅᑲᐃᔭᐅᔪᖅ {done}/{total} ...",
@@ -161,13 +173,19 @@
   "commits.noMirror": "ᖃᕆᑕᐅᔭᕐᒥ ᐊᑦᔨᖓ ᐱᑕᖃᙱᑦᑐᖅ, ᑕᐃᒪ ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ ᐅᖃᓕᒫᕐᕕᒃᓴᖃᙱᑦᑐᖅ.",
   "commits.noSource": "ᓴᖅᑭᕝᕕᒃ ᓂᕈᐊᖅᑕᐅᓯᒪᙱᑦᑐᖅ. ᐊᕕᒃᓯᒪᔪᖅ ᓂᕈᐊᕐᓗᒍ ᑖᑦᓱᒥ ᓴᖅᑭᕝᕕᐃᑦ ᓂᕈᐊᒃᓴᖏᓐᓂ ᐊᑖᓂ.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ ref {n} ᒥ.",
     "two": "{commits} ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ refs {n} ᓂ.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ refs {n} ᓂ."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ ref {n} ᒥ, ᑲᑎᑕᐅᓯᒪᔪᑦ ᓴᓂᒧᑦ ᑎᑦᑕᓂᑦ {rows} ᓂᑦ, refs ᐅᓪᓗᑦ ᐊᓯᐅᔪᑦ ᐊᒻᒪᖃᑎᒌᒃᑕᖏᑦ ᐱᔾᔪᑎᒋᓪᓗᒍ.",
     "two": "{commits} ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ refs {n} ᓂ, ᑲᑎᑕᐅᓯᒪᔪᑦ ᓴᓂᒧᑦ ᑎᑦᑕᓂᑦ {rows} ᓂᑦ, refs ᐅᓪᓗᑦ ᐊᓯᐅᔪᑦ ᐊᒻᒪᖃᑎᒌᒃᑕᖏᑦ ᐱᔾᔪᑎᒋᓪᓗᒍ.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ refs {n} ᓂ, ᑲᑎᑕᐅᓯᒪᔪᑦ ᓴᓂᒧᑦ ᑎᑦᑕᓂᑦ {rows} ᓂᑦ, refs ᐅᓪᓗᑦ ᐊᓯᐅᔪᑦ ᐊᒻᒪᖃᑎᒌᒃᑕᖏᑦ ᐱᔾᔪᑎᒋᓪᓗᒍ."
   },
   "commits.column.date": "ᐅᓪᓗᖓ",
@@ -191,21 +209,30 @@
   "feed.noSource": "ᓴᖅᑭᕝᕕᒃ ᓂᕈᐊᖅᑕᐅᓯᒪᙱᑦᑐᖅ. ᑐᖅᑯᐃᕕᒃ ᓂᕈᐊᕐᓗᒍ ᑖᑦᓱᒥ ᓴᖅᑭᕝᕕᐃᑦ ᓂᕈᐊᒃᓴᖏᓐᓂ ᐊᑖᓂ.",
   "feed.noMirror": "ᖃᕆᑕᐅᔭᕐᒥ ᐊᑦᔨᖓ ᐱᑕᖃᙱᑦᑐᖅ, ᑕᐃᒪ ᓴᖅᑭᕝᕕᐃᑦ ᑎᑎᖅᑲᖏᑦ ᐅᖃᓕᒫᒃᓴᖃᙱᑦᑐᖅ.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} {total} ᓂᑦ ᑕᒫᓂ ᐊᑯᓐᓂᖓᓂ, ᑐᖅᑯᐃᕕᒃ {n} ᒥ.",
     "two": "{inside} {total} ᓂᑦ ᑕᒫᓂ ᐊᑯᓐᓂᖓᓂ, ᑐᖅᑯᐃᕕᒃ {n} ᓂ.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} {total} ᓂᑦ ᑕᒫᓂ ᐊᑯᓐᓂᖓᓂ, ᑐᖅᑯᐃᕕᐃᑦ {n} ᓂ."
   },
   "feed.failed": "GitHub ᑭᐅᔪᖅ {status}.",
   "feed.anError": "ᑕᒻᒪᕐᓂᖃᖅᑐᖅ",
   "loader.loading": "ᐃᓕᐅᖅᑲᐃᔭᐅᔪᖅ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "ᓄᑖᙵᖅᑎᑦᑎᓂᖅ ᑐᓪᓕᖓ {n} ᓯᑭᓐᒥ",
     "two": "ᓄᑖᙵᖅᑎᑦᑎᓂᖅ ᑐᓪᓕᖓ {n} ᓯᑭᓐᑭᓐᓂ",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "ᓄᑖᙵᖅᑎᑦᑎᓂᖅ ᑐᓪᓕᖓ {n} ᓯᑭᓐᓂ"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "ᑭᖑᓪᓕᖅᐹᖅ ᓄᑖᙵᖅᑎᑦᑎᓂᖅ ᖃᓂᒋᔭᐅᙱᑦᑐᖅ GitHub ᑐᒃᓯᕋᐅᑎᖏᑦ ᐃᑲᕐᕋᒥ ᐊᑐᐃᓐᓇᐅᔪᑦ ᐳᕐᑐᓯᐅᑎᓗᒋᑦ; ᑐᓪᓕᖓ ᐆᑦᑐᕋᕐᓂᖅ {n} ᓯᑭᓐᒥ",
     "two": "ᑭᖑᓪᓕᖅᐹᖅ ᓄᑖᙵᖅᑎᑦᑎᓂᖅ ᖃᓂᒋᔭᐅᙱᑦᑐᖅ GitHub ᑐᒃᓯᕋᐅᑎᖏᑦ ᐃᑲᕐᕋᒥ ᐊᑐᐃᓐᓇᐅᔪᑦ ᐳᕐᑐᓯᐅᑎᓗᒋᑦ; ᑐᓪᓕᖓ ᐆᑦᑐᕋᕐᓂᖅ {n} ᓯᑭᓐᑭᓐᓂ",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "ᑭᖑᓪᓕᖅᐹᖅ ᓄᑖᙵᖅᑎᑦᑎᓂᖅ ᖃᓂᒋᔭᐅᙱᑦᑐᖅ GitHub ᑐᒃᓯᕋᐅᑎᖏᑦ ᐃᑲᕐᕋᒥ ᐊᑐᐃᓐᓇᐅᔪᑦ ᐳᕐᑐᓯᐅᑎᓗᒋᑦ; ᑐᓪᓕᖓ ᐆᑦᑐᕋᕐᓂᖅ {n} ᓯᑭᓐᓂ"
   },
   "loader.menu.hint": "ᑕᓕᖅᐱᐊᓂ ᓇᕐᓂᓗᒍ ᐃᓕᐅᖅᑲᐃᑦᑕᕐᓂᕐᒧᑦ ᓂᕈᐊᒃᓴᐃᑦ",
@@ -214,13 +241,19 @@
   "loader.menu.all": "ᐊᑐᖅᑕᐅᓂᖏᑦ ᑕᒪᕐᒥᒃ, ᒫᓐᓇ",
   "loader.menu.interval": "ᐊᐱᕆᑦᑕᕐᓗᒍ ᐃᒻᒥᓂᒃ",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "{n} ᓯᑭᓐ ᐊᑐᓂ",
     "two": "{n} ᓯᑭᓐᑭᒃ ᐊᑐᓂ",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "{n} ᓯᑭᓐᑎ ᐊᑐᓂ"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "{n} ᒥᓂᑦ ᐊᑐᓂ",
     "two": "{n} ᒥᓂᑦᑭᒃ ᐊᑐᓂ",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "{n} ᒥᓂᑦᑎ ᐊᑐᓂ"
   },
   "loader.menu.off": "ᐊᑕᐅᑦᑎᒃᑯᓗ",
@@ -229,8 +262,11 @@
   "loader.menu.page": "ᒪᑉᐱᒐᖅ ᐃᓕᐅᖅᑲᐃᑦᑕᕐᓗᒍ",
   "loader.overview.title": "ᐃᓕᐅᖅᑲᐃᔭᐅᔪᖅ",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ᐊᑐᖅᑕᐅᔪᖅ",
     "two": "{n} ᐊᑐᖅᑕᐅᔪᒃ",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ᐊᑐᖅᑕᐅᔪᑦ"
   },
   "loader.overview.none": "ᓱᓕ ᐃᓕᐅᖅᑲᐃᔭᐅᓯᒪᔪᖃᙱᑦᑐᖅ.",
@@ -262,8 +298,11 @@
   "feed.filter.branch": "ᐊᕕᒃᓯᒪᔪᖅ",
   "feed.filter.clear": "ᓴᓗᒻᒪᖅᓴᐃᒍᑏᑦ ᐲᖅᓗᒋᑦ",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} ᓄᖑᙱᑦᑐᖅ ᓴᓗᒻᒪᖅᓴᐃᓚᐅᕐᓂᖓᓂ.",
     "two": "{n} ᓄᖑᙱᑦᑐᒃ ᓴᓗᒻᒪᖅᓴᐃᓚᐅᕐᓂᖓᓂ.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} ᓄᖑᙱᑦᑐᑦ ᓴᓗᒻᒪᖅᓴᐃᓚᐅᕐᓂᖓᓂ."
   },
   "security.source.advisories": "ᑐᓴᒐᒃᓴᐃᑦ",
@@ -286,13 +325,19 @@
   "warnings.level.warning": "ᖃᐅᔨᒋᐊᕈᑎ",
   "warnings.level.notice": "ᑎᑎᕋᖅᓯᒪᔪᖅ",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "{n} ᐊᑐᖅᑕᐅᓂᖓᓂ: {failure} ᑕᒻᒪᕐᓂᖅ, {warning} ᖃᐅᔨᒋᐊᕈᑎ, {notice} ᑎᑎᕋᖅᓯᒪᔪᖅ.",
     "two": "{n} ᐊᑐᖅᑕᐅᓂᖓᒃᑯᑦ: {failure} ᑕᒻᒪᕐᓂᖅ, {warning} ᖃᐅᔨᒋᐊᕈᑎ, {notice} ᑎᑎᕋᖅᓯᒪᔪᖅ.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} ᐊᑐᖅᑕᐅᓂᖏᓐᓂ: {failure} ᑕᒻᒪᕐᓂᖅ, {warning} ᖃᐅᔨᒋᐊᕈᑎ, {notice} ᑎᑎᕋᖅᓯᒪᔪᖅ."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {n} ᐱᓕᕆᐊᒥᑦ {done} ᐅᖃᓕᒫᖅᑕᐅᔪᖅ.",
     "two": "{repo} {run}: {n} ᐱᓕᕆᐊᓐᓂᑦ {done} ᐅᖃᓕᒫᖅᑕᐅᔪᒃ.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {n} ᐱᓕᕆᐊᓂᑦ {done} ᐅᖃᓕᒫᖅᑕᐅᔪᑦ."
   },
   "warnings.noRun": "ᐊᕕᒃᓯᒪᔪᑦ ᓇᓗᓇᐃᖅᑕᐅᓯᒪᔪᑦ ᐊᑐᖅᑕᐅᓂᖃᙱᑦᑐᑦ ᐱᓕᕆᓂᐅᑉ ᑲᔪᓯᓂᖓᓂ.",
@@ -309,8 +354,11 @@
   "security.state.refused": "ᐃᑎᕐᕕᒃᑕᖃᙱᑦᑐᖅ",
   "security.state.failed": "ᑕᒻᒪᖅᑐᖅ",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} ᒪᑐᐃᖓᔪᑦ ᓇᓂᓯᔭᐅᔪᑦ ᑐᖅᑯᐃᕕᒃ {n} ᒥ. ᒫᓐᓇᐅᔪᖅ ᖃᓄᐃᓕᖓᓂᖓ, ᑕᐃᒪ ᐊᑯᓐᓂᖓ ᐊᑐᙱᑦᑐᖅ.",
     "two": "{open} ᒪᑐᐃᖓᔪᑦ ᓇᓂᓯᔭᐅᔪᑦ ᑐᖅᑯᐃᕕᒃ {n} ᓂ. ᒫᓐᓇᐅᔪᖅ ᖃᓄᐃᓕᖓᓂᖓ, ᑕᐃᒪ ᐊᑯᓐᓂᖓ ᐊᑐᙱᑦᑐᖅ.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} ᒪᑐᐃᖓᔪᑦ ᓇᓂᓯᔭᐅᔪᑦ ᑐᖅᑯᐃᕕᐃᑦ {n} ᓂ. ᒫᓐᓇᐅᔪᖅ ᖃᓄᐃᓕᖓᓂᖓ, ᑕᐃᒪ ᐊᑯᓐᓂᖓ ᐊᑐᙱᑦᑐᖅ."
   },
   "security.withheld": "ᐅᓇ ᓯᐅᕙ ᑑᑭᓐᓂᑦ ᐊᑐᖅᑎᑦᑎᙱᑦᑐᖅ Dependabot, ᑯᑦ ᕿᒥᕐᕈᓂᖅ, ᐃᔨᖅᑕᐅᓯᒪᔪᑦ ᕿᒥᕐᕈᓂᖅ ᖃᐅᔨᑎᑦᓯᒋᐊᕈᑏᓐᓄᑦ, ᐳᓛᖅᑐᑦ ᑕᒪᕐᒥᒃ ᑕᑯᔪᓐᓇᕋᓱᒋᐊᖃᕐᒪᑕ; ᑭᓯᑦᑎᓯᐊᑦ ᑕᒪᕐᒥᒃ GitHub ᒧᑦ ᑲᑎᑦᑎᔪᑦ. ᐃᒻᒥᓂᖅ ᐊᑐᖅᑐᖅ {flag} ᐋᖅᑭᒃᓯᔪᓐᓇᖅᑐᖅ.",
@@ -339,8 +387,11 @@
   "fork.refusedExhausted": "GitHub ᑐᒃᓯᕋᐅᑎᖃᕈᓐᓃᖅᑐᖅ ᑕᒪᑐᒥ ᐃᑲᕐᕋᒥ, ᑕᐃᒪ ᐊᕕᒃᓯᒪᔪᑦ ᑎᑦᑕᐃᑦ ᐊᔾᔨᓕᐅᖅᑕᐅᔪᓐᓇᙱᑦᑐᑦ. ᕗᐊᒃ ᐊᑦᑐᐊᖃᑎᒌᖕᓂᖓ ᖁᓛᓂ ᐃᓘᓐᓇᖅᑐᖅ. ᑑᑭᓐ ᐃᓕᓗᒍ ᓴᓗᒻᒪᖅᓴᐃᒍᑎᐅᑉ ᐃᒪᒃᓴᖓᓂ, ᐅᕝᕙᓘᓐᓃᑦ ᐊᕕᒃᓯᒪᔪᑦ ᑎᑦᑕᐃᑦ ᖃᒥᑦᑎᓗᒋᑦ ᑕᑯᓐᓇᖅᑐᖓᑕ ᐃᒪᒃᓴᖓᓂ ᐊᑦᑐᐊᖃᑎᒌᖕᓂᕐᒧᑦ ᑭᓯᐊᓂ ᐊᑐᖅᑕᐅᖁᓪᓗᒍ.",
   "fork.refusedOther": "GitHub ᑭᐅᔪᖅ {status} ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ ᐅᓪᓗᖏᓐᓄᑦ, ᑕᐃᒪ ᐊᕕᒃᓯᒪᔪᑦ ᑎᑦᑕᐃᑦ ᐊᔾᔨᓕᐅᖅᑕᐅᔪᓐᓇᙱᑦᑐᑦ. ᕗᐊᒃ ᐊᑦᑐᐊᖃᑎᒌᖕᓂᖓ ᖁᓛᓂ ᐃᓘᓐᓇᖅᑐᖅ.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} ᑕᒃᑎ {n} ᒥᑦ ᐃᓕᔭᐅᓯᒪᔪᖅ.",
     "two": "{placed} ᑕᒃᑏᒃ {n} ᓂᑦ ᐃᓕᔭᐅᓯᒪᔪᑦ.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ᑕᒃᑎᑦ {n} ᓂᑦ ᐃᓕᔭᐅᓯᒪᔪᑦ."
   },
   "fork.tagsOrphaned": "ᑕᒃᑎ ᐅᓪᓗᖃᙱᑦᑐᖅ, ᑕᐃᒪ ᐊᓯᖏᑦ ᐊᑐᓂ ᑐᒃᓯᕋᐅᑎᒥᒃ ᐊᑐᕐᓂᐊᖅᑐᑦ, ᐃᑲᕐᕋᐅᑉ ᐊᑐᐃᓐᓇᕆᓕᖅᑕᖓᓗ ᑖᒃᑯᓄᖓ ᐊᑐᖅᑕᐅᓐᖏᑦᑐᖅ.",
@@ -349,13 +400,19 @@
   "fork.axisWhole": "{axis}. ᑐᖅᑯᐃᕕᒃ ᐅᒃᑯᐃᓗᒍ ᐊᓯᔾᔨᖅᑕᐅᓂᖏᑦ ᐊᖁᑎᖏᑦ ᑲᑎᑕᐅᓂᖏᓪᓗ ᐊᔾᔨᓕᐅᕐᓗᒋᑦ; ᑕᐃᒪ ᑐᕌᕝᕕᐊ ᑕᒪᑐᒧᖓ ᐅᓪᓗᖏᓐᓄᑦ ᐃᑦᑎᓕᒋᐊᖅᑐᖅ.",
   "forks.reading": "{repo} ᐅᖃᓕᒫᖅᑕᐅᔪᖅ …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} ᕗᐊᒃ ᑐᕌᖓᔪᖅ {repo} ᒥᑦ.",
     "two": "{n} ᕗᐊᒃᑭᒃ ᑐᕌᖓᔪᒃ {repo} ᒥᑦ.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} ᕗᐊᒃᑎᑦ ᑐᕌᖓᔪᑦ {repo} ᒥᑦ."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} ᑖᒃᑯᓇᙵᑦ ᑕᐃᒪᐃᑦᑐᖅ ᕗᐊᒃᑕᐅᑦᑕᖅᓯᒪᔪᖅ; ᐅᒃᑯᐃᓗᒍ ᐃᓗᐊᓄᑦ ᐃᑎᕐᓗᑎᑦ.",
     "two": "{n} ᑖᒃᑯᓇᙵᑦ ᕗᐊᒃᑕᐅᑦᑕᖅᓯᒪᔪᒃ; ᐊᑕᐅᓯᖅ ᐅᒃᑯᐃᓗᒍ ᐃᓗᐊᓄᑦ ᐃᑎᕐᓗᑎᑦ.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} ᑖᒃᑯᓇᙵᑦ ᕗᐊᒃᑕᐅᑦᑕᖅᓯᒪᔪᑦ; ᐊᑕᐅᓯᖅ ᐅᒃᑯᐃᓗᒍ ᐃᓗᐊᓄᑦ ᐃᑎᕐᓗᑎᑦ."
   },
   "forks.leaves": "ᑖᒃᑯᓇᙵᑦ ᕗᐊᒃᑕᐅᑦᑕᖅᓯᒪᔪᖃᙱᑦᑐᖅ, ᑕᐃᒪ ᐅᓇ ᐊᑦᑐᐊᖃᑎᒌᖕᓂᖅ ᐃᓘᓐᓇᖓ.",
@@ -374,8 +431,11 @@
   "matrix.sortAsc": "ᒥᑭᓛᓂᑦ ᐊᖏᓛᒧᑦ ᑐᑭᒧᐊᑦᑎᓗᒋᑦ",
   "matrix.sortDesc": "ᐊᖏᓛᓂᑦ ᒥᑭᓛᒧᑦ ᑐᑭᒧᐊᑦᑎᓗᒋᑦ",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "ᐅᒃᑯᐃᓗᒍ {n} ᖁᓕᒧᑦ ᑎᑦᑕᒧᑦ ᐊᑐᖅᑕᐅᑦᑕᕐᓂᖅᐸᒃᑐᒧᑦ",
     "two": "ᐅᒃᑯᐃᓗᒍ {n} ᖁᓕᒧᑦ ᑎᑦᑕᒃᓄᑦ ᐊᑐᖅᑕᐅᑦᑕᕐᓂᖅᐸᒃᑐᓄᑦ",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "ᐅᒃᑯᐃᓗᒍ {n} ᖁᓕᒧᑦ ᑎᑦᑕᓄᑦ ᐊᑐᖅᑕᐅᑦᑕᕐᓂᖅᐸᒃᑐᓄᑦ"
   },
   "matrix.unfoldAll": "ᐃᓘᓐᓇᑦᑎᒃ {n} ᐅᒃᑯᐃᓗᒋᑦ ({rare} ᐊᑐᖅᑕᐅᑦᑕᐃᓐᓇᙱᑦᑐᑦ)",
@@ -387,29 +447,44 @@
   "matrix.constant": "ᐊᓯᔾᔨᖅᐸᙱᑦᑐᖅ",
   "matrix.constantTitle": "ᐱᓕᕆᐊᒃᓴᐃᑦ ᐃᓘᓐᓇᑦᑎᒃ ᐊᔾᔨᒌᒃᑐᒥᒃ ᐊᑭᓕᐅᑎᖃᖅᑐᑦ ᑕᒫᓂ",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᖅ",
     "two": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᒃ",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᐃᑦ"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᐃᑦ {total} ᓂᑦ",
     "two": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᐃᑦ {total} ᓂᑦ",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᐃᑦ {total} ᓂᑦ"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ᖁᓕᒧᑦ ᑎᑦᑕᐃᑦ {all} ᓂᑦ.",
     "two": "{n} ᖁᓕᒧᑦ ᑎᑦᑕᐃᑦ {all} ᓂᑦ.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ᖁᓕᒧᑦ ᑎᑦᑕᐃᑦ {all} ᓂᑦ."
   },
   "matrix.noteHelp": "ᐊᑎᖓ ᓇᕿᓗᒍ ᑐᑭᒧᐊᑦᑎᓂᐊᕐᓗᑎᑦ, shift ᓇᕿᓪᓗᒍ ᐊᑕᐅᓯᕐᒥᑦ ᐅᖓᑖᓄᑦ ᑐᑭᒧᐊᑦᑎᓂᐊᕐᓗᑎᑦ; ᓄᑦᑎᕋᓂᐊᕈᕕᐅᒃ ᐅᓂᐊᓗᒍ, ᓯᓈᖓ ᐅᓂᐊᓗᒍ ᐊᖏᒡᓕᑎᓂᐊᕈᕕᐅᒃ; ᐊᑭᓕᐅᑎ ᓇᕿᓗᒍ ᐃᓘᓐᓇᖓ ᐅᖃᓕᒫᕐᓂᐊᕈᕕᐅᒃ, ᐱᓕᕆᐊᒃᓴᖅ ᓇᕿᓗᒍ ᑳᑦᑕᖓ ᐱᑕᖃᕐᓂᐊᖁᒍᕕᐅᒃ.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} ᐅᒃᑯᐃᓗᒍ {n} ᐅᒃᑯᐃᒍᑎᒧᑦ ᐊᑐᖅᑕᐅᑦᑕᕐᓂᖅᐸᒃᑐᒧᑦ",
     "two": "{id} ᐅᒃᑯᐃᓗᒍ {n} ᐅᒃᑯᐃᒍᑏᒃᓄᑦ ᐊᑐᖅᑕᐅᑦᑕᕐᓂᖅᐸᒃᑐᓄᑦ",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} ᐅᒃᑯᐃᓗᒍ {n} ᐅᒃᑯᐃᒍᑎᓄᑦ ᐊᑐᖅᑕᐅᑦᑕᕐᓂᖅᐸᒃᑐᓄᑦ"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} ᓴᓂᒧᑦ ᑎᑦᑕᐃᑦ {n} ᓂᑦ ᐊᑭᓕᐅᑎᖃᖅᑐᑦ",
     "two": "{filled} ᓴᓂᒧᑦ ᑎᑦᑕᐃᑦ {n} ᓂᑦ ᐊᑭᓕᐅᑎᖃᖅᑐᑦ",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} ᓴᓂᒧᑦ ᑎᑦᑕᐃᑦ {n} ᓂᑦ ᐊᑭᓕᐅᑎᖃᖅᑐᑦ"
   },
   "matrix.columnMenu": "ᖁᓕᒧᑦ ᑎᑦᑕᐅᑉ ᓂᕈᐊᒃᓴᖏᑦ",
@@ -452,18 +527,27 @@
   "resources.title": "ᐊᑐᐃᓐᓇᐅᔪᑦ",
   "resources.toggleTitle": "ᐃᖅᑲᐅᒪᒍᑎ, ᑐᖅᑯᐃᒍᑎ pids ᓗ ᐱᔨᑦᑎᕋᐅᑏᑦ ᐃᓘᓐᓇᖏᓐᓂ ᑲᑎᑕᐅᔪᑦ, cpu ᐊᖏᓛᖓ. ᓇᕿᓗᒍ ᐱᔨᑦᑎᕋᐅᑎ ᐊᑐᓂ ᐊᕕᓪᓗᒋᑦ.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ᐱᔨᑦᑎᕋᐅᑎ",
     "two": "{n} ᐱᔨᑦᑎᕋᐅᑏᒃ",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ᐱᔨᑦᑎᕋᐅᑏᑦ"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} ᐊᔾᔨᒌᙱᑦᑐᖅ {roles} ᐱᓕᕆᐊᒃᓴᓂᑦ. ᐊᑦᑐᐊᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᑯᐊᓪᓚᒃᑎᑦᑎᒃᐸᑦ ᑭᓯᐊᓂ ᓈᓴᐅᑎᒋᔭᐅᔪᖅ, ᑕᐃᒪ ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᑕᑯᒃᓴᐅᑎᑦᑎᔪᖅ ᑕᐃᑉᓱᒪ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᓕᓯᔭᖓᓂᒃ.",
     "two": "{n} ᐊᔾᔨᒌᙱᑦᑐᒃ {roles} ᐱᓕᕆᐊᒃᓴᓂᑦ. ᐊᑦᑐᐊᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᑯᐊᓪᓚᒃᑎᑦᑎᒃᐸᑦ ᑭᓯᐊᓂ ᓈᓴᐅᑎᒋᔭᐅᔪᖅ, ᑕᐃᒪ ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᑕᑯᒃᓴᐅᑎᑦᑎᔪᖅ ᑕᐃᑉᓱᒪ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᓕᓯᔭᖓᓂᒃ.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} ᐊᔾᔨᒌᙱᑦᑐᑦ {roles} ᐱᓕᕆᐊᒃᓴᓂᑦ. ᐊᑦᑐᐊᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᑯᐊᓪᓚᒃᑎᑦᑎᒃᐸᑦ ᑭᓯᐊᓂ ᓈᓴᐅᑎᒋᔭᐅᔪᖅ, ᑕᐃᒪ ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᑕᑯᒃᓴᐅᑎᑦᑎᔪᖅ ᑕᐃᑉᓱᒪ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᓕᓯᔭᖓᓂᒃ."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} ᐊᑦᑐᐊᓂᖅ {roles} ᐱᓕᕆᐊᒃᓴᓂ.",
     "two": "{n} ᐊᑦᑐᐊᓂᒃ {roles} ᐱᓕᕆᐊᒃᓴᓂ.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} ᐊᑦᑐᐊᓂᐅᔪᑦ {roles} ᐱᓕᕆᐊᒃᓴᓂ."
   },
   "bond.title": "ᐊᑦᑐᐊᓂᐅᑉ ᒫᑦᕆᒃᔅ",
@@ -493,13 +577,19 @@
   "tests.code.run": "ᐊᑐᖅᑕᐅᓂᖅ",
   "tests.code.reading": "ᐆᑦᑐᕋᐅᑏᑦ ᐅᖃᓕᒫᖅᑕᐅᔪᑦ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} ᑎᑎᖅᑲᖅ {cases} ᑲᐃᔅᓯᓂᒃ.",
     "two": "{n} ᑎᑎᖅᑲᒃ {cases} ᑲᐃᔅᓯᓂᒃ.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} ᑎᑎᖅᑲᑦ {cases} ᑲᐃᔅᓯᓂᒃ."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "ᐊᑐᖅᑕᐅᓂᖅ {run} ᐅᓂᒃᑳᓚᐅᖅᑐᖅ {n}-ᒥᒃ ᑕᒪᒃᑯᓇᖓᑦ.",
     "two": "ᐊᑐᖅᑕᐅᓂᖅ {run} ᐅᓂᒃᑳᓚᐅᖅᑐᖅ {n}-ᓂᒃ ᑕᒪᒃᑯᓇᖓᑦ.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "ᐊᑐᖅᑕᐅᓂᖅ {run} ᐅᓂᒃᑳᓚᐅᖅᑐᖅ {n}-ᓂᒃ ᑕᒪᒃᑯᓇᖓᑦ."
   },
   "tests.code.noCases": "ᑲᐃᔅ ᓇᓂᔭᐅᙱᑦᑐᖅ ᑖᒃᑯᓇᓂ ᑎᑎᖅᑲᒥ.",
@@ -512,23 +602,35 @@
   "tests.gates.unknown": "ᐅᕙᓂ ᐊᔾᔨᒌᙱᑦᑐᒥ ᐃᒻᒪᖄ",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ᐱᑕᖃᙱᑦᑐᖅ: core ᐊᑦᔨᖓᑕ default.env ᐊᑦᑐᐊᑎᓪᓗᒍ (INFINITO_ENV_FILE) ᐃᓕᓯᓂᐅᑉ ᑐᑭᒧᐊᑦᑎᓂᖓᒍᑦ ᑐᑭᒧᐊᑦᑎᓂᐊᕐᓗᑎᑦ.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI ᑐᑭᒧᐊᑦᑎᓂᖓ ᑕᒫᓂ ᓴᖅᑭᑎᑕᐅᓯᒪᔪᖅ {n} ᓴᓂᒧᑦ ᑎᑦᑕᒥᑦ ᓇᔪᖅᑕᐅᓯᒪᔪᒥᑦ, INFINITO_DISCOVERY_SORT ᒃᑯᑦ. ᐊᔾᔨᒌᒃᐸᑕ ᐱᓕᕆᐊᒃᓴᐅᑉ ᐊᑎᖓᓄᑦ ᐅᑎᖅᑐᑦ: ᑕᐃᑉᓱᒪ spec ᑭᖑᓪᓕᖅᐹᖓ nonce ᐅᕗᖅ core ᐊᑐᖅᑕᐅᓂᖓᓂ ᓂᕈᐊᖅᐸᒃᑕᖓ, ᑭᓇᑐᐃᓐᓇᕐᒥᑦ ᐊᑦᔨᓕᐅᖅᑕᐅᔪᓐᓇᙱᑦᑐᖅ.",
     "two": "CI ᑐᑭᒧᐊᑦᑎᓂᖓ ᑕᒫᓂ ᓴᖅᑭᑎᑕᐅᓯᒪᔪᖅ {n} ᓴᓂᒧᑦ ᑎᑦᑕᒃᓂᑦ ᓇᔪᖅᑕᐅᓯᒪᔪᓂᑦ, INFINITO_DISCOVERY_SORT ᒃᑯᑦ. ᐊᔾᔨᒌᒃᐸᑕ ᐱᓕᕆᐊᒃᓴᐅᑉ ᐊᑎᖓᓄᑦ ᐅᑎᖅᑐᑦ: ᑕᐃᑉᓱᒪ spec ᑭᖑᓪᓕᖅᐹᖓ nonce ᐅᕗᖅ core ᐊᑐᖅᑕᐅᓂᖓᓂ ᓂᕈᐊᖅᐸᒃᑕᖓ, ᑭᓇᑐᐃᓐᓇᕐᒥᑦ ᐊᑦᔨᓕᐅᖅᑕᐅᔪᓐᓇᙱᑦᑐᖅ.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI ᑐᑭᒧᐊᑦᑎᓂᖓ ᑕᒫᓂ ᓴᖅᑭᑎᑕᐅᓯᒪᔪᖅ {n} ᓴᓂᒧᑦ ᑎᑦᑕᓂᑦ ᓇᔪᖅᑕᐅᓯᒪᔪᓂᑦ, INFINITO_DISCOVERY_SORT ᒃᑯᑦ. ᐊᔾᔨᒌᒃᐸᑕ ᐱᓕᕆᐊᒃᓴᐅᑉ ᐊᑎᖓᓄᑦ ᐅᑎᖅᑐᑦ: ᑕᐃᑉᓱᒪ spec ᑭᖑᓪᓕᖅᐹᖓ nonce ᐅᕗᖅ core ᐊᑐᖅᑕᐅᓂᖓᓂ ᓂᕈᐊᖅᐸᒃᑕᖓ, ᑭᓇᑐᐃᓐᓇᕐᒥᑦ ᐊᑦᔨᓕᐅᖅᑕᐅᔪᓐᓇᙱᑦᑐᖅ."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᒪᑐᐃᕈᑎᖃᖅᑐᖅ {gate} ᑕᑯᒃᓴᐅᑎᑕᐅᔪᖅ.",
     "two": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᒃ ᒪᑐᐃᕈᑎᖃᖅᑐᒃ {gate} ᑕᑯᒃᓴᐅᑎᑕᐅᔪᒃ.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{n} ᓴᓂᒧᑦ ᑎᑦᑕᐃᑦ ᒪᑐᐃᕈᑎᖃᖅᑐᑦ {gate} ᑕᑯᒃᓴᐅᑎᑕᐅᔪᑦ."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI ᐊᑐᖅᑕᐅᓂᖅ {roles} ᐱᓕᕆᐊᒃᓴᓂ. ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᐊᑕᐅᓯᖅ ᐱᓕᕆᐊᒃᓴᐅᑉ files/test/test.sh ᐊᑕᐅᑦᑎᒃᑯᑦ ᐊᑐᖅᑕᐅᓂᖓ ᑕᐃᑉᓱᒪ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᓕᓯᔭᐅᒻᒪᑦ. CLI ᐆᑦᑐᕋᐅᑏᑦ <NAME>_SERVICE_ENABLED ᓇᓗᓇᐃᒃᑯᑎᓂᒃ ᓇᓗᓇᐃᖅᓯᙱᑦᑐᑦ, ᑕᐃᒪ ᐱᔨᑦᑎᕋᐅᑎ ᖃᒥᑦᑎᔪᖃᙱᑦᑐᖅ; env ᖁᓕᒧᑦ ᑎᑦᑕᖓ ᐱᓕᕆᐊᒃᓴᐅᑉ ᓇᓗᓇᐃᖅᓯᔭᖏᓐᓂᒃ ᑕᑯᒃᓴᐅᑎᑦᑎᔪᖅ.",
     "two": "{n} CLI ᐊᑐᖅᑕᐅᓂᒃ {roles} ᐱᓕᕆᐊᒃᓴᓂ. ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᐊᑕᐅᓯᖅ ᐱᓕᕆᐊᒃᓴᐅᑉ files/test/test.sh ᐊᑕᐅᑦᑎᒃᑯᑦ ᐊᑐᖅᑕᐅᓂᖓ ᑕᐃᑉᓱᒪ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᓕᓯᔭᐅᒻᒪᑦ. CLI ᐆᑦᑐᕋᐅᑏᑦ <NAME>_SERVICE_ENABLED ᓇᓗᓇᐃᒃᑯᑎᓂᒃ ᓇᓗᓇᐃᖅᓯᙱᑦᑐᑦ, ᑕᐃᒪ ᐱᔨᑦᑎᕋᐅᑎ ᖃᒥᑦᑎᔪᖃᙱᑦᑐᖅ; env ᖁᓕᒧᑦ ᑎᑦᑕᖓ ᐱᓕᕆᐊᒃᓴᐅᑉ ᓇᓗᓇᐃᖅᓯᔭᖏᓐᓂᒃ ᑕᑯᒃᓴᐅᑎᑦᑎᔪᖅ.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI ᐊᑐᖅᑕᐅᓂᐅᔪᑦ {roles} ᐱᓕᕆᐊᒃᓴᓂ. ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᐊᑕᐅᓯᖅ ᐱᓕᕆᐊᒃᓴᐅᑉ files/test/test.sh ᐊᑕᐅᑦᑎᒃᑯᑦ ᐊᑐᖅᑕᐅᓂᖓ ᑕᐃᑉᓱᒪ ᐊᔾᔨᒌᙱᑦᑐᐊ ᐃᓕᓯᔭᐅᒻᒪᑦ. CLI ᐆᑦᑐᕋᐅᑏᑦ <NAME>_SERVICE_ENABLED ᓇᓗᓇᐃᒃᑯᑎᓂᒃ ᓇᓗᓇᐃᖅᓯᙱᑦᑐᑦ, ᑕᐃᒪ ᐱᔨᑦᑎᕋᐅᑎ ᖃᒥᑦᑎᔪᖃᙱᑦᑐᖅ; env ᖁᓕᒧᑦ ᑎᑦᑕᖓ ᐱᓕᕆᐊᒃᓴᐅᑉ ᓇᓗᓇᐃᖅᓯᔭᖏᓐᓂᒃ ᑕᑯᒃᓴᐅᑎᑦᑎᔪᖅ."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} ᐆᑦᑐᕋᐅᑎ ᐊᑐᖅᑕᐅᓂᖅ {roles} ᐱᓕᕆᐊᒃᓴᓂ. {runs} ᐱᓕᕆᔪᑦ. {never} ᐱᓕᕆᓐᖏᑦᑐᑦ ᐊᑕᐅᑦᑎᒃᑯᓗ ᒪᑐᐃᕈᑎ ᖃᒥᓯᒪᒻᒪᑦ ᐊᔾᔨᒌᙱᑦᑐᓂ ᐃᓘᓐᓇᖏᓐᓂ, {skipped} ᓇᒻᒥᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᒥᓂ ᑭᓯᐊᓂ ᐊᓯᐅᔪᑦ. {always} ᖃᐅᔨᒪᔭᐅᓐᖏᑦᑐᑦ ᐊᔾᔨᒌᙱᑦᑐᖅ ᓇᓕᐊᑐᐃᓐᓇᖅ ᒪᑐᐃᕈᑎᖓ ᐋᖅᑭᒃᓯᙱᒻᒪᒍ, {unknown} ᓇᒻᒥᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᒥᓂ ᑭᓯᐊᓂ ᒪᑐᐃᖓᔪᑦ. ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᐆᑦᑐᕋᐅᑎ ᐊᑕᐅᓯᖅ ᐊᔾᔨᒌᙱᑦᑐᒥ ᐊᑕᐅᓯᕐᒥ.",
     "two": "{n} ᐆᑦᑐᕋᐅᑎ ᐊᑐᖅᑕᐅᓂᒃ {roles} ᐱᓕᕆᐊᒃᓴᓂ. {runs} ᐱᓕᕆᔪᑦ. {never} ᐱᓕᕆᓐᖏᑦᑐᑦ ᐊᑕᐅᑦᑎᒃᑯᓗ ᒪᑐᐃᕈᑎ ᖃᒥᓯᒪᒻᒪᑦ ᐊᔾᔨᒌᙱᑦᑐᓂ ᐃᓘᓐᓇᖏᓐᓂ, {skipped} ᓇᒻᒥᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᒥᓂ ᑭᓯᐊᓂ ᐊᓯᐅᔪᑦ. {always} ᖃᐅᔨᒪᔭᐅᓐᖏᑦᑐᑦ ᐊᔾᔨᒌᙱᑦᑐᖅ ᓇᓕᐊᑐᐃᓐᓇᖅ ᒪᑐᐃᕈᑎᖓ ᐋᖅᑭᒃᓯᙱᒻᒪᒍ, {unknown} ᓇᒻᒥᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᒥᓂ ᑭᓯᐊᓂ ᒪᑐᐃᖓᔪᑦ. ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᐆᑦᑐᕋᐅᑎ ᐊᑕᐅᓯᖅ ᐊᔾᔨᒌᙱᑦᑐᒥ ᐊᑕᐅᓯᕐᒥ.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} ᐆᑦᑐᕋᐅᑎ ᐊᑐᖅᑕᐅᓂᐅᔪᑦ {roles} ᐱᓕᕆᐊᒃᓴᓂ. {runs} ᐱᓕᕆᔪᑦ. {never} ᐱᓕᕆᓐᖏᑦᑐᑦ ᐊᑕᐅᑦᑎᒃᑯᓗ ᒪᑐᐃᕈᑎ ᖃᒥᓯᒪᒻᒪᑦ ᐊᔾᔨᒌᙱᑦᑐᓂ ᐃᓘᓐᓇᖏᓐᓂ, {skipped} ᓇᒻᒥᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᒥᓂ ᑭᓯᐊᓂ ᐊᓯᐅᔪᑦ. {always} ᖃᐅᔨᒪᔭᐅᓐᖏᑦᑐᑦ ᐊᔾᔨᒌᙱᑦᑐᖅ ᓇᓕᐊᑐᐃᓐᓇᖅ ᒪᑐᐃᕈᑎᖓ ᐋᖅᑭᒃᓯᙱᒻᒪᒍ, {unknown} ᓇᒻᒥᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᒥᓂ ᑭᓯᐊᓂ ᒪᑐᐃᖓᔪᑦ. ᓴᓂᒧᑦ ᑎᑦᑕᖅ ᐆᑦᑐᕋᐅᑎ ᐊᑕᐅᓯᖅ ᐊᔾᔨᒌᙱᑦᑐᒥ ᐊᑕᐅᓯᕐᒥ."
   },
   "tests.card.skip": "skip ᒪᑐᐃᕈᑏᑦ",
@@ -552,8 +654,11 @@
   "tests.run.none": "ᐊᑐᖅᑕᐅᓂᖃᙱᑦᑐᖅ",
   "tests.run.failed": "ᐊᑐᖅᑕᐅᓂᖏᑦ ᐅᖃᓕᒫᖅᑕᐅᔪᓐᓇᙱᑦᑐᑦ: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} {n} ᓂᑦ ᓴᓂᒧᐊᖅᑐᖅ ᐊᑐᖅᑕᐅᓚᐅᖅᑐᖅ ᐊᑐᖅᑕᐅᓂᖓᓂ #{number}; ᐊᓯᖏᑦ ᖃᐅᒪᙱᑦᑐᑦ.",
     "two": "{ran} {n} ᓂᑦ ᓴᓂᒧᐊᖅᑐᒃ ᐊᑐᖅᑕᐅᓚᐅᖅᑐᒃ ᐊᑐᖅᑕᐅᓂᖓᓂ #{number}; ᐊᓯᖏᑦ ᖃᐅᒪᙱᑦᑐᑦ.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} {n} ᓂᑦ ᓴᓂᒧᐊᖅᑐᑦ ᐊᑐᖅᑕᐅᓚᐅᖅᑐᑦ ᐊᑐᖅᑕᐅᓂᖓᓂ #{number}; ᐊᓯᖏᑦ ᖃᐅᒪᙱᑦᑐᑦ."
   },
   "tests.run.absent": "ᑕᒫᓂ ᐊᑐᖅᑕᐅᓂᕐᒥ ᐱᙱᑦᑐᖅ",
@@ -573,13 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
     "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -594,8 +705,11 @@
   "tests.viewer.open": "ᑕᑯᓐᓇᖅᑐᒥ ᓄᑖᒥ ᐅᒃᑯᐃᓗᒍ",
   "filter.all": "ᐃᓘᓐᓇᑦᑎᒃ",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ᑲᔪᓯᓂᖓ: {n} ᐱᓕᕆᐊᒃᓴᖅ, {edges} ᑐᑭᒧᐊᑦᑎᓂᐅᑉ ᐊᑦᑐᐊᑎᑦᑎᒍᑎᖏᑦ",
     "two": "run_after ᑲᔪᓯᓂᖓ: {n} ᐱᓕᕆᐊᒃᓴᒃ, {edges} ᑐᑭᒧᐊᑦᑎᓂᐅᑉ ᐊᑦᑐᐊᑎᑦᑎᒍᑎᖏᑦ",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ᑲᔪᓯᓂᖓ: {n} ᐱᓕᕆᐊᒃᓴᐃᑦ, {edges} ᑐᑭᒧᐊᑦᑎᓂᐅᑉ ᐊᑦᑐᐊᑎᑦᑎᒍᑎᖏᑦ"
   },
   "views.missing": "{files} ᓂᕈᐊᖅᑕᐅᓯᒪᔪᒥ ᐅᓪᓗᒥ ᐱᑕᖃᙱᑦᑐᖅ. ᐅᓇ ᑕᑯᓐᓇᖅᑐᖅ ᑕᐃᑉᓱᒥᖓ ᐅᖃᓕᒫᖅᑐᖅ, ᑕᐃᒪ ᐱᓕᕆᕝᕕᐅᑉ ᐊᑦᔨᖓᓂᒃ ᑕᑯᒃᓴᐅᑎᑦᑎᓂᐊᖅᑐᖅ ᑕᐃᑉᓱᒪ ᖃᓄᐃᓕᖓᓂᖓᑕ ᑭᒃᑯᐊᓂ.",
@@ -603,8 +717,11 @@
   "view.testsWith": "ᐆᑦᑐᕋᐅᑏᑦ · {view}",
   "range.all": "ᐃᓘᓐᓇᑦᑎᒃ",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} ᑎᑎᖅᑲᖅ ᐱᑕᖃᙱᑦᑐᖅ",
     "two": "⚠ {n} ᑎᑎᖅᑲᒃ ᐱᑕᖃᙱᑦᑐᒃ",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} ᑎᑎᖅᑲᐃᑦ ᐱᑕᖃᙱᑦᑐᑦ"
   },
   "range.missingTitle": "{date} ᒫᓐᓇᐅᔪᖅ ᐋᖅᑭᒃᓯᒪᓂᖓᓂᑦ ᑕᐃᑲᓂᑦᑐᖅ: {files} ᑕᐃᑲᓂ ᐱᑕᖃᙱᑦᑐᖅ. ᑕᐃᑉᓱᒥᖓ ᐅᖃᓕᒫᖅᑐᑦ ᑕᑯᓐᓇᖅᑐᑦ ᑕᑦᑕᕐᓂᖅᑎᑕᐅᓯᒪᔪᑦ, ᐱᓕᕆᕝᕕᐅᑉ ᐊᑦᔨᖓᓂᒃ ᑕᐃᑲᓂᑦᑐᒥ ᐅᓪᓗᒥ ᑕᑯᒃᓴᐅᑎᑦᑎᓂᐊᕐᒪᑕ."

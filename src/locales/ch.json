@@ -28,7 +28,11 @@
   "csp.reading": "Tataitai i meta/csp.yml kada papet…",
   "csp.progress": "CSP: {done} gi {total} na papet",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} eksepsion gi i default na areklamentu, dineklara ni {roles} na papet.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} na eksepsion gi i default na areklamentu, dineklara ni {roles} na papet."
   },
   "todos.column.kind": "Ma'kå",
@@ -43,7 +47,11 @@
   "todos.failed": "Ti manoppe i lulok: {message}",
   "todos.capped": "Manmalista ha' i fine'nana siha.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} kosa ni mababa gi {files} na failu.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} na kosa ni mababa gi {files} na failu."
   },
   "updates.column.state": "Estao",
@@ -61,7 +69,11 @@
   "updates.failed": "Ti manoppe i lulok: {message}",
   "updates.asked": "Ma faisen gi {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} gi {total} imahen ni ma'afiansa guaha mas nuebu na tag ni parehu i fotma-ña.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} gi {total} imahen ni ma'afiansa guaha mas nuebu na tag ni parehu i fotma-ña."
   },
   "panel.filter": "Filtro",
@@ -147,7 +159,11 @@
   "status.scanning": "Ma eksamina i papet siha ...",
   "status.scanningAt": "Ma eksamina i papet siha gi {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ma kakatga i meta gi {n} papet ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ma kakatga i meta gi {n} papet siha ..."
   },
   "status.loadingProgress": "Ma kakatga i meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Taya' espeho giya guini, pues taya' para u mataitai i commit siha.",
   "commits.noSource": "Taya' fuente ma'ayek. Ayek un rama gi i menun fuente gi papa'.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} commit gi {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} commit gi {n} ref siha."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} commit gi {n} ref, manmadaña' ginen {rows} filan sa' ha patte i ref siha i estoria.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} commit gi {n} ref siha, manmadaña' ginen {rows} filan sa' ha patte i ref siha i estoria."
   },
   "commits.column.date": "Fecha",
@@ -185,18 +209,30 @@
   "feed.noSource": "Taya' fuente ma'ayek. Ayek un repositorio gi i menun fuente gi papa'.",
   "feed.noMirror": "Taya' espeho giya guini, pues taya' listan fuente para u mataitai.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} ginen {total} gi este na bentåna, gi {n} repositorio.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} ginen {total} gi este na bentåna, gi {n} repositorio siha."
   },
   "feed.failed": "Manoppe i GitHub {status}.",
   "feed.anError": "yan linachi",
   "loader.loading": "Ma kakarga …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "I sigiente na nina'nuebu gi {n} sigundo",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "I sigiente na nina'nuebu gi {n} sigundo"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Ma lachai i ottimo na nina'nuebu para u ma adahi i kuota GitHub; i sigiente na chagi gi {n} sigundo",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Ma lachai i ottimo na nina'nuebu para u ma adahi i kuota GitHub; i sigiente na chagi gi {n} sigundo"
   },
   "loader.menu.hint": "pacha i agapa' para i opsion nina'kåtga ta'lo",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Todu i kinalamten, på'go",
   "loader.menu.interval": "Faisen ta'lo ni automåtiku",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "kada {n} sigundo",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "kada {n} sigundo"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "kada {n} minutu",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "kada {n} minutu"
   },
   "loader.menu.off": "ni ngai'an",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Na'kåtga ta'lo i påhina",
   "loader.overview.title": "Ma kakarga",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} ha kakalamten",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} ha kakalamten"
   },
   "loader.overview.none": "Taya' ni hafa ma katga trabiha.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Rama",
   "feed.filter.clear": "Na'gasgas i filtro siha",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} ha' gumaigi despues di i filtro siha.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} ha' gumaigi despues di i filtro siha."
   },
   "security.source.advisories": "Konsehu siha",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "adbiette",
   "warnings.level.notice": "nota",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Gi {n} na kinalamten: {failure} linachi, {warning} adbiette, {notice} nota.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Gi {n} na kinalamten siha: {failure} linachi, {warning} adbiette, {notice} nota."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: mataitai {done} gi {n} na chócho.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: mataitai {done} gi {n} na chócho siha."
   },
   "warnings.noRun": "Taya' gi rama siha ni un ayek guaha kinalamten workflow.",
@@ -294,7 +354,11 @@
   "security.state.refused": "taya' aksesu",
   "security.state.failed": "ti monhåyan",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} sinodda' ni ti mahuchom gi {n} repositorio. Estao pa'go este, pues ti ma'aplika i bentånan tiempo.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} sinodda' ni ti mahuchom gi {n} repositorio siha. Estao pa'go este siha, pues ti ma'aplika i bentånan tiempo."
   },
   "security.withheld": "Este na server ti ha preståyi i token-ña para abisun Dependabot, ma'eksaminan kodigu yan ma'eksaminan sekretu, sa' todu bisita siña ha li'e'; kada kuenta ha konekta gi GitHub. Un instånsia privåo siña ha setbe {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Monhåyan i ginagao GitHub gi este na ora, pues ti siña ma pinta i linian rama. Kabåles i uriyan fork gi hilo'. Na'hålom un token gi i panet filtro, pat na'apagåo i linian rama gi i panet disenu para u ma usa i presupuesto para i uriya ha'.",
   "fork.refusedOther": "Manoppe i GitHub {status} para i estorian commit, pues ti siña ma pinta i linian rama. Kabåles i uriyan fork gi hilo'.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} ginen {n} tag mapega.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} ginen {n} tag siha mapega."
   },
   "fork.tagsOrphaned": "Taya' fecha-ña i tag, pues kada unu gi i sobra ha nesesita un ginagao, ya ti ma usa i sobran kuota gi este na ora para ayu.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Baba un repositorio para un pinta i chalan commit yan dinañña'-ña; ayu nai ha na'dikike' i eha asta ayu na estoria.",
   "forks.reading": "Ma taitai {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} fork direkto gi {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork direkto siha gi {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} guiya siha mafork ta'lo; baba para un falak mas tadong.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} guiya siha mafork ta'lo; baba unu para un falak mas tadong."
   },
   "forks.leaves": "ni unu guiya siha mafork ta'lo, pues este i enteru na uriya.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Na'otden kahulo'",
   "matrix.sortDesc": "Na'otden tunok",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Na'huyong gi {n} kumun kolumna",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Na'huyong gi {n} kumun kolumna siha"
   },
   "matrix.unfoldAll": "Na'huyong todu i {n} ({rare} ti sesso)",
@@ -367,24 +447,44 @@
   "matrix.constant": "ti tumulaika",
   "matrix.constantTitle": "Todu i papet parehu i båliu-ña guini",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} filan",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} filan siha"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} ginen {total} filan siha",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} ginen {total} filan siha"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} ginen {all} kolumna siha.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} ginen {all} kolumna siha."
   },
   "matrix.noteHelp": "Klik un titulu para un na'otden, shift-klik para un na'otden pot mas ki unu; hala para un na'suha, hala i kanton-ña para un na'ancho; klik un båliu para un taitai todu, klik un papet para un na'fitme i kåtta-ña.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Na'huyong {id} gi i {n} kumun yabi-ña",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Na'huyong {id} gi i {n} kumun yabi-ña siha"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} ginen {n} filan guaha båliu-ña",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} ginen {n} filan siha guaha båliu-ña"
   },
   "matrix.columnMenu": "Menun kolumna",
@@ -427,15 +527,27 @@
   "resources.title": "Rekutso siha",
   "resources.toggleTitle": "i hinasso, gågao yan pid manmadaña' gi todu i setbisio, i cpu i mas takhilo'. Klik para u madibidi kada setbisio.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} setbisio",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} setbisio siha"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} tipu gi {roles} papet siha. Mañåkkat ha' i dinañña' ya anggen ha sende i tipu, pues i filan ha na'annok håfa ha na'setbe ayu na tipu.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} tipu siha gi {roles} papet siha. Mañåkkat ha' i dinañña' ya anggen ha sende i tipu, pues i filan ha na'annok håfa ha na'setbe ayu na tipu."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} dinañña' gi {roles} papet siha.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} dinañña' siha gi {roles} papet siha."
   },
   "bond.title": "Tablan dinañña'",
@@ -465,11 +577,19 @@
   "tests.code.run": "kinalamten",
   "tests.code.reading": "Ma taitai i prueba siha…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} na faila yan {cases} na kaso.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} na faila siha yan {cases} na kaso siha."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "I kinalamten {run} ha ripotta {n} guiya siha.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "I kinalamten {run} ha ripotta {n} guiya siha."
   },
   "tests.code.noCases": "Taya' kaso masodda' gi este na faila.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "sina gi este na tipu",
   "tests.note.noSort": "Taya' INFINITO_DISCOVERY_SORT: na'hålom i default.env gi i checkout core (INFINITO_ENV_FILE) para u na'otden pot i otden dinespliega.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "I otden CI ginen {n} filan ni masoda' guini, pot INFINITO_DISCOVERY_SORT. An parehu, mabira gi i na'an papet: i uttimo na yabi gi ayu na espesifikasion un nonce ni ha chuli' i core kada kinalamten, ya taya' siña ha na'fa'tinas ta'lo.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "I otden CI ginen {n} filan siha ni masoda' guini, pot INFINITO_DISCOVERY_SORT. An parehu, mabira gi i na'an papet: i uttimo na yabi gi ayu na espesifikasion un nonce ni ha chuli' i core kada kinalamten, ya taya' siña ha na'fa'tinas ta'lo."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ma na'annok i {n} filan ni gai potta {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ma na'annok i {n} filan siha ni gai potta {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} kinalamten CLI gi {roles} papet siha. Un filan un kinalamten i files/test/test.sh gi i papet despues di mana'setbe ayu na tipu. I prueba CLI ti ha deklåra ni unu na bandera <NAME>_SERVICE_ENABLED, pues taya' setbisio ha na'apagåo; i kolumna env ha lista håfa ha deklåra i papet.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} kinalamten CLI siha gi {roles} papet siha. Un filan un kinalamten i files/test/test.sh gi i papet despues di mana'setbe ayu na tipu. I prueba CLI ti ha deklåra ni unu na bandera <NAME>_SERVICE_ENABLED, pues taya' setbisio ha na'apagåo; i kolumna env ha lista håfa ha deklåra i papet."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} kinalamten prueba gi {roles} papet siha. {runs} malalagu. {never} ni ngai'an malalagu sa' apagåo un potta gi kada tipu, {skipped} malachai gi i mismo tipu-ñiha ha'. {always} ni ngai'an siguru sa' taya' tipu ni ha disidi i potta-ñiha, {unknown} abietto gi i mismo tipu-ñiha ha'. Un filan un prueba gi un tipu.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} kinalamten prueba siha gi {roles} papet siha. {runs} malalagu. {never} ni ngai'an malalagu sa' apagåo un potta gi kada tipu, {skipped} malachai gi i mismo tipu-ñiha ha'. {always} ni ngai'an siguru sa' taya' tipu ni ha disidi i potta-ñiha, {unknown} abietto gi i mismo tipu-ñiha ha'. Un filan un prueba gi un tipu."
   },
   "tests.card.skip": "Pottan lachai",
@@ -518,7 +654,11 @@
   "tests.run.none": "taya' kinalamten",
   "tests.run.failed": "Ti siña mataitai i kinalamten siha: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} ginen {n} filan malalagu gi kinalamten #{number}; i palo siha ma na'homhom.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} ginen {n} filan siha malalagu gi kinalamten #{number}; i palo siha ma na'homhom."
   },
   "tests.run.absent": "ti gi este na kinalamten",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Baba gi un nuebu na finanu'i",
   "filter.all": "todu",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "kinalamten run_after: {n} papet, {edges} kanton otden",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "kinalamten run_after: {n} papet siha, {edges} kanton otden"
   },
   "views.missing": "Taya' i {files} gi i fecha ni ma'ayek. Este na lii' ha taitai guiya ayu, pues para u na'annok i kopian cho'cho' ya ti ayu na estao.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Prueba siha · {view}",
   "range.all": "todu",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} file malingu",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} file siha malingu"
   },
   "range.missingTitle": "I {date} mas åmko' ki i pågo na eskema: taya' i {files} guihi. I lii' siha ni ha taitai guiya ayu mana'åpu, sa' yanggen ti ayu para u na'annok i kopian cho'cho' gi papa' un åmko' na fecha."

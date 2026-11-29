@@ -28,8 +28,11 @@
   "csp.reading": "קורא את meta/csp.yml של כל תפקיד …",
   "csp.progress": "CSP: {done} מתוך {total} תפקידים",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} חריג למדיניות ברירת המחדל, שהוכרז על ידי {roles} תפקידים.",
     "two": "{n} חריגים למדיניות ברירת המחדל, שהוכרזו על ידי {roles} תפקידים.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} חריגים למדיניות ברירת המחדל, שהוכרזו על ידי {roles} תפקידים."
   },
   "todos.column.kind": "סמן",
@@ -44,8 +47,11 @@
   "todos.failed": "המראה לא ענתה: {message}",
   "todos.capped": "רק הראשונים מתוכם מוצגים.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} פריט פתוח ב־{files} קבצים.",
     "two": "{n} פריטים פתוחים ב־{files} קבצים.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} פריטים פתוחים ב־{files} קבצים."
   },
   "updates.column.state": "מצב",
@@ -63,8 +69,11 @@
   "updates.failed": "המראה לא ענתה: {message}",
   "updates.asked": "נשאל ב־{date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "ל־{n} מתוך {total} אימג׳ים נעוצים יש תג חדש יותר באותה צורה.",
     "two": "ל־{n} מתוך {total} אימג׳ים נעוצים יש תג חדש יותר באותה צורה.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "ל־{n} מתוך {total} אימג׳ים נעוצים יש תג חדש יותר באותה צורה."
   },
   "panel.filter": "סינון",
@@ -150,8 +159,11 @@
   "status.scanning": "סורק תפקידים ...",
   "status.scanningAt": "סורק תפקידים בתאריך {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "טוען מטא של תפקיד אחד ...",
     "two": "טוען מטא של {n} תפקידים ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "טוען מטא של {n} תפקידים ..."
   },
   "status.loadingProgress": "טוען מטא {done}/{total} ...",
@@ -161,13 +173,19 @@
   "commits.noMirror": "אין מראה מקומית, ולכן אין ממה לקרוא קומיטים.",
   "commits.noSource": "לא סומן מקור. בחרו ענף בתפריט המקורות למטה.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} קומיטים בהפניה אחת.",
     "two": "{commits} קומיטים ב־{n} הפניות.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} קומיטים ב־{n} הפניות."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} קומיטים בהפניה אחת, מאוחדים מ־{rows} שורות כי להפניות היסטוריה משותפת.",
     "two": "{commits} קומיטים ב־{n} הפניות, מאוחדים מ־{rows} שורות כי להפניות היסטוריה משותפת.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} קומיטים ב־{n} הפניות, מאוחדים מ־{rows} שורות כי להפניות היסטוריה משותפת."
   },
   "commits.column.date": "תאריך",
@@ -191,21 +209,30 @@
   "feed.noSource": "לא סומן מקור. בחרו מאגר בתפריט המקורות למטה.",
   "feed.noMirror": "אין מראה מקומית, ולכן אין רשימת מקורות לקרוא ממנה.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} מתוך {total} בחלון הזה, במאגר אחד.",
     "two": "{inside} מתוך {total} בחלון הזה, ב־{n} מאגרים.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} מתוך {total} בחלון הזה, ב־{n} מאגרים."
   },
   "feed.failed": "GitHub השיב {status}.",
   "feed.anError": "עם שגיאה",
   "loader.loading": "טוען …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "הרענון הבא בעוד {n} שנייה",
     "two": "הרענון הבא בעוד {n} שניות",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "הרענון הבא בעוד {n} שניות"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "הרענון האחרון דולג כדי לחסוך במכסת GitHub; הניסיון הבא בעוד {n} שנייה",
     "two": "הרענון האחרון דולג כדי לחסוך במכסת GitHub; הניסיון הבא בעוד {n} שניות",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "הרענון האחרון דולג כדי לחסוך במכסת GitHub; הניסיון הבא בעוד {n} שניות"
   },
   "loader.menu.hint": "לחיצה ימנית לאפשרויות טעינה מחדש",
@@ -214,13 +241,19 @@
   "loader.menu.all": "כל ההרצות, עכשיו",
   "loader.menu.interval": "שאילה חוזרת אוטומטית",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "כל {n} שנייה",
     "two": "כל {n} שניות",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "כל {n} שניות"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "כל {n} דקה",
     "two": "כל {n} דקות",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "כל {n} דקות"
   },
   "loader.menu.off": "אף פעם",
@@ -229,8 +262,11 @@
   "loader.menu.page": "טעינת הדף מחדש",
   "loader.overview.title": "טוען",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} בתהליך",
     "two": "{n} בתהליך",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} בתהליך"
   },
   "loader.overview.none": "עדיין לא נטען דבר.",
@@ -262,8 +298,11 @@
   "feed.filter.branch": "ענף",
   "feed.filter.clear": "ניקוי המסננים",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "נותרה {n} אחרי הסינון.",
     "two": "נותרו {n} אחרי הסינון.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "נותרו {n} אחרי הסינון."
   },
   "security.source.advisories": "ייעוצי אבטחה",
@@ -286,13 +325,19 @@
   "warnings.level.warning": "אזהרה",
   "warnings.level.notice": "הערה",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "לאורך {n} הרצה: {failure} שגיאות, {warning} אזהרות, {notice} הערות.",
     "two": "לאורך {n} הרצות: {failure} שגיאות, {warning} אזהרות, {notice} הערות.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "לאורך {n} הרצות: {failure} שגיאות, {warning} אזהרות, {notice} הערות."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: נקראו {done} מתוך {n} משימה.",
     "two": "{repo} {run}: נקראו {done} מתוך {n} משימות.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: נקראו {done} מתוך {n} משימות."
   },
   "warnings.noRun": "לאף אחד מהענפים המסומנים אין הרצת תהליך עבודה.",
@@ -309,8 +354,11 @@
   "security.state.refused": "אין גישה",
   "security.state.failed": "נכשל",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} ממצאים פתוחים ב־{n} מאגר. זהו המצב הנוכחי, ולכן חלון הזמן אינו חל.",
     "two": "{open} ממצאים פתוחים ב־{n} מאגרים. זהו המצב הנוכחי, ולכן חלון הזמן אינו חל.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} ממצאים פתוחים ב־{n} מאגרים. זהו המצב הנוכחי, ולכן חלון הזמן אינו חל."
   },
   "security.withheld": "השרת הזה אינו משאיל את האסימון שלו להתראות Dependabot, סריקת קוד וסריקת סודות, כי כל מבקר היה רואה אותן; במקום זאת כל מספר מקשר ל־GitHub. מופע פרטי יכול להגדיר {flag}.",
@@ -339,8 +387,11 @@
   "fork.refusedExhausted": "ל־GitHub נגמרו הבקשות לשעה הזו, ולכן לא ניתן היה לצייר קווי ענפים. רשת הפיצולים למעלה שלמה. הוסיפו אסימון בחלונית הסינון, או כבו את קווי הענפים בחלונית העיצוב כדי להקדיש את המכסה לרשת בלבד.",
   "fork.refusedOther": "GitHub השיב {status} להיסטוריות הקומיטים, ולכן לא ניתן היה לצייר קווי ענפים. רשת הפיצולים למעלה שלמה.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} מתוך תגית אחת מוקמו.",
     "two": "{placed} מתוך {n} תגיות מוקמו.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} מתוך {n} תגיות מוקמו."
   },
   "fork.tagsOrphaned": "לתגית אין תאריך, כך שכל אחת מהשאר הייתה עולה בקשה שהמכסה שנותרה לשעה אינה מוקדשת לה.",
@@ -349,13 +400,19 @@
   "fork.axisWhole": "{axis}. פתחו מאגר כדי לצייר את נתיבי הקומיטים והמיזוגים שלו; הציר מצטמצם אז להיסטוריה הזו.",
   "forks.reading": "קורא את {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "פיצול ישיר אחד של {repo}.",
     "two": "{n} פיצולים ישירים של {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} פיצולים ישירים של {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} מהם מפוצל שוב; פתחו אותו כדי להעמיק.",
     "two": "{n} מהם מפוצלים שוב; פתחו אחד כדי להעמיק.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} מהם מפוצלים שוב; פתחו אחד כדי להעמיק."
   },
   "forks.leaves": "אף אחד מהם אינו מפוצל שוב, כך שזו כל הרשת.",
@@ -374,8 +431,11 @@
   "matrix.sortAsc": "מיון בסדר עולה",
   "matrix.sortDesc": "מיון בסדר יורד",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "פריסה לעמודה נפוצה אחת",
     "two": "פריסה ל־{n} עמודות נפוצות",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "פריסה ל־{n} עמודות נפוצות"
   },
   "matrix.unfoldAll": "פריסת כל {n} ({rare} נדירות)",
@@ -387,29 +447,44 @@
   "matrix.constant": "קבוע",
   "matrix.constantTitle": "לכל התפקידים אותו ערך כאן",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "שורה אחת",
     "two": "{n} שורות",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} שורות"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} מתוך {total} שורות",
     "two": "{n} מתוך {total} שורות",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} מתוך {total} שורות"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} מתוך {all} עמודות.",
     "two": "{n} מתוך {all} עמודות.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} מתוך {all} עמודות."
   },
   "matrix.noteHelp": "לחצו על כותרת כדי למיין, Shift ולחיצה כדי למיין לפי יותר מאחת; גררו אותה כדי להזיז, גררו את קצהּ כדי להרחיב; לחצו על ערך כדי לקרוא את כולו, לחצו על תפקיד כדי להצמיד את הכרטיס שלו.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "פריסת {id} למפתח הנפוץ האחד שלו",
     "two": "פריסת {id} ל־{n} המפתחות הנפוצים שלו",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "פריסת {id} ל־{n} המפתחות הנפוצים שלו"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} מתוך שורה אחת נושאות ערך",
     "two": "{filled} מתוך {n} שורות נושאות ערך",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} מתוך {n} שורות נושאות ערך"
   },
   "matrix.columnMenu": "תפריט עמודה",
@@ -444,7 +519,7 @@
   "card.homepage": "דף הבית",
   "card.watchOnSite": "צפייה באתר",
   "card.video": "וידאו",
-  "resources.cpu": "מעבד",
+  "resources.cpu": "CPU",
   "resources.memRes": "זיכרון שמור",
   "resources.memLimit": "מגבלת זיכרון",
   "resources.storage": "אחסון",
@@ -452,18 +527,27 @@
   "resources.title": "משאבים",
   "resources.toggleTitle": "זיכרון, אחסון ו־pids מסוכמים על פני השירותים, המעבד הוא המקסימום. לחצו כדי לפרק אותם לפי שירות.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "שירות אחד",
     "two": "{n} שירותים",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} שירותים"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "וריאנט אחד של {roles} תפקידים. קשר נחשב רק היכן שהווריאנט מפעיל אותו, כך ששורה מראה מה הווריאנט הזה פורס.",
     "two": "{n} וריאנטים של {roles} תפקידים. קשר נחשב רק היכן שהווריאנט מפעיל אותו, כך ששורה מראה מה הווריאנט הזה פורס.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} וריאנטים של {roles} תפקידים. קשר נחשב רק היכן שהווריאנט מפעיל אותו, כך ששורה מראה מה הווריאנט הזה פורס."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "קשר אחד בין {roles} תפקידים.",
     "two": "{n} קשרים בין {roles} תפקידים.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} קשרים בין {roles} תפקידים."
   },
   "bond.title": "מטריצת קשרים",
@@ -493,13 +577,19 @@
   "tests.code.run": "הרצה",
   "tests.code.reading": "קורא את החבילה…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} קובץ עם {cases} מקרים.",
     "two": "{n} קבצים עם {cases} מקרים.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} קבצים עם {cases} מקרים."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "הרצה {run} דיווחה על {n} מהם.",
     "two": "הרצה {run} דיווחה על {n} מהם.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "הרצה {run} דיווחה על {n} מהם."
   },
   "tests.code.noCases": "לא נמצא מקרה בקובץ זה.",
@@ -512,23 +602,35 @@
   "tests.gates.unknown": "אולי בווריאנט הזה",
   "tests.note.noSort": "אין INFINITO_DISCOVERY_SORT: עגנו את default.env של ה־checkout של core (INFINITO_ENV_FILE) כדי למיין לפי סדר הפריסה.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "סדר ה־CI נגזר כאן משורה מגולה אחת, לפי INFINITO_DISCOVERY_SORT. בשוויון חוזרים לשם התפקיד: המפתח האחרון של המפרט הזה הוא nonce ש־core מגריל בכל הרצה, ואי אפשר לשחזר אותו.",
     "two": "סדר ה־CI נגזר כאן מ־{n} שורות מגולות, לפי INFINITO_DISCOVERY_SORT. בשוויון חוזרים לשם התפקיד: המפתח האחרון של המפרט הזה הוא nonce ש־core מגריל בכל הרצה, ואי אפשר לשחזר אותו.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "סדר ה־CI נגזר כאן מ־{n} שורות מגולות, לפי INFINITO_DISCOVERY_SORT. בשוויון חוזרים לשם התפקיד: המפתח האחרון של המפרט הזה הוא nonce ש־core מגריל בכל הרצה, ואי אפשר לשחזר אותו."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "מוצגת השורה האחת עם השער {gate}.",
     "two": "מוצגות {n} השורות עם השער {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "מוצגות {n} השורות עם השער {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "הרצת CLI אחת על פני {roles} תפקידים. שורה היא הרצה אחת של files/test/test.sh של התפקיד אחרי שהווריאנט נפרס. בדיקות CLI אינן מצהירות על דגלי <NAME>_SERVICE_ENABLED, כך ששום שירות אינו מכבה אותן; עמודת ה־env מפרטת מה שהתפקיד כן מצהיר.",
     "two": "{n} הרצות CLI על פני {roles} תפקידים. שורה היא הרצה אחת של files/test/test.sh של התפקיד אחרי שהווריאנט נפרס. בדיקות CLI אינן מצהירות על דגלי <NAME>_SERVICE_ENABLED, כך ששום שירות אינו מכבה אותן; עמודת ה־env מפרטת מה שהתפקיד כן מצהיר.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} הרצות CLI על פני {roles} תפקידים. שורה היא הרצה אחת של files/test/test.sh של התפקיד אחרי שהווריאנט נפרס. בדיקות CLI אינן מצהירות על דגלי <NAME>_SERVICE_ENABLED, כך ששום שירות אינו מכבה אותן; עמודת ה־env מפרטת מה שהתפקיד כן מצהיר."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "הרצת בדיקה אחת על פני {roles} תפקידים. {runs} רצות. {never} לעולם אינן רצות כי שער כבוי בכל וריאנט, {skipped} מדולגות רק בווריאנט שלהן. {always} לעולם אינן ודאיות כי אף וריאנט אינו מכריע את השער שלהן, {unknown} פתוחות רק בווריאנט שלהן. שורה היא בדיקה אחת בווריאנט אחד.",
     "two": "{n} הרצות בדיקה על פני {roles} תפקידים. {runs} רצות. {never} לעולם אינן רצות כי שער כבוי בכל וריאנט, {skipped} מדולגות רק בווריאנט שלהן. {always} לעולם אינן ודאיות כי אף וריאנט אינו מכריע את השער שלהן, {unknown} פתוחות רק בווריאנט שלהן. שורה היא בדיקה אחת בווריאנט אחד.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} הרצות בדיקה על פני {roles} תפקידים. {runs} רצות. {never} לעולם אינן רצות כי שער כבוי בכל וריאנט, {skipped} מדולגות רק בווריאנט שלהן. {always} לעולם אינן ודאיות כי אף וריאנט אינו מכריע את השער שלהן, {unknown} פתוחות רק בווריאנט שלהן. שורה היא בדיקה אחת בווריאנט אחד."
   },
   "tests.card.skip": "שערי דילוג",
@@ -552,8 +654,11 @@
   "tests.run.none": "אין הרצה",
   "tests.run.failed": "לא ניתן היה לקרוא את ההרצות: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} מתוך {n} שורה רצה בהרצה #{number}; השאר מעומעמות.",
     "two": "{ran} מתוך {n} שורות רצו בהרצה #{number}; השאר מעומעמות.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} מתוך {n} שורות רצו בהרצה #{number}; השאר מעומעמות."
   },
   "tests.run.absent": "לא בהרצה הזו",
@@ -573,13 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
     "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -594,8 +705,11 @@
   "tests.viewer.open": "פתיחה בכרטיסייה חדשה",
   "filter.all": "הכול",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "זרימת run_after: תפקיד אחד, {edges} קשתות סדר",
     "two": "זרימת run_after: {n} תפקידים, {edges} קשתות סדר",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "זרימת run_after: {n} תפקידים, {edges} קשתות סדר"
   },
   "views.missing": "{files} אינו קיים בתאריך שנבחר. התצוגה הזו קוראת ממנו, כך שהיא הייתה מציגה את עותק העבודה במקום את המצב ההוא.",
@@ -603,8 +717,11 @@
   "view.testsWith": "בדיקות · {view}",
   "range.all": "הכול",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ קובץ אחד חסר",
     "two": "⚠ {n} קבצים חסרים",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} קבצים חסרים"
   },
   "range.missingTitle": "{date} קודם לסכמה הנוכחית: {files} חסר שם. התצוגות שקוראות ממנו מואפרות, כי אחרת היו מציגות את עותק העבודה תחת תאריך ישן."

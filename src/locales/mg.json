@@ -28,7 +28,11 @@
   "csp.reading": "Mamaky ny meta/csp.yml an'ny andraikitra tsirairay…",
   "csp.progress": "CSP: {done} amin'ny {total} andraikitra",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Fanavahana {n} amin'ny politika mahazatra, nambaran'ny andraikitra {roles}.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Fanavahana {n} amin'ny politika mahazatra, nambaran'ny andraikitra {roles}."
   },
   "todos.column.kind": "Marika",
@@ -43,7 +47,11 @@
   "todos.failed": "Tsy namaly ny fitaratra: {message}",
   "todos.capped": "Ny voalohany ihany no voatanisa.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Singa misokatra {n} ao anatin'ny rakitra {files}.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Singa misokatra {n} ao anatin'ny rakitra {files}."
   },
   "updates.column.state": "Toetra",
@@ -61,7 +69,11 @@
   "updates.failed": "Tsy namaly ny fitaratra: {message}",
   "updates.asked": "Nanontaniana tamin'ny {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Sary {n} amin'ny {total} voafantina no manana tag vaovao kokoa mitovy endrika aminy.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "Sary {n} amin'ny {total} voafantina no manana tag vaovao kokoa mitovy endrika aminy."
   },
   "panel.filter": "Sivana",
@@ -147,7 +159,11 @@
   "status.scanning": "Mizaha ny andraikitra ...",
   "status.scanningAt": "Mizaha ny andraikitra tamin'ny {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Maka ny meta an'andraikitra {n} ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Maka ny meta an'andraikitra {n} ..."
   },
   "status.loadingProgress": "Maka meta {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Tsy misy fitaratra eto an-toerana, ka tsy misy hamakiana commit.",
   "commits.noSource": "Tsy misy loharano voamarika. Mifidiana sampana ao amin'ny menion'ny loharano etsy ambany.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Commit {commits} amin'ny ref {n}.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Commit {commits} amin'ny ref {n}."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Commit {commits} amin'ny ref {n}, natambatra avy amin'ny andalana {rows} satria mitovy tantara ireo ref.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Commit {commits} amin'ny ref {n}, natambatra avy amin'ny andalana {rows} satria mitovy tantara ireo ref."
   },
   "commits.column.date": "Daty",
@@ -185,18 +209,30 @@
   "feed.noSource": "Tsy misy loharano voamarika. Mifidiana tahiry ao amin'ny menion'ny loharano etsy ambany.",
   "feed.noMirror": "Tsy misy fitaratra eto an-toerana, ka tsy misy lisitry ny loharano hovakiana.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} amin'ny {total} ao amin'ity varavarankely ity, amin'ny tahiry {n}.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} amin'ny {total} ao amin'ity varavarankely ity, amin'ny tahiry {n}."
   },
   "feed.failed": "Namaly {status} i GitHub.",
   "feed.anError": "misy hadisoana",
   "loader.loading": "Ampidirina …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Fanavaozana manaraka afaka segondra {n}",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Fanavaozana manaraka afaka segondra {n}"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Tsy natao ny fanavaozana farany mba hitahirizana ny fetran'ny GitHub; andrana manaraka afaka segondra {n}",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Tsy natao ny fanavaozana farany mba hitahirizana ny fetran'ny GitHub; andrana manaraka afaka segondra {n}"
   },
   "loader.menu.hint": "tsindrio amin'ny ankavanana ho an'ny safidy fampidirana indray",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ny fandehanana rehetra, izao",
   "loader.menu.interval": "Anontanio indray ho azy",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "isaky ny segondra {n}",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "isaky ny segondra {n}"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "isaky ny minitra {n}",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "isaky ny minitra {n}"
   },
   "loader.menu.off": "tsy mihitsy",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Ampidiro indray ny pejy",
   "loader.overview.title": "Ampidirina",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} mandeha",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} mandeha"
   },
   "loader.overview.none": "Mbola tsy nisy nampidirina.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Sampana",
   "feed.filter.clear": "Fafao ny sivana",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Fandehanana {n} no sisa aorian'ny sivana.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Fandehanana {n} no sisa aorian'ny sivana."
   },
   "security.source.advisories": "Torohevitra",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "fampitandremana",
   "warnings.level.notice": "fanamarihana",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Amin'ny fandehanana {n}: hadisoana {failure}, fampitandremana {warning}, fanamarihana {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Amin'ny fandehanana {n}: hadisoana {failure}, fampitandremana {warning}, fanamarihana {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: novakiana ny asa {done} amin'ny {n}.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: novakiana ny asa {done} amin'ny {n}."
   },
   "warnings.noRun": "Tsy misy fandehanan'ny workflow ny sampana voamarika.",
@@ -294,7 +354,11 @@
   "security.state.refused": "tsy misy fidirana",
   "security.state.failed": "tsy nahomby",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Zavatra hita {open} mbola misokatra ao amin'ny tahiry {n}. Toe-javatra ankehitriny ireo, ka tsy mihatra ny varavarankelin'ny fotoana.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Zavatra hita {open} mbola misokatra ao amin'ny tahiry {n}. Toe-javatra ankehitriny ireo, ka tsy mihatra ny varavarankelin'ny fotoana."
   },
   "security.withheld": "Tsy mampindrana ny tokenany ity mpizara ity ho an'ny fampitandremana Dependabot, fisavana kaody ary fisavana tsiambaratelo, satria hahita azy ireo ny mpitsidika rehetra; mitondra any amin'ny GitHub kosa ny isa tsirairay. Afaka mametraka {flag} ny instance manokana.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Lany ny fangatahana an'i GitHub amin'ity ora ity, ka tsy afaka nosoritana ny tsipiky ny sampana. Feno ny tambajotran'ny fork etsy ambony. Ampio tokena ao amin'ny tontonana sivana, na vonoy ny tsipiky ny sampana ao amin'ny tontonana endrika mba handaniana ny tetibola amin'ny tambajotra ihany.",
   "fork.refusedOther": "Namaly {status} i GitHub ho an'ny tantaran'ny commit, ka tsy afaka nosoritana ny tsipiky ny sampana. Feno ny tambajotran'ny fork etsy ambony.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Tag {placed} amin'ny {n} no voapetraka.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Tag {placed} amin'ny {n} no voapetraka."
   },
   "fork.tagsOrphaned": "Tsy manana daty ny tag, ka ny sisa tsirairay dia hitaky fangatahana izay tsy handaniana ny ampahany sisa amin'ity ora ity.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Sokafy ny tahiry iray mba hanoritana ny lalan'ny commit sy ny fampitambarana; hihena ho amin'izany tantara izany ny axe avy eo.",
   "forks.reading": "Mamaky ny {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork mivantana {n} an'ny {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Fork mivantana {n} an'ny {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} amin'izy ireo no nofork-ina indray; sokafy izy mba handeha lalina kokoa.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} amin'izy ireo no nofork-ina indray; sokafy ny iray mba handeha lalina kokoa."
   },
   "forks.leaves": "tsy nisy nofork-ina indray izy ireo, ka ity no tambajotra manontolo.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Alaharo miakatra",
   "matrix.sortDesc": "Alaharo midina",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Velaro ho tsanganana iraisana {n}",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Velaro ho tsanganana iraisana {n}"
   },
   "matrix.unfoldAll": "Velaro daholo ny {n} ({rare} tsy fahita)",
@@ -367,24 +447,44 @@
   "matrix.constant": "tsy miova",
   "matrix.constantTitle": "Mitovy sanda eto ny andraikitra rehetra",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "Andalana {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "Andalana {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "Andalana {n} amin'ny {total}",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "Andalana {n} amin'ny {total}"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "Tsanganana {n} amin'ny {all}.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "Tsanganana {n} amin'ny {all}."
   },
   "matrix.noteHelp": "Tsindrio ny lohateny mba handaharana, shift-tsindrio mba handaharana araka ny maro; sintony izy mba hamindrana azy, sintony ny sisiny mba hanitarana azy; tsindrio ny sanda mba hamakiana azy manontolo, tsindrio ny andraikitra mba hanindronana ny karatrany.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Velaro ho fanalahidy iraisana {n} ny {id}",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Velaro ho fanalahidy iraisana {n} ny {id}"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Andalana {filled} amin'ny {n} no misy sanda",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Andalana {filled} amin'ny {n} no misy sanda"
   },
   "matrix.columnMenu": "Menion'ny tsanganana",
@@ -427,15 +527,27 @@
   "resources.title": "Loharano",
   "resources.toggleTitle": "ny fitadidiana, fitahirizana ary PID dia ampiana amin'ny serivisy rehetra, ny CPU no ambony indrindra. Tsindrio mba hizarana azy isaky ny serivisy.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "Serivisy {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "Serivisy {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Variana {n} amin'ny andraikitra {roles}. Isaina ihany ny fifamatorana raha alefan'ny variana, ka asehon'ny andalana izay apetrak'io variana io.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Variana {n} amin'ny andraikitra {roles}. Isaina ihany ny fifamatorana raha alefan'ny variana, ka asehon'ny andalana izay apetrak'io variana io."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Fifamatorana {n} amin'ny andraikitra {roles}.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Fifamatorana {n} amin'ny andraikitra {roles}."
   },
   "bond.title": "Matrisin'ny fifamatorana",
@@ -465,11 +577,19 @@
   "tests.code.run": "fandehanana",
   "tests.code.reading": "Mamaky ny andiana…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Rakitra {n} misy tranga {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Rakitra {n} misy tranga {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Ny fandehanana {run} dia nitatitra {n} amin'izy ireo.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Ny fandehanana {run} dia nitatitra {n} amin'izy ireo."
   },
   "tests.code.noCases": "Tsy nisy tranga hita tao amin'ity rakitra ity.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "mety amin'ity variana ity",
   "tests.note.noSort": "Tsy misy INFINITO_DISCOVERY_SORT: apetaho ny default.env an'ny checkout core (INFINITO_ENV_FILE) mba handaharana araka ny filaharan'ny fametrahana.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Nalaina teto avy amin'ny andalana hita {n} ny filaharan'ny CI, araka ny INFINITO_DISCOVERY_SORT. Raha mitovy dia ny anaran'ny andraikitra no manapaka: ny fanalahidy farany amin'io spec io dia nonce sintonin'ny core isaky ny fandehanana, izay tsy misy afaka mamerina.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Nalaina teto avy amin'ny andalana hita {n} ny filaharan'ny CI, araka ny INFINITO_DISCOVERY_SORT. Raha mitovy dia ny anaran'ny andraikitra no manapaka: ny fanalahidy farany amin'io spec io dia nonce sintonin'ny core isaky ny fandehanana, izay tsy misy afaka mamerina."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Aseho ny andalana {n} misy vavahady {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Aseho ny andalana {n} misy vavahady {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "Fandehanana CLI {n} amin'ny andraikitra {roles}. Ny andalana iray dia fandehanana iray an'ny files/test/test.sh an'ny andraikitra rehefa napetraka io variana io. Tsy manambara saina <NAME>_SERVICE_ENABLED ny fitsapana CLI, ka tsy misy serivisy mamono azy; ny tsanganana env no mitanisa izay ambaran'ny andraikitra.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "Fandehanana CLI {n} amin'ny andraikitra {roles}. Ny andalana iray dia fandehanana iray an'ny files/test/test.sh an'ny andraikitra rehefa napetraka io variana io. Tsy manambara saina <NAME>_SERVICE_ENABLED ny fitsapana CLI, ka tsy misy serivisy mamono azy; ny tsanganana env no mitanisa izay ambaran'ny andraikitra."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Fandehanana fitsapana {n} amin'ny andraikitra {roles}. {runs} no mandeha. {never} no tsy mandeha mihitsy satria maty amin'ny variana rehetra ny vavahady, {skipped} no lalovana amin'ny varianany ihany. {always} no tsy azo antoka mihitsy satria tsy misy variana manapaka ny vavahadiny, {unknown} no misokatra amin'ny varianany ihany. Ny andalana iray dia fitsapana iray amin'ny variana iray.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Fandehanana fitsapana {n} amin'ny andraikitra {roles}. {runs} no mandeha. {never} no tsy mandeha mihitsy satria maty amin'ny variana rehetra ny vavahady, {skipped} no lalovana amin'ny varianany ihany. {always} no tsy azo antoka mihitsy satria tsy misy variana manapaka ny vavahadiny, {unknown} no misokatra amin'ny varianany ihany. Ny andalana iray dia fitsapana iray amin'ny variana iray."
   },
   "tests.card.skip": "Vavahady fandingana",
@@ -518,7 +654,11 @@
   "tests.run.none": "tsy misy fandehanana",
   "tests.run.failed": "Tsy voavaky ny fandehanana: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Andalana {ran} amin'ny {n} no nandeha tamin'ny fandehanana #{number}; manjavozavo ny sisa.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Andalana {ran} amin'ny {n} no nandeha tamin'ny fandehanana #{number}; manjavozavo ny sisa."
   },
   "tests.run.absent": "tsy amin'ity fandehanana ity",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Sokafy amin'ny takelaka vaovao",
   "filter.all": "rehetra",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "fikorianan'ny run_after: andraikitra {n}, rohy filaharana {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "fikorianan'ny run_after: andraikitra {n}, rohy filaharana {edges}"
   },
   "views.missing": "Tsy misy ny {files} amin'ny daty voafidy. Mamaky azy ity fijery ity, ka ny dika fiasana no hasehony fa tsy izany toe-javatra izany.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Fitsapana · {view}",
   "range.all": "rehetra",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ Rakitra {n} tsy hita",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ Rakitra {n} tsy hita"
   },
   "range.missingTitle": "Talohan'ny rafitra ankehitriny ny {date}: tsy misy ao ny {files}. Mivolondavenona ireo fijery mamaky azy, satria raha tsy izany dia ny dika fiasana no hasehony eo ambanin'ny daty taloha."

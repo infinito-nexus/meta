@@ -30,6 +30,9 @@
   "csp.note": {
     "zero": "{n} izņēmumu no noklusējuma politikas, deklarējušas {roles} lomas.",
     "one": "{n} izņēmums no noklusējuma politikas, deklarējušas {roles} lomas.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} izņēmumi no noklusējuma politikas, deklarējušas {roles} lomas."
   },
   "todos.column.kind": "Marķieris",
@@ -46,6 +49,9 @@
   "todos.note": {
     "zero": "{n} atvērtu vienumu {files} failos.",
     "one": "{n} atvērts vienums {files} failos.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} atvērti vienumi {files} failos."
   },
   "updates.column.state": "Stāvoklis",
@@ -65,6 +71,9 @@
   "updates.note": {
     "zero": "{n} no {total} piespraustajiem attēliem ir jaunāka savas formas birka.",
     "one": "{n} no {total} piespraustajiem attēliem ir jaunāka savas formas birka.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} no {total} piespraustajiem attēliem ir jaunāka savas formas birka."
   },
   "panel.filter": "Filtrs",
@@ -152,6 +161,9 @@
   "status.loadingMeta": {
     "zero": "Ielādē {n} lomu metadatus ...",
     "one": "Ielādē {n} lomas metadatus ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ielādē {n} lomu metadatus ..."
   },
   "status.loadingProgress": "Ielādē metadatus {done}/{total} ...",
@@ -163,11 +175,17 @@
   "commits.note": {
     "zero": "Komiti: {commits}, {n} atsaucēs.",
     "one": "Komiti: {commits}, {n} atsaucē.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Komiti: {commits}, {n} atsaucēs."
   },
   "commits.noteMerged": {
     "zero": "Komiti: {commits}, {n} atsaucēs, apvienoti no {rows} rindām, jo atsaucēm ir kopīga vēsture.",
     "one": "Komiti: {commits}, {n} atsaucē, apvienoti no {rows} rindām, jo atsaucēm ir kopīga vēsture.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Komiti: {commits}, {n} atsaucēs, apvienoti no {rows} rindām, jo atsaucēm ir kopīga vēsture."
   },
   "commits.column.date": "Datums",
@@ -193,6 +211,9 @@
   "feed.note": {
     "zero": "{inside} no {total} šajā logā, {n} repozitorijos.",
     "one": "{inside} no {total} šajā logā, {n} repozitorijā.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} no {total} šajā logā, {n} repozitorijos."
   },
   "feed.failed": "GitHub atbildēja {status}.",
@@ -201,11 +222,17 @@
   "loader.next": {
     "zero": "Nākamā atsvaidzināšana pēc {n} sekundēm",
     "one": "Nākamā atsvaidzināšana pēc {n} sekundes",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Nākamā atsvaidzināšana pēc {n} sekundēm"
   },
   "loader.paused": {
     "zero": "Pēdējā atsvaidzināšana tika izlaista, lai taupītu GitHub limitu; nākamais mēģinājums pēc {n} sekundēm",
     "one": "Pēdējā atsvaidzināšana tika izlaista, lai taupītu GitHub limitu; nākamais mēģinājums pēc {n} sekundes",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Pēdējā atsvaidzināšana tika izlaista, lai taupītu GitHub limitu; nākamais mēģinājums pēc {n} sekundēm"
   },
   "loader.menu.hint": "ar peles labo pogu atveriet pārlādes opcijas",
@@ -216,11 +243,17 @@
   "loader.menu.seconds": {
     "zero": "ik pēc {n} sekundēm",
     "one": "ik pēc {n} sekundes",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ik pēc {n} sekundēm"
   },
   "loader.menu.minutes": {
     "zero": "ik pēc {n} minūtēm",
     "one": "ik pēc {n} minūtes",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ik pēc {n} minūtēm"
   },
   "loader.menu.off": "nekad",
@@ -231,6 +264,9 @@
   "loader.overview.running": {
     "zero": "{n} notiek",
     "one": "{n} notiek",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} notiek"
   },
   "loader.overview.none": "Vēl nekas nav ielādēts.",
@@ -264,6 +300,9 @@
   "feed.filter.shown": {
     "zero": "Pēc filtriem palika {n} palaišanu.",
     "one": "Pēc filtriem palika {n} palaišana.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Pēc filtriem palika {n} palaišanas."
   },
   "security.source.advisories": "Ieteikumi",
@@ -288,11 +327,17 @@
   "warnings.note": {
     "zero": "{n} palaišanās: {failure} kļūdas, {warning} brīdinājumi, {notice} piezīmes.",
     "one": "{n} palaišanā: {failure} kļūdas, {warning} brīdinājumi, {notice} piezīmes.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "{n} palaišanās: {failure} kļūdas, {warning} brīdinājumi, {notice} piezīmes."
   },
   "warnings.run": {
     "zero": "{repo} {run}: nolasīti {done} no {n} darbiem.",
     "one": "{repo} {run}: nolasīts {done} no {n} darba.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: nolasīti {done} no {n} darbiem."
   },
   "warnings.noRun": "Nevienam no atzīmētajiem zariem nav darbplūsmas palaišanas.",
@@ -311,6 +356,9 @@
   "security.note": {
     "zero": "{open} atvērti atradumi {n} repozitorijos. Tas ir pašreizējais stāvoklis, tāpēc laika logs neattiecas.",
     "one": "{open} atvērti atradumi {n} repozitorijā. Tas ir pašreizējais stāvoklis, tāpēc laika logs neattiecas.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} atvērti atradumi {n} repozitorijos. Tas ir pašreizējais stāvoklis, tāpēc laika logs neattiecas."
   },
   "security.withheld": "Šis serveris neaizdod savu marķieri Dependabot, koda skenēšanas un noslēpumu skenēšanas trauksmēm, jo tās redzētu katrs apmeklētājs; tā vietā katrs skaitlis ved uz GitHub. Privāta instance var iestatīt {flag}.",
@@ -341,6 +389,9 @@
   "fork.tagsPlaced": {
     "zero": "Novietotas {placed} no {n} birkām.",
     "one": "Novietotas {placed} no {n} birkas.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Novietotas {placed} no {n} birkām."
   },
   "fork.tagsOrphaned": "Birkai nav datuma, tāpēc katra atlikusī prasītu pieprasījumu, kam stundas atlikušais limits netiek tērēts.",
@@ -351,11 +402,17 @@
   "forks.direct": {
     "zero": "{n} tiešo atzarojumu no {repo}.",
     "one": "{n} tiešs atzarojums no {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} tieši atzarojumi no {repo}."
   },
   "forks.deeper": {
     "zero": "{n} no tiem ir atkal atzaroti; atveriet kādu, lai ietu dziļāk.",
     "one": "{n} no tiem ir atkal atzarots; atveriet to, lai ietu dziļāk.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} no tiem ir atkal atzaroti; atveriet kādu, lai ietu dziļāk."
   },
   "forks.leaves": "neviens no tiem nav atkal atzarots, tāpēc šis ir viss tīkls.",
@@ -376,6 +433,9 @@
   "matrix.unfoldCommon": {
     "zero": "Izvērst {n} bieži lietotās kolonnās",
     "one": "Izvērst {n} bieži lietotā kolonnā",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Izvērst {n} bieži lietotās kolonnās"
   },
   "matrix.unfoldAll": "Izvērst visas {n} ({rare} retas)",
@@ -389,27 +449,42 @@
   "matrix.noteRows": {
     "zero": "{n} rindu",
     "one": "{n} rinda",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} rindas"
   },
   "matrix.noteRowsOf": {
     "zero": "{n} no {total} rindām",
     "one": "{n} no {total} rindām",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} no {total} rindām"
   },
   "matrix.noteColumns": {
     "zero": "{n} no {all} kolonnām.",
     "one": "{n} no {all} kolonnām.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} no {all} kolonnām."
   },
   "matrix.noteHelp": "Noklikšķiniet uz virsraksta, lai kārtotu, Shift+klikšķis, lai kārtotu pēc vairākām; velciet to, lai pārvietotu, velciet tā malu, lai paplašinātu; noklikšķiniet uz vērtības, lai to izlasītu pilnībā, noklikšķiniet uz lomas, lai piespraustu tās kartīti.",
   "matrix.unfoldTitle": {
     "zero": "Izvērst {id} tā {n} bieži lietotajās atslēgās",
     "one": "Izvērst {id} tā {n} bieži lietotajā atslēgā",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Izvērst {id} tā {n} bieži lietotajās atslēgās"
   },
   "matrix.fillTitle": {
     "zero": "{filled} no {n} rindām ir vērtība",
     "one": "{filled} no {n} rindas ir vērtība",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} no {n} rindām ir vērtība"
   },
   "matrix.columnMenu": "Kolonnas izvēlne",
@@ -454,16 +529,25 @@
   "resources.services": {
     "zero": "{n} pakalpojumu",
     "one": "{n} pakalpojums",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} pakalpojumi"
   },
   "bond.scopeVariants": {
     "zero": "{n} variantu no {roles} lomām. Saite skaitās tikai tur, kur variants to ieslēdz, tāpēc rinda rāda, ko šis variants izvieto.",
     "one": "{n} variants no {roles} lomām. Saite skaitās tikai tur, kur variants to ieslēdz, tāpēc rinda rāda, ko šis variants izvieto.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} varianti no {roles} lomām. Saite skaitās tikai tur, kur variants to ieslēdz, tāpēc rinda rāda, ko šis variants izvieto."
   },
   "bond.scopeBonds": {
     "zero": "{n} saišu starp {roles} lomām.",
     "one": "{n} saite starp {roles} lomām.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} saites starp {roles} lomām."
   },
   "bond.title": "Saišu matrica",
@@ -495,11 +579,17 @@
   "tests.code.note": {
     "zero": "{n} failu ar {cases} gadījumiem.",
     "one": "{n} fails ar {cases} gadījumiem.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} faili ar {cases} gadījumiem."
   },
   "tests.code.held": {
     "zero": "Palaišana {run} ziņoja par {n} no tiem.",
     "one": "Palaišana {run} ziņoja par {n} no tiem.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Palaišana {run} ziņoja par {n} no tiem."
   },
   "tests.code.noCases": "Šajā failā netika atrasts neviens gadījums.",
@@ -514,21 +604,33 @@
   "tests.note.ciSort": {
     "zero": "CI secība šeit iegūta no {n} atklātām rindām pēc INFINITO_DISCOVERY_SORT. Vienādos gadījumos izšķir lomas nosaukums: šīs specifikācijas pēdējā atslēga ir nonce, ko core izloze katrā palaišanā un ko nekas nevar atkārtot.",
     "one": "CI secība šeit iegūta no {n} atklātas rindas pēc INFINITO_DISCOVERY_SORT. Vienādos gadījumos izšķir lomas nosaukums: šīs specifikācijas pēdējā atslēga ir nonce, ko core izloze katrā palaišanā un ko nekas nevar atkārtot.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI secība šeit iegūta no {n} atklātām rindām pēc INFINITO_DISCOVERY_SORT. Vienādos gadījumos izšķir lomas nosaukums: šīs specifikācijas pēdējā atslēga ir nonce, ko core izloze katrā palaišanā un ko nekas nevar atkārtot."
   },
   "tests.note.narrowed": {
     "zero": "Rāda {n} rindas ar nosacījumu {gate}.",
     "one": "Rāda {n} rindu ar nosacījumu {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Rāda {n} rindas ar nosacījumu {gate}."
   },
   "tests.note.cli": {
     "zero": "{n} CLI palaišanu {roles} lomās. Viena rinda ir viena lomas files/test/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē.",
     "one": "{n} CLI palaišana {roles} lomās. Viena rinda ir viena lomas files/test/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI palaišanas {roles} lomās. Viena rinda ir viena lomas files/test/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē."
   },
   "tests.note.playwright": {
     "zero": "{n} testu palaišanu {roles} lomās. Darbojas: {runs}. Nekad nedarbojas, jo nosacījums ir izslēgts katrā variantā: {never}; izlaisti tikai savā variantā: {skipped}. Nekad nav droši, jo neviens variants neatrisina to nosacījumu: {always}; atvērti tikai savā variantā: {unknown}. Rinda ir viens tests vienā variantā.",
     "one": "{n} testa palaišana {roles} lomās. Darbojas: {runs}. Nekad nedarbojas, jo nosacījums ir izslēgts katrā variantā: {never}; izlaisti tikai savā variantā: {skipped}. Nekad nav droši, jo neviens variants neatrisina to nosacījumu: {always}; atvērti tikai savā variantā: {unknown}. Rinda ir viens tests vienā variantā.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} testu palaišanas {roles} lomās. Darbojas: {runs}. Nekad nedarbojas, jo nosacījums ir izslēgts katrā variantā: {never}; izlaisti tikai savā variantā: {skipped}. Nekad nav droši, jo neviens variants neatrisina to nosacījumu: {always}; atvērti tikai savā variantā: {unknown}. Rinda ir viens tests vienā variantā."
   },
   "tests.card.skip": "Izlaišanas nosacījumi",
@@ -554,6 +656,9 @@
   "tests.run.ran": {
     "zero": "Palaišanā #{number} izpildītas {ran} no {n} rindām; pārējās ir aptumšotas.",
     "one": "Palaišanā #{number} izpildītas {ran} no {n} rindas; pārējās ir aptumšotas.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Palaišanā #{number} izpildītas {ran} no {n} rindām; pārējās ir aptumšotas."
   },
   "tests.run.absent": "nav šajā palaišanā",
@@ -575,11 +680,17 @@
   "tests.ci.note": {
     "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
     "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -596,6 +707,9 @@
   "graph.flowStatus": {
     "zero": "run_after plūsma: {n} lomu, secības šķautnes: {edges}",
     "one": "run_after plūsma: {n} loma, secības šķautnes: {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after plūsma: {n} lomas, secības šķautnes: {edges}"
   },
   "views.missing": "{files} izvēlētajā datumā neeksistē. Šis skats lasa no tā, tāpēc tas rādītu darba kopiju, nevis to stāvokli.",
@@ -605,6 +719,9 @@
   "range.missing": {
     "zero": "⚠ trūkst {n} failu",
     "one": "⚠ trūkst {n} faila",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ trūkst {n} failu"
   },
   "range.missingTitle": "{date} ir pirms pašreizējās shēmas: tur trūkst {files}. Skati, kas no tā lasa, ir pelēkoti, jo citādi tie rādītu darba kopiju ar vecu datumu."

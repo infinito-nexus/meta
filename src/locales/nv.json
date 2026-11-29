@@ -28,7 +28,11 @@
   "csp.reading": "Naanish tʼáá ałtso bi meta/csp.yml yíníłtaʼ …",
   "csp.progress": "CSP: naanish {total} yitah {done}",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} náánáłaʼígíí beehazʼáanii ániidígíí bitsʼą́ą́dóó, naanish {roles} yee halneʼ.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} náánáłaʼígíí beehazʼáanii ániidígíí bitsʼą́ą́dóó, naanish {roles} yee halneʼ."
   },
   "todos.column.kind": "Bee ééhózin",
@@ -43,7 +47,11 @@
   "todos.failed": "Bee ádéestʼį́ʼí doo náádííʼniid da: {message}",
   "todos.capped": "Áłtsé ádaatʼéii tʼéiyá bikááʼ.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} ádaatʼéii doo ályaa da, naaltsoos {files} bitah.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} ádaatʼéii doo ályaa da, naaltsoos {files} dabitah."
   },
   "updates.column.state": "Ádaatʼé",
@@ -61,7 +69,11 @@
   "updates.failed": "Bee ádéestʼį́ʼí doo náádííʼniid da: {message}",
   "updates.asked": "{date} yinaʼídíłkid.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{total} bił ałhééʼígíí biyiʼdę́ę́ʼ {n} tag ániidí bee hólǫ́.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{total} bił ałhééʼígíí biyiʼdę́ę́ʼ {n} tag ániidí bee hólǫ́."
   },
   "panel.filter": "Hadaʼdiitʼį́",
@@ -147,7 +159,11 @@
   "status.scanning": "Naanish bikʼi dadinéeʼį́ ...",
   "status.scanningAt": "{date} biiʼ naanish bikʼi dadinéeʼį́ ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Naanish {n} bimeta nahaltʼį́ ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Naanish {n} dabimeta nahaltʼį́ ..."
   },
   "status.loadingProgress": "Meta nahaltʼį́ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Bee ádéestʼį́ʼí tʼáá kóne ádin, áko kámit bitsʼą́ą́dę́ę́ʼ yíníłtaʼígíí ádin.",
   "commits.noSource": "Bitsʼą́ą́dę́ę́ʼ doo hadeesʼnii da. Yaago bitsʼą́ą́dę́ę́ʼ bee naaltsoos biiʼ tsin bigaan hadiníłʼį́.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Kámit {commits}, réf {n} bitah.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Kámit {commits}, réf {n} dabitah."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Kámit {commits}, réf {n} bitah, {rows} ałkééʼ naazʼą́ bitsʼą́ą́dę́ę́ʼ ałhaahgo, háálá réf ałʼąą bił hanéʼ.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Kámit {commits}, réf {n} dabitah, {rows} ałkééʼ naazʼą́ bitsʼą́ą́dę́ę́ʼ ałhaahgo, háálá réf ałʼąą bił hanéʼ."
   },
   "commits.column.date": "Yiskʼą́ą́",
@@ -185,18 +209,30 @@
   "feed.noSource": "Bitsʼą́ą́dę́ę́ʼ doo hadeesʼnii da. Yaago bitsʼą́ą́dę́ę́ʼ bee naaltsoos biiʼ rébo hadiníłʼį́.",
   "feed.noMirror": "Bee ádéestʼį́ʼí tʼáá kóne ádin, áko bitsʼą́ą́dę́ę́ʼ bee naaltsoos yíníłtaʼígíí ádin.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{total} bitahdę́ę́ʼ {inside} díí tsékʼiʼ biiʼ, rébo {n} bitah.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{total} bitahdę́ę́ʼ {inside} díí tsékʼiʼ biiʼ, rébo {n} dabitah."
   },
   "feed.failed": "GitHub {status} néidiitʼą́.",
   "feed.anError": "anáhóotʼiʼ bił",
   "loader.loading": "Nídííłtʼeeh …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "{n} tsʼíʼdí ahéeʼílkidgo nááʼádoolnííł",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "{n} tsʼíʼdí ahéeʼílkidgo nááʼádoolnííł"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Nááʼádoolnííłígíí doo ályaa da, GitHub bitsʼą́ą́ nídaʼídíłkid baa ákonízingo; {n} tsʼíʼdí ahéeʼílkidgo nááná bóhoneedlį́",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Nááʼádoolnííłígíí doo ályaa da, GitHub bitsʼą́ą́ nídaʼídíłkid baa ákonízingo; {n} tsʼíʼdí ahéeʼílkidgo nááná bóhoneedlį́"
   },
   "loader.menu.hint": "nishnáájígo ndíníłtsʼíʼ, nááʼádíílííłígíí bee ííshjání ádoolnííł",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Naʼanish tʼáá ałtso, kʼad",
   "loader.menu.interval": "Tʼáá bí nááná nídíłkid",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "tʼáá ałtso {n} tsʼíʼdí ahéeʼílkidgo",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "tʼáá ałtso {n} tsʼíʼdí ahéeʼílkidgo"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "tʼáá ałtso {n} dah alzhingo",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "tʼáá ałtso {n} dah alzhingo"
   },
   "loader.menu.off": "doo hwiizʼą́ da",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Naaltsoos nááʼádíílííł",
   "loader.overview.title": "Nídííłtʼeeh",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} tʼah naʼanish",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} tʼah naʼanish"
   },
   "loader.overview.none": "Tʼah doo naaltʼeeh da.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Tsin bigaan",
   "feed.filter.clear": "Hadaʼdiitʼį́ ádin ádíílííł",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Hadaʼdiitʼį́ bikéédę́ę́ʼ {n} naʼanish yiih naazį́.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Hadaʼdiitʼį́ bikéédę́ę́ʼ {n} naʼanish yiih naazį́."
   },
   "security.source.advisories": "Halneʼé",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "ahanídaʼdiilnih",
   "warnings.level.notice": "naaltsoos áłtsʼózí",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Naʼanish {n} biyiʼ: {failure} doo ákótʼée da, {warning} ahanídaʼdiilnih, {notice} naaltsoos áłtsʼózí.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Naʼanish {n} dabiyiʼ: {failure} doo ákótʼée da, {warning} ahanídaʼdiilnih, {notice} naaltsoos áłtsʼózí."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: naanish {n} bitsʼą́ą́dóó {done} yíníłtaʼ.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: naanish {n} dabitsʼą́ą́dóó {done} yíníłtaʼ."
   },
   "warnings.noRun": "Tsin bigaan hadeesʼnínígíí tʼáadoo łaʼ naanish bitiin naʼanish bee hólǫ́ǫ da.",
@@ -294,7 +354,11 @@
   "security.state.refused": "biyiʼ doo yíníyáa da",
   "security.state.failed": "doo yiiłtsą́ą́ da",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} kʼad doo náházʼą́ą da rébo {n} bitah. Díí kʼad ákótʼéego ádaatʼé, áko díí tsékʼiʼ doo bee atʼé da.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} kʼad doo náházʼą́ą da rébo {n} dabitah. Díí kʼad ákótʼéego ádaatʼé, áko díí tsékʼiʼ doo bee atʼé da."
   },
   "security.withheld": "Díí sérver bitókin Dependabot, kóod yínííłʼį́ dóó doo baa hwiinídzinii yínííłʼį́ bee haʼdiłnííh biniiyé doo yiníłtʼą́ą da, háíshį́į́ yiiłtsą́ągo biniinaa; tʼáá bíhígíí GitHub biih yiijííh. Tʼáá bí bisérver {flag} yidoolnííł.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Díí ahéeʼílkid biiʼ GitHub bá nídaʼídíłkid ádin silįįʼ, áko tsin bigaan bitiin doo ádaalyaa da. Fórk bitsin bighą́ą́ʼdę́ę́ʼ tʼáá ałtsoh hólǫ́. Hadaʼdiitʼį́ biiʼ tókin bił ahííníłʼą́, doodago ííshjání áhoolyaa biiʼ tsin bigaan bitiin ninídíílííł.",
   "fork.refusedOther": "Kámit bihaneʼ biniiyé GitHub {status} néidiitʼą́, áko tsin bigaan bitiin doo ádaalyaa da. Fórk bitsin bighą́ą́ʼdę́ę́ʼ tʼáá ałtsoh hólǫ́.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Bee ééhózinígíí {n} bitahdę́ę́ʼ {placed} siʼą́.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Bee ééhózinígíí {n} bitahdę́ę́ʼ {placed} naazʼą́."
   },
   "fork.tagsOrphaned": "Bee ééhózinígíí yiskʼą́ą́ doo bił hólǫ́ǫ́ da, áko łaʼ tʼááłáʼí nídaʼídíłkid bee choidoolʼįįł ńtʼééʼ, ahéeʼílkid bitsʼą́ą́ chʼééhóyá doo bee choidooʼį́į́ʼ da.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Rébo biiʼ kámit bitiin dóó ałhaah ádaalyaaígíí ádíílííł biniiyé yiyiiłtą́; índa atiin éí bihaneʼ tʼéiyá bichʼįʼ ałtsʼáá ádoolnííł.",
   "forks.reading": "{repo} yíníłtaʼ …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{repo} bifórk {n} tʼáá bí.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{repo} bifórk {n} tʼáá daabí."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} éí ałdó bifórk hólǫ́; biiʼ yiyiiłtą́ǫ́ʼgo ałdó yaago díníyá.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} éí ałdó bifórk dahólǫ́; tʼááłáʼí yiyiiłtą́ǫ́ʼgo ałdó yaago díníyá."
   },
   "forks.leaves": "tʼááłáʼí ałdó bifórk ádin, áko díí éí fórk bitsin tʼáá ałtsoh.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Deigo ałkééʼ ádíílííł",
   "matrix.sortDesc": "Yaago ałkééʼ ádíílííł",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Ałnáʼázhoʼ {n} tʼáá áníídí biiʼ nidiitʼą́",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Ałnáʼázhoʼ {n} tʼáá áníídí dabiiʼ nidiitʼą́"
   },
   "matrix.unfoldAll": "Tʼáá ałtsoh {n} nidiitʼą́ ({rare} doo łaʼígíí)",
@@ -367,24 +447,44 @@
   "matrix.constant": "doo nááhodoodleeł da",
   "matrix.constantTitle": "Kweʼé naanish tʼáá ałtsoh tʼááłáʼí bee ííʼą́",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} ałkééʼ naazʼą́",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} ałkééʼ daazʼą́"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{total} bitahdę́ę́ʼ {n} ałkééʼ naazʼą́",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{total} bitahdę́ę́ʼ {n} ałkééʼ daazʼą́"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{all} bitahdę́ę́ʼ {n} ałnáʼázhoʼ.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{all} bitahdę́ę́ʼ {n} ałnáʼázhoʼ."
   },
   "matrix.noteHelp": "Ałkééʼ ádíílííł biniiyé bitsiitʼaʼ bikʼi níʼaah, shift dóó bikʼi níʼaahgo tʼááłáʼí bighą́ą́ʼdę́ę́ʼ; náhádiitʼą́ biniiyé nííłtéeh, bitsʼáá nííłtéehgo nidiitʼą́; bee ííʼą́ tʼáá ałtsoh yíníłtaʼ biniiyé bikʼi níʼaah, naanish bikʼi níʼaahgo binaaltsoos yázhí siʼą́.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "{id} bee ééhózinígíí {n} tʼáá áníídí biiʼ nidiitʼą́",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "{id} bee ééhózinígíí {n} tʼáá áníídí dabiiʼ nidiitʼą́"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{n} ałkééʼ naazʼą́ bitahdę́ę́ʼ {filled} bee ííʼą́ bił hólǫ́",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{n} ałkééʼ daazʼą́ bitahdę́ę́ʼ {filled} bee ííʼą́ bił dahólǫ́"
   },
   "matrix.columnMenu": "Ałnáʼázhoʼ bee naaltsoos",
@@ -427,15 +527,27 @@
   "resources.title": "Bee hólǫ́",
   "resources.toggleTitle": "mem, bee siʼą́ dóó pids éí ádaʼiilnííh tʼáá ałtsoh bitah ałhaah ádaalyaa, cpu éí tʼáá ayóí áníłtsohígíí. Ádaʼiilnííh tʼááłáʼí bikʼehgo ałtsʼáá ádíílííł biniiyé bikʼi níʼaah.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} ádaʼiilnííh",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} ádaʼiilnííh daazʼą́"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Łahgo átʼéhígíí {n}, naanish {roles} bitah. Kʼé éí łahgo átʼéhígíí yee dah diidlidgo tʼéiyá bee nídaʼíłtaʼ, áko ałkééʼ naazʼą́ éí łahgo átʼéhígíí haʼátʼíí ádaalʼį́į́ʼ yee ííshjání áyiilééh.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Łahgo ádaatʼéhígíí {n}, naanish {roles} bitah. Kʼé éí łahgo átʼéhígíí yee dah diidlidgo tʼéiyá bee nídaʼíłtaʼ, áko ałkééʼ naazʼą́ éí łahgo átʼéhígíí haʼátʼíí ádaalʼį́į́ʼ yee ííshjání áyiilééh."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Kʼé {n}, naanish {roles} bitah.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Kʼé {n} daazʼą́, naanish {roles} bitah."
   },
   "bond.title": "Kʼé bidiyogí",
@@ -465,11 +577,19 @@
   "tests.code.run": "naʼanish",
   "tests.code.reading": "Nídaʼídíłkid yíníłtaʼ…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Naaltsoos {n}, {cases} nídaʼídíłkid biiʼ hólǫ́.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Naaltsoos {n}, {cases} nídaʼídíłkid dabiiʼ hólǫ́."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Naʼanish {run} éí {n} bąąh haneʼ áyiilaa.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Naʼanish {run} éí {n} bąąh haneʼ áyiilaa."
   },
   "tests.code.noCases": "Díí naaltsoos biyiʼ nídaʼídíłkid doo hoolʼą́ą da.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "díí łahgo átʼéhígíí biiʼ daʼ",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT ádin: ádahoolʼį́ bikʼehgo ałkééʼ ádíílííł biniiyé core bitsʼą́ą́dę́ę́ʼ default.env (INFINITO_ENV_FILE) biiʼ siʼą́ ádíílííł.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Kweʼé CI ałkééʼ naazʼą́ éí {n} ałkééʼ naazʼą́ hazhdííłtsą́ą́ʼígíí bitsʼą́ą́dę́ę́ʼ, INFINITO_DISCOVERY_SORT bikʼehgo. Ałhaahgo átʼéego naanish bízhiʼ bee ííshjání silį́į́ʼ: éí spec bee ééhózinígíí tʼáá bikéédę́ę́ʼígíí éí nonce core tʼáá ałtsoh naʼanish biiʼ yiyiilaʼígíí, tʼáá haʼátʼíí ałdó doo nááʼádoolnííł da.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Kweʼé CI ałkééʼ naazʼą́ éí {n} ałkééʼ daazʼą́ hazhdííłtsą́ą́ʼígíí bitsʼą́ą́dę́ę́ʼ, INFINITO_DISCOVERY_SORT bikʼehgo. Ałhaahgo átʼéego naanish bízhiʼ bee ííshjání silį́į́ʼ: éí spec bee ééhózinígíí tʼáá bikéédę́ę́ʼígíí éí nonce core tʼáá ałtsoh naʼanish biiʼ yiyiilaʼígíí, tʼáá haʼátʼíí ałdó doo nááʼádoolnííł da."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "{n} ałkééʼ naazʼą́ dáádílkał {gate} bee ííshjání.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "{n} ałkééʼ daazʼą́ dáádílkał {gate} bee ííshjání."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "CLI naʼanish {n}, naanish {roles} bitah. Tʼááłáʼí ałkééʼ naazʼą́ éí łahgo átʼéhígíí ádahoolʼį́ʼ bikéédę́ę́ʼ naanish bitsʼą́ą́dę́ę́ʼ files/test/test.sh tʼááłáhádí naʼanish. CLI nídaʼídíłkid éí <NAME>_SERVICE_ENABLED doo haʼdoodzíʼ da, áko ádaʼiilnííh tʼááłáʼí ałdó doo ninéidiilá da; env ałnáʼázhoʼ éí naanish haʼdoodzíʼígíí yee ííshjání áyiilééh.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "CLI naʼanish {n} daazʼą́, naanish {roles} bitah. Tʼááłáʼí ałkééʼ naazʼą́ éí łahgo átʼéhígíí ádahoolʼį́ʼ bikéédę́ę́ʼ naanish bitsʼą́ą́dę́ę́ʼ files/test/test.sh tʼááłáhádí naʼanish. CLI nídaʼídíłkid éí <NAME>_SERVICE_ENABLED doo haʼdoodzíʼ da, áko ádaʼiilnííh tʼááłáʼí ałdó doo ninéidiilá da; env ałnáʼázhoʼ éí naanish haʼdoodzíʼígíí yee ííshjání áyiilééh."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Nídaʼídíłkid naʼanish {n}, naanish {roles} bitah. {runs} naʼanish. {never} doo hwiizʼą́ da háálá łahgo ádaatʼéhígíí tʼáá ałtsoh biiʼ dáádílkał ádin, {skipped} tʼáá bí biłahgo átʼéhígíí biiʼ tʼéiyá doo naʼanish da. {always} doo ííshjání da háálá łahgo átʼéhígíí tʼááłáʼí ałdó bidáádílkał doo ííshjání áyiilaa da, {unknown} tʼáá bí biłahgo átʼéhígíí biiʼ tʼéiyá yiyiiłtą́. Tʼááłáʼí ałkééʼ naazʼą́ éí tʼááłáʼí nídaʼídíłkid, tʼááłáʼí łahgo átʼéhígíí biiʼ.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Nídaʼídíłkid naʼanish {n} daazʼą́, naanish {roles} bitah. {runs} naʼanish. {never} doo hwiizʼą́ da háálá łahgo ádaatʼéhígíí tʼáá ałtsoh biiʼ dáádílkał ádin, {skipped} tʼáá bí biłahgo átʼéhígíí biiʼ tʼéiyá doo naʼanish da. {always} doo ííshjání da háálá łahgo átʼéhígíí tʼááłáʼí ałdó bidáádílkał doo ííshjání áyiilaa da, {unknown} tʼáá bí biłahgo átʼéhígíí biiʼ tʼéiyá yiyiiłtą́. Tʼááłáʼí ałkééʼ naazʼą́ éí tʼááłáʼí nídaʼídíłkid, tʼááłáʼí łahgo átʼéhígíí biiʼ."
   },
   "tests.card.skip": "Doo naʼanish da dáádílkał",
@@ -518,7 +654,11 @@
   "tests.run.none": "naʼanish ádin",
   "tests.run.failed": "Naʼanish doo yíníłtaʼ da: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Naʼanish #{number} biiʼ {n} ałkééʼ naazʼą́ bitahdę́ę́ʼ {ran} naʼanish; łahjįʼ doo bee adinídíín da.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Naʼanish #{number} biiʼ {n} ałkééʼ daazʼą́ bitahdę́ę́ʼ {ran} naʼanish; łahjįʼ doo bee adinídíín da."
   },
   "tests.run.absent": "díí naʼanish biiʼ doo",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Ániidíígíí biyiʼ ʼadíítʼááh",
   "filter.all": "tʼáá ałtsoh",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after bitiin: {n} naanish, {edges} ałkééʼ atiin",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after bitiin: {n} naanish daazʼą́, {edges} ałkééʼ atiin"
   },
   "views.missing": "{files} éí yiskʼą́ą́ hadeesʼniiígíí biiʼ ádin. Díí ííshjání áhoolyaa éí bitsʼą́ą́dę́ę́ʼ yíníłtaʼ, áko naanish biiʼ kʼad naaltsoos ííshjání áyiilééh ńtʼééʼ, doo ałkʼidą́ą́ʼ ádaatʼéhígíí da.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Nídaʼídíłkid · {view}",
   "range.all": "tʼáá ałtsoh",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} naaltsoos ádin",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} naaltsoos daadin"
   },
   "range.missingTitle": "{date} éí kʼad ádaatʼéhígíí bitsʼą́ą́dę́ę́ʼ ałkʼidą́ą́ʼ: áadi {files} ádin. Ííshjání áhoolyaa bitsʼą́ą́dę́ę́ʼ yíníłtaʼígíí éí łibáago áhoolyaa, háálá doo ákótʼée da ńtʼééʼ naanish biiʼ kʼad naaltsoos ałkʼidą́ą́ʼ yiskʼą́ą́ bikʼehgo ííshjání áyiilééh ńtʼééʼ."

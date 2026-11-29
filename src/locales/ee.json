@@ -28,7 +28,11 @@
   "csp.reading": "Wole dɔdeasi ɖe sia ɖe ƒe meta/csp.yml xlẽm…",
   "csp.progress": "CSP: {done} le dɔdeasi {total} me",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "Tovovo {n} tso se gbãtɔa gbɔ, dɔdeasi {roles} ye gblɔe.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "Tovovo {n} tso se gbãtɔa gbɔ, dɔdeasi {roles} ye gblɔe."
   },
   "todos.column.kind": "Dzesi",
@@ -43,7 +47,11 @@
   "todos.failed": "Ahuhɔ̃e la meɖo eŋu o: {message}",
   "todos.capped": "Gbãtɔwo ko woƒo nu tso.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "Nu ʋuʋu {n} le agbalẽ {files} me.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "Nu ʋuʋu {n} le agbalẽ {files} me."
   },
   "updates.column.state": "Nɔnɔme",
@@ -61,7 +69,11 @@
   "updates.failed": "Ahuhɔ̃e la meɖo eŋu o: {message}",
   "updates.asked": "Wobiae le {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "Nɔnɔmetata {total} siwo wobla dome {n} le tag yeye si le eya ŋutɔ ƒe nɔnɔme me.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "Nɔnɔmetata {total} siwo wobla dome {n} le tag yeye si le eya ŋutɔ ƒe nɔnɔme me."
   },
   "panel.filter": "Tiatia",
@@ -147,7 +159,11 @@
   "status.scanning": "Ele dɔdeasiwo dzrom ...",
   "status.scanningAt": "Ele dɔdeasiwo dzrom le {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ele dɔdeasi {n} ƒe meta tsɔm vɛ ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ele dɔdeasi {n} ƒe meta tsɔm vɛ ..."
   },
   "status.loadingProgress": "Ele meta tsɔm vɛ {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Ahũhɔ̃e aɖeke mele afi sia o, eya ta naneke meli si me woaxlẽ tɔtrɔwo tso o.",
   "commits.noSource": "Wometia dzɔtsoƒe aɖeke o. Tia alɔ aɖe le dzɔtsoƒewo ƒe menu si le ete.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "Tɔtrɔ {commits} le ref {n} me.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "Tɔtrɔ {commits} le ref {n} me."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "Tɔtrɔ {commits} le ref {n} me, wotsɔ wo ƒo ƒu tso fli {rows} me elabena refwo ma ŋutinya ɖeka.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "Tɔtrɔ {commits} le ref {n} me, wotsɔ wo ƒo ƒu tso fli {rows} me elabena refwo ma ŋutinya ɖeka."
   },
   "commits.column.date": "Ŋkeke",
@@ -185,18 +209,30 @@
   "feed.noSource": "Wometia dzɔtsoƒe aɖeke o. Tia nudzraɖoƒe aɖe le dzɔtsoƒewo ƒe menu si le ete.",
   "feed.noMirror": "Ahũhɔ̃e aɖeke mele afi sia o, eya ta dzɔtsoƒewo ƒe xexlẽdzesi aɖeke meli woaxlẽ o.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} le {total} me le ɣeyiɣi sia me, le nudzraɖoƒe {n} me.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} le {total} me le ɣeyiɣi sia me, le nudzraɖoƒe {n} me."
   },
   "feed.failed": "GitHub ɖo eŋu be {status}.",
   "feed.anError": "kple vodada",
   "loader.loading": "Ele nuwo tsɔm vɛ …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Yeyewɔwɔ si kplɔe ɖo le sekend {n} me",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Yeyewɔwɔ si kplɔe ɖo le sekend {n} me"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "Wogblẽ yeyewɔwɔ mamlɛtɔ ɖi be GitHub ƒe biabiawo nasusɔ; agbagbadzedze si kplɔe ɖo le sekend {n} me",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Wogblẽ yeyewɔwɔ mamlɛtɔ ɖi be GitHub ƒe biabiawo nasusɔ; agbagbadzedze si kplɔe ɖo le sekend {n} me"
   },
   "loader.menu.hint": "zi ɖusime dzi hena gbugbɔgavɛ ƒe tiatiawo",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Wɔwɔ ɖesiaɖe, fifia",
   "loader.menu.interval": "Gabia le eɖokui si",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "sekend {n} ɖesiaɖe",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "sekend {n} ɖesiaɖe"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "aɖabaƒoƒo {n} ɖesiaɖe",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "aɖabaƒoƒo {n} ɖesiaɖe"
   },
   "loader.menu.off": "gbeɖe",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Gbugbɔ axa la vɛ",
   "loader.overview.title": "Ele nuwo tsɔm vɛ",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} le edzi yim",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} le edzi yim"
   },
   "loader.overview.none": "Naneke meva haɖe o.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Alɔ",
   "feed.filter.clear": "Tutu tiatiawo ɖa",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "{n} susɔ le tiatia megbe.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} susɔ le tiatia megbe."
   },
   "security.source.advisories": "Aɖaŋuɖoɖowo",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "nuxlɔ̃ame",
   "warnings.level.notice": "ŋkuɖodzinya",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Le wɔwɔ {n} me: vodada {failure}, nuxlɔ̃ame {warning}, ŋkuɖodzinya {notice}.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Le wɔwɔ {n} me: vodada {failure}, nuxlɔ̃ame {warning}, ŋkuɖodzinya {notice}."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: woxlẽ {done} le dɔ {n} me.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: woxlẽ {done} le dɔ {n} me."
   },
   "warnings.noRun": "Alɔdze siwo wode dzesii la dometɔ aɖeke mekpɔ dɔwɔwɔɖoɖo ƒe wɔwɔ o.",
@@ -294,7 +354,11 @@
   "security.state.refused": "mɔ meli o",
   "security.state.failed": "egbe",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "Nusi wokpɔ {open} siwo ke ɖi le nudzraɖoƒe {n} me. Wonye fifi nɔnɔme, eya ta ɣeyiɣi fesre la meku ɖe wo ŋu o.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "Nusi wokpɔ {open} siwo ke ɖi le nudzraɖoƒe {n} me. Wonye fifi nɔnɔme, eya ta ɣeyiɣi fesre la meku ɖe wo ŋu o."
   },
   "security.withheld": "Sɛva sia metsɔa eƒe tɔken dzina na Dependabot, kɔd me dzodzro kple nya ɣaɣlawo me dzodzro ƒe nuxlɔ̃amewo o, elabena amesiame si va la akpɔ wo; ke boŋ xexlẽme ɖesiaɖe kplɔa ame yia GitHub. Ame ŋutɔ ƒe sɛva ate ŋu aɖo {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "Biabiawo vɔ le GitHub si le gaƒoƒo sia me, eya ta womete ŋu ta alɔ ƒe fli aɖeke o. Fork ƒe kadodo si le etame la de blibo. Tsɔ tɔken kpe ɖe eŋu le tiatia ƒe akpa me, alo tsi alɔ ƒe fliwo le nɔnɔme ƒe akpa me be woazã biabiawo na kadodo la ɖeɖe ko.",
   "fork.refusedOther": "GitHub ɖo eŋu be {status} na tɔtrɔwo ƒe ŋutinya, eya ta womete ŋu ta alɔ ƒe fli aɖeke o. Fork ƒe kadodo si le etame la de blibo.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "Woɖo {placed} le dzesi {n} me.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "Woɖo {placed} le dzesi {n} me."
   },
   "fork.tagsOrphaned": "Ŋkeke aɖeke mele dzesi ŋu o, eya ta susɔeawo ɖesiaɖe abia biabia ɖeka si gaƒoƒo la ƒe biabia susɔeawo mezãna na o.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Ʋu nudzraɖoƒe aɖe be nàta eƒe tɔtrɔ ƒe mɔwo kple wo ƒoƒo ƒu; emegbe fli la ɖina va ŋutinya ma dzi.",
   "forks.reading": "Ele {repo} xlẽm …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "Fork {n} tẽ tso {repo} gbɔ.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "Fork {n} tẽ tso {repo} gbɔ."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "Wo dometɔ {n} gawɔ fork; ʋui be nàyi goglome.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "Wo dometɔ {n} gawɔ fork; ʋu ɖeka be nàyi goglome."
   },
   "forks.leaves": "wo dometɔ aɖeke megawɔ fork o, eya ta esia nye kadodo bliboa.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Ɖoe tso sue yi gã",
   "matrix.sortDesc": "Ɖoe tso gã yi sue",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Keke ɖe sɔti {n} si bɔ me",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Keke ɖe sɔti {n} siwo bɔ me"
   },
   "matrix.unfoldAll": "Keke {n} katã ({rare} siwo mebɔ o)",
@@ -367,24 +447,44 @@
   "matrix.constant": "metrɔna o",
   "matrix.constantTitle": "Asixɔxɔ ɖeka ma le dɔdeasi ɖesiaɖe si le afi sia",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "Fli {n}",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "Fli {n}"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} le fli {total} me",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} le fli {total} me"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} le sɔti {all} me.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} le sɔti {all} me."
   },
   "matrix.noteHelp": "Zi tanya dzi be nàɖo wo ɖe ɖoɖo nu, shift-zi be nàɖo wo le wu ɖeka nu; hee be nàʋãe, he eƒe to be nàkekee; zi asixɔxɔ dzi be nàxlẽ blibo, zi dɔdeasi dzi be nàtsɔ eƒe kaɖa aƒo ɖe teƒe.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Keke {id} ɖe eƒe safui {n} si bɔ me",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Keke {id} ɖe eƒe safui {n} siwo bɔ me"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "Asixɔxɔ le {filled} si le fli {n} me",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "Asixɔxɔ le {filled} si le fli {n} me"
   },
   "matrix.columnMenu": "Sɔti ƒe menu",
@@ -427,15 +527,27 @@
   "resources.title": "Nunɔamesiwo",
   "resources.toggleTitle": "wotsɔa ŋkuɖodzinu, nudzraɖoƒe kple pids ƒo ƒu le kpekpeɖeŋudɔwo katã me, cpu nye esi lolo wu. Zi edzi be nàma wo ɖe kpekpeɖeŋudɔ ɖesiaɖe nu.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "Kpekpeɖeŋudɔ {n}",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "Kpekpeɖeŋudɔ {n}"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "Ƒomevi {n} na dɔdeasi {roles}. Kadodo xlẽna le afi si ƒomevi la ʋui ɖo ko, eya ta fli fiaa nu si ƒomevi ma ɖona.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "Ƒomevi {n} na dɔdeasi {roles}. Kadodo xlẽna le afi si ƒomevi la ʋui ɖo ko, eya ta fli fiaa nu si ƒomevi ma ɖona."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "Kadodo {n} le dɔdeasi {roles} dome.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "Kadodo {n} le dɔdeasi {roles} dome."
   },
   "bond.title": "Kadodo ƒe matriks",
@@ -465,11 +577,19 @@
   "tests.code.run": "wɔwɔ",
   "tests.code.reading": "Ƒuƒoƒoa xlẽm…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "Agbalẽ {n} kple nya {cases}.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "Agbalẽ {n} kple nya {cases}."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Wɔwɔ {run} gblɔ nya tso wo dometɔ {n} ŋu.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Wɔwɔ {run} gblɔ nya tso wo dometɔ {n} ŋu."
   },
   "tests.code.noCases": "Womekpɔ nya aɖeke le agbalẽ sia me o.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "ɖewohĩ le ƒomevi sia me",
   "tests.note.noSort": "INFINITO_DISCOVERY_SORT meli o: tsɔ core checkout ƒe default.env (INFINITO_ENV_FILE) de eme be nàɖo wo le ɖoɖo ƒe ɖoɖo nu.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "Wokpɔ CI ƒe ɖoɖo le afi sia tso fli {n} si wode dzesii me, le INFINITO_DISCOVERY_SORT nu. Ne wosɔ la, dɔdeasi ƒe ŋkɔ ye woazã: spec ma ƒe safui mamlɛtɔ nye nonce si core tsɔna le wɔwɔ ɖesiaɖe me, eye naneke mate ŋu agbugbɔe awɔ o.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Wokpɔ CI ƒe ɖoɖo le afi sia tso fli {n} siwo wode dzesii me, le INFINITO_DISCOVERY_SORT nu. Ne wosɔ la, dɔdeasi ƒe ŋkɔ ye woazã: spec ma ƒe safui mamlɛtɔ nye nonce si core tsɔna le wɔwɔ ɖesiaɖe me, eye naneke mate ŋu agbugbɔe awɔ o."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Ele fli {n} si ƒe agbo nye {gate} ɖem fiam.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Ele fli {n} siwo ƒe agbo nye {gate} ɖem fiam."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "CLI wɔwɔ {n} le dɔdeasi {roles} me. Fli ɖeka nye dɔdeasi ƒe files/test/test.sh ƒe wɔwɔ ɖeka le ƒomevi ma ɖoɖo megbe. CLI dodokpɔwo meɖea gbeƒã <NAME>_SERVICE_ENABLED aflaga aɖeke o, eya ta kpekpeɖeŋudɔ aɖeke metsia wo o; env sɔti la ɖe nu siwo dɔdeasi la ɖe gbeƒã vavã la fiana.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "CLI wɔwɔ {n} le dɔdeasi {roles} me. Fli ɖeka nye dɔdeasi ƒe files/test/test.sh ƒe wɔwɔ ɖeka le ƒomevi ma ɖoɖo megbe. CLI dodokpɔwo meɖea gbeƒã <NAME>_SERVICE_ENABLED aflaga aɖeke o, eya ta kpekpeɖeŋudɔ aɖeke metsia wo o; env sɔti la ɖe nu siwo dɔdeasi la ɖe gbeƒã vavã la fiana."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "Dodokpɔ wɔwɔ {n} le dɔdeasi {roles} me. {runs} wɔa dɔ. {never} mewɔa dɔ gbeɖe o elabena agbo tsi le ƒomevi ɖesiaɖe me, {skipped} wodzena gbe le wo ŋutɔ wo ƒomevi me ko. {always} meka ɖe edzi gbeɖe o elabena ƒomevi aɖeke meɖoa ta le wo agbo ŋu o, {unknown} le ʋuʋu le wo ŋutɔ wo ƒomevi me ko. Fli ɖeka nye dodokpɔ ɖeka le ƒomevi ɖeka me.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "Dodokpɔ wɔwɔ {n} le dɔdeasi {roles} me. {runs} wɔa dɔ. {never} mewɔa dɔ gbeɖe o elabena agbo tsi le ƒomevi ɖesiaɖe me, {skipped} wodzena gbe le wo ŋutɔ wo ƒomevi me ko. {always} meka ɖe edzi gbeɖe o elabena ƒomevi aɖeke meɖoa ta le wo agbo ŋu o, {unknown} le ʋuʋu le wo ŋutɔ wo ƒomevi me ko. Fli ɖeka nye dodokpɔ ɖeka le ƒomevi ɖeka me."
   },
   "tests.card.skip": "Gbedzedze ƒe agbowo",
@@ -518,7 +654,11 @@
   "tests.run.none": "wɔwɔ aɖeke meli o",
   "tests.run.failed": "Womete ŋu xlẽ wɔwɔwo o: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "Fli {n} dome {ran} wɔ dɔ le wɔwɔ #{number} me; kpɔtɔawo mekɔ nyuie o.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "Fli {n} dome {ran} wɔ dɔ le wɔwɔ #{number} me; kpɔtɔawo mekɔ nyuie o."
   },
   "tests.run.absent": "mele wɔwɔ sia me o",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Ʋu le nukpɔƒe yeye me",
   "filter.all": "katã",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after ƒe sisi: dɔdeasi {n}, ɖoɖo ƒe kadodofli {edges}",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after ƒe sisi: dɔdeasi {n}, ɖoɖo ƒe kadodofli {edges}"
   },
   "views.missing": "{files} meli le ŋkeke si nètia dzi o. Kpɔɖeŋu sia xlẽa nu tso eme, eya ta aɖe dɔwɔkɔpi la afia ɖe nɔnɔme ma teƒe.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Dodokpɔwo · {view}",
   "range.all": "katã",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ Agbalẽ {n} mele eme o",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ Agbalẽ {n} mele eme o"
   },
   "range.missingTitle": "{date} do ŋgɔ na ɖoɖo si li fifia: {files} mele afi ma o. Kpɔɖeŋu siwo xlẽa nu tso eme la wotsɔ afi ƒe amadede na wo, elabena ne menye nenema o la, woaɖe dɔwɔkɔpi la afia le ŋkeke xoxo aɖe te."

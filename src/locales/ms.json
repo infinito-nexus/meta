@@ -28,6 +28,11 @@
   "csp.reading": "Membaca meta/csp.yml setiap peranan …",
   "csp.progress": "CSP: {done} daripada {total} peranan",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "one": "{n} exception to the default policy, declared by {roles} roles.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} pengecualian kepada dasar lalai, diisytiharkan oleh {roles} peranan."
   },
   "todos.column.kind": "Penanda",
@@ -42,6 +47,11 @@
   "todos.failed": "Cermin tidak menjawab: {message}",
   "todos.capped": "Hanya yang pertama disenaraikan.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
+    "one": "{n} open item across {files} files.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} item terbuka merentasi {files} fail."
   },
   "updates.column.state": "Keadaan",
@@ -59,6 +69,11 @@
   "updates.failed": "Cermin tidak menjawab: {message}",
   "updates.asked": "Ditanya pada {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "one": "{n} of {total} pinned images has a newer tag of its own shape.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} daripada {total} imej yang disematkan mempunyai tag lebih baharu dengan bentuk yang sama."
   },
   "panel.filter": "Penapis",
@@ -144,6 +159,11 @@
   "status.scanning": "Mengimbas peranan ...",
   "status.scanningAt": "Mengimbas peranan pada {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
+    "one": "Loading meta of {n} role ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Memuatkan meta bagi {n} peranan ..."
   },
   "status.loadingProgress": "Memuatkan meta {done}/{total} ...",
@@ -153,9 +173,19 @@
   "commits.noMirror": "Tiada cermin tempatan, jadi tiada tempat untuk membaca komit.",
   "commits.noSource": "Tiada sumber ditandakan. Pilih cabang dalam menu sumber di bawah.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
+    "one": "{commits} commits across {n} ref.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} komit merentasi {n} ref."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "one": "{commits} commits across {n} ref, merged from {rows} rows because the refs share history.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} komit merentasi {n} ref, digabungkan daripada {rows} baris kerana ref berkongsi sejarah."
   },
   "commits.column.date": "Tarikh",
@@ -179,15 +209,30 @@
   "feed.noSource": "Tiada sumber ditandakan. Pilih repositori dalam menu sumber di bawah.",
   "feed.noMirror": "Tiada cermin tempatan, jadi tiada senarai sumber untuk dibaca.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
+    "one": "{inside} of {total} in this window, across {n} repository.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} daripada {total} dalam tetingkap ini, merentasi {n} repositori."
   },
   "feed.failed": "GitHub menjawab {status}.",
   "feed.anError": "dengan ralat",
   "loader.loading": "Memuatkan …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
+    "one": "Next refresh in {n} second",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Muat semula seterusnya dalam {n} saat"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "one": "The last refresh was skipped to spare the GitHub quota; next try in {n} second",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "Muat semula terakhir dilangkau untuk menjimatkan kuota GitHub; cubaan seterusnya dalam {n} saat"
   },
   "loader.menu.hint": "klik kanan untuk pilihan muat semula",
@@ -196,9 +241,19 @@
   "loader.menu.all": "Setiap larian, sekarang",
   "loader.menu.interval": "Tanya semula secara automatik",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
+    "one": "every {n} second",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "setiap {n} saat"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
+    "one": "every {n} minute",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "setiap {n} minit"
   },
   "loader.menu.off": "tidak pernah",
@@ -207,6 +262,11 @@
   "loader.menu.page": "Muat semula halaman",
   "loader.overview.title": "Memuatkan",
   "loader.overview.running": {
+    "zero": "{n} running",
+    "one": "{n} running",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} sedang berjalan"
   },
   "loader.overview.none": "Belum ada apa-apa yang dimuatkan.",
@@ -238,6 +298,11 @@
   "feed.filter.branch": "Cabang",
   "feed.filter.clear": "Kosongkan penapis",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
+    "one": "{n} is left after the filters.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "{n} larian tinggal selepas penapisan."
   },
   "security.source.advisories": "Nasihat",
@@ -260,9 +325,19 @@
   "warnings.level.warning": "amaran",
   "warnings.level.notice": "catatan",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "one": "Across {n} run: {failure} errors, {warning} warnings, {notice} notices.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Merentasi {n} larian: {failure} ralat, {warning} amaran, {notice} catatan."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
+    "one": "{repo} {run}: {done} of {n} job read.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} daripada {n} kerja telah dibaca."
   },
   "warnings.noRun": "Tiada satu pun cabang yang ditandakan mempunyai larian aliran kerja.",
@@ -279,6 +354,11 @@
   "security.state.refused": "tiada akses",
   "security.state.failed": "gagal",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "one": "{open} open findings in {n} repository. They are the current state, so the time window does not apply.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} penemuan terbuka dalam {n} repositori. Ini ialah keadaan semasa, jadi tetingkap masa tidak terpakai."
   },
   "security.withheld": "Pelayan ini tidak meminjamkan tokennya untuk makluman Dependabot, imbasan kod dan imbasan rahsia, kerana setiap pelawat akan melihatnya; sebaliknya setiap kiraan dipautkan ke GitHub. Instans peribadi boleh menetapkan {flag}.",
@@ -307,6 +387,11 @@
   "fork.refusedExhausted": "GitHub telah kehabisan permintaan untuk jam ini, jadi tiada garisan cabang dapat dilukis. Rangkaian fork di atas lengkap. Tambah token dalam panel penapis, atau matikan garisan cabang dalam panel reka bentuk untuk menggunakan kuota pada rangkaian sahaja.",
   "fork.refusedOther": "GitHub menjawab {status} untuk sejarah komit, jadi tiada garisan cabang dapat dilukis. Rangkaian fork di atas lengkap.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
+    "one": "{placed} of {n} tag placed.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} daripada {n} tag diletakkan."
   },
   "fork.tagsOrphaned": "Tag tidak mempunyai tarikh, jadi setiap yang selebihnya memerlukan satu permintaan yang tidak dibelanjakan daripada baki kuota jam ini.",
@@ -315,9 +400,19 @@
   "fork.axisWhole": "{axis}. Buka repositori untuk melukis lorong komit dan gabungannya; paksi kemudian menyempit kepada sejarah itu.",
   "forks.reading": "Membaca {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
+    "one": "{n} direct fork of {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} fork langsung bagi {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
+    "one": "{n} of them is forked again; open it to walk deeper.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} daripadanya difork lagi; buka satu untuk meneroka lebih dalam."
   },
   "forks.leaves": "tiada satu pun difork lagi, jadi inilah keseluruhan rangkaian.",
@@ -336,6 +431,11 @@
   "matrix.sortAsc": "Isih menaik",
   "matrix.sortDesc": "Isih menurun",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
+    "one": "Unfold into {n} common column",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Kembangkan kepada {n} lajur biasa"
   },
   "matrix.unfoldAll": "Kembangkan kesemua {n} ({rare} jarang)",
@@ -347,19 +447,44 @@
   "matrix.constant": "malar",
   "matrix.constantTitle": "Setiap peranan mempunyai nilai yang sama di sini",
   "matrix.noteRows": {
+    "zero": "{n} rows",
+    "one": "{n} row",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} baris"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
+    "one": "{n} of {total} rows",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} daripada {total} baris"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
+    "one": "{n} of {all} columns.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} daripada {all} lajur."
   },
   "matrix.noteHelp": "Klik tajuk untuk mengisih, shift-klik untuk mengisih mengikut lebih daripada satu; seret untuk mengalihkannya, seret tepinya untuk melebarkannya; klik nilai untuk membaca keseluruhannya, klik peranan untuk menyematkan kadnya.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
+    "one": "Unfold {id} into its {n} common key",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Kembangkan {id} kepada {n} kunci biasanya"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
+    "one": "{filled} of {n} rows carry a value",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} daripada {n} baris mempunyai nilai"
   },
   "matrix.columnMenu": "Menu lajur",
@@ -402,12 +527,27 @@
   "resources.title": "Sumber",
   "resources.toggleTitle": "mem, storan dan pid dijumlahkan merentasi perkhidmatan, cpu ialah nilai maksimum. Klik untuk memecahkannya mengikut perkhidmatan.",
   "resources.services": {
+    "zero": "{n} services",
+    "one": "{n} service",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} perkhidmatan"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "one": "{n} variant of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} varian bagi {roles} peranan. Ikatan hanya dikira apabila varian mendayakannya, jadi satu baris menunjukkan apa yang digunakan oleh varian itu."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
+    "one": "{n} bond across {roles} roles.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} ikatan merentasi {roles} peranan."
   },
   "bond.title": "Matriks ikatan",
@@ -437,9 +577,19 @@
   "tests.code.run": "larian",
   "tests.code.reading": "Membaca suite ujian…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
+    "one": "{n} file with {cases} cases.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} fail dengan {cases} kes."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
+    "one": "Run {run} reported on {n} of them.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Larian {run} melaporkan {n} daripadanya."
   },
   "tests.code.noCases": "Tiada kes ditemui dalam fail ini.",
@@ -452,15 +602,35 @@
   "tests.gates.unknown": "mungkin dalam varian ini",
   "tests.note.noSort": "Tiada INFINITO_DISCOVERY_SORT: lekapkan default.env daripada checkout core (INFINITO_ENV_FILE) untuk mengisih mengikut susunan penggunaan.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "one": "CI order derived here from {n} discovered row, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "Susunan CI diperoleh di sini daripada {n} baris yang ditemui, mengikut INFINITO_DISCOVERY_SORT. Seri diselesaikan dengan nama peranan: kunci terakhir spesifikasi itu ialah nonce yang dicabut oleh core pada setiap larian, yang tidak dapat dihasilkan semula."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
+    "one": "Showing the {n} row gated {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Memaparkan {n} baris dengan syarat {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} larian CLI merentasi {roles} peranan. Satu baris ialah satu larian files/test/test.sh peranan selepas varian itu digunakan. Ujian CLI tidak mengisytiharkan bendera <NAME>_SERVICE_ENABLED, jadi tiada perkhidmatan yang mematikannya; lajur env menyenaraikan apa yang diisytiharkan oleh peranan."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "one": "{n} test run across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} larian ujian merentasi {roles} peranan. {runs} dijalankan. {never} tidak pernah dijalankan kerana satu syarat dimatikan dalam setiap varian, {skipped} dilangkau hanya dalam varian sendiri. {always} tidak pernah pasti kerana tiada varian yang menentukan syaratnya, {unknown} terbuka hanya dalam varian sendiri. Satu baris ialah satu ujian dalam satu varian."
   },
   "tests.card.skip": "Syarat langkau",
@@ -484,6 +654,11 @@
   "tests.run.none": "tiada larian",
   "tests.run.failed": "Tidak dapat membaca larian: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "one": "{ran} of {n} line ran in run #{number}; the others are dimmed.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} daripada {n} baris dijalankan dalam larian #{number}; yang lain dimalapkan."
   },
   "tests.run.absent": "tiada dalam larian ini",
@@ -503,9 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -520,6 +705,11 @@
   "tests.viewer.open": "Buka dalam tab baharu",
   "filter.all": "semua",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
+    "one": "run_after flow: {n} role, {edges} ordering edges",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "aliran run_after: {n} peranan, {edges} tepi susunan"
   },
   "views.missing": "{files} tidak wujud pada tarikh yang dipilih. Paparan ini membaca daripadanya, jadi ia akan memaparkan salinan kerja dan bukan keadaan itu.",
@@ -527,6 +717,11 @@
   "view.testsWith": "Ujian · {view}",
   "range.all": "semua",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
+    "one": "⚠ {n} file missing",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} fail hilang"
   },
   "range.missingTitle": "{date} mendahului skema semasa: {files} tiada di situ. Paparan yang membaca daripadanya dikelabukan, kerana jika tidak ia akan memaparkan salinan kerja di bawah tarikh lama."

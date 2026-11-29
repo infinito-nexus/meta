@@ -28,7 +28,11 @@
   "csp.reading": "Legante la meta/csp.yml de ĉiu rolo …",
   "csp.progress": "CSP: {done} el {total} roloj",
   "csp.note": {
+    "zero": "{n} exceptions to the default policy, declared by {roles} roles.",
     "one": "{n} escepto al la defaŭlta politiko, deklarita de {roles} roloj.",
+    "two": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "few": "{n} exceptions to the default policy, declared by {roles} roles.",
+    "many": "{n} exceptions to the default policy, declared by {roles} roles.",
     "other": "{n} esceptoj al la defaŭlta politiko, deklaritaj de {roles} roloj."
   },
   "todos.column.kind": "Markilo",
@@ -43,7 +47,11 @@
   "todos.failed": "La spegulo ne respondis: {message}",
   "todos.capped": "Nur la unuaj el ili estas listigitaj.",
   "todos.note": {
+    "zero": "{n} open items across {files} files.",
     "one": "{n} malfermita ero en {files} dosieroj.",
+    "two": "{n} open items across {files} files.",
+    "few": "{n} open items across {files} files.",
+    "many": "{n} open items across {files} files.",
     "other": "{n} malfermitaj eroj en {files} dosieroj."
   },
   "updates.column.state": "Stato",
@@ -61,7 +69,11 @@
   "updates.failed": "La spegulo ne respondis: {message}",
   "updates.asked": "Demandita je {date}.",
   "updates.note": {
+    "zero": "{n} of {total} pinned images have a newer tag of their own shape.",
     "one": "{n} el {total} fiksitaj bildoj havas pli novan etikedon de sia propra formo.",
+    "two": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "few": "{n} of {total} pinned images have a newer tag of their own shape.",
+    "many": "{n} of {total} pinned images have a newer tag of their own shape.",
     "other": "{n} el {total} fiksitaj bildoj havas pli novan etikedon de sia propra formo."
   },
   "panel.filter": "Filtrilo",
@@ -147,7 +159,11 @@
   "status.scanning": "Skanante rolojn ...",
   "status.scanningAt": "Skanante rolojn je {date} ...",
   "status.loadingMeta": {
+    "zero": "Loading meta of {n} roles ...",
     "one": "Ŝargante metadatumojn de {n} rolo ...",
+    "two": "Loading meta of {n} roles ...",
+    "few": "Loading meta of {n} roles ...",
+    "many": "Loading meta of {n} roles ...",
     "other": "Ŝargante metadatumojn de {n} roloj ..."
   },
   "status.loadingProgress": "Ŝargante metadatumojn {done}/{total} ...",
@@ -157,11 +173,19 @@
   "commits.noMirror": "Neniu loka spegulo, do estas nenio el kio legi enmetojn.",
   "commits.noSource": "Neniu fonto markita. Elektu branĉon en la fonta menuo sube.",
   "commits.note": {
+    "zero": "{commits} commits across {n} refs.",
     "one": "{commits} enmetoj tra {n} referenco.",
+    "two": "{commits} commits across {n} refs.",
+    "few": "{commits} commits across {n} refs.",
+    "many": "{commits} commits across {n} refs.",
     "other": "{commits} enmetoj tra {n} referencoj."
   },
   "commits.noteMerged": {
+    "zero": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "one": "{commits} enmetoj tra {n} referenco, kunfanditaj el {rows} vicoj ĉar la referencoj dividas historion.",
+    "two": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "few": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
+    "many": "{commits} commits across {n} refs, merged from {rows} rows because the refs share history.",
     "other": "{commits} enmetoj tra {n} referencoj, kunfanditaj el {rows} vicoj ĉar la referencoj dividas historion."
   },
   "commits.column.date": "Dato",
@@ -185,18 +209,30 @@
   "feed.noSource": "Neniu fonto markita. Elektu deponejon en la fonta menuo sube.",
   "feed.noMirror": "Neniu loka spegulo, do ne estas fontlisto por legi.",
   "feed.note": {
+    "zero": "{inside} of {total} in this window, across {n} repositories.",
     "one": "{inside} el {total} en ĉi tiu fenestro, tra {n} deponejo.",
+    "two": "{inside} of {total} in this window, across {n} repositories.",
+    "few": "{inside} of {total} in this window, across {n} repositories.",
+    "many": "{inside} of {total} in this window, across {n} repositories.",
     "other": "{inside} el {total} en ĉi tiu fenestro, tra {n} deponejoj."
   },
   "feed.failed": "GitHub respondis {status}.",
   "feed.anError": "per eraro",
   "loader.loading": "Ŝargante …",
   "loader.next": {
+    "zero": "Next refresh in {n} seconds",
     "one": "Sekva aktualigo post {n} sekundo",
+    "two": "Next refresh in {n} seconds",
+    "few": "Next refresh in {n} seconds",
+    "many": "Next refresh in {n} seconds",
     "other": "Sekva aktualigo post {n} sekundoj"
   },
   "loader.paused": {
+    "zero": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "one": "La lasta aktualigo estis preterlasita por ŝpari la GitHub-kvoton; sekva provo post {n} sekundo",
+    "two": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "few": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
+    "many": "The last refresh was skipped to spare the GitHub quota; next try in {n} seconds",
     "other": "La lasta aktualigo estis preterlasita por ŝpari la GitHub-kvoton; sekva provo post {n} sekundoj"
   },
   "loader.menu.hint": "dekstre alklaku por reŝargaj opcioj",
@@ -205,11 +241,19 @@
   "loader.menu.all": "Ĉiu rulo, nun",
   "loader.menu.interval": "Aŭtomate demandi denove",
   "loader.menu.seconds": {
+    "zero": "every {n} seconds",
     "one": "ĉiun {n} sekundon",
+    "two": "every {n} seconds",
+    "few": "every {n} seconds",
+    "many": "every {n} seconds",
     "other": "ĉiujn {n} sekundojn"
   },
   "loader.menu.minutes": {
+    "zero": "every {n} minutes",
     "one": "ĉiun {n} minuton",
+    "two": "every {n} minutes",
+    "few": "every {n} minutes",
+    "many": "every {n} minutes",
     "other": "ĉiujn {n} minutojn"
   },
   "loader.menu.off": "neniam",
@@ -218,7 +262,11 @@
   "loader.menu.page": "Reŝargi la paĝon",
   "loader.overview.title": "Ŝargado",
   "loader.overview.running": {
+    "zero": "{n} running",
     "one": "{n} rulanta",
+    "two": "{n} running",
+    "few": "{n} running",
+    "many": "{n} running",
     "other": "{n} rulantaj"
   },
   "loader.overview.none": "Nenio estas ŝargita ankoraŭ.",
@@ -250,7 +298,11 @@
   "feed.filter.branch": "Branĉo",
   "feed.filter.clear": "Forigi la filtrojn",
   "feed.filter.shown": {
+    "zero": "{n} are left after the filters.",
     "one": "Post la filtroj restas {n}.",
+    "two": "{n} are left after the filters.",
+    "few": "{n} are left after the filters.",
+    "many": "{n} are left after the filters.",
     "other": "Post la filtroj restas {n}."
   },
   "security.source.advisories": "Sekurecaj avizoj",
@@ -273,11 +325,19 @@
   "warnings.level.warning": "averto",
   "warnings.level.notice": "rimarko",
   "warnings.note": {
+    "zero": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "one": "Tra {n} rulo: {failure} eraroj, {warning} avertoj, {notice} rimarkoj.",
+    "two": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "few": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
+    "many": "Across {n} runs: {failure} errors, {warning} warnings, {notice} notices.",
     "other": "Tra {n} ruloj: {failure} eraroj, {warning} avertoj, {notice} rimarkoj."
   },
   "warnings.run": {
+    "zero": "{repo} {run}: {done} of {n} jobs read.",
     "one": "{repo} {run}: {done} el {n} tasko legita.",
+    "two": "{repo} {run}: {done} of {n} jobs read.",
+    "few": "{repo} {run}: {done} of {n} jobs read.",
+    "many": "{repo} {run}: {done} of {n} jobs read.",
     "other": "{repo} {run}: {done} el {n} taskoj legitaj."
   },
   "warnings.noRun": "Neniu el la markitaj branĉoj havas rulon de laborfluo.",
@@ -294,7 +354,11 @@
   "security.state.refused": "sen aliro",
   "security.state.failed": "malsukcesis",
   "security.note": {
+    "zero": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "one": "{open} malfermitaj trovoj en {n} deponejo. Ili estas la nuna stato, do la tempofenestro ne validas.",
+    "two": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "few": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
+    "many": "{open} open findings in {n} repositories. They are the current state, so the time window does not apply.",
     "other": "{open} malfermitaj trovoj en {n} deponejoj. Ili estas la nuna stato, do la tempofenestro ne validas."
   },
   "security.withheld": "Ĉi tiu servilo ne pruntedonas sian ĵetonon por avertoj de Dependabot, kodskanado kaj sekretskanado, ĉar ĉiu vizitanto vidus ilin; ĉiu nombro anstataŭe ligas al GitHub. Privata instanco povas agordi {flag}.",
@@ -323,7 +387,11 @@
   "fork.refusedExhausted": "GitHub ne plu havas petojn por ĉi tiu horo, do neniuj branĉlinioj povis esti desegnitaj. La forka reto supre estas kompleta. Aldonu ĵetonon en la filtrila panelo, aŭ malŝaltu la branĉliniojn en la aspekta panelo por elspezi la buĝeton nur por la reto.",
   "fork.refusedOther": "GitHub respondis {status} por la enmetaj historioj, do neniuj branĉlinioj povis esti desegnitaj. La forka reto supre estas kompleta.",
   "fork.tagsPlaced": {
+    "zero": "{placed} of {n} tags placed.",
     "one": "{placed} el {n} etikedo lokita.",
+    "two": "{placed} of {n} tags placed.",
+    "few": "{placed} of {n} tags placed.",
+    "many": "{placed} of {n} tags placed.",
     "other": "{placed} el {n} etikedoj lokitaj."
   },
   "fork.tagsOrphaned": "Etikedo ne havas daton, do la ceteraj kostus po unu peton, por kiu la restanta horkvoto ne estas elspezata.",
@@ -332,11 +400,19 @@
   "fork.axisWhole": "{axis}. Malfermu deponejon por desegni ĝiajn enmetajn vojetojn kaj kunfandojn; la akso tiam malvastiĝas al tiu historio.",
   "forks.reading": "Legante {repo} …",
   "forks.direct": {
+    "zero": "{n} direct forks of {repo}.",
     "one": "{n} rekta forko de {repo}.",
+    "two": "{n} direct forks of {repo}.",
+    "few": "{n} direct forks of {repo}.",
+    "many": "{n} direct forks of {repo}.",
     "other": "{n} rektaj forkoj de {repo}."
   },
   "forks.deeper": {
+    "zero": "{n} of them are forked again; open one to walk deeper.",
     "one": "{n} el ili estas denove forkita; malfermu ĝin por iri pli profunden.",
+    "two": "{n} of them are forked again; open one to walk deeper.",
+    "few": "{n} of them are forked again; open one to walk deeper.",
+    "many": "{n} of them are forked again; open one to walk deeper.",
     "other": "{n} el ili estas denove forkitaj; malfermu unu por iri pli profunden."
   },
   "forks.leaves": "neniu el ili estas denove forkita, do ĉi tio estas la tuta reto.",
@@ -355,7 +431,11 @@
   "matrix.sortAsc": "Ordigi kreskante",
   "matrix.sortDesc": "Ordigi malkreskante",
   "matrix.unfoldCommon": {
+    "zero": "Unfold into {n} common columns",
     "one": "Malfaldi en {n} oftan kolumnon",
+    "two": "Unfold into {n} common columns",
+    "few": "Unfold into {n} common columns",
+    "many": "Unfold into {n} common columns",
     "other": "Malfaldi en {n} oftajn kolumnojn"
   },
   "matrix.unfoldAll": "Malfaldi ĉiujn {n} ({rare} maloftaj)",
@@ -367,24 +447,44 @@
   "matrix.constant": "konstanta",
   "matrix.constantTitle": "Ĉiu rolo havas la saman valoron ĉi tie",
   "matrix.noteRows": {
+    "zero": "{n} rows",
     "one": "{n} vico",
+    "two": "{n} rows",
+    "few": "{n} rows",
+    "many": "{n} rows",
     "other": "{n} vicoj"
   },
   "matrix.noteRowsOf": {
+    "zero": "{n} of {total} rows",
     "one": "{n} el {total} vicoj",
+    "two": "{n} of {total} rows",
+    "few": "{n} of {total} rows",
+    "many": "{n} of {total} rows",
     "other": "{n} el {total} vicoj"
   },
   "matrix.noteColumns": {
+    "zero": "{n} of {all} columns.",
     "one": "{n} el {all} kolumnoj.",
+    "two": "{n} of {all} columns.",
+    "few": "{n} of {all} columns.",
+    "many": "{n} of {all} columns.",
     "other": "{n} el {all} kolumnoj."
   },
   "matrix.noteHelp": "Klaku titolon por ordigi, maj-klaku por ordigi laŭ pli ol unu; trenu ĝin por movi ĝin, trenu ĝian randon por larĝigi ĝin; klaku valoron por legi ĝin tute, klaku rolon por fiksi ĝian karton.",
   "matrix.unfoldTitle": {
+    "zero": "Unfold {id} into its {n} common keys",
     "one": "Malfaldi {id} en ĝian {n} oftan ŝlosilon",
+    "two": "Unfold {id} into its {n} common keys",
+    "few": "Unfold {id} into its {n} common keys",
+    "many": "Unfold {id} into its {n} common keys",
     "other": "Malfaldi {id} en ĝiajn {n} oftajn ŝlosilojn"
   },
   "matrix.fillTitle": {
+    "zero": "{filled} of {n} rows carry a value",
     "one": "{filled} el {n} vicoj havas valoron",
+    "two": "{filled} of {n} rows carry a value",
+    "few": "{filled} of {n} rows carry a value",
+    "many": "{filled} of {n} rows carry a value",
     "other": "{filled} el {n} vicoj havas valoron"
   },
   "matrix.columnMenu": "Kolumna menuo",
@@ -427,15 +527,27 @@
   "resources.title": "Rimedoj",
   "resources.toggleTitle": "mem, konservejo kaj pids estas sumigitaj super la servoj, cpu estas la maksimumo. Klaku por disigi ilin po servo.",
   "resources.services": {
+    "zero": "{n} services",
     "one": "{n} servo",
+    "two": "{n} services",
+    "few": "{n} services",
+    "many": "{n} services",
     "other": "{n} servoj"
   },
   "bond.scopeVariants": {
+    "zero": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "one": "{n} varianto de {roles} roloj. Ligo nombriĝas nur kie la varianto ebligas ĝin, do vico montras kion tiu varianto deplojas.",
+    "two": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "few": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
+    "many": "{n} variants of {roles} roles. A bond only counts where the variant enables it, so a row shows what that variant deploys.",
     "other": "{n} variantoj de {roles} roloj. Ligo nombriĝas nur kie la varianto ebligas ĝin, do vico montras kion tiu varianto deplojas."
   },
   "bond.scopeBonds": {
+    "zero": "{n} bonds across {roles} roles.",
     "one": "{n} ligo tra {roles} roloj.",
+    "two": "{n} bonds across {roles} roles.",
+    "few": "{n} bonds across {roles} roles.",
+    "many": "{n} bonds across {roles} roles.",
     "other": "{n} ligoj tra {roles} roloj."
   },
   "bond.title": "Liga matrico",
@@ -465,11 +577,19 @@
   "tests.code.run": "rulo",
   "tests.code.reading": "Legante la testaron…",
   "tests.code.note": {
+    "zero": "{n} files with {cases} cases.",
     "one": "{n} dosiero kun {cases} kazoj.",
+    "two": "{n} files with {cases} cases.",
+    "few": "{n} files with {cases} cases.",
+    "many": "{n} files with {cases} cases.",
     "other": "{n} dosieroj kun {cases} kazoj."
   },
   "tests.code.held": {
+    "zero": "Run {run} reported on {n} of them.",
     "one": "Rulo {run} raportis pri {n} el ili.",
+    "two": "Run {run} reported on {n} of them.",
+    "few": "Run {run} reported on {n} of them.",
+    "many": "Run {run} reported on {n} of them.",
     "other": "Rulo {run} raportis pri {n} el ili."
   },
   "tests.code.noCases": "Neniu kazo troviĝis en ĉi tiu dosiero.",
@@ -482,19 +602,35 @@
   "tests.gates.unknown": "eble en ĉi tiu varianto",
   "tests.note.noSort": "Neniu INFINITO_DISCOVERY_SORT: muntu la default.env de la kerna kontrolkopio (INFINITO_ENV_FILE) por ordigi laŭ la deploja ordo.",
   "tests.note.ciSort": {
+    "zero": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "one": "CI-ordo derivita ĉi tie el {n} malkovrita vico, laŭ INFINITO_DISCOVERY_SORT. Egalaĵoj reiras al la rolnomo: la lasta ŝlosilo de tiu specifo estas unufoja valoro, kiun la kerno tiras po rulo, kaj nenio povas ĝin reprodukti.",
+    "two": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "few": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
+    "many": "CI order derived here from {n} discovered rows, by INFINITO_DISCOVERY_SORT. Ties fall back to the role name: the last key of that spec is a nonce core draws per run, which nothing can reproduce.",
     "other": "CI-ordo derivita ĉi tie el {n} malkovritaj vicoj, laŭ INFINITO_DISCOVERY_SORT. Egalaĵoj reiras al la rolnomo: la lasta ŝlosilo de tiu specifo estas unufoja valoro, kiun la kerno tiras po rulo, kaj nenio povas ĝin reprodukti."
   },
   "tests.note.narrowed": {
+    "zero": "Showing the {n} rows gated {gate}.",
     "one": "Montrante la {n} vicon kun pordo {gate}.",
+    "two": "Showing the {n} rows gated {gate}.",
+    "few": "Showing the {n} rows gated {gate}.",
+    "many": "Showing the {n} rows gated {gate}.",
     "other": "Montrante la {n} vicojn kun pordo {gate}."
   },
   "tests.note.cli": {
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "one": "{n} CLI-rulo tra {roles} roloj. Unu vico estas unu rulo de la files/test/test.sh de la rolo post kiam tiu varianto estis deplojita. CLI-testoj deklaras neniujn flagojn <NAME>_SERVICE_ENABLED, do neniu servo malŝaltas ilin; la env-kolumno listigas kion la rolo ja deklaras.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
     "other": "{n} CLI-ruloj tra {roles} roloj. Unu vico estas unu rulo de la files/test/test.sh de la rolo post kiam tiu varianto estis deplojita. CLI-testoj deklaras neniujn flagojn <NAME>_SERVICE_ENABLED, do neniu servo malŝaltas ilin; la env-kolumno listigas kion la rolo ja deklaras."
   },
   "tests.note.playwright": {
+    "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "one": "{n} testrulo tra {roles} roloj. {runs} ruliĝas. {never} neniam ruliĝas ĉar pordo estas malŝaltita en ĉiu varianto, {skipped} estas preterlasitaj nur en sia propra varianto. {always} neniam estas certaj ĉar neniu varianto decidas ilian pordon, {unknown} estas malfermitaj nur en sia propra varianto. Vico estas unu testo en unu varianto.",
+    "two": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "few": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
+    "many": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
     "other": "{n} testruloj tra {roles} roloj. {runs} ruliĝas. {never} neniam ruliĝas ĉar pordo estas malŝaltita en ĉiu varianto, {skipped} estas preterlasitaj nur en sia propra varianto. {always} neniam estas certaj ĉar neniu varianto decidas ilian pordon, {unknown} estas malfermitaj nur en sia propra varianto. Vico estas unu testo en unu varianto."
   },
   "tests.card.skip": "Preterlasaj pordoj",
@@ -518,7 +654,11 @@
   "tests.run.none": "neniu rulo",
   "tests.run.failed": "Ne eblis legi la rulojn: {message}",
   "tests.run.ran": {
+    "zero": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "one": "{ran} el {n} vico ruliĝis en rulo #{number}; la aliaj estas malheligitaj.",
+    "two": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "few": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
+    "many": "{ran} of {n} lines ran in run #{number}; the others are dimmed.",
     "other": "{ran} el {n} vicoj ruliĝis en rulo #{number}; la aliaj estas malheligitaj."
   },
   "tests.run.absent": "ne en ĉi tiu rulo",
@@ -538,11 +678,19 @@
   "tests.ci.failed": "The snapshot {name} could not be read: {message}",
   "tests.ci.none": "no CI row deploys this role at this variant",
   "tests.ci.note": {
+    "zero": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "one": "CI snapshot: of {n} test, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "two": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "few": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
+    "many": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out.",
     "other": "CI snapshot: of {n} tests, {covered} run in a CI row, {maybe} only behind a gate the deployed closure settles, {hole} in no CI row (red), {excluded} belong to roles CI discovery leaves out."
   },
   "tests.ci.lost": {
+    "zero": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "one": "{n} test runs less than in the compared snapshot (red, framed): {tests}",
+    "two": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "few": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
+    "many": "{n} tests run less than in the compared snapshot (red, framed): {tests}",
     "other": "{n} tests run less than in the compared snapshot (red, framed): {tests}"
   },
   "tests.ci.drift": "The snapshot declares another variant count than the served tree for {roles}; their variant numbers may not line up.",
@@ -557,7 +705,11 @@
   "tests.viewer.open": "Malfermi en nova langeto",
   "filter.all": "ĉiuj",
   "graph.flowStatus": {
+    "zero": "run_after flow: {n} roles, {edges} ordering edges",
     "one": "run_after-fluo: {n} rolo, {edges} ordigaj randoj",
+    "two": "run_after flow: {n} roles, {edges} ordering edges",
+    "few": "run_after flow: {n} roles, {edges} ordering edges",
+    "many": "run_after flow: {n} roles, {edges} ordering edges",
     "other": "run_after-fluo: {n} roloj, {edges} ordigaj randoj"
   },
   "views.missing": "{files} ne ekzistas je la elektita dato. Ĉi tiu vido legas el ĝi, do ĝi montrus la laborkopion anstataŭ tiun staton.",
@@ -565,7 +717,11 @@
   "view.testsWith": "Testoj · {view}",
   "range.all": "ĉiuj",
   "range.missing": {
+    "zero": "⚠ {n} files missing",
     "one": "⚠ {n} dosiero mankas",
+    "two": "⚠ {n} files missing",
+    "few": "⚠ {n} files missing",
+    "many": "⚠ {n} files missing",
     "other": "⚠ {n} dosieroj mankas"
   },
   "range.missingTitle": "{date} antaŭas la nunan skemon: {files} mankas tie. La vidoj, kiuj legas el ĝi, estas grizigitaj, ĉar alie ili montrus la laborkopion sub malnova dato."
