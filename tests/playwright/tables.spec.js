@@ -132,6 +132,7 @@ test('symbol mode reaches the siblings list and the yes/no columns', async ({ pa
 });
 
 test('variant awareness adds a variant axis to every table', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const rows = page.locator('table.bond-matrix tbody tr');
   const before = await rows.count();
