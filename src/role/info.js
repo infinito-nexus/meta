@@ -64,6 +64,7 @@ export class RoleInfo {
     } catch {
       return null;
     }
+    if (url.protocol !== 'https:' && url.protocol !== 'http:') return null;
     const host = url.hostname.toLowerCase().replace(/^www\./, '');
     const params = url.searchParams;
     if (host === 'youtu.be') {
@@ -77,7 +78,9 @@ export class RoleInfo {
       if (url.pathname === '/playlist' && params.get('list')) {
         return `https://www.youtube-nocookie.com/embed/videoseries?list=${params.get('list')}`;
       }
-      if (url.pathname.startsWith('/embed/')) return url.href;
+      if (url.pathname.startsWith('/embed/')) {
+        return `https://www.youtube-nocookie.com${url.pathname}${url.search}`;
+      }
       return null;
     }
     const peertube = url.pathname.match(/^\/(?:w|videos\/watch)\/([\w-]+)\/?$/);

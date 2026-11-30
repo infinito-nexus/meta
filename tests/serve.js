@@ -41,12 +41,15 @@ const MIME = {
   '.woff2': 'font/woff2',
 };
 
-function within(base, rel) {
-  const target = path.resolve(base, rel.replace(/^[/\\]+/, ''));
-  if (target !== base && !target.startsWith(base + path.sep)) {
-    throw new Error('outside the served tree');
+function route(url) {
+  if (url.startsWith('/roles/')) return { base: ROLES, rel: url.slice('/roles/'.length), listable: true };
+  if (url.startsWith('/infinito_tests/')) {
+    return { base: TESTS, rel: url.slice('/infinito_tests/'.length), listable: true };
   }
-  return target;
+  if (url.startsWith('/infinito_meta/')) {
+    return { base: META, rel: url.slice('/infinito_meta/'.length), listable: false };
+  }
+  return { base: SRC, rel: url === '/' ? 'index.html' : url, listable: false };
 }
 
 function autoindex(dir) {
@@ -62,31 +65,6 @@ http
   .createServer((req, res) => {
     const url = decodeURIComponent(req.url.split('?')[0]);
     try {
-      if (url === '/roles/' || url.startsWith('/roles/')) {
-        const rel = url.replace(/^\/roles\/?/, '');
-        const target = within(ROLES, rel);
-        if (url.endsWith('/')) {
-          // Read before answering: a missing directory must reach the catch
-          // below, not throw after the 200 head is already on the wire.
-          const listing = autoindex(target || ROLES);
-          res.writeHead(200, { 'Content-Type': 'application/json' });
-          return res.end(listing);
-        }
-        const body = fs.readFileSync(target);
-        res.writeHead(200, { 'Content-Type': MIME[path.extname(target)] || 'text/plain' });
-        return res.end(body);
-      }
-      if (url.startsWith('/infinito_tests/')) {
-        const target = within(TESTS, url.replace(/^\/infinito_tests\//, ''));
-        if (url.endsWith('/')) {
-          const listing = autoindex(target);
-          res.writeHead(200, { 'Content-Type': 'application/json' });
-          return res.end(listing);
-        }
-        const body = fs.readFileSync(target);
-        res.writeHead(200, { 'Content-Type': MIME[path.extname(target)] || 'text/plain' });
-        return res.end(body);
-      }
       if (url === '/infinito.env') {
         const body = fs.readFileSync(ENV_FILE);
         res.writeHead(200, { 'Content-Type': 'text/plain' });
@@ -96,14 +74,20 @@ http
         res.writeHead(200, { 'Content-Type': 'application/json' });
         return res.end(JSON.stringify({ proxy: Boolean(process.env.MIG_GITHUB_TOKEN) }));
       }
-      if (url.startsWith('/infinito_meta/')) {
-        const target = within(META, url.replace(/^\/infinito_meta\//, ''));
-        const body = fs.readFileSync(target);
-        res.writeHead(200, { 'Content-Type': MIME[path.extname(target)] || 'text/plain' });
-        return res.end(body);
+      const { base, rel, listable } = route(url);
+      const clean = rel.replace(/^[/\\]+/, '');
+      let target = base;
+      if (clean) {
+        target = path.resolve(base, clean);
+        if (!target.startsWith(base + path.sep)) throw new Error('outside the served tree');
       }
-      const file = url === '/' ? '/index.html' : url;
-      const target = within(SRC, file);
+      if (listable && url.endsWith('/')) {
+        // Read before answering: a missing directory must reach the catch
+        // below, not throw after the 200 head is already on the wire.
+        const listing = autoindex(target);
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        return res.end(listing);
+      }
       const body = fs.readFileSync(target);
       res.writeHead(200, { 'Content-Type': MIME[path.extname(target)] || 'text/plain' });
       return res.end(body);

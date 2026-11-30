@@ -115,7 +115,7 @@ def test_the_real_roles_tree_parses_into_pins():
     found = [pin for text in roles.values() for pin in updates.pins(text)]
     assert len(found) > 100, f"only {len(found)} pins parsed out of {len(roles)} role files"
     assert all(pin["image"] and pin["version"] for pin in found)
-    assert any(pin["image"].startswith("ghcr.io/") for pin in found)
+    assert any(updates.registry(pin["image"])[0] == "ghcr" for pin in found)
     comparable = [pin for pin in found if updates.shape(pin["version"])]
     assert len(comparable) > len(found) / 2, "most pins state a version this can compare"
 
@@ -125,6 +125,7 @@ def test_a_real_registry_answers_the_shape_of_a_pin():
         listed = updates.tags("nginx")
     except Exception as error:  # noqa: BLE001
         pytest.skip(f"the registry is not reachable here: {error}")
-    assert listed, "the registry listed no tag at all"
-    assert any(updates.shape(tag) for tag in listed)
-    assert json.dumps(listed[:3]), "tag names come back as plain strings"
+    else:
+        assert listed, "the registry listed no tag at all"
+        assert any(updates.shape(tag) for tag in listed)
+        assert json.dumps(listed[:3]), "tag names come back as plain strings"
