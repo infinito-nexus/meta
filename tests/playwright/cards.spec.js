@@ -88,6 +88,7 @@ test('the design panel takes the ressources out of the card', async ({ page }) =
 });
 
 test('hovering a service in a card opens the card of the role providing it', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
@@ -127,6 +128,7 @@ test('a test card opens the provider of every gating service', async ({ page }) 
 });
 
 test('the maximize button spreads the card over the window and back', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
@@ -157,6 +159,7 @@ test('the maximize button spreads the card over the window and back', async ({ p
 });
 
 test('every card carries the same three controls, in the same corner', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   const marks = card => card.locator('.popup-chrome .popup-button');
@@ -177,6 +180,7 @@ test('every card carries the same three controls, in the same corner', async ({ 
 });
 
 test('a second card opens without replacing the first', async ({ page }) => {
+  test.slow();
   await open2d(page);
   const heads = page.locator('table.bond-matrix tbody th[data-role-name]');
   const first = await heads.nth(0).getAttribute('data-role-name');

@@ -706,4 +706,14 @@ make nginx-probe
 
 ## 📜 License
 
-MIT — see the footer links in the app for author and project references.
+This repository is split-licensed:
+
+- **The code of this repository** (the graph, `mig/`, `scripts/`, `tests/`) is
+  licensed under the [MIT License](LICENSE).
+- **Infinito.Nexus itself** is not covered by that grant. The roles, metadata,
+  tests and other content of [infinito-nexus/core](https://github.com/infinito-nexus/core)
+  that this application reads and displays remain under the
+  [Infinito.Nexus Community License (Non-Commercial)](https://github.com/infinito-nexus/core/blob/main/LICENSE.md).
+  Using this graph does not grant any right to use Infinito.Nexus beyond that license.
+
+See the footer links in the app for author and project references.

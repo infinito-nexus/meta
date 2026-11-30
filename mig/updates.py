@@ -83,11 +83,12 @@ def newest(version, tags):
 #   cannot ask, such as a private or self-built image.
 def registry(image):
     name = (image or "").strip()
-    if name.startswith("ghcr.io/"):
-        return "ghcr", name[len("ghcr.io/"):]
-    if "/" not in name:
+    host, slash, rest = name.partition("/")
+    if not slash:
         return "hub", f"library/{name}"
-    if "." not in name.split("/")[0]:
+    if host == "ghcr.io":
+        return "ghcr", rest
+    if "." not in host:
         return "hub", name
     return None, ""
 
@@ -150,6 +151,16 @@ def collect(roles, fetch=_open):
     return found
 
 
+# Returns: the cached answer at path while younger than TTL, else None.
+def _held(path, now):
+    try:
+        with open(path, encoding="utf-8") as held:
+            answer = json.load(held)
+    except (OSError, ValueError):
+        return None
+    return answer if now() - answer.get("at", 0) < TTL else None
+
+
 # Args:
 #   home: where the answer is kept, so a reload costs no second round of
 #     registry calls within TTL.
@@ -157,13 +168,9 @@ def collect(roles, fetch=_open):
 def cached(home, roles, fetch=_open, fresh=False, now=time.time):
     path = os.path.join(home, "updates.json")
     if not fresh and os.path.isfile(path):
-        try:
-            with open(path, encoding="utf-8") as held:
-                answer = json.load(held)
-            if now() - answer.get("at", 0) < TTL:
-                return answer
-        except (OSError, ValueError):
-            pass
+        answer = _held(path, now)
+        if answer is not None:
+            return answer
     answer = {"at": now(), "items": collect(roles, fetch)}
     os.makedirs(home, exist_ok=True)
     with open(path, "w", encoding="utf-8") as out:
