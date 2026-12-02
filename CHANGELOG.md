@@ -1,5 +1,33 @@
 # Changelog
 
+## [2.3.0] - 2026-12-02
+
+Added:
+
+- Security: *SECURITY.md* explains how to report a vulnerability
+- Tests: a property test covers the video embed links of role cards
+
+Changed:
+
+- Translations: catalogues come from gettext in core, not LibreTranslate
+- Translations: *make catalogs* rebuilds them; *make translate* is gone
+- Translations: a missing or fuzzy entry falls back to English
+- License: the meta code is MIT; Infinito.Nexus data keeps its own license
+- Image: base images and workflow actions are pinned by digest
+- Dependencies: Node 26 image, preact, three, simple-icons, js-yaml
+
+Fixed:
+
+- Role cards: video links without http or https no longer break the embed
+- Role cards: *youtube.com/embed* links now use *youtube-nocookie.com*
+- Updates: the image check matches the registry host exactly
+- Tests: the local test server refuses paths outside its root
+- Tests: all-roles card tests no longer hit the 60 s timeout on CI
+
+Contributors:
+
+- [Kevin Veen-Birkenbach](https://veen.world): i18n, security, license, tests
+
 ## [2.2.0] - 2026-11-20
 
 Added:
