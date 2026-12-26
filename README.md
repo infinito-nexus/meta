@@ -311,7 +311,7 @@ and the search narrow them.
 
 Every image the roles pin in `meta/services.yml`, against the newest tag its
 registry lists. The browser may not ask a registry directly, so the mirror
-answers `GET /git/updates?ref=&fresh=`: it reads the pins out of the ref, asks
+answers `GET /git/updates?fresh=`: it reads the pins of the root's `HEAD`, asks
 Docker Hub or ghcr, and keeps the answer for six hours; the reload menu asks
 again. Each row names the role, the service, the image, the pinned tag and the
 newest one, and links to the open pull request whose title names that image.
