@@ -14,13 +14,16 @@ RUN apk add --no-cache git python3
 ENV MIG_GIT_PORT=8399 MIG_GIT_KEEP=3 MIG_GIT_REFRESH=900 MIG_ARTIFACT_GROUP=nginx
 
 COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY docker_entrypoint/05-mig-listen.sh /docker-entrypoint.d/05-mig-listen.sh
 COPY docker_entrypoint/10-mig-github.sh /docker-entrypoint.d/10-mig-github.sh
 COPY docker_entrypoint/20-mig-git.sh /docker-entrypoint.d/20-mig-git.sh
 COPY mig/ /usr/local/lib/mig/
 COPY src/ /usr/share/nginx/html/
 COPY --from=vendor /build/src/vendor/ /usr/share/nginx/html/vendor/
 
-RUN chmod +x /docker-entrypoint.d/10-mig-github.sh /docker-entrypoint.d/20-mig-git.sh \
+RUN chmod +x /docker-entrypoint.d/05-mig-listen.sh \
+      /docker-entrypoint.d/10-mig-github.sh /docker-entrypoint.d/20-mig-git.sh \
+ && : > /etc/nginx/mig-listen.conf \
  && : > /etc/nginx/mig-github.conf \
  && : > /etc/nginx/mig-git.conf
 
