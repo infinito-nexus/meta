@@ -26,7 +26,7 @@ test('the small card lists the ressource totals like its other facts', async ({ 
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
   // The card waits for every role's info file, which under a loaded suite
   // takes longer than the default expect timeout.
-  await expect(card).toBeVisible({ timeout: 60000 });
+  await card.waitFor({ timeout: 60000 });
 
   const memLimit = await page.evaluate(name => TableView._fmtBytes(
     window.__mig.tableView.tables.resourcesOf(name).totals.mem_limit_bytes
@@ -43,7 +43,7 @@ test('the maximized card shows the table, and it unfolds per service', async ({ 
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
-  await expect(card).toBeVisible({ timeout: 60000 });
+  await card.waitFor({ timeout: 60000 });
   await card.hover();
   await card.locator('.popup-maximize').click();
 
@@ -82,7 +82,7 @@ test('the design panel takes the ressources out of the card', async ({ page }) =
 
   const role = await hoverRoleWithDependencies(page);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
-  await expect(card).toBeVisible({ timeout: 60000 });
+  await card.waitFor({ timeout: 60000 });
   await expect(card.locator('table.role-card-resources')).toHaveCount(0);
   await expect(card.locator('.res-fact')).toHaveCount(0);
 });
@@ -92,7 +92,7 @@ test('hovering a service in a card opens the card of the role providing it', asy
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
-  await expect(card).toBeVisible({ timeout: 60000 });
+  await card.waitFor({ timeout: 60000 });
 
   const chip = card.locator(`dd.chips .chip.service:not([data-role-name="${role}"])`).first();
   const provider = await chip.getAttribute('data-role-name');
@@ -132,7 +132,7 @@ test('the maximize button spreads the card over the window and back', async ({ p
   await open2d(page);
   const role = await hoverRoleWithDependencies(page);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
-  await expect(card).toBeVisible({ timeout: 60000 });
+  await card.waitFor({ timeout: 60000 });
   const before = await card.boundingBox();
 
   await card.hover();
@@ -187,8 +187,7 @@ test('a second card opens without replacing the first', async ({ page }) => {
   const second = await heads.nth(1).getAttribute('data-role-name');
 
   await heads.nth(0).hover();
-  await expect(page.locator(`.role-card-host[data-role="${first}"]`))
-    .toBeVisible({ timeout: 60000 });
+  await page.locator(`.role-card-host[data-role="${first}"]`).waitFor({ timeout: 60000 });
   await heads.nth(1).hover();
   await page.waitForFunction(roles => roles.every(role =>
     document.querySelector(`.role-card-host[data-role="${role}"]`))

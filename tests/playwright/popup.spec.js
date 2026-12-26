@@ -54,7 +54,8 @@ test('a popup waits for the pointer to rest, and a click opens it at once', asyn
   await page.waitForTimeout(150);
   await expect(card, 'passing over a trigger opens nothing').toHaveCount(0);
   await page.mouse.move(box.x + 6, box.y + 6);
-  await expect(card, 'resting on it does').toBeVisible({ timeout: 60000 });
+  await card.waitFor({ timeout: 60000 });
+  await expect(card, 'resting on it does').toBeVisible();
 
   await page.mouse.move(0, 0);
   await expect(card).toHaveCount(0, { timeout: 4000 });
@@ -77,7 +78,7 @@ test('the card opens in the corner the pointer touched', async ({ page }) => {
   await page.mouse.move(at.x, at.y);
   await page.mouse.move(at.x + 1, at.y + 1);
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
-  await expect(card).toBeVisible({ timeout: 60000 });
+  await card.waitFor({ timeout: 60000 });
 
   const placed = await card.boundingBox();
   expect(placed.x - at.x, 'the left edge sits on the pointer, clear of it by a hair')

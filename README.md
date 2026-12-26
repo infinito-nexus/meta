@@ -24,7 +24,8 @@ An interactive visualization of the [Infinito.Nexus](https://infinito.nexus) rol
   which narrow the tables and the graph alike, plus the graph's own controls
   when the graph is up. The design panel sets the theme, the font size and
   family, whether role names read as text or as icons, and how far the idle
-  view shows through the active one.
+  view shows through the active one. The graph stands still behind a table
+  until that is raised above its default, so the table gets the browser's time.
 - **A bottom navigator** carries the loading status and the project credits.
   At its left edge a circle turns while the tab on screen waits for its data.
   On the **Actions** tab a filling slice shows how long until the runs of every
@@ -105,10 +106,13 @@ The chain the parser follows is the one the deploy follows:
 
 - `templates/playwright.env.j2` declares `<NAME>_SERVICE_ENABLED`, mostly as
   `lookup('config', application_id, 'services.<key>.enabled')`
-- `files/playwright/*.spec.js` are the entry points, because the deploy copies
-  the whole directory into `tests/` and the config collects
+- `tests/e2e/playwright/*.spec.js` are the entry points, because the deploy
+  copies the whole directory into `tests/` and the config collects
   `**/*.@(spec|test).js`. Each entry pulls in its `require("./test-…")`
-  siblings, which is where most roles keep their scenarios
+  siblings, which is where most roles keep their scenarios. A commit from
+  before core moved its tests, or a fork that has not followed yet, still
+  keeps them under `files/playwright/`, which is read when a role has nothing
+  at the new place
 - a test is gated by `skipUnlessServiceEnabled`, `safeSkipUnlessEnabled` or
   `requireService`, directly or through a shared persona flow. The service name
   becomes an env key the same way `service-gating.js` derives it
@@ -122,12 +126,12 @@ as `{{ 'web-app-x' in group_names }}`, which only the deployed closure settles,
 so those rows read ❓ rather than guessing. ⛔ is reserved for a flag a variant
 pins off.
 
-**CLI** is the other suite: one `files/test/test.sh` per role, 29 of them. It has
-no counterpart to the service gates, so a row is a whole run rather than a case
-and no service switches one off. The columns show what a role does declare
-instead: the `cli.timeout` from `meta/tests.yml`, the `*_ENABLED` keys of
-`templates/test.env.j2`, and the shared harnesses under
-`roles/test-e2e-cli/files/shared` the script sources.
+**CLI** is the other suite: at most one `tests/e2e/cli/test.sh` per role,
+`files/test/test.sh` before the move. It has no counterpart to the service
+gates, so a row is a whole run rather than a case and no service switches one
+off. The columns show what a role does declare instead: the `cli.timeout` from
+`meta/tests.yml`, the `*_ENABLED` keys of `templates/test.env.j2`, and the
+shared harnesses under `roles/test-e2e-cli/files/shared` the script sources.
 
 #### Actions run
 
