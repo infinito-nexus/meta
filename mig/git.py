@@ -11,8 +11,8 @@ Endpoints (all GET, all JSON):
   /refresh                     fetch every remote again
   /todos?ref=                  every TODO marker in the code and every line of
                                a TODO.md, on one ref
-  /updates?ref=&fresh=         every image pin of the roles tree against the
-                               newest tag its registry lists
+  /updates?fresh=              every image pin of the root's roles tree against
+                               the newest tag its registry lists
   /artifact?id=&repo=          a Playwright artifact of the root or a mirrored
                                fork, unpacked under /artifacts/<id>/, and its
                                results
@@ -23,6 +23,7 @@ Every MIG_GIT_REFRESH seconds the mirror fetches every remote again, as
 
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -47,6 +48,7 @@ REFRESH = int(os.environ["MIG_GIT_REFRESH"])
 # refs/remotes/origin and "origin/HEAD" resolves to nothing.
 HEAD = "HEAD"
 UNIT = "\x1f"
+SHA = re.compile(r"[0-9a-f]{40}|[0-9a-f]{64}")
 
 
 class Failed(Exception):
@@ -61,6 +63,20 @@ def git(*args, check=True):
     if check and done.returncode != 0:
         raise Failed(done.stderr.strip() or f"git {' '.join(args)} failed")
     return done.stdout
+
+
+def commit_of(ref):
+    """Args:
+        ref: the ref as a visitor names it.
+
+    Returns: the sha of its commit, so no git call ever reads a visitor's
+        words as an option.
+    """
+    found = git("rev-parse", "--verify", "--quiet", "--end-of-options",
+                f"{ref}^{{commit}}", check=False).strip()
+    if not SHA.fullmatch(found):
+        raise Failed("this mirror holds no such ref")
+    return found
 
 
 def remotes():
@@ -155,7 +171,7 @@ def log(ref, since, until, limit):
         args.append(f"--since={since}")
     if until:
         args.append(f"--until={until}")
-    args.append(ref)
+    args += ["--end-of-options", ref]
     walked = []
     for line in git(*args).splitlines():
         sha, parents, date, message = line.split(UNIT, 3)
@@ -169,8 +185,8 @@ def log(ref, since, until, limit):
 
 
 def checkout(at, ref):
-    found = git("rev-list", "-1", f"--before={at}", ref).strip() if at else git(
-        "rev-parse", ref).strip()
+    found = git("rev-list", "-1", f"--before={at}", "--end-of-options", ref).strip() if at else git(
+        "rev-parse", "--verify", "--end-of-options", ref).strip()
     if not found:
         raise Failed(f"{ref} has no commit before {at}")
     where = os.path.join(TREES, found)
@@ -228,24 +244,25 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         route = urlparse(self.path)
         query = {key: value[0] for key, value in parse_qs(route.query).items()}
+        ref = query.get("ref", HEAD)
         try:
             if route.path in ("/catalog", "/catalog/"):
                 body = catalog()
             elif route.path == "/log":
                 body = log(
-                    query.get("ref", HEAD),
+                    commit_of(ref),
                     query.get("since", ""),
                     query.get("until", ""),
-                    min(int(query.get("limit", "20000")), 50000),
+                    max(1, min(int(query.get("limit", "20000")), 50000)),
                 )
             elif route.path == "/checkout":
-                body = checkout(query.get("at", ""), query.get("ref", HEAD))
+                body = checkout(query.get("at", ""), commit_of(ref))
             elif route.path == "/refresh":
                 body = refresh()
             elif route.path == "/todos":
-                body = todos.collect(lambda args: git(*args, check=False), query.get("ref", HEAD))
+                body = todos.collect(lambda args: git(*args, check=False), commit_of(ref))
             elif route.path == "/updates":
-                body = updates.cached(HOME, services(query.get("ref", HEAD)),
+                body = updates.cached(HOME, services(HEAD),
                                       fresh=query.get("fresh", "") == "true")
             elif route.path == "/artifact" and query.get("id", "").isdigit():
                 body = artifacts.fetch(mirrored(query.get("repo", ROOT)), query["id"],

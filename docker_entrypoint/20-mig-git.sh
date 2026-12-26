@@ -23,9 +23,12 @@ cat > /etc/nginx/mig-git.conf <<CONFIG
 
   location /at/ {
     alias ${HOME_DIR}/worktrees/;
+    disable_symlinks on from=${HOME_DIR}/worktrees;
     autoindex on;
     autoindex_format json;
-    add_header Cache-Control "no-store";
+    add_header Content-Security-Policy "sandbox" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Cache-Control "no-store" always;
   }
 
   # CI output any pull request can shape, served from this origin: sandboxed,
