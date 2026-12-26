@@ -1,5 +1,6 @@
 import json
 import sys
+import threading
 from pathlib import Path
 
 import pytest
@@ -102,8 +103,26 @@ def test_the_answer_is_kept_until_it_goes_stale(tmp_path):
     clock[0] += updates.TTL + 1
     updates.cached(str(tmp_path), {"r": SERVICES}, counting, now=lambda: clock[0])
     assert len(calls) > spent, "once it is stale the registries are asked again"
-    updates.cached(str(tmp_path), {"r": SERVICES}, counting, fresh=True, now=lambda: clock[0])
-    assert len(calls) > spent
+
+
+def test_a_visitor_who_asks_again_at_once_spends_no_registry_call(tmp_path):
+    calls = []
+
+    def counting(url, headers=None):
+        calls.append(url)
+        raise OSError("offline")
+
+    clock = [1000.0]
+
+    def ask():
+        updates.cached(str(tmp_path), {"r": SERVICES}, counting, fresh=True, now=lambda: clock[0])
+        return len(calls)
+
+    spent = ask()
+    assert spent > 0
+    assert ask() == spent
+    clock[0] += updates.PAUSE + 1
+    assert ask() == 2 * spent
 
 
 def test_the_real_roles_tree_parses_into_pins():
@@ -129,3 +148,18 @@ def test_a_real_registry_answers_the_shape_of_a_pin():
         assert listed, "the registry listed no tag at all"
         assert any(updates.shape(tag) for tag in listed)
         assert json.dumps(listed[:3]), "tag names come back as plain strings"
+
+
+def test_a_held_answer_waits_for_nobody_who_asks_the_registries(tmp_path):
+    clock = [1000.0]
+
+    def held(url, headers=None):
+        raise OSError("offline")
+
+    updates.cached(str(tmp_path), {}, held, now=lambda: clock[0])
+    with updates.ASKING:
+        asked = threading.Thread(target=updates.cached, args=(str(tmp_path), {}, held),
+                                 kwargs={"now": lambda: clock[0]}, daemon=True)
+        asked.start()
+        asked.join(5)
+        assert not asked.is_alive()

@@ -8,6 +8,7 @@ out of a ref, asks Docker Hub or ghcr for the tags, and keeps the answer.
 import json
 import os
 import re
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -16,6 +17,8 @@ HUB = "https://hub.docker.com/v2/repositories"
 GHCR = "https://ghcr.io"
 PAGE = 100
 TTL = 6 * 3600
+PAUSE = 600
+ASKING = threading.Lock()
 BLOCK = re.compile(r"^(\w[\w-]*):\s*$")
 FIELD = re.compile(r"^  (image|version):\s*[\"']?([^\"'#\n]+?)[\"']?\s*(?:#.*)?$")
 # A pin is comparable when it is a number with an optional v and an optional
@@ -151,28 +154,32 @@ def collect(roles, fetch=_open):
     return found
 
 
-# Returns: the cached answer at path while younger than TTL, else None.
-def _held(path, now):
+# Returns: the cached answer at path while younger than age seconds, else None.
+def _held(path, now, age):
     try:
         with open(path, encoding="utf-8") as held:
             answer = json.load(held)
     except (OSError, ValueError):
         return None
-    return answer if now() - answer.get("at", 0) < TTL else None
+    return answer if now() - answer.get("at", 0) < age else None
 
 
 # Args:
 #   home: where the answer is kept, so a reload costs no second round of
 #     registry calls within TTL.
-#   fresh: True asks the registries again whatever the cache holds.
+#   fresh: True asks the registries again once the answer is older than PAUSE,
+#     so no visitor spends the registries' quota of all the others.
 def cached(home, roles, fetch=_open, fresh=False, now=time.time):
     path = os.path.join(home, "updates.json")
-    if not fresh and os.path.isfile(path):
-        answer = _held(path, now)
-        if answer is not None:
-            return answer
-    answer = {"at": now(), "items": collect(roles, fetch)}
-    os.makedirs(home, exist_ok=True)
-    with open(path, "w", encoding="utf-8") as out:
-        json.dump(answer, out)
+    age = PAUSE if fresh else TTL
+    answer = _held(path, now, age)
+    if answer is not None:
+        return answer
+    with ASKING:
+        answer = _held(path, now, age)
+        if answer is None:
+            answer = {"at": now(), "items": collect(roles, fetch)}
+            os.makedirs(home, exist_ok=True)
+            with open(path, "w", encoding="utf-8") as out:
+                json.dump(answer, out)
     return answer
