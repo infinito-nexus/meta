@@ -184,12 +184,24 @@ export class MatrixModel {
       : this.catalogue(columns);
   }
 
-  distinct(id) {
-    if (!this._distinct.has(id)) {
-      const seen = new Set(this.allRows().map(row => MatrixModel.text(this.value(row, id))));
-      this._distinct.set(id, seen.size);
+  // Args:
+  //   ids: the columns to count together, because drawing up the rows is what
+  //     takes long and one set of them serves every column.
+  // Returns:
+  //   column -> how many different texts it holds.
+  counts(ids) {
+    const open = ids.filter(id => !this._distinct.has(id));
+    if (open.length) {
+      const rows = this.allRows();
+      for (const id of open) {
+        this._distinct.set(id, new Set(rows.map(row => MatrixModel.text(this.value(row, id)))).size);
+      }
     }
-    return this._distinct.get(id);
+    return this._distinct;
+  }
+
+  distinct(id) {
+    return this.counts([id]).get(id);
   }
 
   // Returns: { common, rare } child ids. A key most roles never set would add

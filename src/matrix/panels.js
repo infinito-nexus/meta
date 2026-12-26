@@ -147,7 +147,9 @@ function Picker({ panels }) {
 
 function ColumnList({ matrix, needle }) {
   const groups = new Map();
-  for (const id of matrix.model.search(needle, matrix.columns)) {
+  const listed = matrix.model.search(needle, matrix.columns);
+  const counts = matrix.model.counts(listed);
+  for (const id of listed) {
     const group = id.split('.')[0];
     if (!groups.has(group)) groups.set(group, []);
     groups.get(group).push(id);
@@ -159,7 +161,7 @@ function ColumnList({ matrix, needle }) {
         <input type="checkbox" data-column=${id} checked=${matrix.columns.includes(id)} disabled=${id === 'role'}
                onChange=${event => (event.currentTarget.checked ? matrix.add(id) : matrix.remove(id))} />
         ${` ${id}`}
-        ${id !== 'role' && matrix.model.distinct(id) <= 1 && html`
+        ${id !== 'role' && counts.get(id) <= 1 && html`
           <span class="matrix-const" title=${t('matrix.constantTitle')}>${t('matrix.constant')}</span>
         `}
       </label>

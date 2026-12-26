@@ -1,3 +1,4 @@
+import { graphRenderer } from '../context.js';
 import { byId, bySelector } from '../dom.js';
 import { t } from '../i18n.js';
 import { CodeTests } from '../tests/code/model.js';
@@ -76,6 +77,7 @@ export function wireViewMode({ tableView, forkTree, testsView, codeView, feeds, 
     pane.classList.toggle('pane-back', !tables);
     graph.classList.toggle('pane-front', !tables);
     graph.classList.toggle('pane-back', tables);
+    graphRenderer.setFront(!tables);
     for (const element of document.querySelectorAll('.graph-only')) {
       element.toggleAttribute('hidden', tables);
     }

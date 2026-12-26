@@ -95,6 +95,22 @@ test('B: the complexity chip adds its columns and orders heaviest first', async 
   expect(await heads(page), 'the columns the default carries stay').toEqual(DEFAULT);
 });
 
+test('B: one set of rows serves every column of the list', async ({ page }) => {
+  await openMatrix(page);
+  const asked = await page.evaluate(() => {
+    const { matrixView } = window.__mig;
+    const { tables } = matrixView.model;
+    const { complexityRows } = tables;
+    const host = document.createElement('div');
+    let drawn = 0;
+    tables.complexityRows = (...args) => { drawn += 1; return complexityRows.apply(tables, args); };
+    matrixView.renderPicker(host, 'license');
+    return { drawn, listed: host.querySelectorAll('input[type="checkbox"]').length };
+  });
+  expect(asked.listed, 'the search lists columns nobody counted before').toBeGreaterThan(5);
+  expect(asked.drawn).toBe(1);
+});
+
 test('B: the columns button and the design panel list every column', async ({ page }) => {
   await openMatrix(page);
   await page.locator('#matrix-columns-button').click();

@@ -1,6 +1,29 @@
 const { test, expect } = require('@playwright/test');
+const { NAME, TODAY, probe, serveProbe } = require('../support/probeRole');
+
+const GATES = {
+  'no gate': ['runs', 'runs'],
+  'pinned on and off': ['runs', 'skipped'],
+  'pinned off in both': ['never', 'never'],
+  'read from a role variable': ['always', 'always'],
+  'pinned on, then left to the closure': ['runs', 'unknown'],
+};
+
+test('each way a gate can turn out gets its own mark', async ({ page }) => {
+  await serveProbe(page, probe(TODAY));
+  await page.goto('/?view=playwright&variants=true');
+  const lines = page.locator('table.tests-matrix tbody tr', { has: page.locator(`[data-role-name="${NAME}"]`) });
+  await expect(lines).toHaveCount(2, { timeout: 60000 });
+
+  const marks = await lines.evaluateAll(rows => rows.map(row => [...row.querySelectorAll('td[data-cell]')]
+    .map(cell => [window.__mig.testsView.detail.get(cell.dataset.cell).test, cell.className.replace('pw-', '')])));
+  expect(marks).toEqual([0, 1].map(
+    variant => Object.entries(GATES).map(([title, gates]) => [title, gates[variant]])
+  ));
+});
 
 test('the gate filter partitions the cells across its five marks', async ({ page }) => {
+  await serveProbe(page, probe(TODAY));
   await page.goto('/?view=playwright');
   const rows = page.locator('table.tests-matrix td[data-cell]');
   await expect.poll(() => rows.count(), { timeout: 180000 }).toBeGreaterThan(300);
@@ -47,7 +70,8 @@ test('the gate filter partitions the cells across its five marks', async ({ page
 });
 
 test('never and always maybe are role facts, not variant facts', async ({ page }) => {
-  await page.goto('/?view=playwright');
+  await serveProbe(page, probe(TODAY));
+  await page.goto('/?view=playwright&variants=true');
   await expect.poll(
     () => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: 180000 }
   ).toBeGreaterThan(500);
