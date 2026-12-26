@@ -98,8 +98,7 @@ test('D: a role pins its card, CSV downloads the view, density switches', async 
   const role = page.locator('table.role-matrix tbody td.matrix-role').nth(3);
   const name = await role.getAttribute('data-role-name');
   await role.click();
-  await expect(page.locator(`.role-card-host.pinned[data-role="${name}"]`))
-    .toBeVisible({ timeout: 60000 });
+  await page.locator(`.role-card-host.pinned[data-role="${name}"]`).waitFor({ timeout: 60000 });
 
   const download = page.waitForEvent('download');
   await page.locator('#matrix-csv').click();

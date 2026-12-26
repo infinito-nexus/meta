@@ -1,0 +1,10 @@
+- services:
+    sso:
+      enabled: true
+    matomo:
+      enabled: true
+- services:
+    sso:
+      enabled: false
+    matomo:
+      enabled: "{{ 'web-app-matomo' in group_names }}"

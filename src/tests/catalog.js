@@ -126,7 +126,7 @@ export class TestsCatalog {
         rows.push({
           role,
           variant,
-          test: 'files/test/test.sh',
+          test: suite.path,
           status: 'runs',
           gate: 'runs',
           reasons: [],

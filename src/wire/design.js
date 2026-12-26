@@ -60,6 +60,7 @@ export function wireDesign(graphRenderer) {
     root.style.setProperty('--mig-veil', String(Number(veil.value) / 100));
     document.getElementById('design-opacity-value').textContent = veil.value;
     write('mig-veil', veil.value);
+    if (graphRenderer) graphRenderer.setSeeThrough(Number(veil.value) > Number(veil.defaultValue));
   };
 
   size.value = read('mig-font-size') || size.value;

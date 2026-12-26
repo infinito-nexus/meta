@@ -2,6 +2,23 @@ import { PlaywrightMatrix } from './playwrightMatrix.js';
 import { RoleFiles } from './role/files.js';
 
 export class DataLoader extends RoleFiles {
+  static PLAYWRIGHT_DIRS = ['tests/e2e/playwright', 'files/playwright'];
+
+  static CLI_SCRIPTS = ['tests/e2e/cli/test.sh', 'files/test/test.sh'];
+
+  // Args:
+  //   candidates: the paths to try, the layout core uses today first and the
+  //     one a past commit or a fork still has after it.
+  //   read: path -> promise of what lies there, null for nothing.
+  // Returns:
+  //   the first answer that is not null, or null.
+  static _firstOf(candidates, read) {
+    return candidates.reduce(
+      (found, path) => found.then(answer => (answer === null ? read(path) : answer)),
+      Promise.resolve(null)
+    );
+  }
+
   // Args:
   //   role: the role whose Playwright suite to read.
   // Returns: { entries, files, env } where files is the closure of every
@@ -9,7 +26,13 @@ export class DataLoader extends RoleFiles {
   //   A require that misses is a shared harness module the deploy copies in,
   //   not a role file, so it is skipped rather than treated as an error.
   loadPlaywright(role) {
-    const dir = `${role}/files/playwright`;
+    return DataLoader._firstOf(
+      DataLoader.PLAYWRIGHT_DIRS.map(dir => `${role}/${dir}`),
+      dir => this._loadSuite(role, dir)
+    );
+  }
+
+  _loadSuite(role, dir) {
     return this.listDir(dir).then(listing => {
       const names = listing
         .filter(entry => entry.type === 'file' && /\.js$/.test(entry.name))
@@ -67,17 +90,22 @@ export class DataLoader extends RoleFiles {
 
   // Args:
   //   role: the role whose CLI test to read.
-  // Returns: null when the role ships no files/test/test.sh, else the timeout
-  //   from meta/tests.yml, the *_ENABLED keys templates/test.env.j2 declares
-  //   and the shared harnesses the script sources. There is no service-gate
-  //   contract here, so those env keys are the closest thing to a switch.
+  // Returns:
+  //   null when the role ships no CLI test, else the script's path inside the
+  //   role, the timeout from meta/tests.yml, the *_ENABLED keys of
+  //   templates/test.env.j2 and the shared harnesses the script sources.
   loadCli(role) {
-    return this.loadText(`${role}/files/test/test.sh`).then(script => {
-      if (!script) return null;
+    return DataLoader._firstOf(
+      DataLoader.CLI_SCRIPTS,
+      path => this.loadText(`${role}/${path}`).then(script => (script ? { path, script } : null))
+    ).then(found => {
+      if (!found) return null;
+      const { path, script } = found;
       return Promise.all([
         this.loadText(`${role}/templates/test.env.j2`),
         this._fetchYaml(`${this.basePath}/${role}/meta/tests.yml`),
       ]).then(([env, meta]) => ({
+        path,
         flags: [...(env || '').matchAll(/^([A-Z][A-Z0-9_]*_ENABLED)\s*=/gm)]
           .map(match => match[1]).sort(),
         shared: [...new Set(
