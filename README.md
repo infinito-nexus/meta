@@ -313,8 +313,9 @@ Every image the roles pin in `meta/services.yml`, against the newest tag its
 registry lists. The browser may not ask a registry directly, so the mirror
 answers `GET /git/updates?fresh=`: it reads the pins of the root's `HEAD`, asks
 Docker Hub or ghcr, and keeps the answer for six hours; the reload menu asks
-again. Each row names the role, the service, the image, the pinned tag and the
-newest one, and links to the open pull request whose title names that image.
+again once it is ten minutes old. Each row names the role, the service, the
+image, the pinned tag and the newest one, and links to the open pull request
+whose title names that image.
 
 A tag counts as newer only when it has the pin's own shape: the same optional
 `v`, the same number of components, the same suffix. `34-fpm-alpine` is

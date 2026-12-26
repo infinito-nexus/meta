@@ -8,7 +8,6 @@ Endpoints (all GET, all JSON):
   /catalog                     repos, refs, tags and the overall commit span
   /log?ref=&since=&until=      commits on one ref, newest first
   /checkout?at=&ref=           worktree at the newest commit before `at`
-  /refresh                     fetch every remote again
   /todos?ref=                  every TODO marker in the code and every line of
                                a TODO.md, on one ref
   /updates?fresh=              every image pin of the root's roles tree against
@@ -17,8 +16,7 @@ Endpoints (all GET, all JSON):
                                fork, unpacked under /artifacts/<id>/, and its
                                results
 
-Every MIG_GIT_REFRESH seconds the mirror fetches every remote again, as
-/refresh does.
+Every MIG_GIT_REFRESH seconds the mirror fetches every remote again.
 """
 
 import json
@@ -58,11 +56,16 @@ class Failed(Exception):
 def git(*args, check=True):
     done = subprocess.run(
         ["git", "--git-dir", MIRROR, *args],
-        capture_output=True, text=True, timeout=900,
+        capture_output=True, timeout=900,
     )
     if check and done.returncode != 0:
-        raise Failed(done.stderr.strip() or f"git {' '.join(args)} failed")
-    return done.stdout
+        raise Failed(done.stderr.decode(errors="replace").strip() or f"git {' '.join(args)} failed")
+    return done.stdout.decode(errors="replace")
+
+
+def lines(text):
+    """Returns: the lines of text, cut at the newline only: a name or subject may hold the others."""
+    return [line for line in text.split("\n") if line]
 
 
 def commit_of(ref):
@@ -70,9 +73,10 @@ def commit_of(ref):
         ref: the ref as a visitor names it.
 
     Returns: the sha of its commit, so no git call ever reads a visitor's
-        words as an option.
+        words as an option, and never one that first had to be fetched: the
+        root also hands out commits of forks this mirror does not follow.
     """
-    found = git("rev-parse", "--verify", "--quiet", "--end-of-options",
+    found = git("--no-lazy-fetch", "rev-parse", "--verify", "--quiet", "--end-of-options",
                 f"{ref}^{{commit}}", check=False).strip()
     if not SHA.fullmatch(found):
         raise Failed("this mirror holds no such ref")
@@ -81,7 +85,7 @@ def commit_of(ref):
 
 def remotes():
     listed = {}
-    for line in git("remote", "-v").splitlines():
+    for line in lines(git("remote", "-v")):
         name, rest = line.split("\t", 1)
         listed[name] = rest.split(" ")[0]
     return listed
@@ -95,7 +99,7 @@ def refs_of(remote):
     out = git("for-each-ref", "--format=%(refname:short)" + UNIT + "%(objectname)"
               + UNIT + "%(committerdate:iso-strict)", where)
     found = []
-    for line in out.splitlines():
+    for line in lines(out):
         name, sha, date = line.split(UNIT)
         short = name[strip:]
         if not short or short == "HEAD":
@@ -108,7 +112,7 @@ def tags():
     out = git("for-each-ref", "--format=%(refname:short)" + UNIT + "%(objectname)"
               + UNIT + "%(creatordate:iso-strict)", "refs/tags")
     listed = []
-    for line in out.splitlines():
+    for line in lines(out):
         name, sha, date = line.split(UNIT)
         listed.append({"name": name, "sha": sha, "date": date})
     return listed
@@ -119,7 +123,7 @@ def span():
     # --reverse would walk the whole graph before printing; sorting the roots is
     # the same answer for a fraction of the work.
     oldest = min(
-        (line for line in git("log", "--all", "--max-parents=0", "--format=%cI").splitlines()),
+        lines(git("log", "--all", "--max-parents=0", "--format=%cI")),
         default=newest,
     )
     return {"from": oldest, "to": newest}
@@ -158,7 +162,7 @@ def catalog():
 # Returns: role name -> its meta/services.yml as written on that ref.
 def services(ref):
     found = {}
-    for path in git("ls-tree", "-r", "--name-only", ref, "--", "roles/").splitlines():
+    for path in lines(git("ls-tree", "-r", "--name-only", ref, "--", "roles/")):
         if not path.endswith("/meta/services.yml"):
             continue
         found[path.split("/")[1]] = git("show", f"{ref}:{path}", check=False)
@@ -173,7 +177,7 @@ def log(ref, since, until, limit):
         args.append(f"--until={until}")
     args += ["--end-of-options", ref]
     walked = []
-    for line in git(*args).splitlines():
+    for line in lines(git(*args)):
         sha, parents, date, message = line.split(UNIT, 3)
         walked.append({
             "sha": sha,
@@ -215,11 +219,6 @@ def fetch():
         git("fetch", "--multiple", "--prune", "--no-tags", *listed, check=False)
 
 
-def refresh():
-    fetch()
-    return catalog()
-
-
 def refetch(seconds, rounds=None):
     """Args:
         seconds: the pause before each fetch.
@@ -257,8 +256,6 @@ class Handler(BaseHTTPRequestHandler):
                 )
             elif route.path == "/checkout":
                 body = checkout(query.get("at", ""), commit_of(ref))
-            elif route.path == "/refresh":
-                body = refresh()
             elif route.path == "/todos":
                 body = todos.collect(lambda args: git(*args, check=False), commit_of(ref))
             elif route.path == "/updates":

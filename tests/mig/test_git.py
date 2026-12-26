@@ -1,5 +1,6 @@
 import importlib
 import json
+import os
 import subprocess
 import sys
 import threading
@@ -82,7 +83,12 @@ def ask(server, monkeypatch, tmp_path):
     monkeypatch.setattr(server, "TREES", str(tmp_path / "worktrees"))
     monkeypatch.setattr(server, "HOME", str(tmp_path))
     monkeypatch.setattr(server.updates, "cached", lambda _home, roles, **_: roles)
-    subprocess.run(["git", "clone", "--bare", str(source), server.MIRROR], check=True, capture_output=True)
+    run("config", "uploadpack.allowFilter", "true")
+    run("config", "uploadpack.allowAnySHA1InWant", "true")
+    subprocess.run(["git", "clone", "--bare", "--filter=blob:none", source.as_uri(), server.MIRROR],
+                   check=True, capture_output=True)
+    run("switch", "-c", "pull-request")
+    commit("3.0")
     listening = ThreadingHTTPServer(("127.0.0.1", 0), server.Handler)
     threading.Thread(target=listening.serve_forever, daemon=True).start()
 
@@ -112,6 +118,33 @@ def test_a_branch_a_sha_and_no_ref_are_all_answered(ask):
 @pytest.mark.parametrize("ref", ["^main", "main..side", "main...side", "main:roles", "main\n--all", "gone"])
 def test_only_a_name_for_one_commit_is_a_ref(ask, ref):
     assert ask("/log", ref=ref) == (502, {"error": "this mirror holds no such ref"})
+
+
+@pytest.mark.parametrize("route", ["/log", "/checkout", "/todos"])
+def test_a_commit_the_mirror_does_not_hold_is_not_fetched_for_a_visitor(ask, tmp_path, route):
+    foreign = subprocess.run(["git", "rev-parse", "pull-request"], cwd=tmp_path / "source",
+                             check=True, capture_output=True, text=True).stdout.strip()
+    assert ask(route, ref=foreign) == (502, {"error": "this mirror holds no such ref"})
+    assert ask(route, ref="side")[0] == 200
+
+
+def test_no_name_or_subject_of_a_fork_breaks_the_answers(ask, server):
+    who = {"GIT_AUTHOR_NAME": "probe", "GIT_AUTHOR_EMAIL": "probe@example.invalid",
+           "GIT_COMMITTER_NAME": "probe", "GIT_COMMITTER_EMAIL": "probe@example.invalid"}
+
+    def mirror(*args, said=None):
+        return subprocess.run(["git", "--git-dir", server.MIRROR, *args], check=True, capture_output=True,
+                              input=said, env={**os.environ, **who}).stdout.decode().strip()
+
+    subject = "one\u2028two\rthree\x85four"
+    sha = mirror("commit-tree", "main^{tree}", said=subject.encode())
+    mirror("update-ref", "refs/remotes/f1/odd\u2028name", sha)
+    mirror("update-ref", b"refs/remotes/f1/raw\xffbyte", sha)
+    status, listed = ask("/catalog")
+    assert status == 200
+    assert [ref["name"] for repo in listed["repos"] if repo["remote"] == "f1" for ref in repo["refs"]] == [
+        "odd\u2028name", "raw\ufffdbyte"]
+    assert [one["message"] for one in ask("/log", ref=sha)[1]] == [subject]
 
 
 def test_no_limit_lifts_the_cap(ask):
