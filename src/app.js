@@ -78,9 +78,10 @@ loader.track('*', gitRange.load()
       dataLoader.metaPath = `${rewound.path}meta`;
       codeTests.base = `${rewound.path}tests`;
       setStatus(t('status.scanningAt', { date: rewound.date.slice(0, 10) }));
-    } else if (rewound) {
-      gitRange.markMissing(rewound.date, missing);
-      disableMetaViews(missing);
+    } else if (rewound || gitRange.asksForAnother()) {
+      const gone = rewound ? missing : GitRange.SCHEMA;
+      if (gitRange.catalog) gitRange.markMissing(rewound ? rewound.date : gitRange.head(), gone);
+      disableMetaViews(gone);
     }
     return Promise.all([dataLoader.listRoles(), dataLoader.loadCategories()]);
   })

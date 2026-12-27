@@ -19,7 +19,7 @@ export const CODE_VIEWS = CodeTests.KINDS;
 
 // Filling these from the working copy would put today's numbers under a past
 // timestamp, so at a date that predates the schema they are greyed instead.
-const META_VIEWS = ['graph', 'bond', 'matrix', ...TEST_VIEWS];
+const META_VIEWS = ['graph', 'bond', 'matrix', 'csp', ...TEST_VIEWS, ...CODE_VIEWS];
 
 // button id -> [the key naming its menu, the key naming it with the pick].
 const MENUS = {
@@ -58,6 +58,7 @@ export function wireViewMode({ tableView, forkTree, testsView, codeView, feeds, 
   const graph = document.getElementById('graph3d');
   const open = view => {
     const input = byId(`view-${view}`, HTMLInputElement);
+    if (input.disabled) return;
     input.checked = true;
     input.dispatchEvent(new Event('change'));
   };

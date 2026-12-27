@@ -68,7 +68,15 @@ e2e: .env vendor
 	@set -euo pipefail; \
 	trap 'docker compose -f $(COMPOSE_FILE) down --remove-orphans' EXIT; \
 	docker compose -f $(COMPOSE_FILE) up -d --build --force-recreate; \
-	BASE_URL=$(BASE_URL) tests/end_to_end/test_http.sh
+	BASE_URL=$(BASE_URL) tests/end_to_end/test_http.sh; \
+	BASE_URL=$(BASE_URL) MIRROR=$(MIG_GIT_HOME)/mirror.git tests/end_to_end/git_service.sh \
+	  docker compose -f $(COMPOSE_FILE) exec -T $(SERVICE); \
+	echo "[e2e] Again with a volume that belongs to root, as an older version left it"; \
+	docker compose -f $(COMPOSE_FILE) stop; \
+	docker compose -f $(COMPOSE_FILE) run --rm --no-deps -T --entrypoint chown $(SERVICE) -hR root $(MIG_GIT_HOME); \
+	docker compose -f $(COMPOSE_FILE) start; \
+	BASE_URL=$(BASE_URL) MIRROR=$(MIG_GIT_HOME)/mirror.git tests/end_to_end/git_service.sh \
+	  docker compose -f $(COMPOSE_FILE) exec -T $(SERVICE)
 
 node_modules: package.json package-lock.json
 	npm install --no-audit --no-fund
@@ -142,11 +150,11 @@ nginx-probe: image
 		 done'
 
 git-status:
-	@docker compose -f $(COMPOSE_FILE) exec -T $(SERVICE) sh -c \
+	@docker compose -f $(COMPOSE_FILE) exec -T -u mig $(SERVICE) sh -c \
 		'echo "mirror: $$(ls -d $$MIG_GIT_HOME/mirror.git 2>/dev/null || echo MISSING)"; \
 		 echo "commits: $$(git --git-dir $$MIG_GIT_HOME/mirror.git rev-list --count --all 2>&1)"; \
 		 echo "remotes: $$(git --git-dir $$MIG_GIT_HOME/mirror.git remote | tr "\n" " ")"; \
-		 echo "service: $$(pgrep -f mig/git.py >/dev/null && echo running || echo DOWN)"; \
+		 echo "service: $$(ps -o args | grep -q "^python3 .*/mig/git[.]py$$" && echo running || echo DOWN)"; \
 		 echo "direct : $$(wget -S -qO- http://127.0.0.1:$$MIG_GIT_PORT/catalog 2>&1 | grep -o "HTTP/1.[01] [0-9]*" | head -1)"; \
 		 echo "proxied: $$(wget -S -qO- http://127.0.0.1/git/catalog 2>&1 | grep -o "HTTP/1.1 [0-9]*" | head -1)"'
 

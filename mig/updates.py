@@ -157,30 +157,32 @@ def collect(roles, fetch=_open):
 
 
 # Returns: the cached answer at path while younger than age seconds, else None.
-def _held(path, now, age):
+def _held(path, age):
     try:
         with open(path, encoding="utf-8") as held:
             answer = json.load(held)
     except (OSError, ValueError):
         return None
-    return answer if now() - answer.get("at", 0) < age else None
+    return answer if time.time() - answer.get("at", 0) < age else None
 
 
 # Args:
 #   home: where the answer is kept, so a reload costs no second round of
 #     registry calls within TTL.
+#   read: () -> role name -> its meta/services.yml.
+#   wait: lock -> the context a visitor waits in while another one asks.
 #   fresh: True asks the registries again once the answer is older than PAUSE,
 #     so no visitor spends the registries' quota of all the others.
-def cached(home, roles, fetch=_open, fresh=False, now=time.time):
+def cached(home, read, wait, fetch=_open, fresh=False):
     path = os.path.join(home, "updates.json")
     age = PAUSE if fresh else TTL
-    answer = _held(path, now, age)
+    answer = _held(path, float("inf") if ASKING.locked() else age)
     if answer is not None:
         return answer
-    with ASKING:
-        answer = _held(path, now, age)
+    with wait(ASKING):
+        answer = _held(path, age)
         if answer is None:
-            answer = {"at": now(), "items": collect(roles, fetch)}
+            answer = {"at": time.time(), "items": collect(read(), fetch)}
             os.makedirs(home, exist_ok=True)
             with open(path, "w", encoding="utf-8") as out:
                 json.dump(answer, out)

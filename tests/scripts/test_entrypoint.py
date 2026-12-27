@@ -3,6 +3,7 @@ import os
 import pathlib
 import shutil
 import socket
+import ssl
 import subprocess
 import threading
 import time
@@ -13,6 +14,7 @@ import pytest
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SCRIPT = ROOT / "docker_entrypoint" / "20-mig-git.sh"
+SERVE = ROOT / "mig" / "serve.sh"
 
 
 def fake(bin_dir, name, body):
@@ -35,9 +37,12 @@ def start(tmp_path, git, python3):
     bin_dir.mkdir()
     fake(bin_dir, "git", git)
     fake(bin_dir, "python3", python3)
+    fake(bin_dir, "chown", f'echo "$*" >> "{tmp_path}/owned"')
+    fake(bin_dir, "su", f'grep -qx -- "-hR $3 {home}" "{tmp_path}/owned" && RUNS_AS="$3" exec "$2" "$4" "$5"')
     script = tmp_path / "entrypoint.sh"
     script.write_text(
-        SCRIPT.read_text(encoding="utf-8").replace("/etc/nginx/mig-git.conf", str(conf)),
+        SCRIPT.read_text(encoding="utf-8").replace("/etc/nginx/mig-git.conf", str(conf))
+        .replace("/usr/local/lib/mig/serve.sh", str(SERVE)),
         encoding="utf-8",
     )
     subprocess.run(
@@ -49,18 +54,21 @@ def start(tmp_path, git, python3):
     return home, conf
 
 
-def test_the_git_service_starts_only_once_a_fresh_clone_is_in_place(tmp_path):
+def test_the_git_service_starts_as_its_own_user_once_a_fresh_clone_is_in_place(tmp_path):
     marker = tmp_path / "started"
+    cloned_as = tmp_path / "cloned"
     start(
         tmp_path,
-        'case "$1" in clone) sleep 1 ;; esac',
-        f'[ -d "{tmp_path}/mig/mirror.git" ] && echo up > "{marker}" || echo down > "{marker}"',
+        f'case "$1" in clone) sleep 1; echo "$RUNS_AS" > "{cloned_as}" ;; esac',
+        f'[ "$2" = fetch ] && exit; '
+        f'[ -d "{tmp_path}/mig/mirror.git" ] && echo "up as $RUNS_AS" > "{marker}" || echo down > "{marker}"',
     )
     deadline = time.monotonic() + 10
     while not marker.exists() and time.monotonic() < deadline:
         time.sleep(0.1)
 
-    assert marker.read_text(encoding="utf-8").strip() == "up"
+    assert marker.read_text(encoding="utf-8").strip() == "up as mig"
+    assert cloned_as.read_text(encoding="utf-8").strip() == "mig"
 
 
 @pytest.fixture
@@ -176,6 +184,59 @@ def test_the_token_only_ever_reads_from_github(tmp_path, serve):
     for path in ("pulls", "security-advisories", "dependabot/alerts", "secret-scanning/alerts"):
         for method in ("POST", "PATCH", "DELETE"):
             assert ask(f"/gh/repos/owner/name/{path}", method=method)[0] == 403
+
+
+@needs_nginx
+def test_the_token_only_goes_to_a_server_that_proves_to_be_github(tmp_path, serve):
+    seen = []
+
+    class GitHub(http.server.BaseHTTPRequestHandler):
+        def log_message(self, *_):
+            pass
+
+        def do_GET(self):
+            seen.append(self.headers["Authorization"])
+            self.send_response(200)
+            self.end_headers()
+
+    def certificate(name, host):
+        subprocess.run(
+            ["openssl", "req", "-x509", "-newkey", "rsa:2048", "-nodes", "-days", "2", "-subj", f"/CN={host}",
+             "-addext", f"subjectAltName=DNS:{host}", "-keyout", str(tmp_path / f"{name}.key"),
+             "-out", str(tmp_path / f"{name}.pem")], check=True, capture_output=True)
+        return tmp_path / f"{name}.pem", tmp_path / f"{name}.key"
+
+    certificates = {"trusted": certificate("trusted", "api.github.com"),
+                    "stranger": certificate("stranger", "api.github.com"),
+                    "misnamed": certificate("misnamed", "example.invalid")}
+    bundle = tmp_path / "bundle.pem"
+    bundle.write_text("".join(certificates[name][0].read_text(encoding="utf-8") for name in ("trusted", "misnamed")),
+                      encoding="utf-8")
+    script = (ROOT / "docker_entrypoint" / "10-mig-github.sh").read_text(encoding="utf-8")
+    locations = []
+    for name, (public, private) in certificates.items():
+        service = http.server.HTTPServer(("127.0.0.1", 0), GitHub)
+        context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+        context.minimum_version = ssl.TLSVersion.TLSv1_2
+        context.load_cert_chain(public, private)
+        service.socket = context.wrap_socket(service.socket, server_side=True)
+        threading.Thread(target=service.serve_forever, daemon=True).start()
+        conf = tmp_path / f"{name}.conf"
+        written = tmp_path / f"{name}.sh"
+        written.write_text(
+            script.replace("/etc/nginx/mig-github.conf", str(conf))
+            .replace("https://api.github.com/", f"https://127.0.0.1:{service.server_port}/")
+            .replace("/etc/ssl/certs/ca-certificates.crt", str(bundle)), encoding="utf-8")
+        subprocess.run(["sh", str(written)], check=True,
+                       env={**os.environ, "MIG_GITHUB_TOKEN": "probe", "MIG_GITHUB_ALERTS": "false"})
+        locations.append(conf.read_text(encoding="utf-8").replace("/gh/", f"/{name}/")
+                         .replace("/gh-config.json", f"/{name}.json"))
+    ask = serve("\n".join(locations))
+    for path in ("pulls", "security-advisories"):
+        assert ask(f"/trusted/repos/owner/name/{path}")[0] == 200
+        assert ask(f"/stranger/repos/owner/name/{path}")[0] == 502
+        assert ask(f"/misnamed/repos/owner/name/{path}")[0] == 502
+    assert seen == ["Bearer probe"] * 2
 
 
 @needs_nginx
