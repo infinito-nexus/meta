@@ -413,7 +413,8 @@ def test_a_report_on_the_disk_needs_no_seat(ask, server, monkeypatch, tmp_path):
     monkeypatch.setattr(server, "UNPACKED", str(tmp_path / "artifacts"))
     monkeypatch.setitem(server.SEATS, "/artifact", threading.BoundedSemaphore(1))
     monkeypatch.setenv("MIG_GITHUB_TOKEN", "probe")
-    monkeypatch.setattr(server.artifacts, "_meta", lambda *_: {"name": f"{server.artifacts.PREFIX}probe"})
+    asked = []
+    monkeypatch.setattr(server.artifacts, "_meta", lambda *_: asked.append(_))
     held = tmp_path / "artifacts" / "7"
     held.mkdir(parents=True)
     results = {"id": 7, "name": "probe", "bytes": 0, "reports": []}
@@ -421,6 +422,7 @@ def test_a_report_on_the_disk_needs_no_seat(ask, server, monkeypatch, tmp_path):
     with server.SEATS["/artifact"]:
         assert ask("/artifact", id="7") == (200, results)
         assert ask("/artifact", id="8")[0] == 503
+    assert asked == [], "GitHub is not asked for a visitor who found no place"
 
 
 @pytest.fixture

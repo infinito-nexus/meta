@@ -626,8 +626,9 @@ Forks and visitors share one server, so the mirror keeps limits. A fork gets
 two minutes per fetch and lists its 500 newest refs. One that added more than
 1 GiB is not fetched again, and no fork is while the mirror holds more than
 8 GiB. Each `/git/` route works for four visitors at a time, `/updates` for
-one; whoever finds no free place within two minutes gets a 503, while an answer
-that already lies on the disk is given at once. Of a revision only `roles/`,
+one; whoever finds no free place within two minutes gets a 503. An artifact or
+a list of updates that already lies on the disk is given at once; `/checkout`
+needs a place to find the commit, not to write it. Of a revision only `roles/`,
 `meta/` and `tests/` are written. One somebody asked for within the last half
 hour stays on disk, up to twenty times `MIG_GIT_KEEP` of them; past that only
 the newest one of the root's default branch is still written.

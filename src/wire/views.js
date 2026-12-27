@@ -58,6 +58,7 @@ export function wireViewMode({ tableView, forkTree, testsView, codeView, feeds, 
   const graph = document.getElementById('graph3d');
   const open = view => {
     const input = byId(`view-${view}`, HTMLInputElement);
+    if (input.disabled) return;
     input.checked = true;
     input.dispatchEvent(new Event('change'));
   };

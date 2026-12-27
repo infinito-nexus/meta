@@ -216,6 +216,7 @@ def test_the_token_only_goes_to_a_server_that_proves_to_be_github(tmp_path, serv
     for name, (public, private) in certificates.items():
         service = http.server.HTTPServer(("127.0.0.1", 0), GitHub)
         context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+        context.minimum_version = ssl.TLSVersion.TLSv1_2
         context.load_cert_chain(public, private)
         service.socket = context.wrap_socket(service.socket, server_side=True)
         threading.Thread(target=service.serve_forever, daemon=True).start()

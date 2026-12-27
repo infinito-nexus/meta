@@ -175,6 +175,33 @@ test('a refused checkout greys the views instead of showing the working copy as 
     expect(await page.locator('#view-commits').isDisabled(), 'commits stay usable').toBe(false);
   });
 
+test('a greyed view stays closed when the URL asks for it', async ({ page }) => {
+  await mirror(page, []);
+  await page.route('**/git/checkout*', route =>
+    route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
+  await page.goto('/?until=2024-06-01T00:00:00.000Z&view=matrix');
+  await expect
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+    .toBe(true);
+  expect(await page.locator('#view-matrix').isDisabled()).toBe(true);
+  await expect(page.locator('#view-commits')).toBeChecked();
+});
+
+for (const status of [502, 503]) {
+  test(`a catalogue answering ${status} greys a chosen date, keeps it in the URL and leaves today open`, async ({ page }) => {
+    await page.route('**/git/catalog', route =>
+      route.fulfill({ status, contentType: 'application/json', body: '{}' }));
+    for (const date of ['2024-06-01T00:00:00.000Z', null]) {
+      await page.goto(date ? `/?until=${date}` : '/');
+      await expect
+        .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+        .toBe(true);
+      expect(await page.locator('#view-graph').isDisabled()).toBe(Boolean(date));
+      expect(new URL(page.url()).searchParams.get('until')).toBe(date);
+    }
+  });
+}
+
 test('a refused checkout of another branch greys the views, however new it is', async ({ page }) => {
   await mirror(page, []);
   await page.route('**/git/checkout*', route =>

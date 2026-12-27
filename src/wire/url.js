@@ -61,7 +61,7 @@ export function restoreFromUrl({
   urlState
     .register('view', currentView, value => {
       const input = document.getElementById(`view-${value === 'tests' ? 'playwright' : value}`);
-      if (input instanceof HTMLInputElement) input.checked = true;
+      if (input instanceof HTMLInputElement && !input.disabled) input.checked = true;
     }, 'graph')
     .register('role', () => sel.value, value => {
       if (metaGraph.roles.includes(value)) sel.value = value;

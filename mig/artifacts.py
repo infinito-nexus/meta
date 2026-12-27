@@ -377,6 +377,24 @@ def _store(results, folder):
     _readable(folder)
 
 
+def _fetched(root, artifact_id, token, home, where):
+    name = _name(root, artifact_id, token)
+    os.makedirs(home, exist_ok=True)
+    staging = tempfile.mkdtemp(dir=home, prefix=".staging-")
+    try:
+        with tempfile.TemporaryFile() as archive:
+            _download(root, artifact_id, token, archive)
+            taken = _unpack(archive, name, staging)
+        results = {"id": int(artifact_id), "name": name, "bytes": taken, "reports": reports(staging)}
+        _store(results, staging)
+        shutil.rmtree(where, ignore_errors=True)
+        os.replace(staging, where)
+    except BaseException:
+        shutil.rmtree(staging, ignore_errors=True)
+        raise
+    return results
+
+
 def fetch(root, artifact_id, token, home, seat):
     """Args:
         root: owner/name the artifact must belong to.
@@ -390,19 +408,7 @@ def fetch(root, artifact_id, token, home, seat):
     with _lock(artifact_id):
         if os.path.isfile(os.path.join(where, RESULTS)):
             return _cached(where)
-        name = _name(root, artifact_id, token)
-        os.makedirs(home, exist_ok=True)
-        staging = tempfile.mkdtemp(dir=home, prefix=".staging-")
-        try:
-            with seat(), tempfile.TemporaryFile() as archive:
-                _download(root, artifact_id, token, archive)
-                taken = _unpack(archive, name, staging)
-                results = {"id": int(artifact_id), "name": name, "bytes": taken, "reports": reports(staging)}
-            _store(results, staging)
-            shutil.rmtree(where, ignore_errors=True)
-            os.replace(staging, where)
-        except BaseException:
-            shutil.rmtree(staging, ignore_errors=True)
-            raise
+        with seat():
+            results = _fetched(root, artifact_id, token, home, where)
         prune(home)
         return results
