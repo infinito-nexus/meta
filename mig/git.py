@@ -7,9 +7,10 @@ chosen commit gives the tables the roles tree as it stood then.
 Endpoints (all GET, all JSON):
   /catalog                     repos, refs, tags and the overall commit span
   /log?ref=&since=&until=      commits on one ref, newest first
-  /checkout?at=&ref=           worktree at the newest commit before `at`
+  /checkout?at=&ref=           worktree at the newest commit before `at`, on a
+                               ref of the root
   /todos?ref=                  every TODO marker in the code and every line of
-                               a TODO.md, on one ref
+                               a TODO.md, on one ref of the root
   /updates?fresh=              every image pin of the root's roles tree against
                                the newest tag its registry lists
   /artifact?id=&repo=          a Playwright artifact of the root or a mirrored
@@ -22,9 +23,10 @@ Every MIG_GIT_REFRESH seconds the mirror fetches every remote again.
 import json
 import os
 import re
-import shutil
+import signal
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -47,6 +49,9 @@ REFRESH = int(os.environ["MIG_GIT_REFRESH"])
 HEAD = "HEAD"
 UNIT = "\x1f"
 SHA = re.compile(r"[0-9a-f]{40}|[0-9a-f]{64}")
+LONGEST = 900
+NOTHING_FOUND = 1
+WRITING = threading.Lock()
 
 
 class Failed(Exception):
@@ -56,11 +61,33 @@ class Failed(Exception):
 def git(*args, check=True):
     done = subprocess.run(
         ["git", "--git-dir", MIRROR, *args],
-        capture_output=True, timeout=900,
+        capture_output=True, timeout=LONGEST,
     )
     if check and done.returncode != 0:
         raise Failed(done.stderr.decode(errors="replace").strip() or f"git {' '.join(args)} failed")
     return done.stdout.decode(errors="replace")
+
+
+def streamed(args):
+    """Args:
+        args: the arguments of one git command.
+
+    Returns: a generator of the lines git writes; closing it ends git and
+        whatever git started.
+    """
+    with subprocess.Popen(["git", "--git-dir", MIRROR, *args], start_new_session=True,
+                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as running:
+        overdue = threading.Timer(LONGEST, os.killpg, (running.pid, signal.SIGKILL))
+        overdue.start()
+        try:
+            for line in running.stdout:
+                yield line.decode(errors="replace").rstrip("\n")
+            if running.wait() not in (0, NOTHING_FOUND):
+                raise Failed(f"git {args[0]} ended before it was done")
+        finally:
+            overdue.cancel()
+            if running.returncode is None:
+                os.killpg(running.pid, signal.SIGKILL)
 
 
 def lines(text):
@@ -80,6 +107,18 @@ def commit_of(ref):
                 f"{ref}^{{commit}}", check=False).strip()
     if not SHA.fullmatch(found):
         raise Failed("this mirror holds no such ref")
+    return found
+
+
+def own_commit_of(ref):
+    """Args:
+        ref: the ref as a visitor names it.
+
+    Returns: the sha of its commit once a branch or tag of the root holds it.
+    """
+    found = commit_of(ref)
+    if not git("for-each-ref", "--count=1", "--contains", found, "refs/heads", "refs/tags").strip():
+        raise Failed("no branch or tag of the root holds this commit")
     return found
 
 
@@ -194,22 +233,41 @@ def checkout(at, ref):
     if not found:
         raise Failed(f"{ref} has no commit before {at}")
     where = os.path.join(TREES, found)
-    if not os.path.isdir(where):
-        os.makedirs(TREES, exist_ok=True)
-        git("worktree", "add", "--detach", "--force", where, found)
-        prune()
+    try:
+        os.utime(where)
+    except FileNotFoundError:
+        with WRITING:
+            if not os.path.isdir(where):
+                write(found, where)
+                prune(found)
     date = git("log", "-1", "--format=%cI", found).strip()
     return {"sha": found, "date": date, "path": f"/at/{found}/"}
 
 
-def prune():
+def write(sha, where):
+    """Args:
+        sha: the commit whose tree is written.
+        where: the folder that only ever holds the finished tree.
+    """
+    os.makedirs(TREES, exist_ok=True)
+    git("worktree", "prune")
+    with tempfile.TemporaryDirectory(prefix="incoming.", dir=TREES, ignore_cleanup_errors=True) as held:
+        unfinished = os.path.join(held, sha)
+        git("worktree", "add", "--detach", "--force", unfinished, sha)
+        git("worktree", "move", unfinished, where)
+
+
+def prune(asked):
+    """Args:
+        asked: the sha whose tree stays, however often the others are asked for.
+    """
     kept = sorted(
-        (os.path.join(TREES, name) for name in os.listdir(TREES)),
+        (os.path.join(TREES, name) for name in os.listdir(TREES) if name != asked),
         key=os.path.getmtime, reverse=True,
     )
-    for stale in kept[KEEP:]:
-        shutil.rmtree(stale, ignore_errors=True)
-    git("worktree", "prune", check=False)
+    with tempfile.TemporaryDirectory(prefix="outgoing.", dir=TREES, ignore_cleanup_errors=True) as held:
+        for stale in kept[KEEP - 1:]:
+            os.rename(stale, os.path.join(held, os.path.basename(stale)))
 
 
 def fetch():
@@ -255,9 +313,9 @@ class Handler(BaseHTTPRequestHandler):
                     max(1, min(int(query.get("limit", "20000")), 50000)),
                 )
             elif route.path == "/checkout":
-                body = checkout(query.get("at", ""), commit_of(ref))
+                body = checkout(query.get("at", ""), own_commit_of(ref))
             elif route.path == "/todos":
-                body = todos.collect(lambda args: git(*args, check=False), commit_of(ref))
+                body = todos.collect(streamed, own_commit_of(ref))
             elif route.path == "/updates":
                 body = updates.cached(HOME, services(HEAD),
                                       fresh=query.get("fresh", "") == "true")

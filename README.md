@@ -303,9 +303,10 @@ and **Updates**. `?view=pulls`, `?view=todos` and `?view=updates` open them.
 Every `TODO`, `FIXME`, `XXX` and `HACK` the code carries, plus every line of
 every `TODO.md`, in one table. The browser cannot walk a repository file by
 file, so the mirror answers `GET /git/todos?ref=`, which is one `git grep` over
-the ref plus a read of each note file; a line that both sources name is listed
-once. Each row links to that line of the file on GitHub, and the marker menu
-and the search narrow them.
+the ref and one over its note files; a line that both name is listed once. Like
+`GET /git/checkout`, it reads the branches and tags of the root only, never a
+fork's files. Each row links to that line of the file on GitHub, and the marker
+menu and the search narrow them.
 
 #### Updates
 

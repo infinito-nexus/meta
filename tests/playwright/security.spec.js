@@ -1,9 +1,11 @@
 const { test, expect } = require('@playwright/test');
 const { pickView } = require('./support/tables');
 const { boot } = require('./support/mirror');
+const { bootGraph } = require('./support/graph');
 
 const CORE = 'infinito-nexus/core';
 const FORK = 'someone/core';
+const MARKUP = '<b data-probe>name</b>';
 
 const FOUND = {
   [`${CORE}/security-advisories`]: [{
@@ -142,4 +144,35 @@ test('with nothing ticked the security tab asks GitHub nothing', async ({ page }
   await pickView(page, 'security');
   await expect(page.locator('.table-note')).toContainText('No source ticked');
   expect(calls.filter(call => !call.startsWith('log:'))).toEqual([]);
+});
+
+test('a tooltip of the graph shows markup as text', async ({ page }) => {
+  await bootGraph(page, '');
+  const shown = await page.evaluate(markup => {
+    const { graph } = window.__mig;
+    const labels = [graph.nodeLabel()({ id: markup }), graph.linkLabel()({ kind: markup, via: markup })];
+    return labels.map(label => ({ text: label.textContent, inside: label.childElementCount }));
+  }, MARKUP);
+  expect(shown).toEqual([
+    { text: MARKUP, inside: 0 },
+    { text: `${MARKUP} via ${MARKUP}`, inside: 0 },
+  ]);
+});
+
+test('a role card links to web pages only', async ({ page }) => {
+  await bootGraph(page, '');
+  const links = await page.evaluate(async () => {
+    const { roleInfo } = window.__mig;
+    await roleInfo.load();
+    const [role] = Object.keys(roleInfo.info);
+    const linked = (homepage, video) => {
+      roleInfo.info[role] = { homepage, video };
+      return [...roleInfo.card(role).querySelectorAll('.role-card-links a')].map(one => one.getAttribute('href'));
+    };
+    return {
+      web: linked('https://example.org/', 'http://example.org/film'),
+      script: linked('javascript:void 0', 'data:text/html,probe'),
+    };
+  });
+  expect(links).toEqual({ web: ['https://example.org/', 'http://example.org/film'], script: [] });
 });

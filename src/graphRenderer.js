@@ -3,6 +3,15 @@
 import * as THREE from './vendor/three.module.js';
 
 /**
+ * @param {string} text  what a tooltip says; the graph library writes a plain string as HTML
+ */
+function tooltip(text) {
+  const shown = document.createElement('span');
+  shown.textContent = text;
+  return shown;
+}
+
+/**
  * Renders a 3D force‑directed graph into a given container,
  * and makes sure the graph always fills the visible viewport
  * (even when DevTools opens/closes, iframe resizes, etc.).
@@ -26,13 +35,13 @@ export class GraphRenderer {
     this.graph = ForceGraph3D()(this.container)
       .linkDirectionalArrowLength(4)
       .linkDirectionalArrowRelPos(1)
-      .nodeLabel(d => d.id)
+      .nodeLabel(d => tooltip(d.id))
       .linkColor(l => {
         if (l.kind === 'run_after') return '#ff9f1c';
         if (l.kind === 'role_dependency') return '#4682b4';
         return l.optional ? '#cfcfcf' : '#8a8a8a';
       })
-      .linkLabel(l => `${l.kind}${l.optional ? ' (0..1)' : ''}${l.via ? ' via ' + l.via : ''}`)
+      .linkLabel(l => tooltip(`${l.kind}${l.optional ? ' (0..1)' : ''}${l.via ? ' via ' + l.via : ''}`))
       .onNodeClick(node => {
         // Forward click event upstream
         this.selectionManager.setSelected(node.id);

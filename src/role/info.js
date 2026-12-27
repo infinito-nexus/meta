@@ -131,7 +131,7 @@ function RoleCard({ info: roleInfo, role }) {
   const links = [
     [t('card.homepage'), info.homepage],
     ...(info.video ? [[t(player ? 'card.watchOnSite' : 'card.video'), info.video]] : []),
-  ].filter(([, href]) => href);
+  ].filter(([, href]) => /^https?:\/\//i.test(href));
   return html`
     <div class="role-card-title">
       ${roleInfo.icon(role)}${` ${role}`}

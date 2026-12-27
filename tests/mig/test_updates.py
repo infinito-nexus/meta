@@ -1,3 +1,4 @@
+import http.client
 import json
 import sys
 import threading
@@ -123,6 +124,27 @@ def test_a_visitor_who_asks_again_at_once_spends_no_registry_call(tmp_path):
     assert ask() == spent
     clock[0] += updates.PAUSE + 1
     assert ask() == 2 * spent
+
+
+@pytest.mark.parametrize("broken", [
+    http.client.InvalidURL("a space"), http.client.IncompleteRead(b""), OSError("offline"), KeyError("name"),
+    AttributeError("get"), TypeError("not a list"), RecursionError("nested"),
+])
+def test_one_broken_answer_costs_one_row_and_is_kept(tmp_path, broken):
+    calls = []
+
+    def fetch(url, token=""):
+        calls.append(url)
+        if "library/bad" in url:
+            raise broken
+        return {"results": [{"name": "2.0"}]}
+
+    roles = {"a": "one:\n  image: bad\n  version: 1.0\n", "b": "two:\n  image: good\n  version: 1.0\n"}
+    states = {one["role"]: one["state"] for one in updates.cached(str(tmp_path), roles, fetch)["items"]}
+    assert states == {"a": "unknown", "b": "behind"}
+    spent = len(calls)
+    updates.cached(str(tmp_path), roles, fetch, fresh=True)
+    assert len(calls) == spent
 
 
 def test_the_real_roles_tree_parses_into_pins():

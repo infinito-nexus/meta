@@ -23,6 +23,9 @@ fixed() {
   location ~ "^/gh/($1)\$" {
     resolver 127.0.0.11 1.1.1.1 valid=300s ipv6=off;
     set \$mig_upstream https://api.github.com/\$1?$2;
+    limit_except GET { deny all; }
+    proxy_pass_request_body off;
+    proxy_set_header Content-Length "";
     proxy_pass \$mig_upstream;
     proxy_ssl_server_name on;
     proxy_set_header Host api.github.com;
@@ -63,6 +66,9 @@ ${ALERT_LOCATIONS}
   location ~ "^/gh/((repos/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+|repositories/[0-9]+)(/(forks|branches|tags|commits|pulls)(/[0-9a-fA-F]{7,40})?|/actions/runs(/[0-9]+/(artifacts|jobs))?|/check-runs/[0-9]+/annotations)?)\$" {
     resolver 127.0.0.11 1.1.1.1 valid=300s ipv6=off;
     set \$mig_upstream https://api.github.com/\$1\$is_args\$args;
+    limit_except GET { deny all; }
+    proxy_pass_request_body off;
+    proxy_set_header Content-Length "";
     proxy_pass \$mig_upstream;
     proxy_ssl_server_name on;
     proxy_set_header Host api.github.com;
