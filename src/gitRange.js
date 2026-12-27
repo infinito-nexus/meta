@@ -80,6 +80,10 @@ export class GitRange {
     return own.length ? own[0].ref : this.rootRef();
   }
 
+  showsWorkingCopy() {
+    return this.latest() && this.treeRef() === this.rootRef();
+  }
+
   at(position) {
     return this.span.from + ((this.span.to - this.span.from) * position) / GitRange.STEPS;
   }

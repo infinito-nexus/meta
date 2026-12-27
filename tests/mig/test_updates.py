@@ -3,6 +3,7 @@ import json
 import sys
 import threading
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -88,35 +89,44 @@ def test_an_image_names_the_registry_that_answers_for_it():
     assert updates.registry("registry.example.com/team/app")[0] is None, "a private registry is not asked"
 
 
-def test_the_answer_is_kept_until_it_goes_stale(tmp_path):
+def waits(lock):
+    return lock
+
+
+@pytest.fixture
+def clock(monkeypatch):
+    """Returns: a list whose only entry is the time updates.py is told."""
+    told = [1000.0]
+    monkeypatch.setattr(updates, "time", SimpleNamespace(time=lambda: told[0]))
+    return told
+
+
+def test_the_answer_is_kept_until_it_goes_stale(tmp_path, clock):
     calls = []
 
     def counting(url, token=""):
         calls.append(url)
         return fake(url, token)
 
-    clock = [1000.0]
-    first = updates.cached(str(tmp_path), {"r": SERVICES}, counting, now=lambda: clock[0])
-    again = updates.cached(str(tmp_path), {"r": SERVICES}, counting, now=lambda: clock[0])
+    first = updates.cached(str(tmp_path), lambda: {"r": SERVICES}, waits, counting)
+    again = updates.cached(str(tmp_path), lambda: {"r": SERVICES}, waits, counting)
     assert again["items"] == first["items"]
     spent = len(calls)
 
     clock[0] += updates.TTL + 1
-    updates.cached(str(tmp_path), {"r": SERVICES}, counting, now=lambda: clock[0])
+    updates.cached(str(tmp_path), lambda: {"r": SERVICES}, waits, counting)
     assert len(calls) > spent, "once it is stale the registries are asked again"
 
 
-def test_a_visitor_who_asks_again_at_once_spends_no_registry_call(tmp_path):
+def test_a_visitor_who_asks_again_at_once_spends_no_registry_call(tmp_path, clock):
     calls = []
 
     def counting(url, headers=None):
         calls.append(url)
         raise OSError("offline")
 
-    clock = [1000.0]
-
     def ask():
-        updates.cached(str(tmp_path), {"r": SERVICES}, counting, fresh=True, now=lambda: clock[0])
+        updates.cached(str(tmp_path), lambda: {"r": SERVICES}, waits, counting, fresh=True)
         return len(calls)
 
     spent = ask()
@@ -140,10 +150,10 @@ def test_one_broken_answer_costs_one_row_and_is_kept(tmp_path, broken):
         return {"results": [{"name": "2.0"}]}
 
     roles = {"a": "one:\n  image: bad\n  version: 1.0\n", "b": "two:\n  image: good\n  version: 1.0\n"}
-    states = {one["role"]: one["state"] for one in updates.cached(str(tmp_path), roles, fetch)["items"]}
+    states = {one["role"]: one["state"] for one in updates.cached(str(tmp_path), lambda: roles, waits, fetch)["items"]}
     assert states == {"a": "unknown", "b": "behind"}
     spent = len(calls)
-    updates.cached(str(tmp_path), roles, fetch, fresh=True)
+    updates.cached(str(tmp_path), lambda: pytest.fail("a held answer needs no roles tree"), waits, fetch, fresh=True)
     assert len(calls) == spent
 
 
@@ -172,16 +182,14 @@ def test_a_real_registry_answers_the_shape_of_a_pin():
         assert json.dumps(listed[:3]), "tag names come back as plain strings"
 
 
-def test_a_held_answer_waits_for_nobody_who_asks_the_registries(tmp_path):
-    clock = [1000.0]
-
+def test_a_held_answer_waits_for_nobody_who_asks_the_registries(tmp_path, clock):
     def held(url, headers=None):
         raise OSError("offline")
 
-    updates.cached(str(tmp_path), {}, held, now=lambda: clock[0])
+    updates.cached(str(tmp_path), dict, waits, held)
+    clock[0] += updates.TTL + 1
     with updates.ASKING:
-        asked = threading.Thread(target=updates.cached, args=(str(tmp_path), {}, held),
-                                 kwargs={"now": lambda: clock[0]}, daemon=True)
+        asked = threading.Thread(target=updates.cached, args=(str(tmp_path), dict, waits, held), daemon=True)
         asked.start()
         asked.join(5)
         assert not asked.is_alive()

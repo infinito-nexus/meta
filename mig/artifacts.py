@@ -7,6 +7,7 @@ results of every report inside.
 """
 
 import grp
+import io
 import json
 import os
 import re
@@ -15,8 +16,8 @@ import tempfile
 import threading
 import urllib.error
 import urllib.request
-import xml.etree.ElementTree as ElementTree
 import zipfile
+from xml.parsers import expat
 
 API = "https://api.github.com"
 PREFIX = "playwright-"
@@ -24,12 +25,22 @@ LIMIT = int(os.environ.get("MIG_ARTIFACT_LIMIT") or 2 * 1024 * 1024 * 1024)
 # An artifact never changes once uploaded, so it stays until the disk budget
 # runs out rather than until a count does: one deploy run alone uploads dozens.
 BUDGET = int(os.environ.get("MIG_ARTIFACT_BUDGET") or 8 * 1024 * 1024 * 1024)
+RESULTS_LIMIT = 4 * 1024 * 1024
+ENTRIES_LIMIT = 20_000
+XML_DEPTH_LIMIT = 100
+LISTING_LIMIT = 8 * 1024 * 1024
+PATHS_LIMIT = 200_000
+FOLDER_DEPTH_LIMIT = 50
+ANSWER_LIMIT = 8 * 1024 * 1024
+DISK_BLOCK = 4096
+GITHUB_PACKINGS = {zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED}
+PIECE = 1 << 16
 RESULTS = "results.json"
 JUNIT = "playwright-junit.xml"
 GROUP = os.environ.get("MIG_ARTIFACT_GROUP")
 DIRECTORY = 0o750
 FILE = 0o640
-ATTACHMENT = re.compile(r"\[\[ATTACHMENT\|([^\]]+)\]\]")
+ATTACHMENT = re.compile(r"\[\[ATTACHMENT\|([^\[\]]{1,4096})\]\]")
 GUARD = threading.Lock()
 LOCKS = {}
 # The report reads localStorage, which throws in the sandbox nginx serves it
@@ -104,82 +115,164 @@ def _inside(base, candidate):
     return os.path.commonpath([base, candidate]) == base
 
 
-def junit(path, base):
+class _Cases:
     """Args:
-        path: a playwright-junit.xml inside the unpacked artifact.
-        base: the artifact's root, which every returned path is relative to.
-    Returns: [{name, status, time, message, attachments}], one per test case.
+        count: called for each test and each attachment.
+        attached: called with each recorded attachment path, returns it relative
+            to the artifact's root, or None when no such file is inside.
     """
-    folder = os.path.dirname(path)
-    tests = []
-    for case in ElementTree.parse(path).iter("testcase"):
-        failure = case.find("failure")
-        if failure is None:
-            failure = case.find("error")
-        skipped = case.find("skipped") is not None
-        attachments = []
-        for node in case.iter("system-out"):
-            for raw in ATTACHMENT.findall(node.text or ""):
-                # Recorded inside the container, where /reports is the folder
-                # that later became this report's own directory.
-                relative = raw.strip().split("/reports/", 1)[-1].lstrip("/")
-                candidate = os.path.normpath(os.path.join(folder, relative))
-                if _inside(base, candidate) and os.path.isfile(candidate):
-                    attachments.append(os.path.relpath(candidate, base))
-        message = ""
-        if failure is not None:
-            message = failure.get("message") or (failure.text or "")
-        tests.append({
-            "name": case.get("name", ""),
-            "status": "failed" if failure is not None else "skipped" if skipped else "passed",
-            "time": float(case.get("time") or 0),
-            "message": message.strip()[:500],
-            "attachments": attachments,
+
+    def __init__(self, count, attached):
+        self.tests, self._count, self._attached = [], count, attached
+        self._path, self._case, self._text = [], None, io.StringIO()
+
+    def doctype(self, *_):
+        raise Failed("the results of this artifact declare a document type")
+
+    def start(self, tag, attributes):
+        self._path.append(tag)
+        if len(self._path) > XML_DEPTH_LIMIT:
+            raise Failed("the results of this artifact are nested too deeply")
+        self._text = io.StringIO()
+        if tag == "testcase":
+            self._count()
+            self._case = {"name": attributes.get("name", ""), "time": float(attributes.get("time") or 0),
+                          "attachments": {}}
+        elif self._outcome(tag):
+            self._case.setdefault(tag, attributes.get("message", ""))
+
+    def _outcome(self, tag):
+        return self._case is not None and self._path[-2:-1] == ["testcase"] and tag in ("failure", "error", "skipped")
+
+    def data(self, text):
+        self._text.write(text)
+
+    def end(self, tag):
+        text, self._text = self._text, io.StringIO()
+        if self._outcome(tag):
+            self._case[tag] = self._case[tag] or text.getvalue()
+        self._path.pop()
+        if self._case is None:
+            return
+        if tag == "testcase":
+            self._close()
+        elif tag == "system-out":
+            for match in ATTACHMENT.finditer(text.getvalue()):
+                self._count()
+                if path := self._attached(match[1].strip()):
+                    self._case["attachments"][path] = None
+
+    def _close(self):
+        case, self._case = self._case, None
+        message = case["failure"] if "failure" in case else case.get("error")
+        self.tests.append({
+            "name": case["name"],
+            "status": "failed" if message is not None else "skipped" if "skipped" in case else "passed",
+            "time": case["time"],
+            "message": (message or "").strip()[:500],
+            "attachments": list(case["attachments"]),
         })
-    return tests
+
+
+class _Results:
+    """Args:
+        base: the artifact's root, which every returned path is relative to.
+    """
+
+    def __init__(self, base):
+        self._base, self._bytes, self._entries = base, 0, 0
+
+    def read(self, folder):
+        """Args:
+            folder: a folder of the unpacked artifact that holds a playwright-junit.xml.
+        Returns: [{name, status, time, message, attachments}], one per test case.
+        """
+        cases = _Cases(self.count, lambda raw: self._attached(folder, raw))
+        parser = expat.ParserCreate()
+        parser.StartDoctypeDeclHandler = cases.doctype
+        parser.StartElementHandler, parser.EndElementHandler = cases.start, cases.end
+        parser.CharacterDataHandler = cases.data
+        with open(os.path.join(folder, JUNIT), "rb") as results:
+            while piece := results.read(PIECE):
+                self._bytes += len(piece)
+                if self._bytes > RESULTS_LIMIT:
+                    raise Failed(f"the results of this artifact are larger than {RESULTS_LIMIT} bytes")
+                parser.Parse(piece)
+        parser.Parse(b"", True)
+        return cases.tests
+
+    def count(self):
+        self._entries += 1
+        if self._entries > ENTRIES_LIMIT:
+            raise Failed(f"this artifact holds more than {ENTRIES_LIMIT} reports, videos, tests and attachments")
+
+    def _attached(self, folder, raw):
+        relative = raw.split("/reports/", 1)[-1].lstrip("/")
+        candidate = os.path.normpath(os.path.join(folder, relative))
+        if _inside(self._base, candidate) and os.path.isfile(candidate):
+            return os.path.relpath(candidate, self._base)
+        return None
 
 
 def reports(base):
     """Returns: one entry per report, from its path
     <distro>/<apps>/<application_id>/variant-<n>/<sync|async>/.
     """
-    found = []
-    for folder, _, files in os.walk(base):
+    found, results = [], _Results(base)
+    for folder, below, files in os.walk(base):
         if JUNIT not in files:
             continue
+        below.clear()
+        results.count()
         relative = os.path.relpath(folder, base)
         parts = relative.split(os.sep)
         variant = parts[-2] if len(parts) >= 2 else ""
         html = os.path.join(relative, "playwright-report", "index.html")
-        videos = [
-            os.path.relpath(os.path.join(where, name), base)
-            for where, _, names in os.walk(os.path.join(folder, "test-results"))
-            for name in names if name.endswith(".webm")
-        ]
+        videos = []
+        for where, _, names in os.walk(os.path.join(folder, "test-results")):
+            for name in names:
+                if name.endswith(".webm"):
+                    results.count()
+                    videos.append(os.path.relpath(os.path.join(where, name), base))
         found.append({
             "app": parts[-3] if len(parts) >= 3 else "",
             "variant": int(variant[8:]) if re.fullmatch(r"variant-\d+", variant) else None,
             "phase": parts[-1],
             "report": html if os.path.isfile(os.path.join(base, html)) else None,
             "videos": sorted(videos),
-            "tests": junit(os.path.join(folder, JUNIT), base),
+            "tests": results.read(folder),
         })
     return sorted(found, key=lambda one: (one["app"], one["variant"] or 0, one["phase"]))
 
 
 def _shim(where, results):
+    shim = SHIM.encode()
     for report in results["reports"]:
         if not report["report"]:
             continue
         path = os.path.join(where, report["report"])
-        with open(path, encoding="utf-8") as page:
-            html = page.read()
-        if 'id="mig-storage-shim"' in html:
-            continue
-        head = html.find("<head>")
-        html = html[:head + 6] + SHIM + html[head + 6:] if head >= 0 else SHIM + html
-        with open(path, "w", encoding="utf-8") as page:
-            page.write(html)
+        with open(path, "rb") as page:
+            first = page.read(PIECE)
+            if b'id="mig-storage-shim"' in first:
+                continue
+            head = first.find(b"<head>", 0, PIECE - len(shim))
+            at = head + 6 if head >= 0 else 0
+            written, name = tempfile.mkstemp(dir=os.path.dirname(path))
+            try:
+                with open(written, "wb") as shimmed:
+                    shimmed.write(first[:at] + shim + first[at:])
+                    shutil.copyfileobj(page, shimmed)
+                _grant(name, FILE)
+                os.replace(name, path)
+            except BaseException:
+                os.unlink(name)
+                raise
+
+
+def _listed(archive):
+    end = zipfile._EndRecData(archive)
+    if end and end[zipfile._ECD_SIZE] > LISTING_LIMIT:
+        raise Failed(f"the zip of this artifact lists its files in more than {LISTING_LIMIT} bytes")
 
 
 def _grant(path, mode):
@@ -191,8 +284,8 @@ def _grant(path, mode):
     if GROUP:
         try:
             os.chown(path, -1, grp.getgrnam(GROUP).gr_gid)
-        except KeyError:
-            raise Failed(f"MIG_ARTIFACT_GROUP names no group here: {GROUP}") from None
+        except (KeyError, PermissionError):
+            raise Failed(f"MIG_ARTIFACT_GROUP names no group of this service: {GROUP}") from None
 
 
 def _readable(root):
@@ -229,49 +322,83 @@ def prune(home):
                 shutil.rmtree(folder, ignore_errors=True)
 
 
-def fetch(root, artifact_id, token, home):
+def _cached(where):
+    os.utime(where)
+    _grant(where, DIRECTORY)
+    with open(os.path.join(where, RESULTS), encoding="utf-8") as cached:
+        results = json.load(cached)
+    _shim(where, results)
+    return results
+
+
+def _name(root, artifact_id, token):
+    if not token:
+        raise Failed("downloading an artifact needs MIG_GITHUB_TOKEN on the server")
+    meta = _meta(root, artifact_id, token)
+    name = meta.get("name", "")
+    if not name.startswith(PREFIX):
+        raise Failed(f"{name or artifact_id} is not a Playwright artifact")
+    if meta.get("expired"):
+        raise Failed(f"GitHub has expired {name}")
+    if meta.get("size_in_bytes", 0) > LIMIT:
+        raise Failed(f"{name} is larger than {LIMIT} bytes")
+    return name
+
+
+def _unpack(archive, name, into):
+    """Returns: the bytes the unpacked files and folders take on the disk."""
+    _listed(archive)
+    with zipfile.ZipFile(archive) as bundle:
+        entries = bundle.infolist()
+        unpacked = sum(entry.file_size for entry in entries)
+        folders = [entry.filename.count("/") for entry in entries]
+        paths = sum(folders) + len(entries)
+        for refused, why in (
+            (unpacked > 4 * LIMIT, f"unpacks to more than {4 * LIMIT} bytes"),
+            (paths > PATHS_LIMIT, f"unpacks to more than {PATHS_LIMIT} files and folders"),
+            (max(folders, default=0) > FOLDER_DEPTH_LIMIT,
+             f"holds more than {FOLDER_DEPTH_LIMIT} folders inside each other"),
+            (any(entry.compress_type not in GITHUB_PACKINGS for entry in entries),
+             "is packed in a way GitHub does not use"),
+        ):
+            if refused:
+                raise Failed(f"{name} {why}")
+        bundle.extractall(into)
+    return unpacked + paths * DISK_BLOCK
+
+
+def _store(results, folder):
+    answer = json.dumps(results)
+    if len(answer) > ANSWER_LIMIT:
+        raise Failed(f"the results of {results['name']} make an answer of more than {ANSWER_LIMIT} bytes")
+    with open(os.path.join(folder, RESULTS), "w", encoding="utf-8") as out:
+        out.write(answer)
+    _shim(folder, results)
+    _readable(folder)
+
+
+def fetch(root, artifact_id, token, home, seat):
     """Args:
         root: owner/name the artifact must belong to.
         artifact_id: the artifact's numeric id.
         token: the server's GitHub token; the zip is refused without one.
         home: where unpacked artifacts are kept, one folder per id.
+        seat: what a download and its reading enter first, so only so many run at once.
     Returns: {id, name, reports}, from the cache when it was fetched before.
     """
     where = os.path.join(home, str(int(artifact_id)))
-    done = os.path.join(where, RESULTS)
     with _lock(artifact_id):
-        if os.path.isfile(done):
-            os.utime(where)
-            _grant(where, DIRECTORY)
-            with open(done, encoding="utf-8") as cached:
-                results = json.load(cached)
-            _shim(where, results)
-            return results
-        if not token:
-            raise Failed("downloading an artifact needs MIG_GITHUB_TOKEN on the server")
-        meta = _meta(root, artifact_id, token)
-        name = meta.get("name", "")
-        if not name.startswith(PREFIX):
-            raise Failed(f"{name or artifact_id} is not a Playwright artifact")
-        if meta.get("expired"):
-            raise Failed(f"GitHub has expired {name}")
-        if meta.get("size_in_bytes", 0) > LIMIT:
-            raise Failed(f"{name} is larger than {LIMIT} bytes")
+        if os.path.isfile(os.path.join(where, RESULTS)):
+            return _cached(where)
+        name = _name(root, artifact_id, token)
         os.makedirs(home, exist_ok=True)
         staging = tempfile.mkdtemp(dir=home, prefix=".staging-")
         try:
-            with tempfile.TemporaryFile() as archive:
+            with seat(), tempfile.TemporaryFile() as archive:
                 _download(root, artifact_id, token, archive)
-                with zipfile.ZipFile(archive) as bundle:
-                    unpacked = sum(entry.file_size for entry in bundle.infolist())
-                    if unpacked > 4 * LIMIT:
-                        raise Failed(f"{name} unpacks to more than {4 * LIMIT} bytes")
-                    bundle.extractall(staging)
-            results = {"id": int(artifact_id), "name": name, "bytes": unpacked, "reports": reports(staging)}
-            with open(os.path.join(staging, RESULTS), "w", encoding="utf-8") as out:
-                json.dump(results, out)
-            _shim(staging, results)
-            _readable(staging)
+                taken = _unpack(archive, name, staging)
+                results = {"id": int(artifact_id), "name": name, "bytes": taken, "reports": reports(staging)}
+            _store(results, staging)
             shutil.rmtree(where, ignore_errors=True)
             os.replace(staging, where)
         except BaseException:

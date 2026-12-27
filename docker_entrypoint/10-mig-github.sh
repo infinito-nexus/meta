@@ -16,6 +16,12 @@ else
   AUTH="    proxy_set_header Authorization \"\";"
 fi
 
+TLS='    proxy_ssl_server_name on;
+    proxy_ssl_name api.github.com;
+    proxy_ssl_verify on;
+    proxy_ssl_verify_depth 5;
+    proxy_ssl_trusted_certificate /etc/ssl/certs/ca-certificates.crt;'
+
 # Args: $1 the path regex after /gh/, $2 the query sent upstream in place of
 # the visitor's, so no visitor can ask the server token for drafts or secrets.
 fixed() {
@@ -27,7 +33,7 @@ fixed() {
     proxy_pass_request_body off;
     proxy_set_header Content-Length "";
     proxy_pass \$mig_upstream;
-    proxy_ssl_server_name on;
+${TLS}
     proxy_set_header Host api.github.com;
     proxy_set_header Accept "application/vnd.github+json";
     proxy_set_header User-Agent "meta-infinite-graph";
@@ -70,7 +76,7 @@ ${ALERT_LOCATIONS}
     proxy_pass_request_body off;
     proxy_set_header Content-Length "";
     proxy_pass \$mig_upstream;
-    proxy_ssl_server_name on;
+${TLS}
     proxy_set_header Host api.github.com;
     proxy_set_header Accept "application/vnd.github+json";
     proxy_set_header User-Agent "meta-infinite-graph";
