@@ -1,5 +1,6 @@
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "mig"))
@@ -16,22 +17,17 @@ LINES = {
         "HEAD:broken line without numbers",
         "HEAD:roles/web-app-y/tasks/main.yml:9:  # TODO",
     ],
-    ("ls-tree", "HEAD"): ["roles/dev-npm/TODO.md", "roles/web-app-x/tasks/main.yml"],
-    ("show", "HEAD:roles/dev-npm/TODO.md"): [
-        "# Open points",
-        "",
-        "- [ ] pin the lockfile",
-        "* rewrite the install step",
+    ("notes", "HEAD"): [
+        "HEAD:roles/dev-npm/TODO.md:1:# Open points",
+        "HEAD:roles/dev-npm/TODO.md:3:- [ ] pin the lockfile",
+        "HEAD:roles/dev-npm/TODO.md:4:* rewrite the install step",
     ],
 }
 
 
 def fake(args):
-    if args[0] == "grep":
-        return "\n".join(LINES[("grep", args[-2])])
-    if args[0] == "ls-tree":
-        return "\n".join(LINES[("ls-tree", args[-1])])
-    return "\n".join(LINES[("show", args[-1])])
+    ref, _, *paths = args[args.index("HEAD"):]
+    return "\n".join(LINES[("notes" if paths else "grep", ref)])
 
 
 def test_markers_and_note_files_land_in_one_list():
@@ -51,6 +47,19 @@ def test_markers_and_note_files_land_in_one_list():
     assert len([one for one in answer["items"] if one["path"].endswith("TODO.md") and one["line"] == 3]) == 1, \
         "a marker line inside a TODO.md is listed once"
     assert answer["capped"] is False
+
+
+def test_a_huge_note_file_is_cut_at_the_limit_in_the_order_of_its_lines():
+    written = [f"HEAD:a/TODO.md:{number}:- point {number}" for number in range(1, 200_001)]
+
+    def huge(args):
+        return "\n".join(written if args[-1] != "--" else ["HEAD:b.py:1:# TODO later"])
+
+    started = time.monotonic()
+    answer = todos.collect(huge, "HEAD")
+    assert time.monotonic() - started < 5
+    assert [one["line"] for one in answer["items"]] == list(range(1, todos.LIMIT + 1))
+    assert answer["capped"] is True
 
 
 def test_the_real_repository_answers_both_kinds():

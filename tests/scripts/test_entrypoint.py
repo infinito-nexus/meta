@@ -1,15 +1,18 @@
+import http.server
 import os
 import pathlib
 import shutil
 import socket
 import subprocess
+import threading
 import time
 import urllib.error
 import urllib.request
 
 import pytest
 
-SCRIPT = pathlib.Path(__file__).resolve().parents[2] / "docker_entrypoint" / "20-mig-git.sh"
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SCRIPT = ROOT / "docker_entrypoint" / "20-mig-git.sh"
 
 
 def fake(bin_dir, name, body):
@@ -61,8 +64,8 @@ def test_the_git_service_starts_only_once_a_fresh_clone_is_in_place(tmp_path):
 
 
 @pytest.fixture
-def worktrees(tmp_path):
-    home, conf = start(tmp_path, ":", ":")
+def serve(tmp_path):
+    """Returns: serve(server) -> ask(path, **request), which answers from an nginx around that server block."""
     with socket.socket() as probe:
         probe.bind(("127.0.0.1", 0))
         port = probe.getsockname()[1]
@@ -70,18 +73,14 @@ def worktrees(tmp_path):
     temporary = " ".join(
         f"{kind}_temp_path {tmp_path}/{kind};" for kind in ("client_body", "proxy", "fastcgi", "uwsgi", "scgi")
     )
-    whole.write_text(
-        f"daemon off; pid {tmp_path}/nginx.pid; error_log stderr; events {{}}\n"
-        f"http {{ access_log off; {temporary} server {{ listen 127.0.0.1:{port};\ninclude {conf};\n}} }}\n",
-        encoding="utf-8",
-    )
-    running = subprocess.Popen(["nginx", "-p", str(tmp_path), "-c", str(whole)])
+    started = []
 
-    def ask(path):
+    def ask(path, **request):
         deadline = time.monotonic() + 10
+        asked = urllib.request.Request(f"http://127.0.0.1:{port}{path}", **request)
         while True:
             try:
-                with urllib.request.urlopen(f"http://127.0.0.1:{port}{path}", timeout=5) as answered:
+                with urllib.request.urlopen(asked, timeout=5) as answered:
                     return answered.status, answered.headers, answered.read().decode()
             except urllib.error.HTTPError as error:
                 return error.code, error.headers, ""
@@ -90,12 +89,35 @@ def worktrees(tmp_path):
                     raise
                 time.sleep(0.1)
 
-    yield home / "worktrees", ask
-    running.terminate()
-    running.wait(timeout=10)
+    def run(server):
+        whole.write_text(
+            f"daemon off; pid {tmp_path}/nginx.pid; error_log stderr; events {{}}\n"
+            f"http {{ access_log off; {temporary} server {{ listen 127.0.0.1:{port};\n{server}\n}} }}\n",
+            encoding="utf-8",
+        )
+        started.append(subprocess.Popen(["nginx", "-p", str(tmp_path), "-c", str(whole)]))
+        return ask
+
+    yield run
+    for running in started:
+        running.terminate()
+        running.wait(timeout=10)
 
 
-@pytest.mark.skipif(shutil.which("nginx") is None and "CI" not in os.environ, reason="needs the nginx binary")
+@pytest.fixture
+def worktrees(tmp_path, serve):
+    left = tmp_path / "mig" / "worktrees" / ("a" * 40)
+    left.mkdir(parents=True)
+    home, conf = start(tmp_path, ":", ":")
+    assert not left.exists(), "a tree of an earlier start may be unfinished"
+    return home / "worktrees", serve(f"include {conf};")
+
+
+needs_nginx = pytest.mark.skipif(
+    shutil.which("nginx") is None and "CI" not in os.environ, reason="needs the nginx binary")
+
+
+@needs_nginx
 def test_a_worktree_is_served_without_its_links_and_without_scripts(tmp_path, worktrees):
     trees, ask = worktrees
     (tmp_path / "private").write_text("outside", encoding="utf-8")
@@ -113,3 +135,70 @@ def test_a_worktree_is_served_without_its_links_and_without_scripts(tmp_path, wo
     assert ask("/at/abc/file")[0] == 403
     assert ask("/at/abc/folder/")[0] == 404
     assert ask("/at/abc/folder/private")[0] == 404
+
+
+@needs_nginx
+def test_the_git_service_only_ever_sees_a_get_without_a_body(tmp_path, serve):
+    seen = []
+
+    class Service(http.server.BaseHTTPRequestHandler):
+        def log_message(self, *_):
+            pass
+
+        def do_GET(self):
+            seen.append((self.path, self.headers["Content-Length"], self.headers["Transfer-Encoding"]))
+            self.send_response(200)
+            self.end_headers()
+
+    service = http.server.HTTPServer(("127.0.0.1", 0), Service)
+    threading.Thread(target=service.serve_forever, daemon=True).start()
+    _, conf = start(tmp_path, ":", ":")
+    conf.write_text(conf.read_text(encoding="utf-8").replace("127.0.0.1:8399", f"127.0.0.1:{service.server_port}"),
+                    encoding="utf-8")
+    ask = serve(f"include {conf};")
+    assert ask("/git/log", method="GET", data=b"GET /todos HTTP/1.1\r\n\r\n")[0] == 200
+    assert seen == [("/log", None, None)]
+    assert ask("/git/log", method="POST", data=b"x")[0] == 403
+    assert len(seen) == 1
+    service.shutdown()
+    service.server_close()
+
+
+@needs_nginx
+def test_the_token_only_ever_reads_from_github(tmp_path, serve):
+    conf = tmp_path / "mig-github.conf"
+    script = (ROOT / "docker_entrypoint" / "10-mig-github.sh").read_text(encoding="utf-8")
+    written = tmp_path / "github.sh"
+    written.write_text(script.replace("/etc/nginx/mig-github.conf", str(conf)), encoding="utf-8")
+    subprocess.run(["sh", str(written)], check=True,
+                   env={**os.environ, "MIG_GITHUB_TOKEN": "probe", "MIG_GITHUB_ALERTS": "true"})
+    ask = serve(f"include {conf};")
+    for path in ("pulls", "security-advisories", "dependabot/alerts", "secret-scanning/alerts"):
+        for method in ("POST", "PATCH", "DELETE"):
+            assert ask(f"/gh/repos/owner/name/{path}", method=method)[0] == 403
+
+
+@needs_nginx
+def test_the_mounted_checkout_is_served_without_links_and_scripts(tmp_path, serve):
+    html = tmp_path / "html"
+    (html / "roles" / "probe").mkdir(parents=True)
+    (tmp_path / "private").write_text("outside", encoding="utf-8")
+    (html / "index.html").write_text("page", encoding="utf-8")
+    (html / "roles" / "probe" / "page.html").write_text("inside", encoding="utf-8")
+    (html / "roles" / "probe" / "link").symlink_to(tmp_path / "private")
+    (html / "link").symlink_to(tmp_path / "private")
+    server = (ROOT / "nginx.conf").read_text(encoding="utf-8")
+    server = server[server.index("{") + 1:server.rindex("}")]
+    for line in ("  listen 80 default_server;\n", "  include /etc/nginx/mig-git.conf;\n",
+                 "  include /etc/nginx/mig-github.conf;\n"):
+        assert line in server
+        server = server.replace(line, "")
+    ask = serve(server.replace("/usr/share/nginx/html", str(html)))
+    assert ask("/")[2] == "page"
+    status, headers, body = ask("/roles/probe/page.html")
+    assert (status, body) == (200, "inside")
+    assert headers["Content-Security-Policy"] == "sandbox"
+    assert headers["X-Content-Type-Options"] == "nosniff"
+    assert ask("/roles/")[0] == 200
+    assert ask("/roles/probe/link")[0] == 403
+    assert ask("/link")[0] in (403, 404)

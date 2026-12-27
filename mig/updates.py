@@ -5,12 +5,12 @@ HTTP, which a browser may not ask them directly, so the mirror reads the pins
 out of a ref, asks Docker Hub or ghcr for the tags, and keeps the answer.
 """
 
+import http.client
 import json
 import os
 import re
 import threading
 import time
-import urllib.error
 import urllib.request
 
 HUB = "https://hub.docker.com/v2/repositories"
@@ -19,6 +19,8 @@ PAGE = 100
 TTL = 6 * 3600
 PAUSE = 600
 ASKING = threading.Lock()
+BROKEN = (http.client.HTTPException, OSError, ValueError, LookupError, AttributeError, TypeError,
+          RecursionError)
 BLOCK = re.compile(r"^(\w[\w-]*):\s*$")
 FIELD = re.compile(r"^  (image|version):\s*[\"']?([^\"'#\n]+?)[\"']?\s*(?:#.*)?$")
 # A pin is comparable when it is a number with an optional v and an optional
@@ -141,7 +143,7 @@ def collect(roles, fetch=_open):
                 failed, latest = "", ""
                 try:
                     latest = newest(version, tags(image, fetch))
-                except (Failed, urllib.error.URLError, urllib.error.HTTPError, OSError, ValueError) as error:
+                except (Failed, *BROKEN) as error:
                     failed = str(error)[:200]
                 seen[(image, version)] = (latest, failed)
             latest, failed = seen[(image, version)]

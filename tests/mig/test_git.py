@@ -1,9 +1,11 @@
 import importlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 import threading
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -128,16 +130,71 @@ def test_a_commit_the_mirror_does_not_hold_is_not_fetched_for_a_visitor(ask, tmp
     assert ask(route, ref="side")[0] == 200
 
 
-def test_no_name_or_subject_of_a_fork_breaks_the_answers(ask, server):
+@pytest.fixture
+def mirror(server):
     who = {"GIT_AUTHOR_NAME": "probe", "GIT_AUTHOR_EMAIL": "probe@example.invalid",
            "GIT_COMMITTER_NAME": "probe", "GIT_COMMITTER_EMAIL": "probe@example.invalid"}
 
-    def mirror(*args, said=None):
+    def run(*args, **fed):
         return subprocess.run(["git", "--git-dir", server.MIRROR, *args], check=True, capture_output=True,
-                              input=said, env={**os.environ, **who}).stdout.decode().strip()
+                              env={**os.environ, **who}, **fed).stdout.decode().strip()
 
+    return run
+
+
+def test_the_files_of_a_fork_are_neither_written_nor_searched(ask, mirror, tmp_path):
+    sha = mirror("commit-tree", "-m", "probe", "main^{tree}")
+    mirror("update-ref", "refs/remotes/f1/main", sha)
+    assert ask("/log", ref="f1/main")[1][0]["sha"] == sha
+    refused = (502, {"error": "no branch or tag of the root holds this commit"})
+    assert ask("/checkout", ref="f1/main") == refused
+    assert ask("/checkout", ref=sha) == refused
+    assert ask("/todos", ref="f1/main") == refused
+    assert not (tmp_path / "worktrees").exists()
+    mirror("update-ref", "refs/tags/v1", sha)
+    assert ask("/checkout", ref=sha)[0] == 200
+
+
+def test_a_checkout_that_broke_off_is_never_reported_as_finished(ask, server, monkeypatch, tmp_path):
+    whole = server.git
+
+    def broken(*args, **how):
+        if args[:2] == ("worktree", "add"):
+            os.makedirs(os.path.join(args[-2], "roles"))
+            raise subprocess.TimeoutExpired("git", 900)
+        return whole(*args, **how)
+
+    monkeypatch.setattr(server, "git", broken)
+    assert ask("/checkout", ref="side")[0] == 500
+    assert list((tmp_path / "worktrees").iterdir()) == []
+    monkeypatch.setattr(server, "git", whole)
+    status, body = ask("/checkout", ref="side")
+    assert status == 200
+    assert (tmp_path / "worktrees" / body["sha"] / "roles" / "probe" / "meta" / "services.yml").is_file()
+
+
+def test_the_checkout_asked_for_last_is_the_last_to_go(ask, server, mirror, monkeypatch, tmp_path):
+    monkeypatch.setattr(server, "KEEP", 2)
+    mirror("update-ref", "refs/heads/third", mirror("commit-tree", "-m", "probe", "main^{tree}"))
+    kept = {ref: ask("/checkout", ref=ref)[1]["sha"] for ref in ("main", "side", "main", "third")}
+    assert {tree.name for tree in (tmp_path / "worktrees").iterdir()} == {kept["main"], kept["third"]}
+    shutil.rmtree(tmp_path / "worktrees" / kept["third"])
+    assert ask("/checkout", ref="third")[0] == 200, "a tree lost in a crash is written again"
+
+
+def test_a_new_checkout_stays_while_the_others_are_asked_for(ask, server, mirror, monkeypatch, tmp_path):
+    monkeypatch.setattr(server, "KEEP", 2)
+    mirror("update-ref", "refs/heads/third", mirror("commit-tree", "-m", "probe", "main^{tree}"))
+    trees = tmp_path / "worktrees"
+    for ref in ("main", "side"):
+        os.utime(trees / ask("/checkout", ref=ref)[1]["sha"], (time.time() + 60,) * 2)
+    assert (trees / ask("/checkout", ref="third")[1]["sha"]).is_dir()
+    assert len(list(trees.iterdir())) == 2
+
+
+def test_no_name_or_subject_of_a_fork_breaks_the_answers(ask, mirror):
     subject = "one\u2028two\rthree\x85four"
-    sha = mirror("commit-tree", "main^{tree}", said=subject.encode())
+    sha = mirror("commit-tree", "main^{tree}", input=subject.encode())
     mirror("update-ref", "refs/remotes/f1/odd\u2028name", sha)
     mirror("update-ref", b"refs/remotes/f1/raw\xffbyte", sha)
     status, listed = ask("/catalog")
