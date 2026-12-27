@@ -60,6 +60,7 @@ def test_the_git_service_starts_as_its_own_user_once_a_fresh_clone_is_in_place(t
     start(
         tmp_path,
         f'case "$1" in clone) sleep 1; echo "$RUNS_AS" > "{cloned_as}" ;; esac',
+        f'[ "$2" = fetch ] && exit; '
         f'[ -d "{tmp_path}/mig/mirror.git" ] && echo "up as $RUNS_AS" > "{marker}" || echo down > "{marker}"',
     )
     deadline = time.monotonic() + 10
