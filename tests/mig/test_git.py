@@ -221,3 +221,64 @@ def test_no_visitor_chooses_whose_pins_everybody_sees(ask):
     status, roles = ask("/updates", ref="side", fresh="true")
     assert status == 200
     assert "version: 1.0" in roles["probe"]
+
+
+@pytest.fixture
+def noted(server, monkeypatch, tmp_path):
+    names = ["a:7:b.py", "é.py", "z.py", "deep/TODO.md"]
+    for name in names:
+        written = tmp_path / name
+        written.parent.mkdir(exist_ok=True)
+        written.write_text("# TODO first\n" * 5000, encoding="utf-8")
+    monkeypatch.setattr(server, "MIRROR", str(tmp_path / ".git"))
+    who = ["-c", "user.name=probe", "-c", "user.email=probe@example.invalid", "-c", "commit.gpgsign=false"]
+    for args in (["init", "-b", "main"], ["add", *names], [*who, "commit", "--no-verify", "-m", "notes"]):
+        subprocess.run(["git", *args], cwd=tmp_path, check=True, capture_output=True)
+    return names
+
+
+def test_the_first_notes_by_path_are_kept_whatever_a_file_is_called(server, monkeypatch, noted):
+    monkeypatch.setattr(server.todos, "LIMIT", 17_000)
+    answer = server.todos.collect(server.streamed, "HEAD")
+    assert answer["capped"] is True
+    assert list(dict.fromkeys(one["path"] for one in answer["items"])) == ["a:7:b.py", "deep/TODO.md", "z.py", "é.py"]
+
+
+def test_git_ends_with_the_reader(server, monkeypatch, noted):
+    started = []
+    popen = subprocess.Popen
+
+    def recorded(*args, **kwargs):
+        started.append(popen(*args, **kwargs))
+        return started[-1]
+
+    monkeypatch.setattr(server.subprocess, "Popen", recorded)
+    read = server.streamed(["grep", "-znI", "TODO", "HEAD"])
+    assert next(read) == "HEAD:a:7:b.py\x001\0# TODO first"
+    read.close()
+    assert started[0].returncode is not None
+
+
+def test_an_answer_cut_by_the_time_limit_is_no_answer(server, monkeypatch, tmp_path):
+    never = tmp_path / "never"
+    os.mkfifo(never)
+    monkeypatch.setattr(server, "LONGEST", 0.2)
+    with pytest.raises(server.Failed, match="ended before it was done"):
+        list(server.streamed(["config", "--file", str(never), "--list"]))
+
+
+def test_the_time_limit_also_ends_what_git_started(server, monkeypatch):
+    monkeypatch.setattr(server, "LONGEST", 0.2)
+    begun = time.monotonic()
+    with pytest.raises(server.Failed, match="ended before it was done"):
+        list(server.streamed(["-c", "alias.slow=!sleep 20; true", "slow"]))
+    assert time.monotonic() - begun < 10
+
+
+def test_an_answer_git_broke_off_is_no_answer(server, noted):
+    with pytest.raises(server.Failed, match="ended before it was done"):
+        list(server.streamed(["grep", "-n", "TODO", "no-such-ref"]))
+
+
+def test_nothing_found_is_an_answer(server, noted):
+    assert list(server.streamed(["grep", "-n", "nowhere-in-the-tree", "HEAD"])) == []

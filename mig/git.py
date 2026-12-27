@@ -23,6 +23,7 @@ Every MIG_GIT_REFRESH seconds the mirror fetches every remote again.
 import json
 import os
 import re
+import signal
 import subprocess
 import sys
 import tempfile
@@ -48,6 +49,8 @@ REFRESH = int(os.environ["MIG_GIT_REFRESH"])
 HEAD = "HEAD"
 UNIT = "\x1f"
 SHA = re.compile(r"[0-9a-f]{40}|[0-9a-f]{64}")
+LONGEST = 900
+NOTHING_FOUND = 1
 WRITING = threading.Lock()
 
 
@@ -58,11 +61,33 @@ class Failed(Exception):
 def git(*args, check=True):
     done = subprocess.run(
         ["git", "--git-dir", MIRROR, *args],
-        capture_output=True, timeout=900,
+        capture_output=True, timeout=LONGEST,
     )
     if check and done.returncode != 0:
         raise Failed(done.stderr.decode(errors="replace").strip() or f"git {' '.join(args)} failed")
     return done.stdout.decode(errors="replace")
+
+
+def streamed(args):
+    """Args:
+        args: the arguments of one git command.
+
+    Returns: a generator of the lines git writes; closing it ends git and
+        whatever git started.
+    """
+    with subprocess.Popen(["git", "--git-dir", MIRROR, *args], start_new_session=True,
+                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as running:
+        overdue = threading.Timer(LONGEST, os.killpg, (running.pid, signal.SIGKILL))
+        overdue.start()
+        try:
+            for line in running.stdout:
+                yield line.decode(errors="replace").rstrip("\n")
+            if running.wait() not in (0, NOTHING_FOUND):
+                raise Failed(f"git {args[0]} ended before it was done")
+        finally:
+            overdue.cancel()
+            if running.returncode is None:
+                os.killpg(running.pid, signal.SIGKILL)
 
 
 def lines(text):
@@ -290,7 +315,7 @@ class Handler(BaseHTTPRequestHandler):
             elif route.path == "/checkout":
                 body = checkout(query.get("at", ""), own_commit_of(ref))
             elif route.path == "/todos":
-                body = todos.collect(lambda args: git(*args, check=False), own_commit_of(ref))
+                body = todos.collect(streamed, own_commit_of(ref))
             elif route.path == "/updates":
                 body = updates.cached(HOME, services(HEAD),
                                       fresh=query.get("fresh", "") == "true")

@@ -1,33 +1,29 @@
-import subprocess
 import sys
-import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "mig"))
 
 import todos  # noqa: E402
 
-CORE = Path("/home/kevinveenbirkenbach/Repositories/github.com/kevinveenbirkenbach/infinito-nexus-core")
-
 LINES = {
     ("grep", "HEAD"): [
-        "HEAD:roles/web-app-x/tasks/main.yml:12:  # TODO: drop the workaround",
-        "HEAD:utils/handler/ci.py:4:# FIXME(kevin): the mirror lags",
-        "HEAD:roles/dev-npm/TODO.md:3:- [ ] pin the lockfile",
+        "HEAD:roles/web-app-x/tasks/main.yml\x0012\x00  # TODO: drop the workaround",
+        "HEAD:utils/handler/ci.py\x004\x00# FIXME(kevin): the mirror lags",
+        "HEAD:roles/dev-npm/TODO.md\x003\x00- [ ] pin the lockfile",
         "HEAD:broken line without numbers",
-        "HEAD:roles/web-app-y/tasks/main.yml:9:  # TODO",
+        "HEAD:roles/web-app-y/tasks/main.yml\x009\x00  # TODO",
     ],
     ("notes", "HEAD"): [
-        "HEAD:roles/dev-npm/TODO.md:1:# Open points",
-        "HEAD:roles/dev-npm/TODO.md:3:- [ ] pin the lockfile",
-        "HEAD:roles/dev-npm/TODO.md:4:* rewrite the install step",
+        "HEAD:roles/dev-npm/TODO.md\x001\x00# Open points",
+        "HEAD:roles/dev-npm/TODO.md\x003\x00- [ ] pin the lockfile",
+        "HEAD:roles/dev-npm/TODO.md\x004\x00* rewrite the install step",
     ],
 }
 
 
 def fake(args):
     ref, _, *paths = args[args.index("HEAD"):]
-    return "\n".join(LINES[("notes" if paths else "grep", ref)])
+    yield from LINES[("notes" if paths else "grep", ref)]
 
 
 def test_markers_and_note_files_land_in_one_list():
@@ -49,29 +45,25 @@ def test_markers_and_note_files_land_in_one_list():
     assert answer["capped"] is False
 
 
-def test_a_huge_note_file_is_cut_at_the_limit_in_the_order_of_its_lines():
-    written = [f"HEAD:a/TODO.md:{number}:- point {number}" for number in range(1, 200_001)]
+def test_no_more_is_read_than_the_answer_can_hold():
+    read = []
 
-    def huge(args):
-        return "\n".join(written if args[-1] != "--" else ["HEAD:b.py:1:# TODO later"])
+    def endless(args):
+        number = 0
+        while args[-1] != "--":
+            number += 1
+            read.append(number)
+            yield f"HEAD:a/TODO.md\x00{number}\x00- point {number}"
+        yield "HEAD:b.py\x001\x00# TODO later"
 
-    started = time.monotonic()
-    answer = todos.collect(huge, "HEAD")
-    assert time.monotonic() - started < 5
+    answer = todos.collect(endless, "HEAD")
     assert [one["line"] for one in answer["items"]] == list(range(1, todos.LIMIT + 1))
     assert answer["capped"] is True
+    assert len(read) == todos.LIMIT + 1
 
 
-def test_the_real_repository_answers_both_kinds():
-    if not (CORE / ".git").exists():
-        return
+def test_half_a_file_name_is_no_path():
+    def broken(args):
+        yield from ["HEAD:odd", "name/TODO.md\x001\x00- a point"] if args[-1] != "--" else []
 
-    def real(args):
-        done = subprocess.run(["git", "-C", str(CORE), *args], capture_output=True, text=True, timeout=300)
-        return done.stdout
-
-    answer = todos.collect(real, "HEAD")
-    kinds = {one["kind"] for one in answer["items"]}
-    assert "todo" in kinds and "note" in kinds, f"only found {kinds}"
-    assert len(answer["items"]) > 100
-    assert all(one["text"] for one in answer["items"])
+    assert todos.collect(broken, "HEAD")["items"] == []
