@@ -6,6 +6,7 @@ mirror carries.
 """
 
 import re
+from contextlib import closing
 
 MARKER = re.compile(r"\b(TODO|FIXME|XXX|HACK)\b[:( ]?", re.IGNORECASE)
 NOTES = "TODO.md"
@@ -25,31 +26,33 @@ def _kind(path, text):
 
 
 # Args:
-#   grep: (args) -> the lines `git grep` wrote, so the caller decides which
-#     ref is read and how git is reached.
+#   lines: what one `git grep -zn` writes on ref, line by line in the order of
+#     the paths; it is closed as soon as nothing more is needed.
+#   note: whether the lines are those of the TODO.md files, headings included.
+# Returns: {(path, line): item}, at most one more than LIMIT.
+def _read(lines, ref, note):
+    found = {}
+    with closing(lines):
+        for raw in lines:
+            parts = raw.removeprefix(f"{ref}:").split("\0", 2)
+            if not raw.startswith(f"{ref}:") or len(parts) != 3 or not parts[1].isdigit():
+                continue
+            path, line, text = parts[0], int(parts[1]), _clean(parts[2])
+            if not text or (note and text.startswith("#")):
+                continue
+            found[(path, line)] = {"path": path, "line": line, "kind": _kind(path, text), "text": text[:300]}
+            if len(found) > LIMIT:
+                break
+    return found
+
+
+# Args:
+#   grep: (args) -> a generator of the lines `git grep` writes, so the caller
+#     decides which ref is read and how git is reached.
 #   ref: the ref to read, as the caller names it.
 # Returns: {ref, items: [{path, line, kind, text}], capped}
 def collect(grep, ref):
-    items = []
-    for raw in grep(["grep", "-nI", "-E", r"\b(TODO|FIXME|XXX|HACK)\b", ref, "--"]).splitlines():
-        # <ref>:<path>:<line>:<text>, and a path may hold colons of its own.
-        rest = raw.split(":", 1)[1] if raw.startswith(f"{ref}:") else raw
-        parts = rest.split(":", 2)
-        if len(parts) != 3 or not parts[1].isdigit():
-            continue
-        path, line, text = parts[0], int(parts[1]), _clean(parts[2])
-        if not text:
-            continue
-        items.append({"path": path, "line": line, "kind": _kind(path, text), "text": text[:300]})
-    for path in grep(["ls-tree", "-r", "--name-only", ref]).splitlines():
-        if not path.endswith(NOTES):
-            continue
-        for number, raw in enumerate(grep(["show", f"{ref}:{path}"]).splitlines(), 1):
-            text = _clean(raw)
-            if not text or text.startswith("#") or any(
-                one["path"] == path and one["line"] == number for one in items
-            ):
-                continue
-            items.append({"path": path, "line": number, "kind": "note", "text": text[:300]})
-    items.sort(key=lambda one: (one["path"], one["line"]))
+    notes = _read(grep(["grep", "-znI", "-E", "[^[:space:]]", ref, "--", f"*{NOTES}"]), ref, True)
+    marked = _read(grep(["grep", "-znI", "-E", r"\b(TODO|FIXME|XXX|HACK)\b", ref, "--"]), ref, False)
+    items = [one for _, one in sorted({**notes, **marked}.items())]
     return {"ref": ref, "items": items[:LIMIT], "capped": len(items) > LIMIT}

@@ -165,7 +165,9 @@ single artifact may weigh; both count bytes.
   It only takes `playwright-` artifacts up to `MIG_ARTIFACT_LIMIT`, of the root
   repository or a fork the mirror carries. A run that records video ships
   hundreds of megabytes, so the ceiling is a runaway guard, not a size policy;
-  a download that hits it says so and offers to try again.
+  a download that hits it says so and offers to try again. The result files of
+  one artifact may weigh 4 MiB, and it may hold 20,000 reports, videos, tests
+  and attachments.
 - Everything under `/artifacts/` is served with `Content-Security-Policy:
   sandbox allow-scripts`, so a report's script runs apart from the page and
   cannot read the token a visitor stored in the browser. A sandboxed page may
@@ -220,8 +222,8 @@ Below Playwright and CLI the **Tests** menu holds the suites `make test` fans
 out over, one view each: **Unit**, **Integration**, **External**, **Lint**,
 **Performance** and **Regression**. They are read from the repository's
 `tests/` tree, which the container mounts at `/infinito_tests/`
-(`INFINITO_TESTS_DIR`); with the time window in the past it is the worktree's
-copy of that tree, like the roles. Without the mount the view says so rather
+(`INFINITO_TESTS_DIR`); with the time window in the past it is that tree as the
+chosen commit holds it, like the roles. Without the mount the view says so rather
 than showing an empty table.
 
 Each row is one test file: its folder, its name, its language and how many
@@ -303,18 +305,20 @@ and **Updates**. `?view=pulls`, `?view=todos` and `?view=updates` open them.
 Every `TODO`, `FIXME`, `XXX` and `HACK` the code carries, plus every line of
 every `TODO.md`, in one table. The browser cannot walk a repository file by
 file, so the mirror answers `GET /git/todos?ref=`, which is one `git grep` over
-the ref plus a read of each note file; a line that both sources name is listed
-once. Each row links to that line of the file on GitHub, and the marker menu
-and the search narrow them.
+the ref and one over its note files; a line that both name is listed once. Like
+`GET /git/checkout`, it reads the branches and tags of the root only, never a
+fork's files. Each row links to that line of the file on GitHub, and the marker
+menu and the search narrow them.
 
 #### Updates
 
 Every image the roles pin in `meta/services.yml`, against the newest tag its
 registry lists. The browser may not ask a registry directly, so the mirror
-answers `GET /git/updates?ref=&fresh=`: it reads the pins out of the ref, asks
+answers `GET /git/updates?fresh=`: it reads the pins of the root's `HEAD`, asks
 Docker Hub or ghcr, and keeps the answer for six hours; the reload menu asks
-again. Each row names the role, the service, the image, the pinned tag and the
-newest one, and links to the open pull request whose title names that image.
+again once it is ten minutes old. Each row names the role, the service, the
+image, the pinned tag and the newest one, and links to the open pull request
+whose title names that image.
 
 A tag counts as newer only when it has the pin's own shape: the same optional
 `v`, the same number of components, the same suffix. `34-fpm-alpine` is
@@ -610,9 +614,24 @@ tree is not served.
 `MIG_GIT_ROOT` is the repository the local mirror clones, `MIG_GIT_FORKS` is
 `auto`, `off` or a space separated `owner/name` list, and `MIG_GIT_HOME` is
 where the mirror lives inside the container. An `.env` without these three
-lines stops `make up`; copy them from `default.env`. The mirror fetches every
-remote again every `MIG_GIT_REFRESH` seconds, 900 unless the container sets
-it, so a long-running container keeps following the root and its forks.
+lines stops `make up`; copy them from `default.env`. The mirror fetches the
+root, then forks for `MIG_GIT_REFRESH` seconds, 900 unless the container sets
+it, and pauses for as long again. Each round starts with the fork that waited
+longest, so a long-running container keeps following all of them.
+
+The mirror, the checkouts and the artifacts are written by the user `mig`, never
+by root; a volume of an older version is handed over to it at the start.
+
+Forks and visitors share one server, so the mirror keeps limits. A fork gets
+two minutes per fetch and lists its 500 newest refs. One that added more than
+1 GiB is not fetched again, and no fork is while the mirror holds more than
+8 GiB. Each `/git/` route works for four visitors at a time, `/updates` for
+one; whoever finds no free place within two minutes gets a 503. An artifact or
+a list of updates that already lies on the disk is given at once; `/checkout`
+needs a place to find the commit, not to write it. Of a revision only `roles/`,
+`meta/` and `tests/` are written. One somebody asked for within the last half
+hour stays on disk, up to twenty times `MIG_GIT_KEEP` of them; past that only
+the newest one of the root's default branch is still written.
 
 `MIG_MTU` is the link MTU of the compose network. A compose network takes
 1500 whatever the host runs at, so on a host behind a tunnel or a VPN the

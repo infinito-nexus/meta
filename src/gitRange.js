@@ -17,6 +17,7 @@ export class GitRange {
     this.urlState = urlState;
     this.onSources = onSources;
     this.catalog = null;
+    this.failed = false;
     this.refs = [];
     this.from = null;
     this.until = null;
@@ -24,10 +25,12 @@ export class GitRange {
     // They are registered all the same, or every other capture() rebuilds the
     // query without them and drops the ticked sources.
     const none = () => {};
-    urlState
-      .register('refs', () => (this.catalog && this.refs.join(',') !== this.rootRef() ? this.refs.join(',') : ''), none, '')
-      .register('from', () => (this.catalog && this.from !== this._back() ? new Date(this.from).toISOString() : ''), none, '')
-      .register('until', () => (this.catalog && !this.latest() ? this.head() : ''), none, '');
+    const keep = (key, live) => urlState.register(
+      key, () => (this.catalog ? live() : new URLSearchParams(window.location.search).get(key) || ''), none, ''
+    );
+    keep('refs', () => (this.refs.join(',') === this.rootRef() ? '' : this.refs.join(',')));
+    keep('from', () => (this.from === this._back() ? '' : new Date(this.from).toISOString()));
+    keep('until', () => (this.latest() ? '' : this.head()));
   }
 
   _back() {
@@ -39,7 +42,10 @@ export class GitRange {
   // without the git volume answer 404 here.
   load() {
     return fetch('/git/catalog')
-      .then(response => (response.ok ? response.json() : null))
+      .then(response => {
+        this.failed = !response.ok && response.status !== 404;
+        return response.ok ? response.json() : null;
+      })
       .then(catalog => {
         if (!catalog || catalog.error) return null;
         this.catalog = catalog;
@@ -51,7 +57,10 @@ export class GitRange {
         this._render();
         return catalog;
       })
-      .catch(() => null);
+      .catch(() => {
+        this.failed = true;
+        return null;
+      });
   }
 
   _defaults() {
@@ -78,6 +87,16 @@ export class GitRange {
   treeRef() {
     const own = this._rootRefs().filter(ref => this.refs.includes(ref.ref));
     return own.length ? own[0].ref : this.rootRef();
+  }
+
+  showsWorkingCopy() {
+    return this.latest() && this.treeRef() === this.rootRef();
+  }
+
+  asksForAnother() {
+    if (this.catalog) return !this.showsWorkingCopy();
+    const params = new URLSearchParams(window.location.search);
+    return this.failed && (params.has('until') || params.has('refs'));
   }
 
   at(position) {

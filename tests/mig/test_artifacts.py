@@ -3,6 +3,7 @@ import io
 import sys
 import urllib.error
 import zipfile
+from contextlib import nullcontext
 from pathlib import Path
 
 import pytest
@@ -29,13 +30,15 @@ JUNIT = """<?xml version="1.0"?>
   </testsuite>
 </testsuites>
 """
+PAGE = "<html><head></head><body></body></html>"
+PACKING = zipfile.ZIP_DEFLATED
 
 
 def bundle():
     raw = io.BytesIO()
-    with zipfile.ZipFile(raw, "w") as archive:
+    with zipfile.ZipFile(raw, "w", PACKING) as archive:
         archive.writestr(f"{REPORT}/playwright-junit.xml", JUNIT)
-        archive.writestr(f"{REPORT}/playwright-report/index.html", "<html><head></head><body></body></html>")
+        archive.writestr(f"{REPORT}/playwright-report/index.html", PAGE)
         archive.writestr(f"{REPORT}/test-results/login-admin/video.webm", b"webm")
         archive.writestr(f"{REPORT}/test-results/login-admin/trace.zip", b"zip")
     return raw.getvalue()
@@ -59,8 +62,8 @@ def github(monkeypatch):
 
 
 def test_an_artifact_is_unpacked_parsed_and_then_answered_from_disk(github, tmp_path):
-    first = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path))
-    second = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path))
+    first = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    second = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
 
     assert second == first
     assert [call[0] for call in github] == ["meta", "zip"], "the second visit reads the cache"
@@ -82,34 +85,149 @@ def test_an_artifact_is_unpacked_parsed_and_then_answered_from_disk(github, tmp_
 
 
 def test_the_report_gets_a_storage_stand_in_once_even_when_it_was_cached_without(github, tmp_path):
-    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path))
+    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
     page = tmp_path / "7" / REPORT / "playwright-report/index.html"
     assert page.read_text(encoding="utf-8").count('id="mig-storage-shim"') == 1
     assert page.read_text(encoding="utf-8").startswith("<html><head><script"), "it runs before the report's own script"
 
     page.write_text("<html><head></head></html>", encoding="utf-8")
-    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path))
-    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path))
+    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
     assert page.read_text(encoding="utf-8").count('id="mig-storage-shim"') == 1
 
 
 def test_a_cached_tree_left_closed_by_an_older_server_is_opened_on_the_next_read(github, tmp_path):
-    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path))
+    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
     (tmp_path / "7").chmod(0o700)
-    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path))
+    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
     assert (tmp_path / "7").stat().st_mode & 0o777 == 0o750
+
+
+DOCTYPE = '<!DOCTYPE t [<!ENTITY a "aaaaaaaaaa"><!ENTITY b "&a;&a;&a;">]><t>&b;</t>'
+
+
+@pytest.fixture
+def limited(github, monkeypatch):
+    """Returns: limited(results, limits), which puts the results into the artifact and sets the limits."""
+    def limit(results, limits):
+        monkeypatch.setattr(sys.modules[__name__], "JUNIT", results)
+        for name, value in limits.items():
+            monkeypatch.setattr(artifacts, name, value)
+
+    return limit
+
+
+@pytest.mark.parametrize(("results", "limit", "why"), [
+    (JUNIT, {"RESULTS_LIMIT": len(JUNIT) - 1}, "larger than"),
+    (JUNIT, {"ENTRIES_LIMIT": 7}, "more than 7 reports, videos, tests and attachments"),
+    (JUNIT, {"LISTING_LIMIT": 10}, "lists its files in more than 10 bytes"),
+    (JUNIT, {"PATHS_LIMIT": 28}, "more than 28 files and folders"),
+    (JUNIT, {"FOLDER_DEPTH_LIMIT": 6}, "more than 6 folders inside each other"),
+    (JUNIT, {"ANSWER_LIMIT": 100}, "an answer of more than 100 bytes"),
+    (JUNIT, {"XML_DEPTH_LIMIT": 3}, "nested too deeply"),
+    (DOCTYPE, {}, "document type"),
+])
+def test_results_that_would_fill_the_memory_are_refused_and_leave_nothing(limited, tmp_path, results, limit, why):
+    limited(results, limit)
+
+    with pytest.raises(artifacts.Failed, match=why):
+        artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    assert not list(tmp_path.iterdir())
+
+
+@pytest.mark.parametrize("packing", [zipfile.ZIP_BZIP2, zipfile.ZIP_LZMA])
+def test_a_zip_packed_in_a_way_github_does_not_use_is_refused(github, tmp_path, monkeypatch, packing):
+    monkeypatch.setattr(sys.modules[__name__], "PACKING", packing)
+
+    with pytest.raises(artifacts.Failed, match="packed in a way"):
+        artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    assert not list(tmp_path.iterdir())
+
+
+def test_a_namespace_changes_no_name_in_the_results(github, tmp_path, monkeypatch):
+    monkeypatch.setattr(sys.modules[__name__], "JUNIT", JUNIT.replace("<testsuites", '<testsuites xmlns="urn:x"', 1))
+
+    (report,) = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)["reports"]
+    assert [test["status"] for test in report["tests"]] == ["failed", "passed", "skipped"]
+
+
+def test_results_at_their_limits_are_read(limited, tmp_path):
+    limited(JUNIT, {"RESULTS_LIMIT": len(JUNIT), "ENTRIES_LIMIT": 8, "XML_DEPTH_LIMIT": 4, "PATHS_LIMIT": 29, "FOLDER_DEPTH_LIMIT": 7})
+
+    (report,) = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)["reports"]
+    assert [test["status"] for test in report["tests"]] == ["failed", "passed", "skipped"]
+
+
+def test_an_attachment_path_too_long_to_look_up_is_dropped(github, tmp_path, monkeypatch):
+    video = "test-results/login-admin/video.webm"
+    monkeypatch.setattr(sys.modules[__name__], "JUNIT", JUNIT.replace(f"|{video}", f"|{'./' * 2048}{video}"))
+
+    (report,) = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)["reports"]
+    assert report["tests"][0]["attachments"] == [f"{REPORT}/test-results/login-admin/trace.zip"]
+
+
+def test_an_opening_that_is_never_closed_hides_no_later_attachment(github, tmp_path, monkeypatch):
+    monkeypatch.setattr(sys.modules[__name__], "JUNIT", JUNIT.replace("[[ATT", "[[ATTACHMENT|[[ATT"))
+
+    (report,) = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)["reports"]
+    assert len(report["tests"][0]["attachments"]) == 2
+
+
+def test_a_cached_page_that_cannot_be_replaced_stays_and_leaves_no_copy(github, tmp_path, monkeypatch):
+    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    page = tmp_path / "7" / REPORT / "playwright-report/index.html"
+    page.write_text(PAGE, encoding="utf-8")
+
+    def refuse(_, mode):
+        if mode == artifacts.FILE:
+            raise artifacts.Failed("no such group")
+
+    monkeypatch.setattr(artifacts, "_grant", refuse)
+    with pytest.raises(artifacts.Failed, match="no such group"):
+        artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    assert [entry.name for entry in page.parent.iterdir()] == ["index.html"]
+    assert page.read_text(encoding="utf-8") == PAGE
+
+
+@pytest.mark.parametrize("before", ["", "x" * artifacts.PIECE])
+def test_a_page_longer_than_one_piece_keeps_every_byte_and_gets_one_stand_in(github, tmp_path, monkeypatch, before):
+    whole = f"{before}<head></head>" + "y" * (2 * artifacts.PIECE)
+    monkeypatch.setattr(sys.modules[__name__], "PAGE", whole)
+
+    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    page = tmp_path / "7" / REPORT / "playwright-report/index.html"
+    shim = artifacts.SHIM
+    assert page.read_text(encoding="utf-8").count(shim) == 1
+    assert page.read_text(encoding="utf-8").replace(shim, "") == whole
+    assert page.stat().st_mode & 0o777 == artifacts.FILE
+    assert [entry.name for entry in page.parent.iterdir()] == ["index.html"]
+
+
+@pytest.mark.parametrize(("inside", "status", "message"), [
+    ('<error message="gone"/>', "failed", "gone"),
+    ('<error>late</error><failure>first</failure>', "failed", "first"),
+    ('<failure/>', "failed", ""),
+    ('<properties><failure message="no"/></properties>', "passed", ""),
+])
+def test_a_case_says_how_it_ended(limited, tmp_path, inside, status, message):
+    limited(f'<t><testcase name="n">{inside}</testcase></t>', {})
+
+    (report,) = artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)["reports"]
+    (test,) = report["tests"]
+    assert (test["name"], test["status"], test["message"]) == ("n", status, message)
 
 
 def test_no_token_no_download(github, tmp_path):
     with pytest.raises(artifacts.Failed, match="MIG_GITHUB_TOKEN"):
-        artifacts.fetch("infinito-nexus/core", "7", "", str(tmp_path))
+        artifacts.fetch("infinito-nexus/core", "7", "", str(tmp_path), nullcontext)
     assert github == []
 
 
 def test_only_playwright_artifacts_are_fetched(monkeypatch, tmp_path):
     monkeypatch.setattr(artifacts, "_meta", lambda *_: {"name": "inventory-compose-x", "size_in_bytes": 1})
     with pytest.raises(artifacts.Failed, match="not a Playwright artifact"):
-        artifacts.fetch("infinito-nexus/core", "8", "token", str(tmp_path))
+        artifacts.fetch("infinito-nexus/core", "8", "token", str(tmp_path), nullcontext)
     assert not (tmp_path / "8").exists()
 
 
@@ -146,11 +264,24 @@ def test_a_recorded_run_fits_and_the_operator_can_move_the_ceilings(monkeypatch)
 
 
 def test_the_least_recently_read_artifacts_leave_once_the_budget_is_spent(github, tmp_path, monkeypatch):
-    size = artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path))["bytes"]
-    assert size > 0
+    size = artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path), nullcontext)["bytes"]
+    entries = sum(1 for _ in (tmp_path / "1").rglob("*"))
+    assert size >= 4096 * entries, "a folder without content takes its place on the disk too"
     monkeypatch.setattr(artifacts, "BUDGET", 2 * size)
-    artifacts.fetch("infinito-nexus/core", "2", "token", str(tmp_path))
-    artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path))
-    artifacts.fetch("infinito-nexus/core", "3", "token", str(tmp_path))
+    artifacts.fetch("infinito-nexus/core", "2", "token", str(tmp_path), nullcontext)
+    artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path), nullcontext)
+    artifacts.fetch("infinito-nexus/core", "3", "token", str(tmp_path), nullcontext)
     assert sorted(path.name for path in tmp_path.iterdir()) == ["1", "3"], "2 was read longest ago"
     assert [call[2] for call in github if call[0] == "zip"] == ["1", "2", "3"], "a cached one is never fetched again"
+
+
+@pytest.mark.parametrize("group", ["no-such-group", "root"])
+def test_a_group_the_service_cannot_open_the_files_to_is_named(github, tmp_path, monkeypatch, group):
+    def refuse(*_):
+        raise PermissionError
+
+    monkeypatch.setattr(artifacts, "GROUP", group)
+    monkeypatch.setattr(artifacts.os, "chown", refuse)
+    with pytest.raises(artifacts.Failed, match=group):
+        artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
+    assert not list(tmp_path.iterdir())

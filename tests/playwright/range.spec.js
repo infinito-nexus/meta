@@ -142,7 +142,7 @@ test('a date without the current schema greys the views that need it',
     expect(await warning.getAttribute('title'), 'the tooltip names the file')
       .toContain('meta/categories.yml');
 
-    for (const view of ['graph', 'bond', 'matrix', 'playwright', 'cli']) {
+    for (const view of ['graph', 'bond', 'matrix', 'csp', 'playwright', 'cli', 'unit', 'lint']) {
       expect(await page.locator(`#view-${view}`).isDisabled(), `${view} is greyed`).toBe(true);
       expect(await page.locator(`label[for="view-${view}"]`).getAttribute('title'))
         .toContain('does not exist at the chosen date');
@@ -157,6 +157,74 @@ test('a date without the current schema greys the views that need it',
     expect(await page.evaluate(() => document.querySelector('input[name="view"]:checked').value),
       'and the greyed default gives way to one that works').toBe('commits');
   });
+
+test('a refused checkout greys the views instead of showing the working copy as the chosen date',
+  async ({ page }) => {
+    await mirror(page, []);
+    await page.route('**/git/checkout*', route =>
+      route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
+    await page.goto('/?until=2024-06-01T00:00:00.000Z');
+    await expect
+      .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+      .toBe(true);
+
+    await expect(page.locator('#range-warning')).toBeVisible();
+    for (const view of ['graph', 'bond', 'matrix', 'csp', 'playwright', 'cli', 'unit', 'lint']) {
+      expect(await page.locator(`#view-${view}`).isDisabled(), `${view} is greyed`).toBe(true);
+    }
+    expect(await page.locator('#view-commits').isDisabled(), 'commits stay usable').toBe(false);
+  });
+
+test('a greyed view stays closed when the URL asks for it', async ({ page }) => {
+  await mirror(page, []);
+  await page.route('**/git/checkout*', route =>
+    route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
+  await page.goto('/?until=2024-06-01T00:00:00.000Z&view=matrix');
+  await expect
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+    .toBe(true);
+  expect(await page.locator('#view-matrix').isDisabled()).toBe(true);
+  await expect(page.locator('#view-commits')).toBeChecked();
+});
+
+for (const status of [502, 503]) {
+  test(`a catalogue answering ${status} greys a chosen date, keeps it in the URL and leaves today open`, async ({ page }) => {
+    await page.route('**/git/catalog', route =>
+      route.fulfill({ status, contentType: 'application/json', body: '{}' }));
+    for (const date of ['2024-06-01T00:00:00.000Z', null]) {
+      await page.goto(date ? `/?until=${date}` : '/');
+      await expect
+        .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+        .toBe(true);
+      expect(await page.locator('#view-graph').isDisabled()).toBe(Boolean(date));
+      expect(new URL(page.url()).searchParams.get('until')).toBe(date);
+    }
+  });
+}
+
+test('a refused checkout of another branch greys the views, however new it is', async ({ page }) => {
+  await mirror(page, []);
+  await page.route('**/git/checkout*', route =>
+    route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
+  await page.goto('/?refs=dependabot/x');
+  await expect
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+    .toBe(true);
+  await expect(page.locator('#range-warning')).toBeVisible();
+  expect(await page.locator('#view-graph').isDisabled()).toBe(true);
+});
+
+test('a refused checkout of the newest state leaves every view open', async ({ page }) => {
+  await mirror(page, []);
+  await page.route('**/git/checkout*', route =>
+    route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
+  await page.goto('/');
+  await expect
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+    .toBe(true);
+  await expect(page.locator('#range-warning')).toBeHidden();
+  expect(await page.locator('#view-graph').isDisabled()).toBe(false);
+});
 
 test('a handle still moves after a date without the current schema', async ({ page }) => {
   const errors = [];
