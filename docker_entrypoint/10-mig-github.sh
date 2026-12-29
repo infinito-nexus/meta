@@ -22,6 +22,9 @@ TLS='    proxy_ssl_server_name on;
     proxy_ssl_verify_depth 5;
     proxy_ssl_trusted_certificate /etc/ssl/certs/ca-certificates.crt;'
 
+SAME_ORIGIN='    proxy_hide_header Access-Control-Allow-Origin;
+    add_header Cross-Origin-Resource-Policy "same-origin" always;'
+
 # Args: $1 the path regex after /gh/, $2 the query sent upstream in place of
 # the visitor's, so no visitor can ask the server token for drafts or secrets.
 fixed() {
@@ -34,6 +37,7 @@ fixed() {
     proxy_set_header Content-Length "";
     proxy_pass \$mig_upstream;
 ${TLS}
+${SAME_ORIGIN}
     proxy_set_header Host api.github.com;
     proxy_set_header Accept "application/vnd.github+json";
     proxy_set_header User-Agent "meta-infinite-graph";
@@ -77,6 +81,7 @@ ${ALERT_LOCATIONS}
     proxy_set_header Content-Length "";
     proxy_pass \$mig_upstream;
 ${TLS}
+${SAME_ORIGIN}
     proxy_set_header Host api.github.com;
     proxy_set_header Accept "application/vnd.github+json";
     proxy_set_header User-Agent "meta-infinite-graph";

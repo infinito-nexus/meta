@@ -17,6 +17,9 @@ Endpoints (all GET, all JSON):
 Args:
   fetch                        fetches the root and the forks once, then ends,
                                with 1 when that failed
+  forks                        prints the forks GitHub lists for the root, one
+                               owner/name per line, then ends, with 1 when
+                               GitHub did not answer
 """
 
 import fcntl
@@ -24,13 +27,14 @@ import json
 import os
 import re
 import signal
+import socket
 import subprocess
 import sys
 import tempfile
 import threading
 import time
 from collections import Counter
-from contextlib import contextmanager, suppress
+from contextlib import closing, contextmanager, suppress
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 from weakref import WeakValueDictionary
@@ -62,16 +66,24 @@ TREE_SEATS = threading.BoundedSemaphore(4)
 TREE_LOCKS = WeakValueDictionary()
 NAMING = threading.Lock()
 OUTGOING = "outgoing."
+INCOMING = "incoming."
 PATIENCE = 120
-SEATS = {route: threading.BoundedSemaphore(4)
-         for route in ("/catalog", "/log", "/checkout", "/todos", "/artifact")}
+GLANCE = 1
+SEATS = {route: threading.BoundedSemaphore(4) for route in ("/catalog", "/checkout", "/todos", "/artifact")}
+SEATS["/log"] = threading.BoundedSemaphore(2)
+PLACES = {route: threading.BoundedSemaphore(20) for route in (*SEATS, "/updates")}
+CROWDED = "too many visitors ask for this at once, try again later"
+LOG_BYTES = 8 * 1024 * 1024
 SERVED = ("roles", "meta", "tests")
 IDLE = 1800
 MOST = 20 * KEEP
+GRACE = 60
+WRITTEN = {}
 FORK_SECONDS = 120
 FORK_REFS = 500
 FORK_KIB = 1024 * 1024
 MIRROR_KIB = 8 * 1024 * 1024
+REF_KIB = 4
 TRIED = Counter()
 GROWN = Counter()
 
@@ -84,16 +96,38 @@ class Busy(Failed):
     pass
 
 
+class Visitor(threading.local):
+    connection = None
+
+    def left(self):
+        """Returns: whether the visitor this thread works for has closed the connection."""
+        if self.connection is None:
+            return False
+        try:
+            return not self.connection.recv(1, socket.MSG_PEEK | socket.MSG_DONTWAIT)
+        except BlockingIOError:
+            return False
+        except OSError:
+            return True
+
+
+VISITOR = Visitor()
+
+
 @contextmanager
 def turn(seats):
     """Args:
         seats: the lock or semaphore this work needs.
     Raises:
-        Busy: when none is free within PATIENCE.
+        Busy: when none is free within PATIENCE, or the visitor has left.
     """
-    if not seats.acquire(timeout=PATIENCE):
-        raise Busy("too many visitors ask for this at once, try again later")
+    ends = time.monotonic() + PATIENCE
+    while not seats.acquire(timeout=max(0, min(GLANCE, ends - time.monotonic()))):
+        if VISITOR.left() or time.monotonic() >= ends:
+            raise Busy(CROWDED)
     try:
+        if VISITOR.left():
+            raise Busy("the visitor has left")
         yield
     finally:
         seats.release()
@@ -118,7 +152,8 @@ def streamed(args, seconds=None):
         closing it ends git and whatever git started.
     """
     with subprocess.Popen(["git", "--git-dir", MIRROR, *args], start_new_session=True,
-                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as running:
+                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                          env={**os.environ, "TZ": "UTC"}) as running:
         overdue = threading.Timer(seconds or LONGEST, os.killpg, (running.pid, signal.SIGTERM))
         overdue.start()
         try:
@@ -268,8 +303,14 @@ def log(ref, since, until, limit):
     if until:
         args.append(f"--until={until}")
     args += ["--end-of-options", ref]
+    written = bytearray()
+    with closing(streamed(args)) as pieces:
+        for piece in pieces:
+            written += piece
+            if len(written) > LOG_BYTES:
+                raise Failed("the commits of this ref are too large to list, ask for fewer")
     walked = []
-    for line in lines(git(*args)):
+    for line in lines(written.decode(errors="replace")):
         sha, parents, date, message = line.split(UNIT, 3)
         walked.append({
             "sha": sha,
@@ -323,7 +364,7 @@ def write(sha, where):
             return
         if make_room(gone) >= MOST and sha != commit_of(HEAD):
             raise Busy("too many revisions are being read at once, try again later")
-        incoming = tempfile.TemporaryDirectory(prefix="incoming.", dir=TREES, ignore_cleanup_errors=True)
+        incoming = tempfile.TemporaryDirectory(prefix=INCOMING, dir=TREES, ignore_cleanup_errors=True)
     with incoming as held:
         unfinished = os.path.join(held, sha)
         os.mkdir(unfinished)
@@ -331,6 +372,7 @@ def write(sha, where):
             git("--work-tree", unfinished, "read-tree", f"--prefix={folder}/", "-u", f"{sha}:{folder}",
                 GIT_INDEX_FILE=os.path.join(held, "index"))
         os.utime(unfinished)
+        WRITTEN[sha] = time.monotonic()
         os.rename(unfinished, where)
 
 
@@ -353,9 +395,26 @@ def moved(tree, gone, idle):
     return False
 
 
+def displaced(trees, gone):
+    """Args:
+        trees: the trees that stay although they take every place.
+        gone: the folder in TREES that takes those written longest ago.
+
+    Returns: how many were taken; HEAD's, one written within GRACE and one still being written stay.
+    """
+    settled, stay = time.monotonic() - GRACE, (commit_of(HEAD), INCOMING)
+    written = {tree: WRITTEN.get(os.path.basename(tree), float("-inf")) for tree in trees
+               if not os.path.basename(tree).startswith(stay)}
+    oldest = sorted((tree for tree in written if written[tree] <= settled),
+                    key=written.__getitem__)[:len(trees) - MOST + 1]
+    for tree in oldest:
+        os.rename(tree, os.path.join(gone, os.path.basename(tree)))
+    return len(oldest)
+
+
 def make_room(gone):
     """Args:
-        gone: the folder in TREES that takes the trees nobody asks for any more.
+        gone: the folder in TREES that takes the trees that have to leave.
 
     Returns: how many trees stay; what another clean-up took is none of them.
     """
@@ -365,13 +424,17 @@ def make_room(gone):
     idle = time.time() - IDLE
     for left in taken:
         moved(left, gone, idle)
-    return len(trees) - sum(moved(tree, gone, idle) for tree in trees[KEEP - 1:])
+    staying = trees[:KEEP - 1] + [tree for tree in trees[KEEP - 1:] if not moved(tree, gone, idle)]
+    return len(staying) - (displaced(staying, gone) if len(staying) >= MOST else 0)
 
 
 def held():
-    """Returns: the KiB the objects of the mirror take, those of a broken off fetch included."""
+    """Returns: the KiB the objects and refs of the mirror take, those of a broken off fetch included."""
     counted = dict(line.split(": ", 1) for line in lines(git("count-objects", "-v")))
-    return sum(int(counted[key]) for key in ("size", "size-pack", "size-garbage"))
+    refs = lines(git("for-each-ref", "--format=%(refname)"))
+    folders = {name[:cut.start()] for name in refs for cut in re.finditer("/", name)}
+    return (sum(int(counted[key]) for key in ("size", "size-pack", "size-garbage"))
+            + (len(refs) + len(folders)) * REF_KIB)
 
 
 def remove_broken_off_packs():
@@ -422,7 +485,7 @@ def fetch_forks():
             list(streamed(["fetch", "--prune", "--no-tags", "--no-auto-maintenance", name], FORK_SECONDS))
         except Failed as error:
             print(f"mig-git: fetching {name} failed, a later round tries again: {error}", file=sys.stderr)
-        GROWN[name] += held() - before
+        GROWN[name] += max(0, held() - before)
         write_growth()
         if time.monotonic() > ends:
             break
@@ -457,7 +520,7 @@ def refetch(seconds, rounds=None):
         try:
             fetch()
             worked = True
-        except (Failed, subprocess.TimeoutExpired, OSError) as error:
+        except (Failed, subprocess.TimeoutExpired, OSError, RuntimeError) as error:
             print(f"mig-git: refetch failed: {error}", file=sys.stderr)
             worked = False
         if rounds is not None:
@@ -477,15 +540,24 @@ class Handler(BaseHTTPRequestHandler):
         query = {key: value[0] for key, value in parse_qs(asked.query).items()}
         if route not in (*SEATS, "/updates") or (route == "/artifact" and not query.get("id", "").isdigit()):
             return self._answer(404, {"error": f"no route {asked.path}"})
+        if not PLACES[route].acquire(blocking=False):
+            return self._answer(503, {"error": CROWDED})
         try:
-            body = self._read(route, query)
-        except Busy as error:
-            return self._answer(503, {"error": str(error)})
+            VISITOR.connection = self.connection
+            return self._answer(*self._outcome(route, query))
+        finally:
+            PLACES[route].release()
+
+    def _outcome(self, route, query):
+        try:
+            return 200, self._read(route, query)
+        except (Busy, artifacts.Busy) as error:
+            return 503, {"error": str(error)}
         except (Failed, artifacts.Failed) as error:
-            return self._answer(502, {"error": str(error)})
+            return 502, {"error": str(error)}
         except Exception as error:  # noqa: BLE001
-            return self._answer(500, {"error": f"{type(error).__name__}: {error}"})
-        return self._answer(200, body)
+            print(f"mig-git: {route} failed: {type(error).__name__}", file=sys.stderr)
+            return 500, {"error": "the server could not answer this"}
 
     def _read(self, route, query):
         ref = query.get("ref", HEAD)
@@ -494,9 +566,10 @@ class Handler(BaseHTTPRequestHandler):
         if route == "/updates":
             return updates.cached(HOME, lambda: services(HEAD), turn, fresh=query.get("fresh") == "true")
         if route == "/artifact":
-            return artifacts.fetch(mirrored(query.get("repo", ROOT)), query["id"],
-                                   os.environ.get("MIG_GITHUB_TOKEN", ""), UNPACKED,
-                                   lambda: turn(SEATS[route]))
+            repo = mirrored(query.get("repo", ROOT))
+            with turn(artifacts.lock(query["id"])):
+                return artifacts.fetch(repo, query["id"], os.environ.get("MIG_GITHUB_TOKEN", ""), UNPACKED,
+                                       lambda: turn(SEATS[route]))
         with turn(SEATS[route]):
             if route == "/catalog":
                 return catalog()
@@ -519,6 +592,13 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
+    if sys.argv[1:] == ["forks"]:
+        try:
+            print("\n".join(artifacts.forks(ROOT, os.environ.get("MIG_GITHUB_TOKEN", ""))))
+        except updates.BROKEN as error:
+            print(f"mig-git: listing the forks failed: {type(error).__name__}", file=sys.stderr)
+            return 1
+        return 0
     if not os.path.isdir(MIRROR):
         print(f"mig-git: no mirror at {MIRROR}", file=sys.stderr)
         return 1

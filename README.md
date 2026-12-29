@@ -164,7 +164,10 @@ An artifact never changes once uploaded, so the server keeps every one it
 unpacked until 8 GiB are used and then drops the ones read longest ago. A
 second look, a reload or another visitor costs no second download.
 `MIG_ARTIFACT_BUDGET` moves that ceiling, `MIG_ARTIFACT_LIMIT` the 2 GiB a
-single artifact may weigh; both count bytes.
+single artifact may weigh; both count bytes. The room a download and its files
+need is reserved in the same 8 GiB before they are written: older artifacts
+leave for it, and what does not fit beside other downloads gets a 503. The
+artifact fetched last stays, however large it is, until another one is fetched.
 
 - The download needs `MIG_GITHUB_TOKEN`: GitHub hands an artifact only to a
   token, even for a public repository. Without one the card says so.
@@ -404,7 +407,8 @@ its `/forks`, `/branches`, `/tags`, `/commits`, `/pulls`, `/actions/runs`,
 `/check-runs/<id>/annotations` and `/security-advisories`, plus the alert paths
 of the [Alerts](#alerts) view
 when `MIG_GITHUB_ALERTS=true`. Anything else answers 404, so the token cannot
-be borrowed for the rest of the API.
+be borrowed for the rest of the API. Only the page itself may read the answers:
+the proxy drops GitHub's permission for other origins.
 
 **The visitor holds it.** With `MIG_GITHUB_TOKEN` empty the browser calls
 `api.github.com` directly and the filter panel offers a token field. That token
@@ -626,11 +630,13 @@ tree is not served.
 
 `MIG_GIT_ROOT` is the repository the local mirror clones, `MIG_GIT_FORKS` is
 `auto`, `off` or a space separated `owner/name` list, and `MIG_GIT_HOME` is
-where the mirror lives inside the container. An `.env` without these three
-lines stops `make up`; copy them from `default.env`. The mirror fetches the
-root, then forks for `MIG_GIT_REFRESH` seconds, 900 unless the container sets
-it, and pauses for as long again. Each round starts with the fork that waited
-longest, so a long-running container keeps following all of them.
+where the mirror lives inside the container. Each start drops the forks the
+setting no longer names, for `auto` once GitHub has listed them; when it lists
+none, the known ones stay. An `.env` without these three lines stops `make up`;
+copy them from `default.env`. The mirror fetches the root, then forks for
+`MIG_GIT_REFRESH` seconds, 900 unless the container sets it, and pauses for as
+long again. Each round starts with the fork that waited longest, so a
+long-running container keeps following all of them.
 
 The mirror, the checkouts and the artifacts are written by the user `mig`, never
 by root; a volume of an older version is handed over to it at the start.
@@ -642,15 +648,20 @@ and names the user that is missing.
 Forks and visitors share one server, so the mirror keeps limits. A fork gets
 two minutes per fetch and lists its 500 newest refs. One that added more than
 1 GiB since the container started is not fetched again, and no fork is while the
-mirror holds more than 8 GiB. Each `/git/` route works for four visitors at a
-time, `/updates` for one; whoever finds no free place within two minutes gets a
-503. An artifact or a list of updates that already lies on the disk is given at
-once. `/checkout` needs one place to find the commit and, only when its files
-are not on the disk yet, one of four others to write them, with up to two
-minutes of waiting for each. Of a revision only `roles/`,
-`meta/` and `tests/` are written. One somebody asked for within the last half
-hour stays on disk, up to twenty times `MIG_GIT_KEEP` of them; past that only
-the newest one of the root's default branch is still written.
+mirror holds more than 8 GiB; a branch counts 4 KiB, and so does each folder its
+name needs. Each `/git/` route works for four visitors at a time, `/log` for two
+and `/updates` for one. Up to 20 requests per route are inside at once, the
+waiting ones included; the next one gets a 503 right away, whoever finds no free
+place within two minutes gets one too, and who has left waits no longer. `/log`
+answers with up to 8 MiB of commits and refuses a longer list. An artifact or a
+list of updates that already lies on the disk is given at once. `/checkout`
+needs one place to find the commit and, only when its files are not on the disk
+yet, one of four others to write them, with up to two minutes of waiting for
+each. Of a revision only `roles/`, `meta/` and `tests/` are written. One
+somebody asked for within the last half hour stays on disk, up to twenty times
+`MIG_GIT_KEEP` of them; past that the one written longest ago leaves for a new
+one. The newest one of the root's default branch and those written within the
+last minute never do; while there are only such, a new one gets a 503.
 
 `MIG_MTU` is the link MTU of the compose network. A compose network takes
 1500 whatever the host runs at, so on a host behind a tunnel or a VPN the

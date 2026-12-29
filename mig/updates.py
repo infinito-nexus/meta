@@ -22,7 +22,7 @@ ASKING = threading.Lock()
 BROKEN = (http.client.HTTPException, OSError, ValueError, LookupError, AttributeError, TypeError,
           RecursionError)
 BLOCK = re.compile(r"^(\w[\w-]*):\s*$")
-FIELD = re.compile(r"^  (image|version):\s*[\"']?([^\"'#\n]+?)[\"']?\s*(?:#.*)?$")
+FIELD = re.compile(r"^  (image|version):\s*[\"']?([^\"'#\s]+)[\"']?\s*(?:#.*)?$")
 # A pin is comparable when it is a number with an optional v and an optional
 # suffix: 34-fpm-alpine against 35-fpm-alpine, never against 35-apache.
 SHAPE = re.compile(r"^(v?)(\d+(?:\.\d+)*)(\D.*)?$")
@@ -48,7 +48,7 @@ def pins(text):
             continue
         field = FIELD.match(line)
         if field and service:
-            held[field.group(1)] = field.group(2).strip()
+            held[field.group(1)] = field.group(2)
     if held.get("image") and held.get("version"):
         found.append({"service": service, **held})
     return [one for one in found if "{{" not in one["image"] and "{{" not in one["version"]]

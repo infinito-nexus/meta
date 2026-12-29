@@ -79,6 +79,83 @@ def test_the_git_service_starts_as_its_own_user_once_a_fresh_clone_is_in_place(t
     assert not grown.exists(), "a restart gives a fork that grew too much another chance"
 
 
+@pytest.fixture
+def registered(tmp_path):
+    """Returns: registered(forks, listing, **settings), which runs serve.sh on a
+        mirror that knows origin, f1 and f2 and gives (before, after, calls): the
+        remotes the git service starts with, those at the end, and the arguments
+        of every program that may ask GitHub. listing is the shell body that
+        stands in for GitHub, which answers once the service has started, or
+        after five seconds without it.
+    """
+    mirror = tmp_path / "mirror.git"
+    subprocess.run(["git", "init", "--bare", str(mirror)], check=True, capture_output=True)
+    for name in ("origin", "f1", "f2"):
+        subprocess.run(["git", "remote", "add", name, f"https://github.com/old/{name}.git"], cwd=mirror, check=True)
+
+    def told(listed):
+        return {name: url.removeprefix("https://github.com/").removesuffix(".git")
+                for name, url in (line.split()[:2] for line in listed.splitlines())}
+
+    def run(forks, listing, **settings):
+        bin_dir, calls, found = tmp_path / "bin", tmp_path / "calls", tmp_path / "found"
+        bin_dir.mkdir()
+        started = f"timeout 5 sh -c 'until [ -e \"{found}\" ]; do sleep 0.1; done'"
+        fake(bin_dir, "wget", f'echo "$*" >> "{calls}"; {started}; {listing}')
+        fake(bin_dir, "python3", f'echo "$*" >> "{calls}"; case "$2" in forks) {started}; {listing} ;; fetch) ;; '
+                                 f'*) cd "{mirror}"; git remote -v > "{found}.new"; mv "{found}.new" "{found}" ;; esac')
+        subprocess.run(["sh", str(SERVE)], check=True,
+                       env={**os.environ, "PATH": f"{bin_dir}:{os.environ['PATH']}", "MIG_GIT_ROOT": "owner/name",
+                            "MIG_GIT_HOME": str(tmp_path), "MIG_GIT_FORKS": forks, **settings})
+        deadline = time.monotonic() + 10
+        while not found.exists() and time.monotonic() < deadline:
+            time.sleep(0.1)
+        after = subprocess.run(["git", "remote", "-v"], cwd=mirror, check=True, capture_output=True, text=True).stdout
+        return told(found.read_text(encoding="utf-8")), told(after), calls.read_text(encoding="utf-8")
+
+    return run
+
+
+KNOWN = {"origin": "old/origin", "f1": "old/f1", "f2": "old/f2"}
+
+
+@pytest.mark.parametrize(("forks", "expected"), [
+    ("off", {}), ("a/one", {"f1": "a/one"}), ("a/one b/two c/three", {"f1": "a/one", "f2": "b/two", "f3": "c/three"})])
+def test_the_service_starts_with_the_forks_the_setting_names(registered, forks, expected):
+    assert registered(forks, ":")[0] == {"origin": "old/origin", **expected}
+
+
+@pytest.mark.parametrize(("listing", "expected"), [
+    ("echo a/one", {"origin": "old/origin", "f1": "a/one"}),
+    ("echo a/one; echo b/two; echo c/three",
+     {"origin": "old/origin", "f1": "a/one", "f2": "b/two", "f3": "c/three"}),
+    ("exit 1", KNOWN), (":", KNOWN),
+])
+def test_the_service_waits_for_no_listing_and_follows_it_once_it_is_there(registered, listing, expected):
+    before, after, calls = registered("auto", listing)
+    assert before == KNOWN
+    assert after == expected
+    assert calls.splitlines()[-1].endswith(" fetch"), "the first fetch comes after the listing"
+
+
+@pytest.mark.parametrize("forks", ["off", "a/one", "auto"])
+def test_a_list_of_forks_that_cannot_be_updated_stops_no_service(registered, tmp_path, capfd, forks):
+    (tmp_path / "mirror.git" / "config.lock").touch()
+    before, after, calls = registered(forks, "echo a/one")
+    assert before == after == KNOWN
+    assert " fetch\n" in calls
+    told = capfd.readouterr()
+    assert "updating the list of forks failed" in told.err
+    assert "config" not in told.err
+    assert "registered" not in told.out
+
+
+def test_no_program_is_given_the_token_as_an_argument(registered):
+    calls = registered("auto", "echo a/one", MIG_GITHUB_TOKEN="dummy-value")[2]
+    assert "forks" in calls
+    assert "dummy-value" not in calls
+
+
 @pytest.mark.parametrize(("group", "outsider"), [
     ("staff", "mig"), ("web", "mig"), ("reports", "nginx"), ("ngin", "mig"), ("nginx web", "mig")])
 def test_a_serving_group_without_the_service_or_nginx_stops_the_start(tmp_path, capfd, group, outsider):
@@ -235,6 +312,7 @@ def test_the_token_only_goes_to_a_server_that_proves_to_be_github(tmp_path, serv
         def do_GET(self):
             seen.append(self.headers["Authorization"])
             self.send_response(200)
+            self.send_header("Access-Control-Allow-Origin", "*")
             self.end_headers()
 
     def certificate(name, host):
@@ -271,7 +349,10 @@ def test_the_token_only_goes_to_a_server_that_proves_to_be_github(tmp_path, serv
                          .replace("/gh-config.json", f"/{name}.json"))
     ask = serve("\n".join(locations))
     for path in ("pulls", "security-advisories"):
-        assert ask(f"/trusted/repos/owner/name/{path}")[0] == 200
+        status, headers, _ = ask(f"/trusted/repos/owner/name/{path}")
+        assert status == 200
+        assert headers["Access-Control-Allow-Origin"] is None, "only the page itself reads what the token fetched"
+        assert headers["Cross-Origin-Resource-Policy"] == "same-origin"
         assert ask(f"/stranger/repos/owner/name/{path}")[0] == 502
         assert ask(f"/misnamed/repos/owner/name/{path}")[0] == 502
     assert seen == ["Bearer probe"] * 2

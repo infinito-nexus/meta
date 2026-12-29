@@ -3,6 +3,7 @@ import importlib
 import json
 import os
 import shutil
+import socket
 import subprocess
 import sys
 import threading
@@ -12,7 +13,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import datetime, timedelta
 from http.server import ThreadingHTTPServer
 from pathlib import Path
 
@@ -62,6 +63,8 @@ def test_the_mirror_keeps_fetching_after_a_failed_fetch(server, monkeypatch):
         calls.append(len(calls))
         if len(calls) == 1:
             raise server.Failed("network down")
+        if len(calls) == 2:
+            raise RuntimeError("can't start new thread")
 
     monkeypatch.setattr(server, "fetch", fetch)
     monkeypatch.setattr(server.time, "sleep", lambda seconds: None)
@@ -113,6 +116,7 @@ def ask(server, monkeypatch, tmp_path):
         except urllib.error.HTTPError as error:
             return error.code, json.load(error)
 
+    answer.port = listening.server_port
     yield answer
     listening.shutdown()
     listening.server_close()
@@ -240,6 +244,33 @@ def test_no_visitor_takes_the_tree_another_one_reads(ask, server, mirror, monkey
     assert [tree.name for tree in trees.iterdir()] == [fourth]
 
 
+def test_a_new_revision_takes_the_place_of_the_one_written_longest_ago(
+        ask, server, mirror, monkeypatch, tmp_path):
+    monkeypatch.setattr(server, "KEEP", 1)
+    monkeypatch.setattr(server, "MOST", 3)
+    monkeypatch.setattr(server, "GRACE", 0)
+    for name in ("third", "fourth"):
+        mirror("update-ref", f"refs/heads/{name}", mirror("commit-tree", "-m", name, "main^{tree}"))
+    trees = tmp_path / "worktrees"
+    read = {ref: ask("/checkout", ref=ref)[1]["sha"] for ref in ("main", "side", "third")}
+    assert ask("/checkout", ref="side")[0] == 200
+    status, fourth = ask("/checkout", ref="fourth")
+    assert status == 200
+    assert {tree.name for tree in trees.iterdir()} == {read["main"], read["third"], fourth["sha"]}, \
+        "asking again saves no place, and what every visitor sees first is never taken"
+    assert (trees / fourth["sha"] / "roles").is_dir()
+
+    monkeypatch.setattr(server, "GRACE", 60)
+    assert ask("/checkout", ref="side")[0] == 503, "who was just sent to a tree may still read it"
+    assert (trees / read["third"]).is_dir()
+
+    server.WRITTEN.clear()
+    unfinished = trees / "incoming.one"
+    unfinished.mkdir()
+    assert ask("/checkout", ref="side")[0] == 200, "a tree of an earlier start keeps its place from nobody"
+    assert unfinished.is_dir(), "a tree still being written stays"
+
+
 def test_a_route_that_stays_busy_says_so_and_keeps_no_other_one_waiting(ask, server, monkeypatch):
     monkeypatch.setattr(server, "PATIENCE", 0.1)
     monkeypatch.setitem(server.SEATS, "/log", threading.BoundedSemaphore(1))
@@ -249,6 +280,116 @@ def test_a_route_that_stays_busy_says_so_and_keeps_no_other_one_waiting(ask, ser
     assert ask("/log")[0] == 200
     assert ask("/log", ref="gone")[0] == 502
     assert ask("/log")[0] == 200, "a refused question gives its seat back"
+
+
+def test_a_full_route_answers_at_once_and_keeps_no_other_one_waiting(ask, server, monkeypatch):
+    seat, places = Watched(threading.Lock()), threading.BoundedSemaphore(1)
+    monkeypatch.setitem(server.SEATS, "/log", seat)
+    monkeypatch.setitem(server.PLACES, "/log", places)
+    with ThreadPoolExecutor(1) as visitor:
+        with seat.lock:
+            waiting = visitor.submit(ask, "/log")
+            assert seat.asked.wait(10)
+            assert ask("/log") == (503, {"error": "too many visitors ask for this at once, try again later"})
+            assert ask("/catalog")[0] == 200
+            assert not waiting.done()
+        assert waiting.result(30)[0] == 200
+    assert places.acquire(timeout=10), "an answered visitor gives the place back"
+    places.release()
+    assert ask("/log", ref="gone")[0] == 502
+    assert places.acquire(timeout=10), "a refused one does too"
+
+
+@pytest.fixture
+def visitor(ask, server, monkeypatch):
+    """Returns: (connection, places, read): a visitor of /log, whose one place is
+        free again once the request is over, and the refs that were read.
+    """
+    places, read = threading.BoundedSemaphore(1), []
+    monkeypatch.setitem(server.PLACES, "/log", places)
+    monkeypatch.setattr(server, "log", lambda ref, *_: read.append(ref) or [])
+    with socket.create_connection(("127.0.0.1", ask.port)) as connection:
+        yield connection, places, read
+
+
+REQUEST = b"GET /log HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n"
+
+
+def test_who_has_left_waits_no_longer(server, monkeypatch, visitor):
+    connection, places, read = visitor
+    seat = Watched(threading.Lock())
+    monkeypatch.setitem(server.SEATS, "/log", seat)
+    with seat.lock:
+        connection.sendall(REQUEST)
+        assert seat.asked.wait(10)
+        assert not places.acquire(timeout=1.5 * server.GLANCE), "who is still there keeps waiting"
+        connection.close()
+        assert places.acquire(timeout=20)
+    assert read == []
+
+
+@pytest.mark.parametrize("stays", [True, False])
+def test_nothing_is_read_for_who_left_before_the_turn_came(server, monkeypatch, visitor, stays):
+    connection, places, read = visitor
+    begun = threading.Event()
+
+    class Seat:
+        def acquire(self, timeout):
+            if not stays:
+                connection.close()
+            begun.set()
+            return True
+
+        def release(self):
+            pass
+
+    monkeypatch.setitem(server.SEATS, "/log", Seat())
+    connection.sendall(REQUEST)
+    assert begun.wait(10)
+    assert places.acquire(timeout=20)
+    assert len(read) == stays
+
+
+def test_an_artifact_somebody_else_fetches_is_waited_for_only_so_long(ask, server, monkeypatch):
+    monkeypatch.setattr(server, "PATIENCE", 0.1)
+    with server.artifacts.lock("7"):
+        assert ask("/artifact", id="7")[0] == 503
+
+
+def test_an_artifact_without_room_beside_the_others_is_asked_for_again_later(ask, server, monkeypatch, tmp_path):
+    monkeypatch.setattr(server, "UNPACKED", str(tmp_path / "artifacts"))
+    monkeypatch.setenv("MIG_GITHUB_TOKEN", "probe")
+    monkeypatch.setattr(server.artifacts, "_meta", lambda *_: {"name": "playwright-probe", "size_in_bytes": 1})
+    monkeypatch.setattr(server.artifacts, "RESERVED", {"1": server.artifacts.BUDGET})
+    assert ask("/artifact", id="7") == (
+        503, {"error": "too many artifacts are being unpacked at once, try again later"})
+
+
+def test_an_unexpected_error_tells_the_visitor_nothing_of_the_settings(ask, server, monkeypatch, tmp_path, capsys):
+    monkeypatch.setattr(server, "UNPACKED", str(tmp_path / "artifacts"))
+    monkeypatch.setenv("MIG_GITHUB_TOKEN", "dummy-value\n")
+    assert ask("/artifact", id="7") == (500, {"error": "the server could not answer this"})
+    told = capsys.readouterr().err
+    assert "/artifact failed: ValueError" in told
+    assert "dummy-value" not in told
+
+
+def test_the_forks_are_printed_one_per_line(server, monkeypatch, capsys):
+    monkeypatch.setattr(server.sys, "argv", ["git.py", "forks"])
+    monkeypatch.setenv("MIG_GITHUB_TOKEN", "dummy-value")
+    monkeypatch.setattr(server.artifacts, "forks", lambda root, token: [f"{root}-of-{token}", "b/two"])
+    assert server.main() == 0
+    assert capsys.readouterr().out == "infinito-nexus/core-of-dummy-value\nb/two\n"
+
+
+def test_forks_that_cannot_be_listed_are_an_error_and_no_empty_list(server, monkeypatch, capsys):
+    monkeypatch.setattr(server.sys, "argv", ["git.py", "forks"])
+    monkeypatch.setenv("MIG_GITHUB_TOKEN", "dummy-value\n")
+    assert server.main() == 1
+    told = capsys.readouterr()
+    assert told.out == ""
+    assert "ValueError" in told.err
+    assert "dummy-value" not in told.err
 
 
 def test_a_checkout_waits_only_so_long_for_the_one_being_written(ask, server, monkeypatch):
@@ -551,11 +692,50 @@ def test_a_fork_that_grew_too_much_is_left_out(server, monkeypatch, forks):
 
 
 def test_what_a_fork_adds_is_counted(server, monkeypatch, forks):
-    sizes = iter((10, 10, 10, 25))
+    sizes = iter((10, 10, 10, 25, 25, 25, 25, 5))
     monkeypatch.setattr(server, "FORK_SECONDS", 1)
     monkeypatch.setattr(server, "held", lambda: next(sizes))
     server.fetch()
     assert server.GROWN == {"f1": 0, "f2": 15}
+    server.fetch()
+    assert server.GROWN == {"f1": 0, "f2": 15}, "what a fork takes back buys it no new room"
+
+
+def test_the_branches_of_a_fork_count_towards_its_room(server, monkeypatch, forks, tmp_path):
+    config = ["git", "--git-dir", server.MIRROR, "config"]
+    subprocess.run([*config, "--unset", "remote.f1.uploadpack"], check=True)
+    monkeypatch.setattr(server, "remotes", lambda: {"origin": "", "f1": ""})
+    monkeypatch.setattr(server, "FORK_KIB", 100)
+
+    def branches(*names):
+        subprocess.run(["git", "update-ref", "--stdin"], cwd=tmp_path / "source", check=True,
+                       input="".join(f"create refs/heads/{name} side\n" for name in names).encode())
+
+    def fetched():
+        server.fetch()
+        return {ref["name"] for ref in server.refs_of("f1")}
+
+    branches("few")
+    assert "few" in fetched()
+    branches(*(f"b{number}/a" for number in range(50)))
+    assert "b49/a" in fetched()
+    branches("later")
+    assert "later" not in fetched()
+    monkeypatch.setattr(server, "FORK_KIB", 10_000)
+    assert "later" in fetched()
+
+
+@pytest.mark.usefixtures("ask")
+def test_branches_count_the_same_once_git_has_packed_them(server):
+    before = server.held()
+    subprocess.run(["git", "update-ref", "--stdin"], cwd=server.MIRROR, check=True,
+                   input="".join(f"create refs/remotes/f1/b{number}/a HEAD\n" for number in range(50)).encode())
+    loose = server.held()
+    assert loose >= before + 100 * server.REF_KIB, "each branch and the folder it needs"
+    subprocess.run(["git", "pack-refs", "--all", "--no-prune"], cwd=server.MIRROR, check=True)
+    assert server.held() == loose, "a branch that lies there twice counts once"
+    subprocess.run(["git", "pack-refs", "--all"], cwd=server.MIRROR, check=True)
+    assert server.held() == loose
 
 
 def test_a_fetch_moves_the_branches_of_the_root(ask, server, monkeypatch, tmp_path):
@@ -660,6 +840,21 @@ def test_a_branch_whose_name_lost_bytes_is_read_by_the_tip_of_the_catalog(ask, m
     listed = [ref for repo in ask("/catalog")[1]["repos"] if repo["remote"] == "f1" for ref in repo["refs"]]
     assert [ref["name"] for ref in listed] == ["raw\ufffdbyte"] * 2
     assert {ref["tip"]: [one["message"] for one in ask("/log", ref=ref["tip"])[1]] for ref in listed} == written
+
+
+def test_commits_too_large_to_list_are_refused_and_the_others_are_read(ask, server, mirror, monkeypatch):
+    monkeypatch.setattr(server, "LOG_BYTES", 5000)
+    sha = mirror("commit-tree", "main^{tree}", input=b"x" * 6000)
+    mirror("update-ref", "refs/remotes/f1/long", sha)
+    assert ask("/log", ref="f1/long") == (
+        502, {"error": "the commits of this ref are too large to list, ask for fewer"})
+    assert [one["message"] for one in ask("/log", ref="side")[1]] == ["TODO 2.0", "TODO 1.0"]
+
+
+def test_every_commit_is_dated_in_utc_wherever_the_server_runs(ask, monkeypatch):
+    monkeypatch.setenv("TZ", "Asia/Tokyo")
+    dates = [datetime.fromisoformat(one["date"]) for one in ask("/log", ref="side")[1]]
+    assert [date.utcoffset() for date in dates] == [timedelta(0)] * 2
 
 
 def test_no_limit_lifts_the_cap(ask):

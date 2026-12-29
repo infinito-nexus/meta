@@ -21,31 +21,44 @@ if [ ! -d "$MIRROR" ]; then
   mv "$staging" "$MIRROR" 2>/dev/null || rm -rf "$staging"
 fi
 
-python3 /usr/local/lib/mig/git.py &
+# Args: $1 the forks the mirror follows from now on, as an owner/name list
+register() {
+  index=0
+  failed=""
+  for fork in $1; do
+    index=$((index + 1))
+    name="f$index"
+    url="https://github.com/$fork.git"
+    if ! {
+      { git --git-dir "$MIRROR" remote add "$name" "$url" || git --git-dir "$MIRROR" remote set-url "$name" "$url"; } &&
+        git --git-dir "$MIRROR" config "remote.$name.promisor" true &&
+        git --git-dir "$MIRROR" config "remote.$name.partialclonefilter" blob:none
+    } 2>/dev/null; then
+      failed=yes
+    fi
+  done
+  git --git-dir "$MIRROR" remote \
+    | awk -v kept="$index" '/^f[0-9]+$/ && substr($0, 2) + 0 > kept' \
+    | xargs -r -n 1 git --git-dir "$MIRROR" remote remove 2>/dev/null || failed=yes
+  if [ -n "$failed" ]; then
+    echo "mig-git: updating the list of forks failed, /git/ serves those it has" >&2
+  else
+    echo "mig-git: $index forks registered"
+  fi
+}
 
-listed=""
 case "$FORKS" in
-  off) ;;
-  auto)
-    auth=""
-    [ -n "${MIG_GITHUB_TOKEN:-}" ] && auth="--header=Authorization: Bearer $MIG_GITHUB_TOKEN"
-    listed=$(wget -T 30 -qO- ${auth:+"$auth"} \
-      "https://api.github.com/repos/$ROOT/forks?per_page=100&sort=oldest" 2>/dev/null \
-      | sed -n 's/.*"full_name": *"\([^"]*\)".*/\1/p' | grep -v "^$ROOT$" || true)
-    ;;
-  *) listed="$FORKS" ;;
+  off) register "" ;;
+  auto) ;;
+  *) register "$FORKS" ;;
 esac
 
-index=0
-for fork in $listed; do
-  index=$((index + 1))
-  name="f$index"
-  git --git-dir "$MIRROR" remote add "$name" "https://github.com/$fork.git" 2>/dev/null || \
-    git --git-dir "$MIRROR" remote set-url "$name" "https://github.com/$fork.git"
-  git --git-dir "$MIRROR" config "remote.$name.promisor" true
-  git --git-dir "$MIRROR" config "remote.$name.partialclonefilter" blob:none
-done
-echo "mig-git: $(echo "$listed" | grep -c . || true) forks registered"
+python3 /usr/local/lib/mig/git.py &
+
+if [ "$FORKS" = auto ]; then
+  listed=$(python3 /usr/local/lib/mig/git.py forks) || true
+  [ -z "$listed" ] || register "$listed"
+fi
 
 if python3 /usr/local/lib/mig/git.py fetch; then
   echo "mig-git: mirror up to date"

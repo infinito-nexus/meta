@@ -2,6 +2,7 @@ import http.client
 import json
 import sys
 import threading
+import time
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -54,6 +55,20 @@ def test_a_role_file_gives_up_every_pin_it_states():
     assert set(found) == {"nextcloud", "proxy", "agent", "floating"}, "a templated pin names no version to compare"
     assert (found["nextcloud"]["image"], found["nextcloud"]["version"]) == ("nextcloud", "34-fpm-alpine")
     assert found["agent"]["image"] == "ghcr.io/nextcloud/context_agent"
+
+
+@pytest.mark.parametrize(("line", "version"), [
+    ("  version: 1.0", "1.0"), ("  version:   '1.0'  ", "1.0"), ('  version: "1.0" # newest', "1.0"),
+    ("  version: 1.0#a", "1.0"), ("  version: ", None), ('  version: 1"0', None)])
+def test_a_field_is_read_with_its_quotes_and_comment_taken_off(line, version):
+    found = [one["version"] for one in updates.pins(f"probe:\n  image: probe\n{line}\n")]
+    assert found == ([version] if version else [])
+
+
+def test_a_line_that_is_no_pin_is_passed_over_at_once():
+    begun = time.process_time()
+    assert updates.pins(f"probe:\n  image:{' ' * 1000}x\"y\n  version: 1.0\n") == []
+    assert time.process_time() - begun < 1
 
 
 def test_a_newer_tag_counts_only_when_it_has_the_pin_s_own_shape():
