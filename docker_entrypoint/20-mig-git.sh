@@ -7,11 +7,22 @@
 #                         for the Playwright artifacts, which GitHub only hands
 #                         to a token
 # Param: MIG_GIT_PORT     where mig/git.py listens and nginx proxies /git/ to
+# Param: MIG_ARTIFACT_GROUP  the group that may read the unpacked artifacts, one
+#                         that mig and nginx both belong to
 set -eu
 
 : "${MIG_GIT_ROOT:?set in .env}"
 HOME_DIR="${MIG_GIT_HOME:?set in .env}"
 : "${MIG_GIT_FORKS:?set in .env}"
+: "${MIG_ARTIFACT_GROUP:?set in .env}"
+
+for reader in mig nginx; do
+  groups="$(id -Gn "$reader")"
+  if ! printf '%s\n' $groups | grep -Fqx -- "$MIG_ARTIFACT_GROUP"; then
+    echo "mig-git: MIG_ARTIFACT_GROUP is $MIG_ARTIFACT_GROUP, but the user $reader is not in it, only in: $groups" >&2
+    exit 1
+  fi
+done
 
 cat > /etc/nginx/mig-git.conf <<CONFIG
   location /git/ {
@@ -43,7 +54,7 @@ cat > /etc/nginx/mig-git.conf <<CONFIG
   }
 CONFIG
 
-rm -rf "$HOME_DIR/worktrees"
+rm -rf "$HOME_DIR/worktrees" "$HOME_DIR/grown.json" "$HOME_DIR"/artifacts/.gone-* "$HOME_DIR"/artifacts/.staging-*
 mkdir -p "$HOME_DIR/worktrees" "$HOME_DIR/artifacts"
 
 # Backgrounded, clone included: nginx only starts once this script returns, so

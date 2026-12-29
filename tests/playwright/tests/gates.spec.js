@@ -1,8 +1,23 @@
 const { test, expect } = require('@playwright/test');
 const { NAME, TODAY, probe, serveProbe } = require('../support/probeRole');
+const { withinTest } = require('../support/waits');
 
 const GATES = {
   'no gate': ['runs', 'runs'],
+  'addon pinned on and off': ['runs', 'skipped'],
+  'addon gated through a function of the suite': ['never', 'never'],
+  'addon gated through a function of another file': ['never', 'never'],
+  'gate function that is only named': ['runs', 'runs'],
+  'addon that follows a service of its role': ['runs', 'skipped'],
+  'addon that follows another addon': ['runs', 'skipped'],
+  'addon that follows itself': ['always', 'always'],
+  'addon that follows another role': ['always', 'always'],
+  'addon that needs its partner role': ['always', 'always'],
+  'addon whose file cannot be read': ['always', 'always'],
+  'optional addon nobody turns on': ['never', 'never'],
+  'addon the role does not have': ['never', 'never'],
+  'addon gated through a function beside the test': ['never', 'never'],
+  'registered by a function': ['runs', 'runs'],
   'pinned on and off': ['runs', 'skipped'],
   'pinned off in both': ['never', 'never'],
   'read from a role variable': ['always', 'always'],
@@ -11,9 +26,10 @@ const GATES = {
 
 test('each way a gate can turn out gets its own mark', async ({ page }) => {
   await serveProbe(page, probe(TODAY));
+  await page.route('**/meta/addons/unreadable.yml', route => route.fulfill({ status: 500 }));
   await page.goto('/?view=playwright&variants=true');
   const lines = page.locator('table.tests-matrix tbody tr', { has: page.locator(`[data-role-name="${NAME}"]`) });
-  await expect(lines).toHaveCount(2, { timeout: 60000 });
+  await expect(lines).toHaveCount(2, { timeout: withinTest() });
 
   const marks = await lines.evaluateAll(rows => rows.map(row => [...row.querySelectorAll('td[data-cell]')]
     .map(cell => [window.__mig.testsView.detail.get(cell.dataset.cell).test, cell.className.replace('pw-', '')])));
@@ -26,13 +42,13 @@ test('the gate filter partitions the cells across its five marks', async ({ page
   await serveProbe(page, probe(TODAY));
   await page.goto('/?view=playwright');
   const rows = page.locator('table.tests-matrix td[data-cell]');
-  await expect.poll(() => rows.count(), { timeout: 180000 }).toBeGreaterThan(300);
+  await expect.poll(() => rows.count(), { timeout: withinTest() }).toBeGreaterThan(300);
 
   // The two per-variant marks need more than one variant to exist at all, so
   // the five-way split is only observable with the variants switch on.
   await page.locator('#btn-filter').click();
   await page.locator('#btn-variants').click();
-  await expect.poll(() => rows.count(), { timeout: 60000 }).toBeGreaterThan(1000);
+  await expect.poll(() => rows.count(), { timeout: withinTest() }).toBeGreaterThan(1000);
   const total = await rows.count();
 
   const count = async gate => {
@@ -73,7 +89,7 @@ test('never and always maybe are role facts, not variant facts', async ({ page }
   await serveProbe(page, probe(TODAY));
   await page.goto('/?view=playwright&variants=true');
   await expect.poll(
-    () => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: 180000 }
+    () => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: withinTest() }
   ).toBeGreaterThan(500);
 
   const verdict = await page.evaluate(() => {
@@ -132,7 +148,7 @@ test('the variants switch splits each role line into its variants', async ({ pag
   await page.goto('/?view=playwright');
   const lines = page.locator('table.tests-matrix tbody tr');
   const cells = page.locator('table.tests-matrix td[data-cell]');
-  await expect.poll(() => lines.count(), { timeout: 180000 }).toBeGreaterThan(50);
+  await expect.poll(() => lines.count(), { timeout: withinTest() }).toBeGreaterThan(50);
 
   const blindLines = await lines.count();
   const blindCells = await cells.count();
@@ -144,7 +160,7 @@ test('the variants switch splits each role line into its variants', async ({ pag
 
   await page.locator('#btn-filter').click();
   await page.locator('#btn-variants').click();
-  await expect.poll(() => lines.count(), { timeout: 60000 }).toBeGreaterThan(blindLines);
+  await expect.poll(() => lines.count(), { timeout: withinTest() }).toBeGreaterThan(blindLines);
 
   const awareLines = await lines.count();
   expect(await cells.count(), 'every variant brings its own runs')

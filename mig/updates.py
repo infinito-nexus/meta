@@ -173,12 +173,15 @@ def _held(path, age):
 #   wait: lock -> the context a visitor waits in while another one asks.
 #   fresh: True asks the registries again once the answer is older than PAUSE,
 #     so no visitor spends the registries' quota of all the others.
+# Returns: {at, items, running}, where running says that another visitor's check
+#   is still going and a newer answer follows.
 def cached(home, read, wait, fetch=_open, fresh=False):
     path = os.path.join(home, "updates.json")
     age = PAUSE if fresh else TTL
-    answer = _held(path, float("inf") if ASKING.locked() else age)
+    running = ASKING.locked()
+    answer = _held(path, float("inf") if running else age)
     if answer is not None:
-        return answer
+        return {**answer, "running": running}
     with wait(ASKING):
         answer = _held(path, age)
         if answer is None:
@@ -186,4 +189,4 @@ def cached(home, read, wait, fetch=_open, fresh=False):
             os.makedirs(home, exist_ok=True)
             with open(path, "w", encoding="utf-8") as out:
                 json.dump(answer, out)
-    return answer
+    return {**answer, "running": False}

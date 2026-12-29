@@ -43,7 +43,7 @@ async function serveProbe(page, files) {
     await route.fulfill({ json: [...await answer.json(), { name: NAME, type: 'directory' }] });
   });
   await page.route(url => url.pathname.startsWith(`/roles/${NAME}/`), route => {
-    const file = new URL(route.request().url()).pathname.slice(`/roles/${NAME}/`.length);
+    const file = decodeURIComponent(new URL(route.request().url()).pathname).slice(`/roles/${NAME}/`.length);
     if (file === '' || file.endsWith('/')) {
       const entries = listing(files, file);
       return entries.length ? route.fulfill({ json: entries }) : route.fulfill({ status: 404 });

@@ -1,9 +1,10 @@
 const { expect } = require('@playwright/test');
 const { pickView } = require('./tables');
+const { withinTest } = require('./waits');
 
 async function bootGraph(page, query) {
   await page.goto(`/${query}`);
-  await page.waitForFunction(() => Boolean(window.__mig?.graph), null, { timeout: 60000 });
+  await page.waitForFunction(() => Boolean(window.__mig?.graph), null, { timeout: withinTest() });
   await page.evaluate(() => {
     window.__mig.uiManager.autoResolver.stop();
     window.ticks = 0;

@@ -1,4 +1,6 @@
 const { expect } = require('@playwright/test');
+const { EXPECTED_WITHIN } = require('./limits');
+const { withinTest } = require('./waits');
 
 // Bootstrap hides a .btn-check radio and puts its label on top, so the label
 // is the only clickable half of the control. The Roles and Tests menus keep
@@ -19,7 +21,7 @@ async function open2d(page, view = 'bond') {
   // The switch renders the table, and a row grabbed mid-render is replaced by
   // the one that follows, which loses whatever the caller hovered.
   await expect
-    .poll(() => page.locator('#tables table tbody tr').count(), { timeout: 60000 })
+    .poll(() => page.locator('#tables table tbody tr').count(), { timeout: withinTest() })
     .toBeGreaterThan(0);
 }
 
@@ -27,14 +29,14 @@ async function openFilters(page) {
   if (await page.locator('#sidebar').isHidden()) {
     await page.locator('#btn-filter').click();
   }
-  await expect(page.locator('#sidebar')).toBeVisible();
+  await page.locator('#sidebar').waitFor({ timeout: EXPECTED_WITHIN });
 }
 
 async function openDesign(page) {
   if (await page.locator('#design-panel').isHidden()) {
     await page.locator('#btn-design').click();
   }
-  await expect(page.locator('#design-panel')).toBeVisible();
+  await page.locator('#design-panel').waitFor({ timeout: EXPECTED_WITHIN });
 }
 
 // A role whose ressources span several services and reach into a shared

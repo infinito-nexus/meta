@@ -70,7 +70,7 @@ window.gitRange = gitRange;
 // Before the scan: a right handle in the past means the tables read the roles
 // tree of that commit, not the mounted working copy.
 loader.track('*', gitRange.load()
-  .then(catalog => (catalog ? GitRange.rewind(gitRange.head(), gitRange.treeRef()) : null))
+  .then(catalog => (catalog ? GitRange.rewind(gitRange.head(), gitRange.asked(gitRange.treeRef())) : null))
   .then(GitRange.inspect)
   .then(({ rewound, missing }) => {
     if (rewound && !missing.length) {

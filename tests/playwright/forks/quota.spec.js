@@ -1,5 +1,6 @@
 const { test, expect } = require('@playwright/test');
 const { ROOT, FORKS, COMMITS, labels, openForks } = require('../support/forks');
+const { withinTest } = require('../support/waits');
 
 test('a deep link into the fork view still waits for the proxy', async ({ page }) => {
   const paths = [];
@@ -30,7 +31,7 @@ test('a deep link into the fork view still waits for the proxy', async ({ page }
 
   await page.goto('/?view=forks');
   await expect
-    .poll(() => page.locator('svg.fork-plot .fork-life').count(), { timeout: 60000 })
+    .poll(() => page.locator('svg.fork-plot .fork-life').count(), { timeout: withinTest() })
     .toBe(3);
 
   expect(direct, 'not one call may bypass the proxy').toEqual([]);
@@ -63,7 +64,7 @@ test('a repository without a default branch asks for no ref at all', async ({ pa
 
   await page.goto('/');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
     .toBe(true);
   await page.evaluate(() => window.__mig.forkTree.api.forget());
   await page.locator('label[for="view-forks"]').click();
@@ -106,7 +107,7 @@ test('a commit history stops at one page even when GitHub offers more',
 
     await page.goto('/');
     await expect
-      .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+      .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
       .toBe(true);
     await page.evaluate(() => window.__mig.forkTree.api.forget());
     await page.locator('label[for="view-forks"]').click();
@@ -147,7 +148,7 @@ test('a refused history says so instead of drawing an empty plot', async ({ page
 
   await page.goto('/');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
     .toBe(true);
   await page.evaluate(() => window.__mig.forkTree.api.forget());
   await page.locator('label[for="view-forks"]').click();
@@ -177,7 +178,7 @@ test('the cache spares the quota on a second visit', async ({ page }) => {
 
   await page.reload();
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
     .toBe(true);
   await page.locator('label[for="view-forks"]').click();
   await expect.poll(() => labels(page)).toHaveLength(3);
@@ -199,7 +200,7 @@ test('an exhausted quota says so instead of failing silently', async ({ page }) 
   }));
   await page.goto('/');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
     .toBe(true);
   await page.evaluate(() => window.__mig.forkTree.api.forget());
   await page.locator('label[for="view-forks"]').click();

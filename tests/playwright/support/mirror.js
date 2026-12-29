@@ -1,9 +1,11 @@
 const { expect } = require('@playwright/test');
+const { withinTest } = require('./waits');
 
 const SHA = 'abc123def456';
 
 const CATALOG = {
   root: 'infinito-nexus/core',
+  default: 'main',
   span: { from: '2020-12-24T00:00:00Z', to: '2026-09-09T00:00:00Z' },
   tags: [],
   repos: [
@@ -105,7 +107,7 @@ function mirror(page, calls) {
 async function boot(page, calls, query = '') {
   await mirror(page, calls);
   await page.goto(`/${query}`);
-  await expect.poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 120000 }).toBe(true);
+  await expect.poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() }).toBe(true);
   await page.evaluate(() => window.__mig.forkTree.api.forget());
 }
 

@@ -1,6 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const { boot } = require('./support/mirror');
 const { pickView } = require('./support/tables');
+const { withinTest } = require('./support/waits');
 
 async function open(page, query = '') {
   await page.route('https://api.github.com/**', route => route.fulfill({
@@ -45,7 +46,7 @@ test('the CSP view lists every exception a role declares, worst first', async ({
   test.slow();
   await open(page, '?view=csp');
   const rows = page.locator('table.csp-table tbody tr');
-  await expect.poll(() => rows.count(), { timeout: 180000 }).toBeGreaterThan(50);
+  await expect.poll(() => rows.count(), { timeout: withinTest() }).toBeGreaterThan(50);
   await expect(page.locator('#btn-security')).toHaveText('Security · CSP');
   await expect(page.locator('.table-note')).toContainText('exceptions to the default policy');
 
@@ -74,7 +75,7 @@ test('the CSP view lists every exception a role declares, worst first', async ({
 test('the todos view lists code markers and TODO.md lines together', async ({ page }) => {
   await open(page, '?view=todos');
   const rows = page.locator('table.todo-table tbody tr');
-  await expect.poll(() => rows.count(), { timeout: 60000 }).toBe(3);
+  await expect.poll(() => rows.count(), { timeout: withinTest() }).toBe(3);
   await expect(page.locator('#btn-items')).toHaveText('Items · Todos');
   await expect(page.locator('.table-note')).toContainText('3 open items across 3 files');
 
@@ -89,9 +90,29 @@ test('the todos view lists code markers and TODO.md lines together', async ({ pa
   await expect(page.locator('.table-note')).toContainText('1 is left after the filters');
 });
 
+test('the line of a todo is linked whatever its file is called', async ({ page }) => {
+  await open(page, '?view=todos');
+  await expect.poll(() => page.locator('table.todo-table tbody tr').count(), { timeout: withinTest() }).toBe(3);
+  const named = {
+    'roles/a#b.py': 'roles/a%23b.py',
+    'roles/line\nbreak?.py': 'roles/line%0Abreak%3F.py',
+    'roles/raw\udcff.py': 'roles/raw%FF.py',
+    'roles/ü 😀/%2e%2e/x.py': 'roles/%C3%BC%20%F0%9F%98%80/%252e%252e/x.py',
+  };
+  const items = Object.keys(named).map(path => ({ path, line: 7, kind: 'todo', text: 'one' }));
+  await page.route('**/git/todos*', route => route.fulfill({
+    contentType: 'application/json', body: JSON.stringify({ items }),
+  }));
+  await page.reload();
+  const links = page.locator('table.todo-table tbody a');
+  await expect(links).toHaveCount(items.length, { timeout: withinTest() });
+  expect(await links.evaluateAll(all => all.map(one => one.getAttribute('href'))))
+    .toEqual(Object.values(named).map(path => `https://github.com/infinito-nexus/core/blob/HEAD/${path}#L7`));
+});
+
 test('a mirror that names its failure is quoted, not reduced to its status', async ({ page }) => {
   await open(page, '?view=todos');
-  await expect.poll(() => page.locator('table.todo-table tbody tr').count(), { timeout: 60000 }).toBe(3);
+  await expect.poll(() => page.locator('table.todo-table tbody tr').count(), { timeout: withinTest() }).toBe(3);
 
   // Registered after boot, whose own stub would otherwise win, and reached
   // through a reload because the view keeps what it already read.
@@ -102,6 +123,6 @@ test('a mirror that names its failure is quoted, not reduced to its status', asy
   await page.reload();
 
   await expect(page.locator('.table-note'), 'the mirror names the cause, the status does not')
-    .toContainText('not a valid object name', { timeout: 60000 });
+    .toContainText('not a valid object name', { timeout: withinTest() });
   await expect(page.locator('.table-note')).not.toContainText('HTTP 502');
 });

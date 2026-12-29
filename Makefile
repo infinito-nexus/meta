@@ -69,7 +69,10 @@ e2e: .env vendor
 	trap 'docker compose -f $(COMPOSE_FILE) down --remove-orphans' EXIT; \
 	docker compose -f $(COMPOSE_FILE) up -d --build --force-recreate; \
 	BASE_URL=$(BASE_URL) tests/end_to_end/test_http.sh; \
+	docker compose -f $(COMPOSE_FILE) exec -T $(SERVICE) sh < tests/end_to_end/listen.sh; \
 	BASE_URL=$(BASE_URL) MIRROR=$(MIG_GIT_HOME)/mirror.git tests/end_to_end/git_service.sh \
+	  docker compose -f $(COMPOSE_FILE) exec -T $(SERVICE); \
+	BASE_URL=$(BASE_URL) ARTIFACTS=$(MIG_GIT_HOME)/artifacts tests/end_to_end/artifact/rights.sh \
 	  docker compose -f $(COMPOSE_FILE) exec -T $(SERVICE); \
 	echo "[e2e] Again with a volume that belongs to root, as an older version left it"; \
 	docker compose -f $(COMPOSE_FILE) stop; \

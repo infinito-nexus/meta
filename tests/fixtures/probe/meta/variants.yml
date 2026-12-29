@@ -8,3 +8,6 @@
       enabled: false
     matomo:
       enabled: "{{ 'web-app-matomo' in group_names }}"
+  addons:
+    switched:
+      enabled: false

@@ -1,3 +1,5 @@
+const { withinTest } = require('./waits');
+
 const MANIFEST = `
 const { test } = require("@playwright/test");
 require("./test-baseline");
@@ -49,7 +51,7 @@ module.exports = { runAdminFlow };
 
 async function load(page) {
   await page.goto('/');
-  await page.waitForFunction(() => Boolean(window.PlaywrightMatrix), null, { timeout: 60000 });
+  await page.waitForFunction(() => Boolean(window.PlaywrightMatrix), null, { timeout: withinTest() });
 }
 
 module.exports = { MANIFEST, BASELINE, REGISTERED, ENV, ADMIN_FLOW, load };

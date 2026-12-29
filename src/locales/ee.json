@@ -618,12 +618,12 @@
     "other": "Ele fli {n} siwo ƒe agbo nye {gate} ɖem fiam."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "CLI wɔwɔ {n} le dɔdeasi {roles} me. Fli ɖeka nye dɔdeasi ƒe files/test/test.sh ƒe wɔwɔ ɖeka le ƒomevi ma ɖoɖo megbe. CLI dodokpɔwo meɖea gbeƒã <NAME>_SERVICE_ENABLED aflaga aɖeke o, eya ta kpekpeɖeŋudɔ aɖeke metsia wo o; env sɔti la ɖe nu siwo dɔdeasi la ɖe gbeƒã vavã la fiana.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "CLI wɔwɔ {n} le dɔdeasi {roles} me. Fli ɖeka nye dɔdeasi ƒe files/test/test.sh ƒe wɔwɔ ɖeka le ƒomevi ma ɖoɖo megbe. CLI dodokpɔwo meɖea gbeƒã <NAME>_SERVICE_ENABLED aflaga aɖeke o, eya ta kpekpeɖeŋudɔ aɖeke metsia wo o; env sɔti la ɖe nu siwo dɔdeasi la ɖe gbeƒã vavã la fiana."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "CLI wɔwɔ {n} le dɔdeasi {roles} me. Fli ɖeka nye dɔdeasi ƒe tests/e2e/cli/test.sh ƒe wɔwɔ ɖeka le ƒomevi ma ɖoɖo megbe. CLI dodokpɔwo meɖea gbeƒã <NAME>_SERVICE_ENABLED aflaga aɖeke o, eya ta kpekpeɖeŋudɔ aɖeke metsia wo o; env sɔti la ɖe nu siwo dɔdeasi la ɖe gbeƒã vavã la fiana.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "CLI wɔwɔ {n} le dɔdeasi {roles} me. Fli ɖeka nye dɔdeasi ƒe tests/e2e/cli/test.sh ƒe wɔwɔ ɖeka le ƒomevi ma ɖoɖo megbe. CLI dodokpɔwo meɖea gbeƒã <NAME>_SERVICE_ENABLED aflaga aɖeke o, eya ta kpekpeɖeŋudɔ aɖeke metsia wo o; env sɔti la ɖe nu siwo dɔdeasi la ɖe gbeƒã vavã la fiana."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

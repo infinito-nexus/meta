@@ -1,4 +1,5 @@
 const { expect } = require('@playwright/test');
+const { withinTest } = require('./waits');
 
 const DEFAULT = [
   'role', 'complexity.lifecycle', 'main.galaxy_info.description',
@@ -11,7 +12,7 @@ const DEFAULT = [
 async function openMatrix(page, query = '') {
   await page.goto(`/?view=matrix${query}`);
   const rows = page.locator('table.role-matrix tbody tr');
-  await expect.poll(() => rows.count(), { timeout: 120000 }).toBeGreaterThan(0);
+  await expect.poll(() => rows.count(), { timeout: withinTest() }).toBeGreaterThan(0);
   return rows;
 }
 

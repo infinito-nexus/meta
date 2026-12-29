@@ -1,0 +1,1 @@
+enabled: "{{ lookup('config', 'web-app-probe', 'addons.circular.enabled') | bool }}"

@@ -618,12 +618,12 @@
     "other": "Ana nuna layuka {n} masu ƙofa {gate}."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "Gudanar CLI {n} a matsayoyi {roles}. Layi ɗaya gudanarwa ɗaya ce ta files/test/test.sh na matsayin bayan an tura wannan nau'in. Gwaje-gwajen CLI ba sa bayyana tutocin <NAME>_SERVICE_ENABLED, don haka babu sabis da ke kashe ɗaya; ginshiƙin env yana jera abin da matsayin ya bayyana.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "Gudanar CLI {n} a matsayoyi {roles}. Layi ɗaya gudanarwa ɗaya ce ta files/test/test.sh na matsayin bayan an tura wannan nau'in. Gwaje-gwajen CLI ba sa bayyana tutocin <NAME>_SERVICE_ENABLED, don haka babu sabis da ke kashe ɗaya; ginshiƙin env yana jera abin da matsayin ya bayyana."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "Gudanar CLI {n} a matsayoyi {roles}. Layi ɗaya gudanarwa ɗaya ce ta tests/e2e/cli/test.sh na matsayin bayan an tura wannan nau'in. Gwaje-gwajen CLI ba sa bayyana tutocin <NAME>_SERVICE_ENABLED, don haka babu sabis da ke kashe ɗaya; ginshiƙin env yana jera abin da matsayin ya bayyana.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "Gudanar CLI {n} a matsayoyi {roles}. Layi ɗaya gudanarwa ɗaya ce ta tests/e2e/cli/test.sh na matsayin bayan an tura wannan nau'in. Gwaje-gwajen CLI ba sa bayyana tutocin <NAME>_SERVICE_ENABLED, don haka babu sabis da ke kashe ɗaya; ginshiƙin env yana jera abin da matsayin ya bayyana."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

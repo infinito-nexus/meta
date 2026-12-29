@@ -618,12 +618,12 @@
     "other": "ກຳລັງສະແດງ {n} ແຖວທີ່ມີປະຕູ {gate}."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{n} CLI run across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{n} ການແລ່ນ CLI ໃນ {roles} ບົດບາດ. ໜຶ່ງແຖວແມ່ນການແລ່ນ files/test/test.sh ຂອງບົດບາດໜຶ່ງຄັ້ງ ຫຼັງຈາກຕົວແປນັ້ນຕິດຕັ້ງແລ້ວ. ການທົດສອບ CLI ບໍ່ປະກາດທຸງ <NAME>_SERVICE_ENABLED ດັ່ງນັ້ນບໍ່ມີບໍລິການໃດປິດມັນໄດ້; ຖັນ env ສະແດງສິ່ງທີ່ບົດບາດປະກາດແທ້."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI run across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{n} ການແລ່ນ CLI ໃນ {roles} ບົດບາດ. ໜຶ່ງແຖວແມ່ນການແລ່ນ tests/e2e/cli/test.sh ຂອງບົດບາດໜຶ່ງຄັ້ງ ຫຼັງຈາກຕົວແປນັ້ນຕິດຕັ້ງແລ້ວ. ການທົດສອບ CLI ບໍ່ປະກາດທຸງ <NAME>_SERVICE_ENABLED ດັ່ງນັ້ນບໍ່ມີບໍລິການໃດປິດມັນໄດ້; ຖັນ env ສະແດງສິ່ງທີ່ບົດບາດປະກາດແທ້."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

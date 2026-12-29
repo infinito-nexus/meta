@@ -1,7 +1,8 @@
 """Serves the local git mirror to the browser.
 
 Endpoints (all GET, all JSON):
-  /catalog                     repos, refs, tags and the overall commit span
+  /catalog                     repos, refs, the root's default branch, tags and
+                               the overall commit span
   /log?ref=&since=&until=      commits on one ref, newest first
   /checkout?at=&ref=           the folders the page reads, at the newest commit
                                before `at`, on a ref of the root
@@ -14,7 +15,8 @@ Endpoints (all GET, all JSON):
                                results
 
 Args:
-  fetch                        fetches the root and the forks once, then ends
+  fetch                        fetches the root and the forks once, then ends,
+                               with 1 when that failed
 """
 
 import fcntl
@@ -31,6 +33,7 @@ from collections import Counter
 from contextlib import contextmanager, suppress
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
+from weakref import WeakValueDictionary
 
 import artifacts
 import todos
@@ -52,8 +55,13 @@ SHA = re.compile(r"[0-9a-f]{40}|[0-9a-f]{64}")
 REF_NAME = re.compile(r"(?!.*(?:\.\.|@\{))[^\x00-\x20\x7f~^:?*\[\\]+")
 DATED = ("--date=iso-strict-local",)
 LONGEST = 900
+PIECE = 1 << 16
 NOTHING_FOUND = 1
 WRITING = threading.Lock()
+TREE_SEATS = threading.BoundedSemaphore(4)
+TREE_LOCKS = WeakValueDictionary()
+NAMING = threading.Lock()
+OUTGOING = "outgoing."
 PATIENCE = 120
 SEATS = {route: threading.BoundedSemaphore(4)
          for route in ("/catalog", "/log", "/checkout", "/todos", "/artifact")}
@@ -106,16 +114,16 @@ def streamed(args, seconds=None):
         args: the arguments of one git command.
         seconds: how long it may run; None for LONGEST.
 
-    Returns: a generator of the lines git writes; closing it ends git and
-        whatever git started.
+    Returns: a generator of the bytes git writes, at most PIECE at once;
+        closing it ends git and whatever git started.
     """
     with subprocess.Popen(["git", "--git-dir", MIRROR, *args], start_new_session=True,
                           stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as running:
         overdue = threading.Timer(seconds or LONGEST, os.killpg, (running.pid, signal.SIGTERM))
         overdue.start()
         try:
-            for line in running.stdout:
-                yield line.decode(errors="replace").rstrip("\n")
+            while piece := running.stdout.read1(PIECE):
+                yield piece
             if running.wait() not in (0, NOTHING_FOUND):
                 raise Failed(f"git {args[0]} ended before it was done")
         finally:
@@ -184,6 +192,13 @@ def refs_of(remote):
     return sorted(found, key=lambda one: one["name"])
 
 
+def default_branch():
+    """Returns: the branch HEAD names, written as refs_of lists it, or '' when the mirror holds none."""
+    branches = git("for-each-ref", "--format=%(refname)" + UNIT + "%(refname:short)", "refs/heads")
+    named = git("symbolic-ref", "--quiet", HEAD, check=False).strip()
+    return dict(line.split(UNIT) for line in lines(branches)).get(named, "")
+
+
 def tags():
     out = git("for-each-ref", "--format=%(refname:short)" + UNIT + "%(objectname)"
               + UNIT + "%(creatordate:iso-strict-local)", "refs/tags")
@@ -231,7 +246,7 @@ def catalog():
             "full_name": full_name(url),
             "refs": refs_of(name),
         })
-    return {"root": ROOT, "repos": repos, "tags": tags(), "span": span()}
+    return {"root": ROOT, "default": default_branch(), "repos": repos, "tags": tags(), "span": span()}
 
 
 # Args:
@@ -274,16 +289,26 @@ def checkout(at, ref):
             raise Failed(f"{ref} has no commit before {at}")
         date = git("log", "-1", *DATED, "--format=%cd", found).strip()
     where = os.path.join(TREES, found)
-    try:
-        os.utime(where)
-    except FileNotFoundError:
-        with turn(WRITING):
-            if not os.path.isdir(where):
-                make_room()
-                if len(os.listdir(TREES)) >= MOST and found != commit_of(HEAD):
-                    raise Busy("too many revisions are being read at once, try again later") from None
-                write(found, where)
+    if not renewed(where):
+        with turn(tree_lock(found)):
+            if not renewed(where):
+                with turn(TREE_SEATS):
+                    write(found, where)
     return {"sha": found, "date": date, "path": f"/at/{found}/"}
+
+
+def renewed(tree):
+    """Returns: whether the tree is there; if so, a visitor has asked for it just now."""
+    with suppress(FileNotFoundError):
+        os.utime(tree)
+        return True
+    return False
+
+
+def tree_lock(sha):
+    """Returns: the lock of the tree of that commit, the same one for all who hold it or wait for it."""
+    with NAMING:
+        return TREE_LOCKS.setdefault(sha, threading.Lock())
 
 
 def write(sha, where):
@@ -291,22 +316,56 @@ def write(sha, where):
         sha: the commit whose SERVED folders are written.
         where: the folder that only ever holds the finished tree.
     """
-    with tempfile.TemporaryDirectory(prefix="incoming.", dir=TREES, ignore_cleanup_errors=True) as held:
+    os.makedirs(TREES, exist_ok=True)
+    outgoing = tempfile.TemporaryDirectory(prefix=OUTGOING, dir=TREES, ignore_cleanup_errors=True)
+    with outgoing as gone, turn(WRITING):
+        if os.path.isdir(where):
+            return
+        if make_room(gone) >= MOST and sha != commit_of(HEAD):
+            raise Busy("too many revisions are being read at once, try again later")
+        incoming = tempfile.TemporaryDirectory(prefix="incoming.", dir=TREES, ignore_cleanup_errors=True)
+    with incoming as held:
         unfinished = os.path.join(held, sha)
         os.mkdir(unfinished)
         for folder in lines(git("ls-tree", "-d", "--name-only", sha, "--", *SERVED)):
             git("--work-tree", unfinished, "read-tree", f"--prefix={folder}/", "-u", f"{sha}:{folder}",
                 GIT_INDEX_FILE=os.path.join(held, "index"))
+        os.utime(unfinished)
         os.rename(unfinished, where)
 
 
-def make_room():
-    os.makedirs(TREES, exist_ok=True)
-    kept = sorted((os.path.join(TREES, name) for name in os.listdir(TREES)), key=os.path.getmtime, reverse=True)
+def asked_for(tree):
+    """Returns: when a visitor asked for the tree last; one that has just left counts as new."""
+    with suppress(FileNotFoundError):
+        return os.path.getmtime(tree)
+    return float("inf")
+
+
+def moved(tree, gone, idle):
+    """Returns: whether the tree is in gone; one asked for after idle, until the last moment, is not."""
+    if asked_for(tree) > idle:
+        return False
+    aside = os.path.join(gone, os.path.basename(tree))
+    os.rename(tree, aside)
+    if asked_for(aside) <= idle:
+        return True
+    os.rename(aside, tree)
+    return False
+
+
+def make_room(gone):
+    """Args:
+        gone: the folder in TREES that takes the trees nobody asks for any more.
+
+    Returns: how many trees stay; what another clean-up took is none of them.
+    """
+    others = [os.path.join(TREES, name) for name in os.listdir(TREES) if name != os.path.basename(gone)]
+    taken = [tree for tree in others if os.path.basename(tree).startswith(OUTGOING)]
+    trees = sorted(set(others) - set(taken), key=asked_for, reverse=True)
     idle = time.time() - IDLE
-    with tempfile.TemporaryDirectory(prefix="outgoing.", dir=TREES, ignore_cleanup_errors=True) as held:
-        for stale in (tree for tree in kept[KEEP - 1:] if os.path.getmtime(tree) <= idle):
-            os.rename(stale, os.path.join(held, os.path.basename(stale)))
+    for left in taken:
+        moved(left, gone, idle)
+    return len(trees) - sum(moved(tree, gone, idle) for tree in trees[KEEP - 1:])
 
 
 def held():
@@ -331,42 +390,79 @@ def follow_default_branch():
                 git("symbolic-ref", HEAD, branch)
 
 
+def counted_growth():
+    """Returns: the file that shares GROWN between the first fetch and the server."""
+    return os.path.join(HOME, "grown.json")
+
+
+def read_growth():
+    with suppress(FileNotFoundError), open(counted_growth(), encoding="utf-8") as kept:
+        for name, added in json.load(kept).items():
+            GROWN[name] = max(GROWN[name], added)
+
+
+def write_growth():
+    unfinished = f"{counted_growth()}.new"
+    with open(unfinished, "w", encoding="utf-8") as out:
+        json.dump(GROWN, out)
+    os.replace(unfinished, counted_growth())
+
+
+def fetch_forks():
+    read_growth()
+    ends = time.monotonic() + REFRESH
+    forks = [name for name in remotes() if name != "origin" and GROWN[name] <= FORK_KIB]
+    for name in sorted(forks, key=TRIED.__getitem__):
+        before = held()
+        if before > MIRROR_KIB:
+            raise Failed(f"the mirror holds more than {MIRROR_KIB} KiB, no fork is fetched; "
+                         f"remove {MIRROR} and restart to clone it anew")
+        TRIED[name] = time.monotonic()
+        try:
+            list(streamed(["fetch", "--prune", "--no-tags", "--no-auto-maintenance", name], FORK_SECONDS))
+        except Failed as error:
+            print(f"mig-git: fetching {name} failed, a later round tries again: {error}", file=sys.stderr)
+        GROWN[name] += held() - before
+        write_growth()
+        if time.monotonic() > ends:
+            break
+
+
 def fetch():
+    """Raises:
+        Failed: when the root could not be fetched, once the forks had their turn.
+    """
     with open(os.path.join(HOME, "fetch.lock"), "w", encoding="utf-8") as alone:
         fcntl.flock(alone, fcntl.LOCK_EX)
         remove_broken_off_packs()
-        git("fetch", "--prune", "origin", "+refs/heads/*:refs/heads/*", check=False)
-        follow_default_branch()
-        ends = time.monotonic() + REFRESH
-        forks = [name for name in remotes() if name != "origin" and GROWN[name] <= FORK_KIB]
-        for name in sorted(forks, key=TRIED.__getitem__):
-            before = held()
-            if before > MIRROR_KIB:
-                raise Failed(f"the mirror holds more than {MIRROR_KIB} KiB, no fork is fetched; "
-                             f"remove {MIRROR} and restart to clone it anew")
-            TRIED[name] = time.monotonic()
-            try:
-                list(streamed(["fetch", "--prune", "--no-tags", "--no-auto-maintenance", name], FORK_SECONDS))
-            except Failed as error:
-                print(f"mig-git: fetching {name} failed, a later round tries again: {error}", file=sys.stderr)
-            GROWN[name] += held() - before
-            if time.monotonic() > ends:
-                break
+        try:
+            git("fetch", "--prune", "origin", "+refs/heads/*:refs/heads/*")
+            follow_default_branch()
+        except (Failed, subprocess.TimeoutExpired) as error:
+            print(f"mig-git: fetching the root failed, the forks still have their turn: {error}", file=sys.stderr)
+            raise
+        finally:
+            fetch_forks()
 
 
 def refetch(seconds, rounds=None):
     """Args:
         seconds: the pause before each fetch.
         rounds: how many fetches before returning; None never returns.
+    Returns: whether the last fetch worked.
     """
+    worked = False
     while rounds is None or rounds > 0:
         time.sleep(seconds)
         try:
             fetch()
-        except (Failed, subprocess.TimeoutExpired) as error:
+            worked = True
+        except (Failed, subprocess.TimeoutExpired, OSError) as error:
             print(f"mig-git: refetch failed: {error}", file=sys.stderr)
+            worked = False
         if rounds is not None:
             rounds -= 1
+    return worked
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -427,8 +523,7 @@ def main():
         print(f"mig-git: no mirror at {MIRROR}", file=sys.stderr)
         return 1
     if sys.argv[1:] == ["fetch"]:
-        refetch(0, rounds=1)
-        return 0
+        return 0 if refetch(0, rounds=1) else 1
     threading.Thread(target=refetch, args=(REFRESH,), daemon=True).start()
     ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
     return 0

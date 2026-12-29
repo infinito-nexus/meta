@@ -618,12 +618,12 @@
     "other": "Mostrando as {n} linhas com condição {gate}."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{n} execução de CLI em {roles} papéis. Uma linha é uma execução do files/test/test.sh do papel depois de essa variante ser implantada. Testes de CLI não declaram flags <NAME>_SERVICE_ENABLED, então nenhum serviço os desliga; a coluna env lista o que o papel declara.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} execuções de CLI em {roles} papéis. Uma linha é uma execução do files/test/test.sh do papel depois de essa variante ser implantada. Testes de CLI não declaram flags <NAME>_SERVICE_ENABLED, então nenhum serviço os desliga; a coluna env lista o que o papel declara.",
-    "other": "{n} execuções de CLI em {roles} papéis. Uma linha é uma execução do files/test/test.sh do papel depois de essa variante ser implantada. Testes de CLI não declaram flags <NAME>_SERVICE_ENABLED, então nenhum serviço os desliga; a coluna env lista o que o papel declara."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} execução de CLI em {roles} papéis. Uma linha é uma execução do tests/e2e/cli/test.sh do papel depois de essa variante ser implantada. Testes de CLI não declaram flags <NAME>_SERVICE_ENABLED, então nenhum serviço os desliga; a coluna env lista o que o papel declara.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} execuções de CLI em {roles} papéis. Uma linha é uma execução do tests/e2e/cli/test.sh do papel depois de essa variante ser implantada. Testes de CLI não declaram flags <NAME>_SERVICE_ENABLED, então nenhum serviço os desliga; a coluna env lista o que o papel declara.",
+    "other": "{n} execuções de CLI em {roles} papéis. Uma linha é uma execução do tests/e2e/cli/test.sh do papel depois de essa variante ser implantada. Testes de CLI não declaram flags <NAME>_SERVICE_ENABLED, então nenhum serviço os desliga; a coluna env lista o que o papel declara."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

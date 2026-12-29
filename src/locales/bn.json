@@ -618,12 +618,12 @@
     "other": "{gate} শর্তের {n}টি সারি দেখানো হচ্ছে।"
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{roles}টি রোল জুড়ে {n}টি CLI রান। একটি সারি মানে সেই ভ্যারিয়েন্ট ডিপ্লয় হওয়ার পর রোলের files/test/test.sh-এর একটি রান। CLI পরীক্ষা কোনো <NAME>_SERVICE_ENABLED ফ্ল্যাগ ঘোষণা করে না, তাই কোনো সার্ভিস সেটি বন্ধ করে না; env কলামে রোল যা ঘোষণা করে তার তালিকা থাকে।",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{roles}টি রোল জুড়ে {n}টি CLI রান। একটি সারি মানে সেই ভ্যারিয়েন্ট ডিপ্লয় হওয়ার পর রোলের files/test/test.sh-এর একটি রান। CLI পরীক্ষা কোনো <NAME>_SERVICE_ENABLED ফ্ল্যাগ ঘোষণা করে না, তাই কোনো সার্ভিস সেটি বন্ধ করে না; env কলামে রোল যা ঘোষণা করে তার তালিকা থাকে।"
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{roles}টি রোল জুড়ে {n}টি CLI রান। একটি সারি মানে সেই ভ্যারিয়েন্ট ডিপ্লয় হওয়ার পর রোলের tests/e2e/cli/test.sh-এর একটি রান। CLI পরীক্ষা কোনো <NAME>_SERVICE_ENABLED ফ্ল্যাগ ঘোষণা করে না, তাই কোনো সার্ভিস সেটি বন্ধ করে না; env কলামে রোল যা ঘোষণা করে তার তালিকা থাকে।",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{roles}টি রোল জুড়ে {n}টি CLI রান। একটি সারি মানে সেই ভ্যারিয়েন্ট ডিপ্লয় হওয়ার পর রোলের tests/e2e/cli/test.sh-এর একটি রান। CLI পরীক্ষা কোনো <NAME>_SERVICE_ENABLED ফ্ল্যাগ ঘোষণা করে না, তাই কোনো সার্ভিস সেটি বন্ধ করে না; env কলামে রোল যা ঘোষণা করে তার তালিকা থাকে।"
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

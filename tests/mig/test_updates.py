@@ -11,8 +11,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "mig"))
 
 import updates  # noqa: E402
 
-CORE = Path("/home/kevinveenbirkenbach/Repositories/github.com/kevinveenbirkenbach/infinito-nexus-core")
-
 SERVICES = """---
 nextcloud:
   name: nextcloud
@@ -157,11 +155,9 @@ def test_one_broken_answer_costs_one_row_and_is_kept(tmp_path, broken):
     assert len(calls) == spent
 
 
-def test_the_real_roles_tree_parses_into_pins():
-    if not CORE.exists():
-        pytest.skip("the core checkout is not here")
+def test_the_real_roles_tree_parses_into_pins(core):
     roles = {}
-    for path in sorted(CORE.glob("roles/*/meta/services.yml")):
+    for path in sorted(core.glob("roles/*/meta/services.yml")):
         roles[path.parents[1].name] = path.read_text(encoding="utf-8")
     found = [pin for text in roles.values() for pin in updates.pins(text)]
     assert len(found) > 100, f"only {len(found)} pins parsed out of {len(roles)} role files"
@@ -180,6 +176,30 @@ def test_a_real_registry_answers_the_shape_of_a_pin():
         assert listed, "the registry listed no tag at all"
         assert any(updates.shape(tag) for tag in listed)
         assert json.dumps(listed[:3]), "tag names come back as plain strings"
+
+
+def test_an_answer_says_whether_a_newer_one_is_on_its_way(tmp_path, clock):
+    asking, answered = threading.Event(), threading.Event()
+
+    def slow(url, token=""):
+        asking.set()
+        assert answered.wait(30)
+        return fake(url, token)
+
+    def ask(fetch, fresh=False):
+        return updates.cached(str(tmp_path), lambda: {"r": SERVICES}, waits, fetch, fresh)
+
+    first = ask(fake)
+    clock[0] += updates.PAUSE + 1
+    check = threading.Thread(target=ask, args=(slow, True), daemon=True)
+    check.start()
+    assert asking.wait(30)
+    during = ask(fake, fresh=True)
+    answered.set()
+    check.join(30)
+    after = ask(fake)
+    assert [one["running"] for one in (first, during, after)] == [False, True, False]
+    assert [one["at"] for one in (first, during, after)] == [1000.0, 1000.0, clock[0]]
 
 
 def test_a_held_answer_waits_for_nobody_who_asks_the_registries(tmp_path, clock):

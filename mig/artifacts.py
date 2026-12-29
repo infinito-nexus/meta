@@ -17,6 +17,7 @@ import threading
 import urllib.error
 import urllib.request
 import zipfile
+from weakref import WeakValueDictionary
 from xml.parsers import expat
 
 API = "https://api.github.com"
@@ -37,12 +38,15 @@ GITHUB_PACKINGS = {zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED}
 PIECE = 1 << 16
 RESULTS = "results.json"
 JUNIT = "playwright-junit.xml"
+VIDEOS = "test-results"
+PAGES = "playwright-report"
 GROUP = os.environ.get("MIG_ARTIFACT_GROUP")
-DIRECTORY = 0o750
+DIRECTORY = 0o710
 FILE = 0o640
 ATTACHMENT = re.compile(r"\[\[ATTACHMENT\|([^\[\]]{1,4096})\]\]")
 GUARD = threading.Lock()
-LOCKS = {}
+PRUNING = threading.Lock()
+LOCKS = WeakValueDictionary()
 # The report reads localStorage, which throws in the sandbox nginx serves it
 # in and leaves a blank page; an in-memory stand-in lets it run without ever
 # getting the page's origin, and so without the visitor's token.
@@ -64,7 +68,7 @@ SHIM = (
 
 def _lock(artifact_id):
     with GUARD:
-        return LOCKS.setdefault(str(artifact_id), threading.Lock())
+        return LOCKS.setdefault(str(int(artifact_id)), threading.Lock())
 
 
 class Failed(Exception):
@@ -222,14 +226,14 @@ def reports(base):
     for folder, below, files in os.walk(base):
         if JUNIT not in files:
             continue
-        below.clear()
+        below[:] = sorted(set(below) - {VIDEOS, PAGES})
         results.count()
         relative = os.path.relpath(folder, base)
         parts = relative.split(os.sep)
         variant = parts[-2] if len(parts) >= 2 else ""
-        html = os.path.join(relative, "playwright-report", "index.html")
+        html = os.path.join(relative, PAGES, "index.html")
         videos = []
-        for where, _, names in os.walk(os.path.join(folder, "test-results")):
+        for where, _, names in os.walk(os.path.join(folder, VIDEOS)):
             for name in names:
                 if name.endswith(".webm"):
                     results.count()
@@ -307,19 +311,35 @@ def _bytes(folder):
         return 0
 
 
+def _moved_aside(folder, gone, read):
+    """Args:
+        folder: the artifact to take away; one that is being read stays.
+        gone: the folder that takes it.
+        read: when it was read last; one read since then stays.
+    """
+    lock = _lock(os.path.basename(folder))
+    if lock.acquire(blocking=False):
+        try:
+            if os.path.getmtime(folder) == read:
+                os.rename(folder, os.path.join(gone, os.path.basename(folder)))
+        finally:
+            lock.release()
+
+
 def prune(home):
     """Drops the least recently read artifacts until the rest fit BUDGET; the
     newest one always stays."""
-    with GUARD:
+    with tempfile.TemporaryDirectory(dir=home, prefix=".gone-", ignore_cleanup_errors=True) as gone, PRUNING:
         kept = sorted(
-            (os.path.join(home, name) for name in os.listdir(home) if name.isdigit()),
-            key=os.path.getmtime, reverse=True,
+            ((os.path.getmtime(folder), folder) for folder in
+             (os.path.join(home, name) for name in os.listdir(home) if name.isdigit())),
+            reverse=True,
         )
         total = 0
-        for index, folder in enumerate(kept):
+        for index, (read, folder) in enumerate(kept):
             total += _bytes(folder)
             if index and total > BUDGET:
-                shutil.rmtree(folder, ignore_errors=True)
+                _moved_aside(folder, gone, read)
 
 
 def _cached(where):

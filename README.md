@@ -106,17 +106,24 @@ The chain the parser follows is the one the deploy follows:
 
 - `templates/playwright.env.j2` declares `<NAME>_SERVICE_ENABLED`, mostly as
   `lookup('config', application_id, 'services.<key>.enabled')`
-- `tests/e2e/playwright/*.spec.js` are the entry points, because the deploy
-  copies the whole directory into `tests/` and the config collects
-  `**/*.@(spec|test).js`. Each entry pulls in its `require("./test-…")`
-  siblings, which is where most roles keep their scenarios. A commit from
+- `tests/e2e/playwright/**/*.spec.js` are the entry points, those in folders
+  such as `addons/` included, because the deploy copies the whole directory
+  into `tests/` and the config collects `**/*.@(spec|test).js`. Each entry
+  pulls in its `require("./test-…")` siblings and what it requires from the
+  folder above, which is where most roles keep their scenarios. A commit from
   before core moved its tests, or a fork that has not followed yet, still
   keeps them under `files/playwright/`, which is read when a role has nothing
   at the new place
 - a test is gated by `skipUnlessServiceEnabled`, `safeSkipUnlessEnabled` or
-  `requireService`, directly or through a shared persona flow. The service name
-  becomes an env key the same way `service-gating.js` derives it
-- `meta/variants.yml` pins the flag per variant
+  `requireService`, directly, through a function its suite declares or through a
+  shared persona flow. The service name becomes an env key the same way
+  `service-gating.js` derives it
+- a test of an addon is gated by `skipUnlessAddonEnabled`, whose flags
+  `lookup('addon_env_flags', application_id)` writes from `meta/addons/*.yml`.
+  An `enabled` that looks up the config of its own role is followed to the value
+  there. An addon that is on and names `bridges` also needs one of those
+  partners in the deploy, so its tests read ❓
+- `meta/variants.yml` pins either flag per variant
 
 `isServiceEnabled`, `safeIsEnabled` and `isServiceDisabledReason` are listed
 separately as branch gates: they change what a test does without skipping it.
@@ -130,8 +137,9 @@ pins off.
 `files/test/test.sh` before the move. It has no counterpart to the service
 gates, so a row is a whole run rather than a case and no service switches one
 off. The columns show what a role does declare instead: the `cli.timeout` from
-`meta/tests.yml`, the `*_ENABLED` keys of `templates/test.env.j2`, and the
-shared harnesses under `roles/test-e2e-cli/files/shared` the script sources.
+`meta/tests.yml`, the `*_ENABLED` keys of `templates/test.env.j2` and of the
+shared templates it pulls in with `lookup('template', …)`, and the shared
+harnesses under `roles/test-e2e-cli/files/shared` the script sources.
 
 #### Actions run
 
@@ -316,7 +324,9 @@ Every image the roles pin in `meta/services.yml`, against the newest tag its
 registry lists. The browser may not ask a registry directly, so the mirror
 answers `GET /git/updates?fresh=`: it reads the pins of the root's `HEAD`, asks
 Docker Hub or ghcr, and keeps the answer for six hours; the reload menu asks
-again once it is ten minutes old. Each row names the role, the service, the
+again once it is ten minutes old. Whoever asks while another visitor's check
+runs gets the kept answer with `running` set, and the page asks every five
+seconds until the new one is there. Each row names the role, the service, the
 image, the pinned tag and the newest one, and links to the open pull request
 whose title names that image.
 
@@ -601,6 +611,9 @@ MIG_GIT_HOME=/var/lib/mig
 MIG_MTU=1500
 ```
 
+The container listens on port 80 over IPv4, and over IPv6 where its kernel
+offers it.
+
 `INFINITO_META_DIR` points at the repository-root `meta/` holding
 `categories.yml`. The 2D tables resolve a service key to its providing role
 through the category prefixes in that file, so an `.env` predating the 2D mode
@@ -621,14 +634,20 @@ longest, so a long-running container keeps following all of them.
 
 The mirror, the checkouts and the artifacts are written by the user `mig`, never
 by root; a volume of an older version is handed over to it at the start.
+`MIG_ARTIFACT_GROUP` names the group that may read the unpacked artifacts. The
+users `mig` and `nginx` both have to be in it, and in this image they share the
+group `nginx` alone, which is the default: with any other one the start stops
+and names the user that is missing.
 
 Forks and visitors share one server, so the mirror keeps limits. A fork gets
 two minutes per fetch and lists its 500 newest refs. One that added more than
-1 GiB is not fetched again, and no fork is while the mirror holds more than
-8 GiB. Each `/git/` route works for four visitors at a time, `/updates` for
-one; whoever finds no free place within two minutes gets a 503. An artifact or
-a list of updates that already lies on the disk is given at once; `/checkout`
-needs a place to find the commit, not to write it. Of a revision only `roles/`,
+1 GiB since the container started is not fetched again, and no fork is while the
+mirror holds more than 8 GiB. Each `/git/` route works for four visitors at a
+time, `/updates` for one; whoever finds no free place within two minutes gets a
+503. An artifact or a list of updates that already lies on the disk is given at
+once. `/checkout` needs one place to find the commit and, only when its files
+are not on the disk yet, one of four others to write them, with up to two
+minutes of waiting for each. Of a revision only `roles/`,
 `meta/` and `tests/` are written. One somebody asked for within the last half
 hour stays on disk, up to twenty times `MIG_GIT_KEEP` of them; past that only
 the newest one of the root's default branch is still written.

@@ -1,5 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const { pickView, open2d, openFilters, openDesign } = require('./support/tables');
+const { EXPECTED_WITHIN } = require('./support/limits');
+const { withinTest } = require('./support/waits');
 
 test('the idle mode stays behind the active one at 0.95', async ({ page }) => {
   await open2d(page);
@@ -99,7 +101,7 @@ test('the symbol switch replaces role names with icons', async ({ page }) => {
   await page.locator('#btn-symbols').click();
   await expect.poll(
     () => firstRowHead.locator('img.role-icon, i.role-icon').count(),
-    { timeout: 60000 }
+    { timeout: withinTest() }
   ).toBe(1);
   await expect(firstRowHead).toHaveText('');
 });
@@ -107,7 +109,7 @@ test('the symbol switch replaces role names with icons', async ({ page }) => {
 test('symbol mode reaches the siblings list and the yes/no columns', async ({ page }) => {
   await page.goto('/?view=matrix&complexity=true&order=complexity.weight:desc'
     + '&cols=role,complexity.integrated,complexity.siblings');
-  await expect.poll(() => page.locator('table.role-matrix tbody tr').count(), { timeout: 90000 })
+  await expect.poll(() => page.locator('table.role-matrix tbody tr').count(), { timeout: withinTest() })
     .toBeGreaterThan(100);
   const siblings = page.locator('#tables tbody tr').first().locator('td').last();
   await expect(siblings).toHaveText(/[a-z]/);
@@ -116,7 +118,7 @@ test('symbol mode reaches the siblings list and the yes/no columns', async ({ pa
   await page.locator('#btn-symbols').click();
   await expect.poll(
     () => page.locator('#tables td.role-list [data-role-name]').count(),
-    { timeout: 60000 }
+    { timeout: withinTest() }
   ).toBeGreaterThan(0);
   await expect(page.locator('#tables td.role-list').first()).toHaveText('');
   await expect
@@ -127,7 +129,7 @@ test('symbol mode reaches the siblings list and the yes/no columns', async ({ pa
   const role = await sibling.getAttribute('data-role-name');
   await sibling.hover();
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
-  await expect(card).toBeVisible();
+  await card.waitFor({ timeout: EXPECTED_WITHIN });
   await expect(card.locator('.role-card-title')).toContainText(role);
 });
 
@@ -152,12 +154,12 @@ test('variant awareness adds a variant axis to every table', async ({ page }) =>
 test('a facet narrows the tables, not just the graph', async ({ page }) => {
   await open2d(page);
   const axis = page.locator('table.bond-matrix tbody tr');
-  await expect.poll(() => axis.count(), { timeout: 90000 }).toBeGreaterThan(100);
+  await expect.poll(() => axis.count(), { timeout: withinTest() }).toBeGreaterThan(100);
   const full = await axis.count();
 
   await pickView(page, 'matrix');
   const rows = page.locator('table.role-matrix tbody tr');
-  await expect.poll(() => rows.count(), { timeout: 90000 }).toBeGreaterThan(100);
+  await expect.poll(() => rows.count(), { timeout: withinTest() }).toBeGreaterThan(100);
   const before = await rows.count();
   expect(before).toBeGreaterThan(100);
 

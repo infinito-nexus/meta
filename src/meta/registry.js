@@ -177,11 +177,16 @@ export class MetaRegistry {
     return this.variants?.[role]?.length || 0;
   }
 
-  // meta/variants.yml holds overrides, not whole configs.
   variantServices(role, index) {
-    const base = this._services(role);
+    return this.variantTopic(role, index, 'services', this._services(role));
+  }
+
+  // Args:
+  //   topic: the meta topic to read, such as services or addons.
+  //   base: what the role declares for it outside its variants.
+  variantTopic(role, index, topic, base) {
     if (index === null || index === undefined) return base;
-    const override = MetaRegistry._map(this.variants?.[role]?.[index]).services;
+    const override = MetaRegistry._map(this.variants?.[role]?.[index])[topic];
     return override ? MetaRegistry._deepMerge(base, override) : base;
   }
 

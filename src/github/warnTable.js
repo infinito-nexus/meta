@@ -1,5 +1,6 @@
 import { html } from '../html.js';
 import { t } from '../i18n.js';
+import { blob } from './blob.js';
 
 export const LEVELS = ['failure', 'warning', 'notice'];
 
@@ -42,7 +43,7 @@ export function WarningTable({ note, runs, entries, options, filters, onFilter }
   const where = entry => (entry.path ? `${entry.path}${entry.line ? `:${entry.line}` : ''}` : '');
   const source = entry => {
     const sha = entry.run.head_sha || entry.run.head_branch;
-    return sha ? `https://github.com/${entry.repo}/blob/${sha}/${entry.path}#L${entry.line || 1}` : '';
+    return sha ? blob(entry.repo, sha, entry.path, entry.line || 1) : '';
   };
   const row = entry => html`
     <tr>

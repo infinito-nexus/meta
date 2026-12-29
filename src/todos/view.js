@@ -1,4 +1,5 @@
 import { el } from '../dom.js';
+import { blob } from '../github/blob.js';
 import { html, render } from '../html.js';
 import { t } from '../i18n.js';
 import { ask } from '../mirror.js';
@@ -77,7 +78,7 @@ export class TodosView {
   link(item) {
     const catalog = this.range.catalog;
     if (!catalog) return '';
-    return `https://github.com/${catalog.root}/blob/HEAD/${item.path}#L${item.line}`;
+    return blob(catalog.root, 'HEAD', item.path, item.line);
   }
 
   rows() {
