@@ -88,9 +88,12 @@ test('a list asked for during a running check is replaced by the new one', async
     { at: UPDATES.at + 3600, items: [{ ...behind, latest: '36-fpm-alpine' }], running: false },
   ];
   const asked = [];
-  await page.route('**/git/updates*', route => {
+  let answerFirst;
+  const counted = new Promise(resolve => { answerFirst = resolve; });
+  await page.route('**/git/updates*', async route => {
     asked.push(new URL(route.request().url()).search);
-    route.fulfill({
+    await counted;
+    await route.fulfill({
       status: 200, contentType: 'application/json', body: JSON.stringify(answers[Math.min(asked.length, 3) - 1]),
     });
   });
@@ -98,6 +101,7 @@ test('a list asked for during a running check is replaced by the new one', async
   const note = page.locator('.table-note');
   await expect(note).toContainText('Asking every registry');
   expect(await rows(page).count(), 'the old list stays while the check runs').toBe(4);
+  answerFirst();
 
   await expect(rows(page)).toHaveCount(1, { timeout: 30000 });
   await expect(rows(page)).toContainText('36-fpm-alpine');

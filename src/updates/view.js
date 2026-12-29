@@ -145,7 +145,6 @@ export class UpdatesView {
     }
     window.clearTimeout(this.again);
     this.note = t('updates.reading');
-    this.items = null;
     this._paint();
     const loaded = this.track(
       Promise.all([
