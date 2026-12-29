@@ -116,10 +116,10 @@ test('D: a role pins its card, CSV downloads the view, density switches', async 
 });
 
 test('D: the CSV holds text only, whatever a column is called', async ({ page }) => {
-  const names = ['role', '=1+1', '+a', '-b', '@c"d', 'e=f', 'g;=1+1', 'h\ri'];
+  const names = ['role', '=1+1', '+a', '-b', '@c"d', 'e=f', 'g;=1+1', 'h\ri', '-12', '-1.5e3', '-12+1'];
   await openMatrix(page, `&cols=${names.map(encodeURIComponent).join(',')}`);
   const lines = await page.evaluate(() => window.__mig.matrixView.download());
-  expect(lines[0]).toBe(`role,'=1+1,'+a,'-b,"'@c""d",e=f,"g;=1+1","h\ri"`);
+  expect(lines[0]).toBe(`role,'=1+1,'+a,'-b,"'@c""d",e=f,"g;=1+1","h\ri",-12,-1.5e3,'-12+1`);
 });
 
 test('columns, order and the chip survive a reload', async ({ page }) => {

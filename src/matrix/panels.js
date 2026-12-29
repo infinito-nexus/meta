@@ -89,7 +89,7 @@ export class MatrixPanels {
     const columns = matrix.visible();
     const rows = matrix.model.rows(columns, matrix.find, matrix.sort);
     const quote = text => {
-      const plain = /^[=+\-@]/.test(text) ? `'${text}` : text;
+      const plain = /^[=+\-@]/.test(text) && Number.isNaN(Number(text)) ? `'${text}` : text;
       return /[",;\r\n]/.test(plain) ? `"${plain.replace(/"/g, '""')}"` : plain;
     };
     const lines = [columns.map(quote).join(',')];

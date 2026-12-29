@@ -431,8 +431,10 @@ def make_room(gone):
 def held():
     """Returns: the KiB the objects and refs of the mirror take, those of a broken off fetch included."""
     counted = dict(line.split(": ", 1) for line in lines(git("count-objects", "-v")))
-    refs = sum(1 + len(files) for _, _, files in os.walk(os.path.join(MIRROR, "refs")))
-    return sum(int(counted[key]) for key in ("size", "size-pack", "size-garbage")) + refs * REF_KIB
+    refs = lines(git("for-each-ref", "--format=%(refname)"))
+    folders = {name[:cut.start()] for name in refs for cut in re.finditer("/", name)}
+    return (sum(int(counted[key]) for key in ("size", "size-pack", "size-garbage"))
+            + (len(refs) + len(folders)) * REF_KIB)
 
 
 def remove_broken_off_packs():

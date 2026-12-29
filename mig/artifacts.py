@@ -415,7 +415,8 @@ def _unpack(archive, name, into, reserve):
     """Args:
         reserve: called with the bytes the zip and all that comes out of it take,
             the copy _shim makes of a page included.
-    Returns: the bytes the unpacked files and folders take on the disk.
+    Returns: the bytes the unpacked files and folders take on the disk, and
+        those of the copy.
     """
     _listed(archive)
     with zipfile.ZipFile(archive) as bundle:
@@ -437,14 +438,18 @@ def _unpack(archive, name, into, reserve):
         copied = max((entry.file_size for entry in entries), default=0)
         reserve(archive.seek(0, os.SEEK_END) + taken + copied)
         bundle.extractall(into)
-    return taken
+    return taken, copied
 
 
-def _store(results, folder):
+def _store(results, folder, reserve):
+    """Args:
+        reserve: called with the bytes the artifact takes with its results, before they are written.
+    """
     answer = json.dumps(results)
     if len(answer) > ANSWER_LIMIT:
         raise Failed(f"the results of {results['name']} make an answer of more than {ANSWER_LIMIT} bytes")
     results["bytes"] += len(answer) + len(results["reports"]) * len(SHIM) + DISK_BLOCK
+    reserve(results["bytes"])
     with open(os.path.join(folder, RESULTS), "w", encoding="utf-8") as out:
         out.write(json.dumps(results))
     _shim(folder, results)
@@ -460,9 +465,9 @@ def _fetched(root, artifact_id, token, home, where):
     try:
         with tempfile.TemporaryFile() as archive:
             _download(root, artifact_id, token, archive, reserve)
-            taken = _unpack(archive, name, staging, reserve)
+            taken, copied = _unpack(archive, name, staging, reserve)
         results = {"id": int(artifact_id), "name": name, "bytes": taken, "reports": reports(staging)}
-        _store(results, staging)
+        _store(results, staging, lambda size: reserve(size + copied))
         shutil.rmtree(where, ignore_errors=True)
         os.replace(staging, where)
     except BaseException:

@@ -725,6 +725,19 @@ def test_the_branches_of_a_fork_count_towards_its_room(server, monkeypatch, fork
     assert "later" in fetched()
 
 
+@pytest.mark.usefixtures("ask")
+def test_branches_count_the_same_once_git_has_packed_them(server):
+    before = server.held()
+    subprocess.run(["git", "update-ref", "--stdin"], cwd=server.MIRROR, check=True,
+                   input="".join(f"create refs/remotes/f1/b{number}/a HEAD\n" for number in range(50)).encode())
+    loose = server.held()
+    assert loose >= before + 100 * server.REF_KIB, "each branch and the folder it needs"
+    subprocess.run(["git", "pack-refs", "--all", "--no-prune"], cwd=server.MIRROR, check=True)
+    assert server.held() == loose, "a branch that lies there twice counts once"
+    subprocess.run(["git", "pack-refs", "--all"], cwd=server.MIRROR, check=True)
+    assert server.held() == loose
+
+
 def test_a_fetch_moves_the_branches_of_the_root(ask, server, monkeypatch, tmp_path):
     monkeypatch.setattr(server, "remotes", lambda: {"origin": ""})
     before = ask("/log", ref="side")[1]

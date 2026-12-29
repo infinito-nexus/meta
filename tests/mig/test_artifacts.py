@@ -287,7 +287,7 @@ def test_the_least_recently_read_artifacts_leave_once_the_budget_is_spent(github
     size = artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path), nullcontext)["bytes"]
     entries = sum(1 for _ in (tmp_path / "1").rglob("*"))
     assert size >= 4096 * entries, "a folder without content takes its place on the disk too"
-    monkeypatch.setattr(artifacts, "BUDGET", 2 * size)
+    monkeypatch.setattr(artifacts, "BUDGET", 2 * size + len(JUNIT))
     artifacts.fetch("infinito-nexus/core", "2", "token", str(tmp_path), nullcontext)
     artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path), nullcontext)
     artifacts.fetch("infinito-nexus/core", "3", "token", str(tmp_path), nullcontext)
@@ -309,7 +309,7 @@ def test_one_read_while_the_clean_up_counts_stays(github, tmp_path, monkeypatch)
     ask("2", tmp_path)
     os.utime(tmp_path / "1", (1, 1))
     os.utime(tmp_path / "2", (2, 2))
-    monkeypatch.setattr(artifacts, "BUDGET", 2 * size)
+    monkeypatch.setattr(artifacts, "BUDGET", 2 * size + len(JUNIT))
     count, read = artifacts._bytes, []
 
     def counting(folder):
@@ -393,6 +393,21 @@ def test_two_artifacts_at_once_never_need_more_than_the_budget(
         assert first.result(30)["id"] == 1
     assert ask("2", tmp_path)["id"] == 2, "the room is free again"
     assert artifacts.RESERVED == {}
+
+
+def test_the_room_of_an_artifact_holds_its_results_too(github, tmp_path, monkeypatch):
+    cases = '<testcase name="a"/>' * 2000
+    monkeypatch.setattr(sys.modules[__name__], "JUNIT", f"<testsuites><testsuite>{cases}</testsuite></testsuites>")
+    written, room = artifacts._shim, []
+
+    def watched(folder, results):
+        taken = sum(path.stat().st_size for path in Path(folder).rglob("*") if path.is_file())
+        room.append(artifacts.RESERVED["1"] - taken - len(PAGE) - len(artifacts.SHIM))
+        written(folder, results)
+
+    monkeypatch.setattr(artifacts, "_shim", watched)
+    ask("1", tmp_path)
+    assert room[0] >= 0, "what is reserved covers all files and the copy of a page"
 
 
 def test_a_fetch_that_failed_gives_its_room_back(github, tmp_path, monkeypatch):
