@@ -618,12 +618,12 @@
     "other": "Prikazanih je {n} vrstic z vrati {gate}."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{n} zagon CLI v {roles} vlogah. Ena vrstica je en zagon datoteke files/test/test.sh vloge po namestitvi te različice. Testi CLI ne deklarirajo zastavic <NAME>_SERVICE_ENABLED, zato jih nobena storitev ne izklopi; stolpec env navaja, kaj vloga dejansko deklarira.",
-    "two": "{n} zagona CLI v {roles} vlogah. Ena vrstica je en zagon datoteke files/test/test.sh vloge po namestitvi te različice. Testi CLI ne deklarirajo zastavic <NAME>_SERVICE_ENABLED, zato jih nobena storitev ne izklopi; stolpec env navaja, kaj vloga dejansko deklarira.",
-    "few": "{n} zagoni CLI v {roles} vlogah. Ena vrstica je en zagon datoteke files/test/test.sh vloge po namestitvi te različice. Testi CLI ne deklarirajo zastavic <NAME>_SERVICE_ENABLED, zato jih nobena storitev ne izklopi; stolpec env navaja, kaj vloga dejansko deklarira.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{n} zagonov CLI v {roles} vlogah. Ena vrstica je en zagon datoteke files/test/test.sh vloge po namestitvi te različice. Testi CLI ne deklarirajo zastavic <NAME>_SERVICE_ENABLED, zato jih nobena storitev ne izklopi; stolpec env navaja, kaj vloga dejansko deklarira."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} zagon CLI v {roles} vlogah. Ena vrstica je en zagon datoteke tests/e2e/cli/test.sh vloge po namestitvi te različice. Testi CLI ne deklarirajo zastavic <NAME>_SERVICE_ENABLED, zato jih nobena storitev ne izklopi; stolpec env navaja, kaj vloga dejansko deklarira.",
+    "two": "{n} zagona CLI v {roles} vlogah. Ena vrstica je en zagon datoteke tests/e2e/cli/test.sh vloge po namestitvi te različice. Testi CLI ne deklarirajo zastavic <NAME>_SERVICE_ENABLED, zato jih nobena storitev ne izklopi; stolpec env navaja, kaj vloga dejansko deklarira.",
+    "few": "{n} zagoni CLI v {roles} vlogah. Ena vrstica je en zagon datoteke tests/e2e/cli/test.sh vloge po namestitvi te različice. Testi CLI ne deklarirajo zastavic <NAME>_SERVICE_ENABLED, zato jih nobena storitev ne izklopi; stolpec env navaja, kaj vloga dejansko deklarira.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{n} zagonov CLI v {roles} vlogah. Ena vrstica je en zagon datoteke tests/e2e/cli/test.sh vloge po namestitvi te različice. Testi CLI ne deklarirajo zastavic <NAME>_SERVICE_ENABLED, zato jih nobena storitev ne izklopi; stolpec env navaja, kaj vloga dejansko deklarira."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

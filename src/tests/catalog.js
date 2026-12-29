@@ -59,11 +59,12 @@ export class TestsCatalog {
     for (const role of Object.keys(this.suites).sort()) {
       if (!this._keeps(role)) continue;
       const suite = this.suites[role];
-      const flags = PlaywrightMatrix.parseEnv(suite.env);
+      const flags = PlaywrightMatrix.parseEnv(suite.env, Object.keys(suite.addons));
       const tests = this.matrix.parseSuite(suite.files);
       for (const variant of this._variants(role)) {
         const payload = {
           services: this.tables.variantServices(role, variant),
+          addons: this.tables.variantTopic(role, variant, 'addons', suite.addons),
           mcp: this.mcp[role] || undefined,
         };
         rows.push(...this.matrix.rows(role, variant, payload, flags, tests));

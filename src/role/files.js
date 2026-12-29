@@ -21,15 +21,22 @@ export class RoleFiles {
         .sort());
   }
 
+  // Args:
+  //   path: folders and a file below the roles tree, named as their listing does.
+  // Returns: the address of exactly these names.
+  _address(path) {
+    return `${this.basePath}/${path.split('/').map(encodeURIComponent).join('/')}`;
+  }
+
   listDir(path) {
-    return fetch(`${this.basePath}/${path}/`)
+    return fetch(`${this._address(path)}/`)
       .then(res => (res.ok ? res.json() : []))
       .then(entries => (Array.isArray(entries) ? entries : []))
       .catch(() => []);
   }
 
   loadText(path) {
-    return fetch(`${this.basePath}/${path}`)
+    return fetch(this._address(path))
       .then(res => (res.ok ? res.text() : null))
       .catch(() => null);
   }
@@ -84,12 +91,17 @@ export class RoleFiles {
     return promise;
   }
 
+  // Returns: the parsed file, or null when there is none or the connection was
+  //   lost; only an answer is remembered.
   loadSideFile(role, name) {
     const key = `${name}:${role}`;
     if (this._metaCache.has(key)) {
       return Promise.resolve(this._metaCache.get(key));
     }
-    const promise = this._fetchYaml(`${this.basePath}/${role}/meta/${name}.yml`);
+    const promise = this._fetchYaml(this._address(`${role}/meta/${name}.yml`)).catch(() => {
+      this._metaCache.delete(key);
+      return null;
+    });
     this._metaCache.set(key, promise);
     return promise;
   }

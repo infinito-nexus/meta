@@ -62,6 +62,9 @@ function Table({ view }) {
 }
 
 export class UpdatesView {
+  static AGAIN = 5000;
+  static TRIES = 12;
+
   // Args:
   //   api: the GitHubApi, for the open pull requests an update may already have.
   //   range: the GitRange, whose catalog names the repository they belong to.
@@ -76,6 +79,8 @@ export class UpdatesView {
     this.pulls = [];
     this.note = '';
     this.loaded = null;
+    this.running = false;
+    this.again = 0;
     this.onFilter = null;
     /** @type {(promise: Promise<unknown>, label: () => string) => unknown} */
     this.track = promise => promise;
@@ -121,6 +126,7 @@ export class UpdatesView {
   }
 
   invalidate() {
+    window.clearTimeout(this.again);
     this.items = null;
     this.loaded = null;
   }
@@ -137,17 +143,17 @@ export class UpdatesView {
       this._render();
       return this.loaded;
     }
+    window.clearTimeout(this.again);
     this.note = t('updates.reading');
     this.items = null;
     this._paint();
-    this.loaded = this.track(
+    const loaded = this.track(
       Promise.all([
         ask(`/git/updates${fresh ? '?fresh=true' : ''}`),
         this._pulls(),
       ]).then(([body]) => {
-        this.items = body.items || [];
-        this.at = body.at || 0;
-        this._render();
+        this._take(body);
+        if (body.running) this._follow(() => this.loaded === loaded, UpdatesView.TRIES);
         return this.items;
       }).catch(error => {
         this.note = t('updates.failed', { message: error.message });
@@ -156,7 +162,32 @@ export class UpdatesView {
       }),
       () => t('updates.reading')
     );
-    return this.loaded;
+    this.loaded = loaded;
+    return loaded;
+  }
+
+  _take(body) {
+    this.items = body.items || [];
+    this.at = body.at || 0;
+    this.running = Boolean(body.running);
+    this._render();
+  }
+
+  // Args:
+  //   wanted: () -> whether the list on screen is still the one to replace.
+  //   tries: how many questions in a row may fail.
+  _follow(wanted, tries) {
+    this.again = window.setTimeout(() => ask('/git/updates').then(body => {
+      if (!wanted()) return;
+      this._take(body);
+      if (body.running) this._follow(wanted, UpdatesView.TRIES);
+    }).catch(error => {
+      if (!wanted()) return;
+      this.running = false;
+      this.note = t('updates.failed', { message: error.message });
+      this._paint();
+      if (tries > 1) this._follow(wanted, tries - 1);
+    }), UpdatesView.AGAIN);
   }
 
   _pulls() {
@@ -178,6 +209,7 @@ export class UpdatesView {
       t('updates.note', { n: behind.length, total: all.length }),
       t('updates.asked', { date: new Date((this.at || 0) * 1000).toISOString().slice(0, 16).replace('T', ' ') }),
       rows.length === all.length ? '' : t('feed.filter.shown', { n: rows.length }),
+      this.running ? t('updates.reading') : '',
     ].filter(Boolean).join(' ');
     this._paint();
   }

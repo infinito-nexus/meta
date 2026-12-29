@@ -1,5 +1,6 @@
 const { test, expect } = require('@playwright/test');
 const { boot } = require('./support/mirror');
+const { withinTest } = require('./support/waits');
 
 const ROOT = 'infinito-nexus/core';
 const FORK = 'someone/core';
@@ -59,7 +60,7 @@ const ANNOTATIONS = {
   31: [note('warning', 'utils/annotations/summarize.py', 1, 'picked', 'from the picked run')],
 };
 
-async function wire(page, asked) {
+async function wire(page, asked, annotations = ANNOTATIONS) {
   await page.route('https://api.github.com/**', route => {
     const url = new URL(route.request().url());
     const path = url.pathname;
@@ -74,7 +75,7 @@ async function wire(page, asked) {
       const jobs = JOBS[path.split('/runs/')[1].split('/')[0]] || [];
       body = { total_count: jobs.length, jobs };
     } else if (path.endsWith('/annotations')) {
-      body = ANNOTATIONS[path.split('/check-runs/')[1].split('/')[0]] || [];
+      body = annotations[path.split('/check-runs/')[1].split('/')[0]] || [];
     }
     route.fulfill({
       status: 200,
@@ -96,7 +97,7 @@ test('the warnings tab gathers every job of the newest run of each ticked branch
   await wire(page, asked);
   await boot(page, [], '?refs=main,f1/master&view=warnings');
 
-  await expect.poll(() => rows(page).count(), { timeout: 60000 }).toBe(4);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
   await expect(page.locator('.table-note')).toContainText('Across 2 runs');
   await expect(page.locator('.table-note')).toContainText('1 errors, 2 warnings, 1 notices');
 
@@ -117,10 +118,22 @@ test('the warnings tab gathers every job of the newest run of each ticked branch
   expect(asked.filter(path => path.includes('per_page=1&branch=')).length, 'one query per ticked branch').toBe(2);
 });
 
+test('a path that leads out of the repository is shown without a link', async ({ page }) => {
+  const evil = '../../../evil/x/blob/main/y';
+  const odd = 'docs/what?#x.md';
+  await wire(page, [], { 11: [note('failure', evil, 1, 'one', 'out'), note('warning', odd, 2, 'two', 'in')] });
+  await boot(page, [], '?refs=main&view=warnings');
+
+  await expect(rows(page).filter({ hasText: evil })).toHaveCount(1, { timeout: withinTest() });
+  await expect(page.locator('table.warn-table a', { hasText: evil })).toHaveCount(0);
+  await expect(page.locator('table.warn-table a', { hasText: odd }))
+    .toHaveAttribute('href', `https://github.com/${ROOT}/blob/aaaa1111/docs/what%3F%23x.md#L2`);
+});
+
 test('the filters narrow the warnings and travel in the URL', async ({ page }) => {
   await wire(page, []);
   await boot(page, [], '?refs=main,f1/master&view=warnings');
-  await expect.poll(() => rows(page).count(), { timeout: 60000 }).toBe(4);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
 
   await page.locator('select[data-filter="level"]').selectOption('warning');
   await expect.poll(() => rows(page).count()).toBe(2);
@@ -138,13 +151,13 @@ test('the filters narrow the warnings and travel in the URL', async ({ page }) =
 test('a picked run is read beside the newest ones, and a run row jumps into both views', async ({ page }) => {
   await wire(page, []);
   await boot(page, [], '?refs=main&view=actions');
-  await expect.poll(() => page.locator('table.feed-table tbody tr').count(), { timeout: 60000 }).toBeGreaterThan(0);
+  await expect.poll(() => page.locator('table.feed-table tbody tr').count(), { timeout: withinTest() }).toBeGreaterThan(0);
 
   const run = page.locator('table.feed-table tbody tr', { hasText: '#7' });
   await run.locator('button', { hasText: '⚠️' }).click();
   await expect.poll(() => page.evaluate(() => window.location.search)).toContain('view=warnings');
   await expect.poll(() => page.evaluate(() => window.location.search)).toContain('run=800');
-  await expect.poll(() => rows(page).count(), { timeout: 60000 }).toBe(4);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
   await expect(page.locator('table.warn-table tbody tr', { hasText: 'from the picked run' }),
     'the picked run is read beside the newest of the branch').toHaveCount(1);
 
@@ -159,12 +172,12 @@ test('a picked run marks the files its jobs reported on', async ({ page }) => {
   await boot(page, [], '?refs=main&run=900&view=unit');
 
   const rows = page.locator('table.code-table tbody tr.code-row');
-  await expect.poll(() => rows.count(), { timeout: 180000 }).toBeGreaterThan(100);
+  await expect.poll(() => rows.count(), { timeout: withinTest() }).toBeGreaterThan(100);
   await expect(page.locator('table.code-table thead th').last(), 'a held run adds its own column')
     .toHaveText('run');
 
   const marked = rows.filter({ has: page.locator('td.code-mark') });
-  await expect.poll(() => marked.count(), { timeout: 60000 }).toBe(1);
+  await expect.poll(() => marked.count(), { timeout: withinTest() }).toBe(1);
   await expect(marked.first()).toContainText('test_distros.py');
   await expect(marked.first().locator('td.code-mark')).toHaveText('error 1');
   await expect(page.locator('.table-note')).toContainText('Run #42 reported on 1');

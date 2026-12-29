@@ -1,11 +1,12 @@
 const { test, expect } = require('@playwright/test');
 const { pickView } = require('../support/tables');
+const { withinTest } = require('../support/waits');
 
 const ROWS = 'table.code-table tbody tr.code-row';
 
 async function open(page, view) {
   await page.goto(`/?view=${view}`);
-  await expect.poll(() => page.locator(ROWS).count(), { timeout: 180000 }).toBeGreaterThan(0);
+  await expect.poll(() => page.locator(ROWS).count(), { timeout: withinTest() }).toBeGreaterThan(0);
 }
 
 test('the tests menu opens the repository’s own suites, one view per suite', async ({ page }) => {
@@ -19,7 +20,7 @@ test('the tests menu opens the repository’s own suites, one view per suite', a
   const rows = page.locator(ROWS);
   const files = await rows.count();
   expect(files, 'every test file of the suite is a row').toBeGreaterThan(5);
-  await expect.poll(() => page.locator('td.code-count .cell-spin').count(), { timeout: 120000 })
+  await expect.poll(() => page.locator('td.code-count .cell-spin').count(), { timeout: withinTest() })
     .toBe(0);
   await expect(page.locator('.table-note')).toContainText(`${files} files with`);
 
@@ -30,7 +31,7 @@ test('the tests menu opens the repository’s own suites, one view per suite', a
 
 test('a row opens the cases its file declares', async ({ page }) => {
   await open(page, 'external');
-  await expect.poll(() => page.locator('td.code-count .cell-spin').count(), { timeout: 120000 }).toBe(0);
+  await expect.poll(() => page.locator('td.code-count .cell-spin').count(), { timeout: withinTest() }).toBe(0);
 
   const row = page.locator(ROWS).filter({ hasText: '.py' }).first();
   const name = (await row.locator('td.code-file').innerText()).trim();
@@ -62,6 +63,6 @@ test('switching the suite keeps the view and the URL together', async ({ page })
 test('a suite without a tests tree says so instead of drawing an empty table', async ({ page }) => {
   await page.route('**/infinito_tests/**', route => route.fulfill({ status: 404, body: 'gone' }));
   await page.goto('/?view=lint');
-  await expect(page.locator('.table-note')).toContainText('tests tree is not served', { timeout: 180000 });
+  await expect(page.locator('.table-note')).toContainText('tests tree is not served', { timeout: withinTest() });
   await expect(page.locator('table.code-table')).toHaveCount(0);
 });

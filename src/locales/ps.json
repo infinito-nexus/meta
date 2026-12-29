@@ -618,12 +618,12 @@
     "other": "هغه {n} کتارونه ښودل کېږي چې دروازه یې {gate} ده."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "په {roles} رولونو کې {n} CLI چلېدنه. یو کتار د هغه ډول له ځای پر ځای کېدو وروسته د رول د files/test/test.sh یوه چلېدنه ده. CLI ازموینې د <NAME>_SERVICE_ENABLED بیرغونه نه اعلانوي، نو هېڅ خدمت یې نه بندوي؛ د env ستنه هغه څه لړلیکوي چې رول یې اعلانوي.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "په {roles} رولونو کې {n} CLI چلېدنې. یو کتار د هغه ډول له ځای پر ځای کېدو وروسته د رول د files/test/test.sh یوه چلېدنه ده. CLI ازموینې د <NAME>_SERVICE_ENABLED بیرغونه نه اعلانوي، نو هېڅ خدمت یې نه بندوي؛ د env ستنه هغه څه لړلیکوي چې رول یې اعلانوي."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "په {roles} رولونو کې {n} CLI چلېدنه. یو کتار د هغه ډول له ځای پر ځای کېدو وروسته د رول د tests/e2e/cli/test.sh یوه چلېدنه ده. CLI ازموینې د <NAME>_SERVICE_ENABLED بیرغونه نه اعلانوي، نو هېڅ خدمت یې نه بندوي؛ د env ستنه هغه څه لړلیکوي چې رول یې اعلانوي.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "په {roles} رولونو کې {n} CLI چلېدنې. یو کتار د هغه ډول له ځای پر ځای کېدو وروسته د رول د tests/e2e/cli/test.sh یوه چلېدنه ده. CLI ازموینې د <NAME>_SERVICE_ENABLED بیرغونه نه اعلانوي، نو هېڅ خدمت یې نه بندوي؛ د env ستنه هغه څه لړلیکوي چې رول یې اعلانوي."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

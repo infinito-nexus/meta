@@ -19,12 +19,12 @@ export class CommitsView {
     this.walked.clear();
   }
 
-  _repoOf() {
-    const owner = new Map();
+  _shown() {
+    const shown = new Map();
     for (const repo of (this.range.catalog || { repos: [] }).repos) {
-      for (const ref of repo.refs) owner.set(ref.ref, repo.full_name);
+      for (const ref of repo.refs) shown.set(ref.ref, { repo: repo.full_name, label: ref.label });
     }
-    return owner;
+    return shown;
   }
 
   _paint(note, listed) {
@@ -39,8 +39,8 @@ export class CommitsView {
       this._paint(t('commits.noMirror'), null);
       return Promise.resolve();
     }
-    const owner = this._repoOf();
-    const refs = this.range.refs.filter(ref => owner.has(ref));
+    const shown = this._shown();
+    const refs = this.range.refs.filter(ref => shown.has(ref));
     if (!refs.length) {
       this._paint(t('commits.noSource'), null);
       return Promise.resolve();
@@ -52,7 +52,7 @@ export class CommitsView {
       const cached = this.walked.get(`${key}|${ref}`);
       if (cached) return Promise.resolve(cached);
       return this.range.log(ref).then(rows => {
-        const walk = rows.map(row => ({ ...row, ref, repo: owner.get(ref) }));
+        const walk = rows.map(row => ({ ...row, ...shown.get(ref) }));
         this.walked.set(`${key}|${ref}`, walk);
         return walk;
       });
@@ -84,7 +84,7 @@ function Commits({ note, listed }) {
               <tr>
                 <td class="commits-date">${row.date.slice(0, 10)}</td>
                 <td>${row.repo}</td>
-                <td class="commits-ref">${row.ref}</td>
+                <td class="commits-ref">${row.label}</td>
                 <td class="commits-sha" title=${row.sha}>${row.sha.slice(0, 8)}</td>
                 <td class=${(row.parents || []).length > 1 ? 'commits-subject merge' : 'commits-subject'}>${row.message}</td>
               </tr>

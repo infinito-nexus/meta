@@ -1,17 +1,19 @@
 const { test, expect } = require('@playwright/test');
 const { open2d, openDesign, hoverRoleWithDependencies } = require('./support/tables');
+const { EXPECTED_WITHIN } = require('./support/limits');
+const { withinTest } = require('./support/waits');
 
 test('hovering a role opens a card that outlives the pointer', async ({ page }) => {
   await open2d(page);
   await openDesign(page);
   await page.locator('#btn-symbols').click();
-  await expect.poll(() => page.locator('#btn-symbols').isEnabled(), { timeout: 60000 }).toBe(true);
+  await expect.poll(() => page.locator('#btn-symbols').isEnabled(), { timeout: withinTest() }).toBe(true);
 
   const rowHead = page.locator('table.bond-matrix tbody tr').first().locator('th').last();
   const role = await rowHead.getAttribute('data-role-name');
   const card = page.locator(`.role-card-host[data-role="${role}"]`);
   await rowHead.hover();
-  await expect(card).toBeVisible();
+  await card.waitFor({ timeout: EXPECTED_WITHIN });
   await expect(card).toContainText(role);
 
   await page.locator('h2').first().hover();
@@ -102,7 +104,7 @@ test('hovering a service in a card opens the card of the role providing it', asy
 
   await card.hover();
   await chip.hover();
-  await expect(page.locator(`.role-card-host[data-role="${provider}"]`)).toBeVisible();
+  await page.locator(`.role-card-host[data-role="${provider}"]`).waitFor({ timeout: EXPECTED_WITHIN });
   await expect(card, 'the first card stays while the second opens').toBeVisible();
 });
 
@@ -232,7 +234,7 @@ test('a role with a single video plays it inside the card', async ({ page }) => 
 
   await page.locator(`table.bond-matrix tbody th[data-role-name="${role}"]`).hover();
   const frame = page.locator(`.role-card-host[data-role="${role}"] iframe.role-card-video`);
-  await expect(frame).toBeVisible();
+  await frame.waitFor({ timeout: EXPECTED_WITHIN });
   await expect(frame).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\//);
   await expect(frame).toHaveAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
 });

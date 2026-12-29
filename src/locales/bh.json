@@ -618,12 +618,12 @@
     "other": "{gate} गेट वाला {n} गो पंक्ति देखावल जा रहल बा।"
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{roles} रोल में {n} CLI रन। एगो पंक्ति मतलब ऊ वेरिएंट डिप्लॉय भइला के बाद रोल के files/test/test.sh के एगो रन। CLI परीक्षण <NAME>_SERVICE_ENABLED फ्लैग घोषित ना करेला, एह से कवनो सेवा ओकरा के बंद ना करेले; env कॉलम ऊ देखावेला जवन रोल सचहूँ घोषित करेला।",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{roles} रोल में {n} गो CLI रन। एगो पंक्ति मतलब ऊ वेरिएंट डिप्लॉय भइला के बाद रोल के files/test/test.sh के एगो रन। CLI परीक्षण <NAME>_SERVICE_ENABLED फ्लैग घोषित ना करेला, एह से कवनो सेवा ओकरा के बंद ना करेले; env कॉलम ऊ देखावेला जवन रोल सचहूँ घोषित करेला।"
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{roles} रोल में {n} CLI रन। एगो पंक्ति मतलब ऊ वेरिएंट डिप्लॉय भइला के बाद रोल के tests/e2e/cli/test.sh के एगो रन। CLI परीक्षण <NAME>_SERVICE_ENABLED फ्लैग घोषित ना करेला, एह से कवनो सेवा ओकरा के बंद ना करेले; env कॉलम ऊ देखावेला जवन रोल सचहूँ घोषित करेला।",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{roles} रोल में {n} गो CLI रन। एगो पंक्ति मतलब ऊ वेरिएंट डिप्लॉय भइला के बाद रोल के tests/e2e/cli/test.sh के एगो रन। CLI परीक्षण <NAME>_SERVICE_ENABLED फ्लैग घोषित ना करेला, एह से कवनो सेवा ओकरा के बंद ना करेले; env कॉलम ऊ देखावेला जवन रोल सचहूँ घोषित करेला।"
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

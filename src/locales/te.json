@@ -618,12 +618,12 @@
     "other": "{gate} గేట్ ఉన్న {n} వరుసలను చూపిస్తోంది."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{roles} పాత్రలలో {n} CLI రన్. ఒక వరుస అంటే ఆ వేరియంట్ డిప్లాయ్ అయిన తర్వాత పాత్ర యొక్క files/test/test.sh యొక్క ఒక రన్. CLI పరీక్షలు <NAME>_SERVICE_ENABLED ఫ్లాగ్‌లను ప్రకటించవు, కాబట్టి ఏ సేవా వాటిని ఆపదు; పాత్ర నిజంగా ప్రకటించేదాన్ని env నిలువు వరుస జాబితా చేస్తుంది.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{roles} పాత్రలలో {n} CLI రన్‌లు. ఒక వరుస అంటే ఆ వేరియంట్ డిప్లాయ్ అయిన తర్వాత పాత్ర యొక్క files/test/test.sh యొక్క ఒక రన్. CLI పరీక్షలు <NAME>_SERVICE_ENABLED ఫ్లాగ్‌లను ప్రకటించవు, కాబట్టి ఏ సేవా వాటిని ఆపదు; పాత్ర నిజంగా ప్రకటించేదాన్ని env నిలువు వరుస జాబితా చేస్తుంది."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{roles} పాత్రలలో {n} CLI రన్. ఒక వరుస అంటే ఆ వేరియంట్ డిప్లాయ్ అయిన తర్వాత పాత్ర యొక్క tests/e2e/cli/test.sh యొక్క ఒక రన్. CLI పరీక్షలు <NAME>_SERVICE_ENABLED ఫ్లాగ్‌లను ప్రకటించవు, కాబట్టి ఏ సేవా వాటిని ఆపదు; పాత్ర నిజంగా ప్రకటించేదాన్ని env నిలువు వరుస జాబితా చేస్తుంది.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{roles} పాత్రలలో {n} CLI రన్‌లు. ఒక వరుస అంటే ఆ వేరియంట్ డిప్లాయ్ అయిన తర్వాత పాత్ర యొక్క tests/e2e/cli/test.sh యొక్క ఒక రన్. CLI పరీక్షలు <NAME>_SERVICE_ENABLED ఫ్లాగ్‌లను ప్రకటించవు, కాబట్టి ఏ సేవా వాటిని ఆపదు; పాత్ర నిజంగా ప్రకటించేదాన్ని env నిలువు వరుస జాబితా చేస్తుంది."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

@@ -1,10 +1,12 @@
 const { test, expect } = require('@playwright/test');
 const { pickView } = require('../support/tables');
+const { EXPECTED_WITHIN } = require('../support/limits');
+const { withinTest } = require('../support/waits');
 
 test('the grid puts role and variant on one axis and the tests on the other', async ({ page }) => {
   await page.goto('/?view=playwright');
   const cells = page.locator('table.tests-matrix td[data-cell]');
-  await expect.poll(() => cells.count(), { timeout: 180000 }).toBeGreaterThan(300);
+  await expect.poll(() => cells.count(), { timeout: withinTest() }).toBeGreaterThan(300);
 
   const shape = await page.evaluate(() => {
     const lines = [...document.querySelectorAll('table.tests-matrix tbody tr')];
@@ -35,11 +37,11 @@ test('the grid puts role and variant on one axis and the tests on the other', as
 test('hovering a cell opens a card with that run’s detail', async ({ page }) => {
   await page.goto('/?view=playwright');
   const cells = page.locator('table.tests-matrix td[data-cell]');
-  await expect.poll(() => cells.count(), { timeout: 180000 }).toBeGreaterThan(300);
+  await expect.poll(() => cells.count(), { timeout: withinTest() }).toBeGreaterThan(300);
 
   await cells.first().hover();
   const card = page.locator('.role-card-host .test-card');
-  await expect(card).toBeVisible();
+  await card.waitFor({ timeout: EXPECTED_WITHIN });
   await expect(card).toContainText('Variant');
   await expect(card).toContainText('Gate');
   await expect(page.locator('.role-card-host .popup-close')).toBeVisible();
@@ -68,7 +70,7 @@ test('hovering a cell opens a card with that run’s detail', async ({ page }) =
 test('the tests menu moves between the playwright and the cli suites', async ({ page }) => {
   await page.goto('/?view=tests');
   const rows = page.locator('table.tests-matrix td[data-cell]');
-  await expect.poll(() => rows.count(), { timeout: 180000 }).toBeGreaterThan(300);
+  await expect.poll(() => rows.count(), { timeout: withinTest() }).toBeGreaterThan(300);
   const playwrightRows = await rows.count();
   await expect(page.locator('#btn-tests'), 'an old ?view=tests link opens the playwright suite')
     .toHaveText('Tests · Playwright');
@@ -100,11 +102,11 @@ test('the tests menu moves between the playwright and the cli suites', async ({ 
 test('the note counts every run, whatever the grid shows', async ({ page }) => {
   await page.goto('/?view=playwright');
   const cells = page.locator('table.tests-matrix td[data-cell]');
-  await expect.poll(() => cells.count(), { timeout: 180000 }).toBeGreaterThan(300);
+  await expect.poll(() => cells.count(), { timeout: withinTest() }).toBeGreaterThan(300);
 
   await page.locator('#btn-filter').click();
   await page.locator('#btn-variants').click();
-  await expect.poll(() => cells.count(), { timeout: 60000 }).toBeGreaterThan(1000);
+  await expect.poll(() => cells.count(), { timeout: withinTest() }).toBeGreaterThan(1000);
 
   await expect(page.locator('.table-note')).toContainText('test runs across');
   await expect(page.locator('.table-note'))

@@ -1,5 +1,6 @@
 const { test, expect } = require('@playwright/test');
 const { boot } = require('./support/feeds');
+const { withinTest } = require('./support/waits');
 
 const since = stamp => `created=${encodeURIComponent(`>=${stamp}`)}`;
 const asked = urls => urls.filter(url => url.includes('/actions/runs?'));
@@ -20,7 +21,7 @@ test('clicking a run in the actions tab opens the playwright tests held against 
   await fork.locator('td').first().click();
   await expect(page.locator('#btn-tests')).toHaveText('Tests · Playwright');
   await expect(page.locator('.tests-run select'), 'a fork run keeps its repository')
-    .toHaveValue('someone/core@901', { timeout: 120000 });
+    .toHaveValue('someone/core@901', { timeout: withinTest() });
   await expect.poll(() => page.evaluate(() => new URLSearchParams(window.location.search).get('run')))
     .toBe('someone/core@901');
   expect(calls).toContain('/repos/someone/core/actions/runs/901/artifacts');
@@ -104,7 +105,7 @@ test('filters narrow the runs and stay in the URL; a run after the mirror still 
   await expect.poll(() => page.evaluate(() => window.location.search)).toContain('result=failure');
 
   await page.reload();
-  await expect(rows, 'a reload keeps the filters').toHaveCount(1, { timeout: 60000 });
+  await expect(rows, 'a reload keeps the filters').toHaveCount(1, { timeout: withinTest() });
   await expect(page.locator('select[data-filter="workflow"]')).toHaveValue('Push');
 
   await page.locator('.feed-filters button').click();

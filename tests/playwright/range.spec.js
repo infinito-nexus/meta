@@ -1,10 +1,12 @@
 const { test, expect } = require('@playwright/test');
 const { pickView } = require('./support/tables');
+const { withinTest } = require('./support/waits');
 
 const SHA = 'abc123def456';
 
 const CATALOG = {
   root: 'infinito-nexus/core',
+  default: 'main',
   span: { from: '2020-12-24T14:27:31+01:00', to: '2026-09-09T14:01:38+02:00' },
   tags: [{ name: 'v13.0.0', sha: SHA, date: '2026-08-01T00:00:00Z' }],
   repos: [
@@ -26,10 +28,10 @@ const CATALOG = {
 
 // Serving the worktree path from the same roles tree is what proves the
 // frontend reads through it instead of /roles.
-async function mirror(page, calls) {
+async function mirror(page, calls, catalog = CATALOG) {
   await page.route('**/git/catalog', route => {
     calls.push('catalog');
-    route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(CATALOG) });
+    route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(catalog) });
   });
   await page.route('**/git/checkout*', route => {
     calls.push(new URL(route.request().url()).search);
@@ -49,7 +51,7 @@ async function mirror(page, calls) {
 test('without the mirror the bar stays as it was', async ({ page }) => {
   await page.route('**/git/catalog', route => route.fulfill({ status: 404, body: '{}' }));
   await page.goto('/');
-  await expect.poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 }).toBe(true);
+  await expect.poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() }).toBe(true);
   await expect(page.locator('#git-range')).toBeHidden();
   expect(await page.evaluate(() => window.gitRange.catalog)).toBe(null);
 });
@@ -77,10 +79,34 @@ test('the bar spans the whole history and starts twelve months back', async ({ p
   expect(calls.filter(one => one.startsWith('?')).length,
     'the right handle is resolved to a commit before the roles tree is read').toBe(1);
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() })
     .toBe(true);
   expect(await page.evaluate(() => window.__mig.dataLoader.basePath)).toBe(`/at/${SHA}/roles`);
   expect(await page.evaluate(() => window.__mig.dataLoader.metaPath)).toBe(`/at/${SHA}/meta`);
+});
+
+test('the default branch is the one the mirror names, whatever it is called', async ({ page }) => {
+  const calls = [];
+  const [root, fork] = CATALOG.repos;
+  const trunk = { name: 'trunk', ref: 'trunk', tip: SHA, date: '2026-09-09T14:01:38+02:00' };
+  await mirror(page, calls, { ...CATALOG, default: 'trunk', repos: [{ ...root, refs: [...root.refs, trunk] }, fork] });
+  await page.goto('/');
+  await expect(page.locator('#git-range')).toBeVisible();
+
+  await expect.poll(() => calls.find(one => one.startsWith('?'))).toBeTruthy();
+  expect(new URLSearchParams(calls.find(one => one.startsWith('?'))).get('ref')).toBe('trunk');
+  await page.locator('#btn-sources').click();
+  await expect(page.locator('#range-sources input:checked')).toHaveCount(1);
+  await expect(page.locator('#range-sources input[value="trunk"]')).toBeChecked();
+  expect(await page.evaluate(() => window.gitRange.showsWorkingCopy())).toBe(true);
+});
+
+test('a mirror without a default branch gets no other branch in its place', async ({ page }) => {
+  const calls = [];
+  await mirror(page, calls, { ...CATALOG, default: '' });
+  await page.goto('/');
+  await expect.poll(() => calls.find(one => one.startsWith('?'))).toBeTruthy();
+  expect(new URLSearchParams(calls.find(one => one.startsWith('?'))).get('ref')).toBe('HEAD');
 });
 
 test('the far left means every commit, not a date', async ({ page }) => {
@@ -133,7 +159,7 @@ test('a date without the current schema greys the views that need it',
       route.fulfill({ status: 404, body: '' }));
     await page.goto('/');
     await expect
-      .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+      .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() })
       .toBe(true);
 
     const warning = page.locator('#range-warning');
@@ -165,7 +191,7 @@ test('a refused checkout greys the views instead of showing the working copy as 
       route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
     await page.goto('/?until=2024-06-01T00:00:00.000Z');
     await expect
-      .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+      .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() })
       .toBe(true);
 
     await expect(page.locator('#range-warning')).toBeVisible();
@@ -181,7 +207,7 @@ test('a greyed view stays closed when the URL asks for it', async ({ page }) => 
     route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
   await page.goto('/?until=2024-06-01T00:00:00.000Z&view=matrix');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() })
     .toBe(true);
   expect(await page.locator('#view-matrix').isDisabled()).toBe(true);
   await expect(page.locator('#view-commits')).toBeChecked();
@@ -194,7 +220,7 @@ for (const status of [502, 503]) {
     for (const date of ['2024-06-01T00:00:00.000Z', null]) {
       await page.goto(date ? `/?until=${date}` : '/');
       await expect
-        .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+        .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() })
         .toBe(true);
       expect(await page.locator('#view-graph').isDisabled()).toBe(Boolean(date));
       expect(new URL(page.url()).searchParams.get('until')).toBe(date);
@@ -208,7 +234,7 @@ test('a refused checkout of another branch greys the views, however new it is', 
     route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
   await page.goto('/?refs=dependabot/x');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() })
     .toBe(true);
   await expect(page.locator('#range-warning')).toBeVisible();
   expect(await page.locator('#view-graph').isDisabled()).toBe(true);
@@ -220,7 +246,7 @@ test('a refused checkout of the newest state leaves every view open', async ({ p
     route.fulfill({ status: 503, contentType: 'application/json', body: '{}' }));
   await page.goto('/');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() })
     .toBe(true);
   await expect(page.locator('#range-warning')).toBeHidden();
   expect(await page.locator('#view-graph').isDisabled()).toBe(false);
@@ -233,7 +259,7 @@ test('a handle still moves after a date without the current schema', async ({ pa
   await page.route(`**/at/${SHA}/meta/categories.yml`, route =>
     route.fulfill({ status: 404, body: '' }));
   await page.goto('/');
-  await expect(page.locator('#range-warning')).toBeVisible({ timeout: 60000 });
+  await expect(page.locator('#range-warning')).toBeVisible({ timeout: withinTest() });
 
   const label = page.locator('#range-label');
   const before = await label.textContent();
@@ -257,7 +283,7 @@ test('the ticked sources and the window stay in the URL whatever else changes', 
   await mirror(page, []);
   await page.goto('/?refs=main,f1/master&from=2025-01-01T00:00:00.000Z&view=commits');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: 120000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig)), { timeout: withinTest() })
     .toBe(true);
   const query = () => page.evaluate(() => Object.fromEntries(new URLSearchParams(window.location.search)));
 

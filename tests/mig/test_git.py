@@ -11,6 +11,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from http.server import ThreadingHTTPServer
 from pathlib import Path
@@ -153,6 +154,22 @@ def mirror(server):
     return run
 
 
+class Watched:
+    """Args:
+        lock: the lock somebody waits for; asked is set once somebody does.
+    """
+
+    def __init__(self, lock):
+        self.lock = lock
+        self.asked = threading.Event()
+        self.locked = lock.locked
+        self.release = lock.release
+
+    def acquire(self, timeout):
+        self.asked.set()
+        return self.lock.acquire(timeout=timeout)
+
+
 def test_the_files_of_a_fork_are_neither_written_nor_searched(ask, mirror, tmp_path):
     sha = mirror("commit-tree", "-m", "probe", "main^{tree}")
     mirror("update-ref", "refs/remotes/f1/main", sha)
@@ -241,6 +258,152 @@ def test_a_checkout_waits_only_so_long_for_the_one_being_written(ask, server, mo
     assert ask("/checkout", ref="side")[0] == 200
 
 
+def test_a_slow_checkout_holds_up_no_other_commit(ask, server, monkeypatch):
+    whole, started, over, written = server.git, threading.Event(), threading.Event(), []
+    slow, tree = ask("/log", ref="side")[1][0]["sha"], Watched(threading.Lock())
+
+    def git(*args, **how):
+        if args[-1] == f"{slow}:roles":
+            written.append(slow)
+            started.set()
+            assert over.wait(30)
+        return whole(*args, **how)
+
+    monkeypatch.setattr(server, "git", git)
+    monkeypatch.setitem(server.TREE_LOCKS, slow, tree)
+    with ThreadPoolExecutor(2) as visitors:
+        try:
+            same = [visitors.submit(ask, "/checkout", ref="side")]
+            assert started.wait(10)
+            tree.asked.clear()
+            same.append(visitors.submit(ask, "/checkout", ref="side"))
+            assert tree.asked.wait(10)
+            with monkeypatch.context() as impatient:
+                impatient.setattr(server, "PATIENCE", 0.5)
+                assert ask("/checkout", ref="main")[0] == 200
+            assert not any(one.done() for one in same)
+        finally:
+            over.set()
+        assert [one.result(30)[1]["sha"] for one in same] == [slow, slow]
+    assert written == [slow], "two visitors of one commit share its tree"
+
+
+def test_only_so_many_trees_are_written_at_once(ask, server, monkeypatch):
+    held = ask("/checkout", ref="main")
+    monkeypatch.setattr(server, "PATIENCE", 0.1)
+    monkeypatch.setattr(server, "TREE_SEATS", threading.BoundedSemaphore(1))
+    with server.TREE_SEATS:
+        assert ask("/checkout", ref="side")[0] == 503
+        assert ask("/checkout", ref="main") == held
+    assert ask("/checkout", ref="side")[0] == 200
+
+
+def test_a_tree_somebody_else_finished_needs_no_place(ask, server, monkeypatch, tmp_path):
+    side, tree = ask("/log", ref="side")[1][0]["sha"], Watched(threading.Lock())
+    monkeypatch.setattr(server, "TREE_SEATS", threading.BoundedSemaphore(1))
+    monkeypatch.setitem(server.TREE_LOCKS, side, tree)
+    with ThreadPoolExecutor(1) as visitor, server.TREE_SEATS:
+        with tree.lock:
+            waiting = visitor.submit(ask, "/checkout", ref="side")
+            assert tree.asked.wait(10)
+            server.write(side, str(tmp_path / "worktrees" / side))
+            monkeypatch.setattr(server, "PATIENCE", 0.5)
+        assert waiting.result(30)[0] == 200
+
+
+def test_a_tree_nobody_waits_for_keeps_no_lock(ask, server, monkeypatch):
+    monkeypatch.setattr(server, "TREE_LOCKS", type(server.TREE_LOCKS)())
+    assert [ask("/checkout", ref=ref)[0] for ref in ("main", "side", "side")] == [200] * 3
+    assert list(server.TREE_LOCKS) == []
+
+
+def test_what_others_clean_up_costs_no_tree_its_place(ask, server, mirror, monkeypatch, tmp_path):
+    monkeypatch.setattr(server, "KEEP", 2)
+    monkeypatch.setattr(server, "MOST", 2)
+    mirror("update-ref", "refs/heads/third", mirror("commit-tree", "-m", "third", "side^{tree}"))
+    trees = tmp_path / "worktrees"
+    kept = trees / ask("/checkout", ref="side")[1]["sha"]
+    os.utime(kept, (time.time() - server.IDLE - 60,) * 2)
+    for name in ("outgoing.one", "outgoing.two"):
+        (trees / name).mkdir()
+    assert ask("/checkout", ref="third")[0] == 200
+    assert kept.is_dir()
+
+
+def test_a_clean_up_that_broke_off_is_finished_by_a_later_one(ask, server, tmp_path):
+    left = tmp_path / "worktrees" / "outgoing.dead"
+    left.mkdir(parents=True)
+    os.utime(left, (time.time() - server.IDLE - 60,) * 2)
+    assert ask("/checkout", ref="side")[0] == 200
+    assert not left.exists()
+
+
+def test_a_long_clean_up_holds_up_no_other_visitor(ask, server, mirror, monkeypatch, tmp_path):
+    monkeypatch.setattr(server, "KEEP", 1)
+    mirror("update-ref", "refs/heads/third", mirror("commit-tree", "-m", "third", "main^{tree}"))
+    stale = tmp_path / "worktrees" / ask("/checkout", ref="side")[1]["sha"]
+    os.utime(stale, (time.time() - server.IDLE - 60,) * 2)
+    remove, started, over = shutil.rmtree, threading.Event(), threading.Event()
+
+    def slow(folder, *args, **how):
+        if (Path(folder) / stale.name).exists():
+            started.set()
+            assert over.wait(30)
+        return remove(folder, *args, **how)
+
+    monkeypatch.setattr(shutil, "rmtree", slow)
+    with ThreadPoolExecutor(1) as visitor:
+        try:
+            cleaning = visitor.submit(ask, "/checkout", ref="main")
+            assert started.wait(10)
+            with monkeypatch.context() as impatient:
+                impatient.setattr(server, "PATIENCE", 0.5)
+                assert ask("/checkout", ref="third")[0] == 200
+            assert not cleaning.done()
+        finally:
+            over.set()
+        assert cleaning.result(30)[0] == 200
+    assert len(list((tmp_path / "worktrees").iterdir())) == 2
+
+
+def test_a_tree_that_took_long_to_write_is_new_once_it_is_there(ask, server, monkeypatch, tmp_path):
+    whole = server.git
+
+    def slow(*args, **how):
+        answer = whole(*args, **how)
+        if "read-tree" in args:
+            os.utime(args[1], (time.time() - server.IDLE - 60,) * 2)
+        return answer
+
+    monkeypatch.setattr(server, "git", slow)
+    tree = tmp_path / "worktrees" / ask("/checkout", ref="side")[1]["sha"]
+    assert tree.stat().st_mtime > time.time() - server.IDLE
+
+
+def test_a_write_that_ends_during_the_clean_up_breaks_nothing(ask, server, monkeypatch):
+    listed = os.listdir
+    monkeypatch.setattr(server.os, "listdir", lambda folder: [*listed(folder), "incoming.over"])
+    assert ask("/checkout", ref="side")[0] == 200
+
+
+def test_a_tree_asked_for_during_the_clean_up_stays(ask, server, monkeypatch, tmp_path):
+    monkeypatch.setattr(server, "KEEP", 1)
+    read, move = ask("/checkout", ref="side"), os.rename
+    tree = tmp_path / "worktrees" / read[1]["sha"]
+    os.utime(tree, (time.time() - server.IDLE - 60,) * 2)
+    renewed = []
+
+    def rename(source, target):
+        if source == str(tree) and not renewed:
+            renewed.append(ask("/checkout", ref="side"))
+        move(source, target)
+
+    monkeypatch.setattr(server.os, "rename", rename)
+    assert ask("/checkout", ref="main")[0] == 200
+    assert renewed == [read]
+    assert (tree / "roles" / "probe" / "meta" / "services.yml").is_file()
+
+
 def test_no_date_a_fork_writes_moves_the_time_line(ask, mirror):
     whole = ask("/catalog")[1]["span"]
     tree = mirror("rev-parse", "main^{tree}")
@@ -280,6 +443,87 @@ def forks(ask, server, monkeypatch, tmp_path):
     subprocess.run([*config, "remote.f1.uploadpack", "sleep 30;"], check=True)
     monkeypatch.setattr(server, "remotes", lambda: {"origin": "", "f1": "", "f2": ""})
     return lambda: {name for name in ("f1", "f2") if server.refs_of(name)}
+
+
+@pytest.fixture
+def first_fetch(server, tmp_path):
+    def run():
+        return subprocess.run([sys.executable, server.__file__, "fetch"], capture_output=True, text=True,
+                              env={**os.environ, "MIG_GIT_HOME": str(tmp_path)}, timeout=60)
+
+    return run
+
+
+@pytest.mark.usefixtures("forks")
+def test_a_first_fetch_that_missed_the_root_ends_with_an_error(server, first_fetch):
+    config = ["git", "--git-dir", server.MIRROR, "config"]
+    subprocess.run([*config, "--unset", "remote.f1.uploadpack"], check=True)
+    assert first_fetch().returncode == 0
+    subprocess.run([*config, "remote.origin.url", "file:///nowhere"], check=True)
+    subprocess.run(["git", "--git-dir", server.MIRROR, "update-ref", "-d", "refs/remotes/f2/side"], check=True)
+    failed = first_fetch()
+    assert failed.returncode == 1
+    assert "nowhere" in failed.stderr
+    assert "side" in {ref["name"] for ref in server.refs_of("f2")}, "the forks still have their turn"
+
+
+def test_a_root_that_hangs_costs_the_forks_no_round(server, monkeypatch, forks, capsys):
+    config = ["git", "--git-dir", server.MIRROR, "config"]
+    subprocess.run([*config, "--unset", "remote.f1.uploadpack"], check=True)
+    subprocess.run([*config, "remote.origin.uploadpack", "sleep 30;"], check=True)
+    subprocess.run(["git", "--git-dir", server.MIRROR, "update-ref", "-d", "refs/remotes/f2/side"], check=True)
+    monkeypatch.setattr(server, "LONGEST", 2)
+    monkeypatch.setattr(server, "MIRROR_KIB", 0)
+    with pytest.raises(server.Failed, match="no fork is fetched"):
+        server.fetch()
+    assert "fetching the root failed" in capsys.readouterr().err, "the forks hide no cause"
+    monkeypatch.setattr(server, "MIRROR_KIB", 1 << 30)
+    with pytest.raises(subprocess.TimeoutExpired):
+        server.fetch()
+    assert forks() == {"f1", "f2"}
+    assert "side" in {ref["name"] for ref in server.refs_of("f2")}
+
+
+def test_a_root_that_ran_out_of_time_is_an_error_too(server, monkeypatch):
+    def fetch():
+        raise subprocess.TimeoutExpired("git", server.LONGEST)
+
+    monkeypatch.setattr(server, "fetch", fetch)
+    assert server.refetch(0, rounds=1) is False
+    monkeypatch.setattr(server, "fetch", lambda: None)
+    assert server.refetch(0, rounds=1) is True
+
+
+@pytest.mark.usefixtures("forks")
+def test_a_fork_that_grew_too_much_in_the_first_fetch_is_not_fetched_again(
+        server, monkeypatch, tmp_path, first_fetch):
+    fork = tmp_path / "fork"
+    who = ["-c", "user.name=probe", "-c", "user.email=probe@example.invalid", "-c", "commit.gpgsign=false"]
+    subprocess.run(["git", "clone", str(tmp_path / "source"), str(fork)], check=True, capture_output=True)
+    (fork / "large").write_bytes(os.urandom(200 * 1024))
+    subprocess.run(["git", "add", "large"], cwd=fork, check=True)
+    subprocess.run(["git", *who, "commit", "--no-verify", "-m", "large"], cwd=fork, check=True, capture_output=True)
+    config = ["git", "--git-dir", server.MIRROR, "config"]
+    subprocess.run([*config, "--unset", "remote.f1.uploadpack"], check=True)
+    subprocess.run([*config, "remote.f1.url", fork.as_uri()], check=True)
+    monkeypatch.setattr(server, "remotes", lambda: {"origin": "", "f1": ""})
+    assert first_fetch().returncode == 0
+    subprocess.run(["git", "branch", "later"], cwd=fork, check=True)
+    monkeypatch.setattr(server, "FORK_KIB", 100)
+    server.fetch()
+    assert "later" not in {ref["name"] for ref in server.refs_of("f1")}
+    monkeypatch.setattr(server, "FORK_KIB", 1000)
+    server.fetch()
+    assert "later" in {ref["name"] for ref in server.refs_of("f1")}
+
+
+@pytest.mark.usefixtures("forks")
+def test_a_count_that_cannot_be_written_stops_no_later_round(server, monkeypatch, tmp_path):
+    monkeypatch.setattr(server, "FORK_SECONDS", 1)
+    (tmp_path / "grown.json").mkdir()
+    assert server.refetch(0, rounds=1) is False
+    (tmp_path / "grown.json").rmdir()
+    assert server.refetch(0, rounds=1) is True
 
 
 def test_one_slow_fork_costs_the_others_only_its_own_time(server, monkeypatch, forks):
@@ -329,12 +573,39 @@ def test_a_fetch_moves_the_branches_of_the_root(ask, server, monkeypatch, tmp_pa
 def test_a_renamed_default_branch_is_followed(ask, server, monkeypatch, tmp_path):
     monkeypatch.setattr(server, "remotes", lambda: {"origin": ""})
     newest = ask("/log")[1][0]["sha"]
+    assert ask("/catalog")[1]["default"] == "main"
     source = tmp_path / "source"
     subprocess.run(["git", "branch", "--move", "main", "trunk"], cwd=source, check=True, capture_output=True)
     subprocess.run(["git", "switch", "trunk"], cwd=source, check=True, capture_output=True)
     server.fetch()
     assert ask("/log")[1][0]["sha"] == newest
     assert ask("/log", ref="main")[0] == 502
+    assert ask("/catalog")[1]["default"] == "trunk"
+
+
+def test_the_default_branch_is_named_as_the_catalogue_lists_it(ask, mirror):
+    mirror("update-ref", "refs/tags/main", "side")
+    listed = ask("/catalog")[1]
+    [root] = [repo for repo in listed["repos"] if repo["remote"] == "origin"]
+    assert [ref["name"] for ref in root["refs"] if ref["ref"] == listed["default"]] == [listed["default"]]
+    assert ask("/log", ref=listed["default"])[1] == ask("/log", ref="refs/heads/main")[1]
+
+
+def test_a_default_branch_the_mirror_lost_is_named_by_nobody(ask, mirror):
+    mirror("symbolic-ref", "HEAD", "refs/heads/gone")
+    assert ask("/catalog")[1]["default"] == ""
+
+
+def test_a_lost_default_branch_is_not_mistaken_for_one_below_its_name(ask, mirror):
+    mirror("update-ref", "refs/heads/gone/a", "side")
+    mirror("symbolic-ref", "HEAD", "refs/heads/gone")
+    assert ask("/catalog")[1]["default"] == ""
+
+
+def test_a_mirror_that_stands_on_a_commit_names_no_default_branch(ask, mirror):
+    mirror("update-ref", "--no-deref", "HEAD", "side")
+    status, listed = ask("/catalog")
+    assert (status, listed["default"]) == (200, "")
 
 
 def test_only_what_a_dead_fetch_left_behind_is_removed(ask, server):
@@ -380,6 +651,17 @@ def test_no_name_or_subject_of_a_fork_breaks_the_answers(ask, mirror):
     assert [one["message"] for one in ask("/log", ref=sha)[1]] == [subject]
 
 
+def test_a_branch_whose_name_lost_bytes_is_read_by_the_tip_of_the_catalog(ask, mirror):
+    written = {}
+    for name, subject in ((b"raw\xffbyte", "broken name"), ("raw\ufffdbyte".encode(), "real name")):
+        sha = mirror("commit-tree", "main^{tree}", "-m", subject)
+        mirror("update-ref", b"refs/remotes/f1/" + name, sha)
+        written[sha] = [subject]
+    listed = [ref for repo in ask("/catalog")[1]["repos"] if repo["remote"] == "f1" for ref in repo["refs"]]
+    assert [ref["name"] for ref in listed] == ["raw\ufffdbyte"] * 2
+    assert {ref["tip"]: [one["message"] for one in ask("/log", ref=ref["tip"])[1]] for ref in listed} == written
+
+
 def test_no_limit_lifts_the_cap(ask):
     assert len(ask("/log", ref="side", limit="-1")[1]) == 1
 
@@ -405,7 +687,25 @@ def test_an_older_list_of_updates_is_shown_while_the_registries_are_asked(ask, s
     with server.updates.ASKING:
         assert ask("/updates")[0] == 503
         (tmp_path / "updates.json").write_text(json.dumps({"at": 1, "items": ["old"]}), encoding="utf-8")
-        assert ask("/updates") == (200, {"at": 1, "items": ["old"]})
+        assert ask("/updates") == (200, {"at": 1, "items": ["old"], "running": True})
+
+
+def test_the_pins_are_those_of_the_branch_once_the_wait_is_over(ask, server, mirror, monkeypatch, tmp_path):
+    asking = Watched(threading.Lock())
+    monkeypatch.setattr(server.updates, "cached", CACHED)
+    monkeypatch.setattr(server.updates, "ASKING", asking)
+    monkeypatch.setattr(server.updates, "tags", lambda *_: [])
+    with ThreadPoolExecutor(1) as visitor:
+        asking.lock.acquire()
+        try:
+            waiting = visitor.submit(ask, "/updates")
+            assert asking.asked.wait(10)
+            mirror("update-ref", "refs/heads/main", "refs/heads/side")
+        finally:
+            asking.lock.release()
+        assert waiting.result(30)[0] == 200
+    stored = json.loads((tmp_path / "updates.json").read_text(encoding="utf-8"))
+    assert [one["version"] for one in stored["items"]] == ["2.0"]
 
 
 def test_a_report_on_the_disk_needs_no_seat(ask, server, monkeypatch, tmp_path):
@@ -446,6 +746,27 @@ def test_the_first_notes_by_path_are_kept_whatever_a_file_is_called(server, monk
     assert list(dict.fromkeys(one["path"] for one in answer["items"])) == ["a:7:b.py", "deep/TODO.md", "z.py", "é.py"]
 
 
+@pytest.mark.parametrize("piece", [1, 7, 1 << 16])
+def test_every_file_is_found_whatever_bytes_its_name_holds(server, monkeypatch, noted, tmp_path, piece):
+    names = [b"line\nbreak.py", b"raw\xfe.py", b"raw\xff.py", "raw\U0001f600.py".encode()]
+    for name in names:
+        with open(os.path.join(os.fsencode(tmp_path), name), "wb") as odd:
+            odd.write("# é FIXME one\n# TODO two\n".encode())
+    subprocess.run(["git", "add", *names], cwd=tmp_path, check=True, capture_output=True)
+    subprocess.run(["git", "rm", "-q", "--cached", *noted], cwd=tmp_path, check=True, capture_output=True)
+    tree = subprocess.run(["git", "write-tree"], cwd=tmp_path, check=True, capture_output=True, text=True).stdout.strip()
+    monkeypatch.setattr(server, "PIECE", piece)
+
+    def table():
+        return [(os.fsencode(one["path"]), one["line"], one["kind"], one["text"])
+                for one in server.todos.collect(server.streamed, tree)["items"]]
+
+    every = [(name, *hit) for name in sorted(names) for hit in ((1, "fixme", "# é FIXME one"), (2, "todo", "# TODO two"))]
+    assert table() == every
+    monkeypatch.setattr(server.todos, "LIMIT", 5)
+    assert table() == every[:5]
+
+
 def test_git_ends_with_the_reader(server, monkeypatch, noted):
     started = []
     popen = subprocess.Popen
@@ -456,7 +777,7 @@ def test_git_ends_with_the_reader(server, monkeypatch, noted):
 
     monkeypatch.setattr(server.subprocess, "Popen", recorded)
     read = server.streamed(["grep", "-znI", "TODO", "HEAD"])
-    assert next(read) == "HEAD:a:7:b.py\x001\0# TODO first"
+    assert next(read).startswith(b"HEAD:a:7:b.py\x001\0# TODO first\n")
     read.close()
     assert started[0].returncode is not None
 

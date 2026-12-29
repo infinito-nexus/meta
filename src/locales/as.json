@@ -618,12 +618,12 @@
     "other": "{gate} গেটৰ {n}টা শাৰী দেখুওৱা হৈছে।"
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{roles}টা ভূমিকাত {n}টা CLI চলন। এটা শাৰী হ'ল সেই ভেৰিয়েণ্ট ডিপ্লয় হোৱাৰ পিছত ভূমিকাৰ files/test/test.sh ৰ এটা চলন। CLI পৰীক্ষাই কোনো <NAME>_SERVICE_ENABLED পতাকা ঘোষণা নকৰে, গতিকে কোনো সেৱাই সিহঁতক বন্ধ নকৰে; env স্তম্ভই ভূমিকাই যি ঘোষণা কৰে তাৰ তালিকা দিয়ে।",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{roles}টা ভূমিকাত {n}টা CLI চলন। এটা শাৰী হ'ল সেই ভেৰিয়েণ্ট ডিপ্লয় হোৱাৰ পিছত ভূমিকাৰ files/test/test.sh ৰ এটা চলন। CLI পৰীক্ষাই কোনো <NAME>_SERVICE_ENABLED পতাকা ঘোষণা নকৰে, গতিকে কোনো সেৱাই সিহঁতক বন্ধ নকৰে; env স্তম্ভই ভূমিকাই যি ঘোষণা কৰে তাৰ তালিকা দিয়ে।"
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{roles}টা ভূমিকাত {n}টা CLI চলন। এটা শাৰী হ'ল সেই ভেৰিয়েণ্ট ডিপ্লয় হোৱাৰ পিছত ভূমিকাৰ tests/e2e/cli/test.sh ৰ এটা চলন। CLI পৰীক্ষাই কোনো <NAME>_SERVICE_ENABLED পতাকা ঘোষণা নকৰে, গতিকে কোনো সেৱাই সিহঁতক বন্ধ নকৰে; env স্তম্ভই ভূমিকাই যি ঘোষণা কৰে তাৰ তালিকা দিয়ে।",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{roles}টা ভূমিকাত {n}টা CLI চলন। এটা শাৰী হ'ল সেই ভেৰিয়েণ্ট ডিপ্লয় হোৱাৰ পিছত ভূমিকাৰ tests/e2e/cli/test.sh ৰ এটা চলন। CLI পৰীক্ষাই কোনো <NAME>_SERVICE_ENABLED পতাকা ঘোষণা নকৰে, গতিকে কোনো সেৱাই সিহঁতক বন্ধ নকৰে; env স্তম্ভই ভূমিকাই যি ঘোষণা কৰে তাৰ তালিকা দিয়ে।"
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

@@ -14,6 +14,7 @@ import pytest
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SCRIPT = ROOT / "docker_entrypoint" / "20-mig-git.sh"
+LISTEN_SCRIPT = SCRIPT.with_name("05-mig-listen.sh")
 SERVE = ROOT / "mig" / "serve.sh"
 
 
@@ -23,11 +24,12 @@ def fake(bin_dir, name, body):
     path.chmod(0o755)
 
 
-def start(tmp_path, git, python3):
+def start(tmp_path, git, python3, **settings):
     """Args:
         tmp_path: where the home, the fakes and the written configuration go.
         git: the shell body standing in for git.
         python3: the shell body standing in for the git service.
+        settings: variables that differ from those of the image.
 
     Returns: (home, configuration) once the entrypoint has returned.
     """
@@ -37,6 +39,7 @@ def start(tmp_path, git, python3):
     bin_dir.mkdir()
     fake(bin_dir, "git", git)
     fake(bin_dir, "python3", python3)
+    fake(bin_dir, "id", 'case "$2" in mig) echo nginx reports ;; nginx) echo nginx web ;; esac')
     fake(bin_dir, "chown", f'echo "$*" >> "{tmp_path}/owned"')
     fake(bin_dir, "su", f'grep -qx -- "-hR $3 {home}" "{tmp_path}/owned" && RUNS_AS="$3" exec "$2" "$4" "$5"')
     script = tmp_path / "entrypoint.sh"
@@ -48,7 +51,8 @@ def start(tmp_path, git, python3):
     subprocess.run(
         ["sh", str(script)],
         env={**os.environ, "PATH": f"{bin_dir}:{os.environ['PATH']}", "MIG_GIT_ROOT": "owner/name",
-             "MIG_GIT_HOME": str(home), "MIG_GIT_FORKS": "off", "MIG_GIT_PORT": "8399"},
+             "MIG_GIT_HOME": str(home), "MIG_GIT_FORKS": "off", "MIG_GIT_PORT": "8399",
+             "MIG_ARTIFACT_GROUP": "nginx", **settings},
         check=True,
     )
     return home, conf
@@ -57,6 +61,9 @@ def start(tmp_path, git, python3):
 def test_the_git_service_starts_as_its_own_user_once_a_fresh_clone_is_in_place(tmp_path):
     marker = tmp_path / "started"
     cloned_as = tmp_path / "cloned"
+    grown = tmp_path / "mig" / "grown.json"
+    grown.parent.mkdir()
+    grown.write_text('{"f1": 9999999}', encoding="utf-8")
     start(
         tmp_path,
         f'case "$1" in clone) sleep 1; echo "$RUNS_AS" > "{cloned_as}" ;; esac',
@@ -69,6 +76,37 @@ def test_the_git_service_starts_as_its_own_user_once_a_fresh_clone_is_in_place(t
 
     assert marker.read_text(encoding="utf-8").strip() == "up as mig"
     assert cloned_as.read_text(encoding="utf-8").strip() == "mig"
+    assert not grown.exists(), "a restart gives a fork that grew too much another chance"
+
+
+@pytest.mark.parametrize(("group", "outsider"), [
+    ("staff", "mig"), ("web", "mig"), ("reports", "nginx"), ("ngin", "mig"), ("nginx web", "mig")])
+def test_a_serving_group_without_the_service_or_nginx_stops_the_start(tmp_path, capfd, group, outsider):
+    with pytest.raises(subprocess.CalledProcessError):
+        start(tmp_path, ":", ":", MIG_ARTIFACT_GROUP=group)
+    assert f"MIG_ARTIFACT_GROUP is {group}, but the user {outsider} is not in it" in capfd.readouterr().err
+    assert not (tmp_path / "mig-git.conf").exists()
+    assert not (tmp_path / "mig").exists()
+
+
+@pytest.mark.parametrize("has_ipv6, expected", [(True, "listen [::]:80 default_server;\n"), (False, "")])
+def test_a_restart_listens_on_ipv6_only_where_the_kernel_offers_it(tmp_path, has_ipv6, expected):
+    listen = tmp_path / "mig-listen.conf"
+    listen.write_text("listen [::]:80 default_server;\n", encoding="utf-8")
+    if_inet6 = tmp_path / "if_inet6"
+    if has_ipv6:
+        if_inet6.touch()
+    script = tmp_path / "listen.sh"
+    script.write_text(
+        LISTEN_SCRIPT.read_text(encoding="utf-8")
+        .replace("/etc/nginx/mig-listen.conf", str(listen))
+        .replace("/proc/net/if_inet6", str(if_inet6)),
+        encoding="utf-8",
+    )
+
+    subprocess.run(["sh", str(script)], check=True)
+
+    assert listen.read_text(encoding="utf-8") == expected
 
 
 @pytest.fixture
@@ -250,8 +288,8 @@ def test_the_mounted_checkout_is_served_without_links_and_scripts(tmp_path, serv
     (html / "link").symlink_to(tmp_path / "private")
     server = (ROOT / "nginx.conf").read_text(encoding="utf-8")
     server = server[server.index("{") + 1:server.rindex("}")]
-    for line in ("  listen 80 default_server;\n", "  include /etc/nginx/mig-git.conf;\n",
-                 "  include /etc/nginx/mig-github.conf;\n"):
+    for line in ("  listen 80 default_server;\n", "  include /etc/nginx/mig-listen.conf;\n",
+                 "  include /etc/nginx/mig-git.conf;\n", "  include /etc/nginx/mig-github.conf;\n"):
         assert line in server
         server = server.replace(line, "")
     ask = serve(server.replace("/usr/share/nginx/html", str(html)))

@@ -1,5 +1,6 @@
 const { test, expect } = require('@playwright/test');
 const { open2d, hoverRoleWithDependencies } = require('./support/tables');
+const { EXPECTED_WITHIN } = require('./support/limits');
 
 const CONTROLS = ['−', '⤢', '×'];
 
@@ -7,7 +8,7 @@ test('the loader overview outlives the pointer as long as a card does', async ({
   await open2d(page);
   const overview = page.locator('#loader-overview');
   await page.locator('#view-loader').hover();
-  await expect(overview).toBeVisible();
+  await overview.waitFor({ timeout: EXPECTED_WITHIN });
 
   await page.locator('h2').first().hover();
   await expect(overview, 'it lingers rather than vanishing under the pointer').toBeVisible();
@@ -35,7 +36,7 @@ test('the overview carries the same controls and keeps itself open when held', a
   await expect(overview).not.toHaveClass(/popup-maximized/);
 
   await page.locator('#view-loader').hover();
-  await expect(overview).toBeVisible();
+  await overview.waitFor({ timeout: EXPECTED_WITHIN });
   await overview.locator('.popup-maximize').click();
   await overview.locator('.popup-close').click();
   await expect(overview).toBeHidden();
@@ -60,7 +61,8 @@ test('a popup waits for the pointer to rest, and a click opens it at once', asyn
   await page.mouse.move(0, 0);
   await expect(card).toHaveCount(0, { timeout: 4000 });
   await heads.first().click();
-  await expect(card, 'a click skips the wait').toBeVisible({ timeout: 2000 });
+  await card.waitFor({ timeout: 2000 });
+  await expect(card, 'a click skips the wait').toBeVisible();
 
   const timings = await page.evaluate(() => window.__mig.popup.POPUP);
   expect(timings, 'one set of timings for every popup').toEqual({ DELAY: 300, LINGER: 500, FADE: 500 });

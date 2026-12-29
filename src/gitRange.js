@@ -10,6 +10,8 @@ export class GitRange {
 
   static STEPS = 1000;
 
+  static LOST_BYTES = '\ufffd';
+
   // Args:
   //   urlState: registers from, until, refs so a range survives a reload.
   //   onSources: called with the selected refs when the selection changes.
@@ -48,19 +50,45 @@ export class GitRange {
       })
       .then(catalog => {
         if (!catalog || catalog.error) return null;
-        this.catalog = catalog;
+        this.catalog = GitRange.told(catalog);
         this.span = {
           from: Date.parse(catalog.span.from),
           to: Date.parse(catalog.span.to),
         };
         this._defaults();
         this._render();
-        return catalog;
+        return this.catalog;
       })
       .catch(() => {
         this.failed = true;
         return null;
       });
+  }
+
+  // Args:
+  //   catalog: what /git/catalog answers.
+  // Returns: the catalog with, for each ref, its name as the label and a ref
+  //   no other one has, which is the name unless a second branch reads alike.
+  static told(catalog) {
+    const once = new Set();
+    const twice = new Set();
+    for (const { ref } of (catalog.repos || []).flatMap(repo => repo.refs)) (once.has(ref) ? twice : once).add(ref);
+    const own = ref => (twice.has(ref.ref) ? `${ref.ref}@${ref.tip}` : ref.ref);
+    return {
+      ...catalog,
+      repos: (catalog.repos || []).map(repo => ({
+        ...repo,
+        refs: repo.refs.map(ref => ({ ...ref, ref: own(ref), label: ref.ref })),
+      })),
+    };
+  }
+
+  // Args:
+  //   ref: a ref as the catalog tells it.
+  // Returns: what the mirror finds it by, the tip where the name lost bytes.
+  asked(ref) {
+    const known = this.catalog.repos.flatMap(repo => repo.refs).find(one => one.ref === ref);
+    return known && known.label.includes(GitRange.LOST_BYTES) ? known.tip : ref;
   }
 
   _defaults() {
@@ -72,9 +100,7 @@ export class GitRange {
   }
 
   rootRef() {
-    const refs = this._rootRefs();
-    const main = refs.find(ref => ref.name === 'main' || ref.name === 'master');
-    return (main || refs[0] || { ref: 'HEAD' }).ref;
+    return this.catalog.default || 'HEAD';
   }
 
   _rootRefs() {
@@ -235,7 +261,7 @@ export class GitRange {
 
   log(ref) {
     const since = this.since();
-    const query = new URLSearchParams({ ref, until: this.head() });
+    const query = new URLSearchParams({ ref: this.asked(ref), until: this.head() });
     if (since) query.set('since', since);
     return fetch(`/git/log?${query}`)
       .then(response => (response.ok ? response.json() : []))

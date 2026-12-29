@@ -1,12 +1,13 @@
 const { test, expect } = require('@playwright/test');
 const { ROOT, FORKS, COMMITS, labels, stub, openForks } = require('../support/forks');
+const { withinTest } = require('../support/waits');
 
 test('the root repository travels in the URL, the token never does', async ({ page }) => {
   const calls = [];
   await stub(page, calls);
   await page.goto('/?view=forks&repo=someone%2Fcore');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
     .toBe(true);
   expect(await page.evaluate(() => window.__mig.forkTree.root)).toBe('someone/core');
 
@@ -77,7 +78,7 @@ test('a server token hides the field and routes through the proxy', async ({ pag
 
   await page.goto('/');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
     .toBe(true);
   await page.locator('label[for="view-forks"]').click();
   await expect.poll(() => labels(page)).toHaveLength(3);
@@ -142,7 +143,7 @@ test('pagination follows rel=next and stops without it', async ({ page }) => {
 
   await page.goto('/');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
     .toBe(true);
   await page.evaluate(() => window.__mig.forkTree.api.forget());
   await page.locator('label[for="view-forks"]').click();

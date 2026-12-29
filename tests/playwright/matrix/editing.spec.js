@@ -1,12 +1,14 @@
 const { test, expect } = require('@playwright/test');
 const { DEFAULT, openMatrix, head, heads } = require('../support/matrixView');
+const { EXPECTED_WITHIN } = require('../support/limits');
+const { withinTest } = require('../support/waits');
 
 test('C: a value opens its whole subtree, lists are chips', async ({ page }) => {
   await openMatrix(page, '&cols=role,services,main.galaxy_info.galaxy_tags,networks');
   const cell = page.locator('table.role-matrix tbody td.matrix-text').first();
   await cell.click();
   const detail = page.locator('.matrix-detail');
-  await expect(detail).toBeVisible();
+  await detail.waitFor({ timeout: EXPECTED_WITHIN });
   await expect(detail.locator('.matrix-detail-title')).toContainText('networks');
   expect(await detail.locator('pre').textContent(), 'the subtree as YAML').toMatch(/:\s/);
   await page.keyboard.press('Escape');
@@ -98,7 +100,7 @@ test('D: a role pins its card, CSV downloads the view, density switches', async 
   const role = page.locator('table.role-matrix tbody td.matrix-role').nth(3);
   const name = await role.getAttribute('data-role-name');
   await role.click();
-  await page.locator(`.role-card-host.pinned[data-role="${name}"]`).waitFor({ timeout: 60000 });
+  await page.locator(`.role-card-host.pinned[data-role="${name}"]`).waitFor({ timeout: withinTest() });
 
   const download = page.waitForEvent('download');
   await page.locator('#matrix-csv').click();
@@ -123,7 +125,7 @@ test('columns, order and the chip survive a reload', async ({ page }) => {
   expect(query).toContain('order=complexity.weight');
 
   await page.reload();
-  await expect.poll(() => page.locator('table.role-matrix tbody tr').count(), { timeout: 120000 })
+  await expect.poll(() => page.locator('table.role-matrix tbody tr').count(), { timeout: withinTest() })
     .toBeGreaterThan(100);
   expect(await heads(page)).toEqual(before);
   await expect(page.locator('[data-preset="complexity"]')).toHaveAttribute('aria-pressed', 'true');

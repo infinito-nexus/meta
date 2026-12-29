@@ -1,4 +1,6 @@
 const { test, expect } = require('@playwright/test');
+const { EXPECTED_WITHIN } = require('../support/limits');
+const { withinTest } = require('../support/waits');
 
 const ROLE = 'web-app-nextcloud';
 const TITLE = 'admin: nextcloud oidc login and logout';
@@ -59,7 +61,7 @@ async function wire(page, calls, artifact) {
 async function open(page, calls, artifact, query = '') {
   await wire(page, calls, artifact);
   await page.goto(`/?view=playwright${query}`);
-  await expect.poll(() => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: 180000 })
+  await expect.poll(() => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: withinTest() })
     .toBeGreaterThan(300);
   await page.evaluate(() => window.__mig.forkTree.api.forget());
 }
@@ -73,7 +75,9 @@ async function hoverTest(page) {
   }, [ROLE, TITLE]);
   expect(key, `${ROLE} declares "${TITLE}"`).not.toBeNull();
   await page.locator(`td[data-cell="${key}"]`).hover();
-  return page.locator('.role-card-host .test-card');
+  const card = page.locator('.role-card-host .test-card');
+  await card.waitFor({ timeout: EXPECTED_WITHIN });
+  return card;
 }
 
 const ok = { status: 200, contentType: 'application/json', body: JSON.stringify(RESULTS) };
@@ -116,6 +120,7 @@ test('the card downloads the artifact once and links the test\'s video', async (
 
   const card = await hoverTest(page);
   await expect(card, 'a run taken from the URL still shows its number, not its id').toContainText('Run #42');
+  await card.locator('.test-result').waitFor({ timeout: EXPECTED_WITHIN });
   await expect(card.locator('.test-result')).toHaveText('failed');
   await expect(card).toContainText('expected 200, got 502');
   await expect(card.locator('a', { hasText: 'Video' })).toHaveAttribute('href', `/artifacts/71/${VIDEO}`);
@@ -153,7 +158,9 @@ test('the card downloads the artifact once and links the test\'s video', async (
 
   await page.mouse.move(2, 2);
   await expect(page.locator('.role-card-host')).toHaveCount(0);
-  await expect((await hoverTest(page)).locator('.test-result')).toHaveText('failed');
+  const result = (await hoverTest(page)).locator('.test-result');
+  await result.waitFor({ timeout: EXPECTED_WITHIN });
+  await expect(result).toHaveText('failed');
   expect(calls.filter(call => call.startsWith('artifact:')).sort(),
     'every artifact of the run is fetched once, the cards read what is already in').toEqual(['artifact:71', 'artifact:73']);
 });
@@ -165,7 +172,7 @@ test('the cells of a line turn while its artifact downloads, then show how each 
   await wire(page, calls, ok);
   await page.route('**/git/artifact?id=*', route => held.then(() => route.fallback()));
   await page.goto('/?view=playwright&run=900');
-  await expect.poll(() => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: 180000 })
+  await expect.poll(() => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: withinTest() })
     .toBeGreaterThan(300);
 
   const cells = page.locator(`table.tests-matrix tr:has(th[data-role-name="${ROLE}"]) td.run-cell`);
@@ -195,10 +202,12 @@ test('a server without a token says so in the card', async ({ page }) => {
     body: JSON.stringify({ error: 'downloading an artifact needs MIG_GITHUB_TOKEN on the server' }),
   }, '&run=900');
   const card = await hoverTest(page);
+  await card.locator('.fork-error').waitFor({ timeout: EXPECTED_WITHIN });
   await expect(card.locator('.fork-error')).toContainText('needs MIG_GITHUB_TOKEN');
 
   await page.locator('#view-loader').hover();
   const failed = page.locator('#loader-overview .loader-task-failed', { hasText: `Artifact playwright-compose-${ROLE}-1-debian-btrfs` });
+  await failed.waitFor({ timeout: EXPECTED_WITHIN });
   await expect(failed, 'the overview names the download that failed and why').toContainText('needs MIG_GITHUB_TOKEN');
   await expect(page.locator('#loader-overview .loader-task-done', { hasText: 'Artifacts of run #42: 2 of 2' })).toHaveCount(1);
 });
@@ -215,12 +224,13 @@ test('a failed artifact offers to load it again, and the history pages', async (
     });
   });
   await page.goto('/?view=playwright&run=900');
-  await expect.poll(() => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: 180000 })
+  await expect.poll(() => page.locator('table.tests-matrix td[data-cell]').count(), { timeout: withinTest() })
     .toBeGreaterThan(300);
 
   await page.locator('#view-loader').hover();
   const failed = page.locator('#loader-overview .loader-task-failed',
     { hasText: `playwright-compose-${ROLE}-1-debian-btrfs` }).first();
+  await failed.waitFor({ timeout: EXPECTED_WITHIN });
   await expect(failed).toContainText('larger than');
   broken = false;
   await failed.locator('button', { hasText: 'Load again' }).click();

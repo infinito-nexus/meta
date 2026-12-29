@@ -618,12 +618,12 @@
     "other": "Rāda {n} rindas ar nosacījumu {gate}."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI palaišanu {roles} lomās. Viena rinda ir viena lomas files/test/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē.",
-    "one": "{n} CLI palaišana {roles} lomās. Viena rinda ir viena lomas files/test/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{n} CLI palaišanas {roles} lomās. Viena rinda ir viena lomas files/test/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē."
+    "zero": "{n} CLI palaišanu {roles} lomās. Viena rinda ir viena lomas tests/e2e/cli/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē.",
+    "one": "{n} CLI palaišana {roles} lomās. Viena rinda ir viena lomas tests/e2e/cli/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{n} CLI palaišanas {roles} lomās. Viena rinda ir viena lomas tests/e2e/cli/test.sh palaišana pēc tam, kad šis variants ir izvietots. CLI testi nedeklarē <NAME>_SERVICE_ENABLED karodziņus, tāpēc neviens pakalpojums tos neizslēdz; env kolonnā ir tas, ko loma tomēr deklarē."
   },
   "tests.note.playwright": {
     "zero": "{n} testu palaišanu {roles} lomās. Darbojas: {runs}. Nekad nedarbojas, jo nosacījums ir izslēgts katrā variantā: {never}; izlaisti tikai savā variantā: {skipped}. Nekad nav droši, jo neviens variants neatrisina to nosacījumu: {always}; atvērti tikai savā variantā: {unknown}. Rinda ir viens tests vienā variantā.",

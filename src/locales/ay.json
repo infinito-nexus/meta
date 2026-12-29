@@ -618,12 +618,12 @@
     "other": "{gate} punkun {n} siqinakap uñacht'ayaski."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{roles} lurawinakan {n} CLI sarawi. Mä siqix lurawin files/test/test.sh qillqatapan mä sarawipawa, uka kasta uchatat qhipata. CLI yant'awinakax janiw <NAME>_SERVICE_ENABLED chimpunak yatiyapkiti, ukatwa janiw kuna yanapt'awis jiwaykiti; env sayt'u siqix lurawin yatiyatap siqichi.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{roles} lurawinakan {n} CLI sarawinaka. Mä siqix lurawin files/test/test.sh qillqatapan mä sarawipawa, uka kasta uchatat qhipata. CLI yant'awinakax janiw <NAME>_SERVICE_ENABLED chimpunak yatiyapkiti, ukatwa janiw kuna yanapt'awis jiwaykiti; env sayt'u siqix lurawin yatiyatap siqichi."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{roles} lurawinakan {n} CLI sarawi. Mä siqix lurawin tests/e2e/cli/test.sh qillqatapan mä sarawipawa, uka kasta uchatat qhipata. CLI yant'awinakax janiw <NAME>_SERVICE_ENABLED chimpunak yatiyapkiti, ukatwa janiw kuna yanapt'awis jiwaykiti; env sayt'u siqix lurawin yatiyatap siqichi.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{roles} lurawinakan {n} CLI sarawinaka. Mä siqix lurawin tests/e2e/cli/test.sh qillqatapan mä sarawipawa, uka kasta uchatat qhipata. CLI yant'awinakax janiw <NAME>_SERVICE_ENABLED chimpunak yatiyapkiti, ukatwa janiw kuna yanapt'awis jiwaykiti; env sayt'u siqix lurawin yatiyatap siqichi."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

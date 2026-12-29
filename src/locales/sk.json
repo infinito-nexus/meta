@@ -618,12 +618,12 @@
     "other": "Zobrazuje sa {n} riadkov s bránou {gate}."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{n} beh CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru files/test/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} behy CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru files/test/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
-    "many": "{n} behu CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru files/test/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
-    "other": "{n} behov CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru files/test/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} beh CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru tests/e2e/cli/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} behy CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru tests/e2e/cli/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
+    "many": "{n} behu CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru tests/e2e/cli/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje.",
+    "other": "{n} behov CLI naprieč {roles} rolami. Jeden riadok je jeden beh súboru tests/e2e/cli/test.sh roly po nasadení daného variantu. Testy CLI nedeklarujú žiadne príznaky <NAME>_SERVICE_ENABLED, takže ich žiadna služba nevypne; stĺpec env uvádza, čo rola skutočne deklaruje."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

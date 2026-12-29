@@ -618,12 +618,12 @@
     "other": "Montrante la {n} vicojn kun pordo {gate}."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{n} CLI-rulo tra {roles} roloj. Unu vico estas unu rulo de la files/test/test.sh de la rolo post kiam tiu varianto estis deplojita. CLI-testoj deklaras neniujn flagojn <NAME>_SERVICE_ENABLED, do neniu servo malŝaltas ilin; la env-kolumno listigas kion la rolo ja deklaras.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{n} CLI-ruloj tra {roles} roloj. Unu vico estas unu rulo de la files/test/test.sh de la rolo post kiam tiu varianto estis deplojita. CLI-testoj deklaras neniujn flagojn <NAME>_SERVICE_ENABLED, do neniu servo malŝaltas ilin; la env-kolumno listigas kion la rolo ja deklaras."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI-rulo tra {roles} roloj. Unu vico estas unu rulo de la tests/e2e/cli/test.sh de la rolo post kiam tiu varianto estis deplojita. CLI-testoj deklaras neniujn flagojn <NAME>_SERVICE_ENABLED, do neniu servo malŝaltas ilin; la env-kolumno listigas kion la rolo ja deklaras.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{n} CLI-ruloj tra {roles} roloj. Unu vico estas unu rulo de la tests/e2e/cli/test.sh de la rolo post kiam tiu varianto estis deplojita. CLI-testoj deklaras neniujn flagojn <NAME>_SERVICE_ENABLED, do neniu servo malŝaltas ilin; la env-kolumno listigas kion la rolo ja deklaras."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",

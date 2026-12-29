@@ -1,4 +1,5 @@
 const { expect } = require('@playwright/test');
+const { withinTest } = require('./waits');
 
 const ROOT = {
   full_name: 'infinito-nexus/core',
@@ -105,7 +106,7 @@ function stub(page, counter) {
 async function enterForks(page) {
   await page.goto('/');
   await expect
-    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: 60000 })
+    .poll(() => page.evaluate(() => Boolean(window.__mig?.forkTree)), { timeout: withinTest() })
     .toBe(true);
   await page.evaluate(() => window.__mig.forkTree.api.forget());
   await page.locator('label[for="view-forks"]').click();

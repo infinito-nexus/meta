@@ -1,6 +1,9 @@
 import importlib
 import io
+import os
 import sys
+import tempfile
+import threading
 import urllib.error
 import zipfile
 from contextlib import nullcontext
@@ -44,6 +47,10 @@ def bundle():
     return raw.getvalue()
 
 
+def ask(number, home):
+    return artifacts.fetch("infinito-nexus/core", number, "token", str(home), nullcontext)
+
+
 @pytest.fixture
 def github(monkeypatch):
     calls = []
@@ -80,8 +87,19 @@ def test_an_artifact_is_unpacked_parsed_and_then_answered_from_disk(github, tmp_
     assert (passed["status"], skipped["status"]) == ("passed", "skipped")
     video = tmp_path / "7" / REPORT / "test-results/login-admin/video.webm"
     assert video.is_file()
-    assert (tmp_path / "7").stat().st_mode & 0o777 == 0o750, "the serving group enters the tree, nothing wider"
+    assert (tmp_path / "7").stat().st_mode & 0o777 == 0o710, "the serving group enters the tree, nothing wider"
     assert video.stat().st_mode & 0o777 == 0o640
+
+
+def test_results_below_a_folder_with_results_are_read_too(tmp_path):
+    kept_inside = Path("test-results", "login-admin")
+    for folder in (Path(), Path(REPORT), kept_inside, Path("playwright-report"), Path(REPORT) / kept_inside):
+        (tmp_path / folder).mkdir(parents=True, exist_ok=True)
+        (tmp_path / folder / "playwright-junit.xml").write_text(JUNIT, encoding="utf-8")
+    found = artifacts.reports(str(tmp_path))
+    assert [(one["app"], one["variant"], one["phase"]) for one in found] == [
+        ("", None, "."), ("web-app-nextcloud", 1, "sync")]
+    assert [len(one["tests"]) for one in found] == [3, 3]
 
 
 def test_the_report_gets_a_storage_stand_in_once_even_when_it_was_cached_without(github, tmp_path):
@@ -100,7 +118,7 @@ def test_a_cached_tree_left_closed_by_an_older_server_is_opened_on_the_next_read
     artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
     (tmp_path / "7").chmod(0o700)
     artifacts.fetch("infinito-nexus/core", "7", "token", str(tmp_path), nullcontext)
-    assert (tmp_path / "7").stat().st_mode & 0o777 == 0o750
+    assert (tmp_path / "7").stat().st_mode & 0o777 == 0o710
 
 
 DOCTYPE = '<!DOCTYPE t [<!ENTITY a "aaaaaaaaaa"><!ENTITY b "&a;&a;&a;">]><t>&b;</t>'
@@ -273,6 +291,65 @@ def test_the_least_recently_read_artifacts_leave_once_the_budget_is_spent(github
     artifacts.fetch("infinito-nexus/core", "3", "token", str(tmp_path), nullcontext)
     assert sorted(path.name for path in tmp_path.iterdir()) == ["1", "3"], "2 was read longest ago"
     assert [call[2] for call in github if call[0] == "zip"] == ["1", "2", "3"], "a cached one is never fetched again"
+
+
+def test_an_artifact_that_is_being_read_outlasts_the_clean_up(github, tmp_path, monkeypatch):
+    artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path), nullcontext)
+    artifacts.fetch("infinito-nexus/core", "2", "token", str(tmp_path), nullcontext)
+    monkeypatch.setattr(artifacts, "BUDGET", 1)
+    with artifacts._lock("1"):
+        artifacts.fetch("infinito-nexus/core", "3", "token", str(tmp_path), nullcontext)
+    assert sorted(path.name for path in tmp_path.iterdir()) == ["1", "3"], "1 is being read, 2 is not"
+
+
+def test_one_read_while_the_clean_up_counts_stays(github, tmp_path, monkeypatch):
+    size = ask("1", tmp_path)["bytes"]
+    ask("2", tmp_path)
+    os.utime(tmp_path / "1", (1, 1))
+    os.utime(tmp_path / "2", (2, 2))
+    monkeypatch.setattr(artifacts, "BUDGET", 2 * size)
+    count, read = artifacts._bytes, []
+
+    def counting(folder):
+        if not read:
+            read.append(True)
+            visitor = threading.Thread(target=ask, args=("1", tmp_path))
+            visitor.start()
+            visitor.join(5)
+            assert not visitor.is_alive()
+        return count(folder)
+
+    monkeypatch.setattr(artifacts, "_bytes", counting)
+    ask("3", tmp_path)
+    assert (tmp_path / "1").is_dir(), "a visitor has just been sent to its pages"
+
+
+def test_deleting_old_artifacts_holds_up_no_other_request(github, tmp_path, monkeypatch):
+    held = []
+
+    class Watched(tempfile.TemporaryDirectory):
+        def cleanup(self):
+            held.append((artifacts.GUARD.locked(), artifacts.PRUNING.locked(), os.listdir(self.name)))
+            super().cleanup()
+
+    artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path), nullcontext)
+    monkeypatch.setattr(artifacts, "BUDGET", 1)
+    monkeypatch.setattr(artifacts.tempfile, "TemporaryDirectory", Watched)
+    artifacts.fetch("infinito-nexus/core", "2", "token", str(tmp_path), nullcontext)
+    assert held == [(False, False, ["1"])]
+    assert [path.name for path in tmp_path.iterdir()] == ["2"]
+
+
+def test_an_artifact_nobody_waits_for_keeps_no_lock(github, tmp_path, monkeypatch):
+    monkeypatch.setattr(artifacts, "LOCKS", type(artifacts.LOCKS)())
+    artifacts.fetch("infinito-nexus/core", "1", "token", str(tmp_path), nullcontext)
+    assert artifacts._lock("1") is not artifacts._lock("2")
+    assert list(artifacts.LOCKS) == []
+
+
+def test_one_artifact_has_one_lock_however_its_number_is_written():
+    with artifacts._lock("007"):
+        assert artifacts._lock("7").locked()
 
 
 @pytest.mark.parametrize("group", ["no-such-group", "root"])

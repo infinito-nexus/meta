@@ -1,5 +1,6 @@
 const { test, expect } = require('@playwright/test');
-const { boot } = require('./support/mirror');
+const { UPDATES, boot } = require('./support/mirror');
+const { withinTest } = require('./support/waits');
 
 const PULLS = [
   {
@@ -31,7 +32,7 @@ const rows = page => page.locator('table.update-table tbody tr');
 
 test('the updates view states every pin and what the registry has newer', async ({ page }) => {
   await open(page);
-  await expect.poll(() => rows(page).count(), { timeout: 60000 }).toBe(4);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
   await expect(page.locator('#btn-items')).toHaveText('Items · Updates');
   await expect(page.locator('.table-note')).toContainText('1 of 4 pinned images has a newer tag');
 
@@ -47,7 +48,7 @@ test('the updates view states every pin and what the registry has newer', async 
 
 test('an image whose bump is already open links to that pull request', async ({ page }) => {
   await open(page);
-  await expect.poll(() => rows(page).count(), { timeout: 60000 }).toBe(4);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
 
   const behind = rows(page).first();
   await expect(behind.locator('a')).toHaveAttribute('href', 'https://github.com/infinito-nexus/core/pull/51');
@@ -59,7 +60,7 @@ test('an image whose bump is already open links to that pull request', async ({ 
 
 test('the table narrows by role and by state', async ({ page }) => {
   await open(page);
-  await expect.poll(() => rows(page).count(), { timeout: 60000 }).toBe(4);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
 
   await page.locator('select[data-filter="role"]').selectOption('web-app-nextcloud');
   await expect.poll(() => rows(page).count()).toBe(2);
@@ -76,9 +77,57 @@ test('the table narrows by role and by state', async ({ page }) => {
   await expect(rows(page).first()).toContainText('unpinned');
 });
 
+test('a list asked for during a running check is replaced by the new one', async ({ page }) => {
+  await open(page);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
+
+  const [behind] = UPDATES.items;
+  const answers = [
+    { ...UPDATES, running: true },
+    { ...UPDATES, running: true },
+    { at: UPDATES.at + 3600, items: [{ ...behind, latest: '36-fpm-alpine' }], running: false },
+  ];
+  const asked = [];
+  await page.route('**/git/updates*', route => {
+    asked.push(new URL(route.request().url()).search);
+    route.fulfill({
+      status: 200, contentType: 'application/json', body: JSON.stringify(answers[Math.min(asked.length, 3) - 1]),
+    });
+  });
+  await page.locator('.update-again').click();
+  const note = page.locator('.table-note');
+  await expect(note).toContainText('Asking every registry');
+  expect(await rows(page).count(), 'the old list stays while the check runs').toBe(4);
+
+  await expect(rows(page)).toHaveCount(1, { timeout: 30000 });
+  await expect(rows(page)).toContainText('36-fpm-alpine');
+  await expect(note).not.toContainText('Asking every registry');
+  await page.waitForTimeout(6000);
+  expect(asked, 'only the first question asks the registries, and nobody asks on').toEqual(['?fresh=true', '', '']);
+});
+
+test('one failed question ends no wait for the new list', async ({ page }) => {
+  await open(page);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
+
+  const [behind] = UPDATES.items;
+  const json = (status, body) => ({ status, contentType: 'application/json', body: JSON.stringify(body) });
+  const answers = [
+    json(200, { ...UPDATES, running: true }),
+    json(502, { error: 'the mirror restarts' }),
+    json(200, { at: UPDATES.at + 3600, items: [behind], running: false }),
+  ];
+  await page.route('**/git/updates*', route => route.fulfill(answers.shift()));
+  await page.locator('.update-again').click();
+  await expect(page.locator('.table-note')).toContainText('the mirror restarts', { timeout: 30000 });
+  expect(await rows(page).count(), 'the old list stays').toBe(4);
+  await expect(rows(page)).toHaveCount(1, { timeout: 30000 });
+  await expect(page.locator('.table-note')).not.toContainText('the mirror restarts');
+});
+
 test('a reload that fails quotes the mirror rather than its status', async ({ page }) => {
   await open(page);
-  await expect.poll(() => rows(page).count(), { timeout: 60000 }).toBe(4);
+  await expect.poll(() => rows(page).count(), { timeout: withinTest() }).toBe(4);
 
   // Registered after boot, whose own stub would otherwise win: the last
   // matching route is the one playwright serves.

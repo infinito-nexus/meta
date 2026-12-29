@@ -618,12 +618,12 @@
     "other": "Weist déi {n} Reie mat der Konditioun {gate}."
   },
   "tests.note.cli": {
-    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "one": "{n} CLI-Laf iwwer {roles} Rollen. Eng Rei ass ee Laf vum files/test/test.sh vun der Roll, nodeems déi Variant deployéiert gouf. CLI-Tester deklaréiere keng <NAME>_SERVICE_ENABLED-Flaggen, dofir schalt kee Service se aus; d'env-Kolonn lëscht op, wat d'Roll tatsächlech deklaréiert.",
-    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's files/test/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
-    "other": "{n} CLI-Leef iwwer {roles} Rollen. Eng Rei ass ee Laf vum files/test/test.sh vun der Roll, nodeems déi Variant deployéiert gouf. CLI-Tester deklaréiere keng <NAME>_SERVICE_ENABLED-Flaggen, dofir schalt kee Service se aus; d'env-Kolonn lëscht op, wat d'Roll tatsächlech deklaréiert."
+    "zero": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "one": "{n} CLI-Laf iwwer {roles} Rollen. Eng Rei ass ee Laf vum tests/e2e/cli/test.sh vun der Roll, nodeems déi Variant deployéiert gouf. CLI-Tester deklaréiere keng <NAME>_SERVICE_ENABLED-Flaggen, dofir schalt kee Service se aus; d'env-Kolonn lëscht op, wat d'Roll tatsächlech deklaréiert.",
+    "two": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "few": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "many": "{n} CLI runs across {roles} roles. One row is one run of the role's tests/e2e/cli/test.sh after that variant deployed. CLI tests declare no <NAME>_SERVICE_ENABLED flags, so no service switches one off; the env column lists what the role does declare.",
+    "other": "{n} CLI-Leef iwwer {roles} Rollen. Eng Rei ass ee Laf vum tests/e2e/cli/test.sh vun der Roll, nodeems déi Variant deployéiert gouf. CLI-Tester deklaréiere keng <NAME>_SERVICE_ENABLED-Flaggen, dofir schalt kee Service se aus; d'env-Kolonn lëscht op, wat d'Roll tatsächlech deklaréiert."
   },
   "tests.note.playwright": {
     "zero": "{n} test runs across {roles} roles. {runs} run. {never} never run because a gate is off in every variant, {skipped} are skipped only in their own variant. {always} are never certain because no variant settles their gate, {unknown} are open only in their own variant. A row is one test in one variant.",
