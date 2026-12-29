@@ -61,6 +61,7 @@ DATED = ("--date=iso-strict-local",)
 LONGEST = 900
 PIECE = 1 << 16
 NOTHING_FOUND = 1
+NO_FILES = "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
 WRITING = threading.Lock()
 TREE_SEATS = threading.BoundedSemaphore(4)
 TREE_LOCKS = WeakValueDictionary()
@@ -338,6 +339,15 @@ def checkout(at, ref):
     return {"sha": found, "date": date, "path": f"/at/{found}/"}
 
 
+def fetch_contents(sha):
+    """Args:
+        sha: the commit whose files are read next; those the mirror lacks come in one fetch, where git grep may start one per file.
+    """
+    listed = git("rev-list", "--objects", "--missing=print", "--no-object-names", f"{sha}^{{tree}}")
+    if "?" in listed:
+        list(streamed(["diff-tree", "--shortstat", NO_FILES, sha]))
+
+
 def renewed(tree):
     """Returns: whether the tree is there; if so, a visitor has asked for it just now."""
     with suppress(FileNotFoundError):
@@ -574,7 +584,9 @@ class Handler(BaseHTTPRequestHandler):
             if route == "/catalog":
                 return catalog()
             if route == "/todos":
-                return todos.collect(streamed, own_commit_of(ref))
+                found = own_commit_of(ref)
+                fetch_contents(found)
+                return todos.collect(streamed, found)
             return log(
                 commit_of(ref),
                 query.get("since", ""),
