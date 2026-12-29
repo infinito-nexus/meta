@@ -158,6 +158,31 @@ def mirror(server):
     return run
 
 
+def test_the_search_starts_once_every_file_is_there(ask, server, mirror, monkeypatch):
+    def lacking(ref):
+        listed = mirror("rev-list", "--objects", "--missing=print", "--no-object-names", f"{ref}^{{tree}}")
+        return [one for one in listed.split("\n") if one.startswith("?")]
+
+    def packs():
+        return len([name for name in os.listdir(os.path.join(server.MIRROR, "objects", "pack")) if name.endswith(".pack")])
+
+    assert len(lacking("side")) == 2
+    before, collect, seen = packs(), server.todos.collect, []
+
+    def watched(grep, ref):
+        seen.append((lacking(ref), packs() - before))
+        return collect(grep, ref)
+
+    monkeypatch.setattr(server.todos, "collect", watched)
+    assert ask("/todos", ref="side")[0] == 200
+    assert seen == [([], 1)], "one fetch brings both files"
+
+    started, streamed = [], server.streamed
+    monkeypatch.setattr(server, "streamed", lambda args, *rest: started.append(args[0]) or streamed(args, *rest))
+    assert ask("/todos", ref="side")[0] == 200
+    assert started == ["grep", "grep"], "nothing is compared once every file is there"
+
+
 class Watched:
     """Args:
         lock: the lock somebody waits for; asked is set once somebody does.
