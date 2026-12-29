@@ -17,6 +17,7 @@ import threading
 import urllib.error
 import urllib.request
 import zipfile
+from functools import partial
 from weakref import WeakValueDictionary
 from xml.parsers import expat
 
@@ -46,6 +47,7 @@ FILE = 0o640
 ATTACHMENT = re.compile(r"\[\[ATTACHMENT\|([^\[\]]{1,4096})\]\]")
 GUARD = threading.Lock()
 PRUNING = threading.Lock()
+RESERVED = {}
 LOCKS = WeakValueDictionary()
 # The report reads localStorage, which throws in the sandbox nginx serves it
 # in and leaves a blank page; an in-memory stand-in lets it run without ever
@@ -66,12 +68,17 @@ SHIM = (
 )
 
 
-def _lock(artifact_id):
+def lock(artifact_id):
+    """Returns: the lock of that artifact, the same one for all who hold it or wait for it."""
     with GUARD:
         return LOCKS.setdefault(str(int(artifact_id)), threading.Lock())
 
 
 class Failed(Exception):
+    pass
+
+
+class Busy(Failed):
     pass
 
 
@@ -96,7 +103,20 @@ def _meta(root, artifact_id, token):
         raise Failed(f"GitHub {error.code} for artifact {artifact_id}") from error
 
 
-def _download(root, artifact_id, token, into):
+def forks(root, token):
+    """Args:
+        root: owner/name of the repository whose forks are asked for.
+        token: the server's GitHub token, or "" for none.
+    Returns: owner/name of its 100 oldest forks.
+    """
+    with _open(f"{API}/repos/{root}/forks?per_page=100&sort=oldest", token, timeout=30) as answer:
+        return [fork["full_name"] for fork in json.load(answer)]
+
+
+def _download(root, artifact_id, token, into, reserve):
+    """Args:
+        reserve: called with the bytes the zip takes, before that many are written.
+    """
     try:
         _open(f"{API}/repos/{root}/actions/artifacts/{artifact_id}/zip", token, follow=False)
         raise Failed("GitHub answered the artifact zip without a redirect")
@@ -111,6 +131,7 @@ def _download(root, artifact_id, token, into):
             written += len(chunk)
             if written > LIMIT:
                 raise Failed(f"artifact {artifact_id} is larger than {LIMIT} bytes")
+            reserve(written)
             into.write(chunk)
 
 
@@ -317,29 +338,52 @@ def _moved_aside(folder, gone, read):
         gone: the folder that takes it.
         read: when it was read last; one read since then stays.
     """
-    lock = _lock(os.path.basename(folder))
-    if lock.acquire(blocking=False):
+    own = lock(os.path.basename(folder))
+    if own.acquire(blocking=False):
         try:
             if os.path.getmtime(folder) == read:
                 os.rename(folder, os.path.join(gone, os.path.basename(folder)))
         finally:
-            lock.release()
+            own.release()
 
 
 def prune(home):
-    """Drops the least recently read artifacts until the rest fit BUDGET; the
-    newest one always stays."""
+    """Args:
+        home: where unpacked artifacts are kept; the least recently read ones leave
+            until the rest fit BUDGET beside what is reserved, the newest one only
+            while another one is being fetched.
+    """
     with tempfile.TemporaryDirectory(dir=home, prefix=".gone-", ignore_cleanup_errors=True) as gone, PRUNING:
         kept = sorted(
             ((os.path.getmtime(folder), folder) for folder in
              (os.path.join(home, name) for name in os.listdir(home) if name.isdigit())),
             reverse=True,
         )
-        total = 0
+        with GUARD:
+            total = reserved = sum(RESERVED.values())
         for index, (read, folder) in enumerate(kept):
             total += _bytes(folder)
-            if index and total > BUDGET:
+            if (index or reserved) and total > BUDGET:
                 _moved_aside(folder, gone, read)
+
+
+def _reserve(home, artifact_id, size):
+    """Args:
+        home: where unpacked artifacts are kept; older ones leave to make room.
+        artifact_id: the artifact being fetched.
+        size: the bytes it takes on the disk from now on, its zip included.
+    Raises:
+        Busy: when the others being fetched leave no such room in BUDGET.
+    """
+    with GUARD:
+        own = RESERVED.get(artifact_id, 0)
+        if size <= own:
+            return
+        others = sum(RESERVED.values()) - own
+        if others and others + size > BUDGET:
+            raise Busy("too many artifacts are being unpacked at once, try again later")
+        RESERVED[artifact_id] = size
+    prune(home)
 
 
 def _cached(where):
@@ -351,7 +395,8 @@ def _cached(where):
     return results
 
 
-def _name(root, artifact_id, token):
+def _announced(root, artifact_id, token):
+    """Returns: the name and the size in bytes GitHub states for the artifact."""
     if not token:
         raise Failed("downloading an artifact needs MIG_GITHUB_TOKEN on the server")
     meta = _meta(root, artifact_id, token)
@@ -360,13 +405,18 @@ def _name(root, artifact_id, token):
         raise Failed(f"{name or artifact_id} is not a Playwright artifact")
     if meta.get("expired"):
         raise Failed(f"GitHub has expired {name}")
-    if meta.get("size_in_bytes", 0) > LIMIT:
+    size = meta.get("size_in_bytes", 0)
+    if size > LIMIT:
         raise Failed(f"{name} is larger than {LIMIT} bytes")
-    return name
+    return name, size
 
 
-def _unpack(archive, name, into):
-    """Returns: the bytes the unpacked files and folders take on the disk."""
+def _unpack(archive, name, into, reserve):
+    """Args:
+        reserve: called with the bytes the zip and all that comes out of it take,
+            the copy _shim makes of a page included.
+    Returns: the bytes the unpacked files and folders take on the disk.
+    """
     _listed(archive)
     with zipfile.ZipFile(archive) as bundle:
         entries = bundle.infolist()
@@ -383,28 +433,34 @@ def _unpack(archive, name, into):
         ):
             if refused:
                 raise Failed(f"{name} {why}")
+        taken = unpacked + paths * DISK_BLOCK
+        copied = max((entry.file_size for entry in entries), default=0)
+        reserve(archive.seek(0, os.SEEK_END) + taken + copied)
         bundle.extractall(into)
-    return unpacked + paths * DISK_BLOCK
+    return taken
 
 
 def _store(results, folder):
     answer = json.dumps(results)
     if len(answer) > ANSWER_LIMIT:
         raise Failed(f"the results of {results['name']} make an answer of more than {ANSWER_LIMIT} bytes")
+    results["bytes"] += len(answer) + len(results["reports"]) * len(SHIM) + DISK_BLOCK
     with open(os.path.join(folder, RESULTS), "w", encoding="utf-8") as out:
-        out.write(answer)
+        out.write(json.dumps(results))
     _shim(folder, results)
     _readable(folder)
 
 
 def _fetched(root, artifact_id, token, home, where):
-    name = _name(root, artifact_id, token)
+    name, size = _announced(root, artifact_id, token)
     os.makedirs(home, exist_ok=True)
+    reserve = partial(_reserve, home, artifact_id)
+    reserve(size)
     staging = tempfile.mkdtemp(dir=home, prefix=".staging-")
     try:
         with tempfile.TemporaryFile() as archive:
-            _download(root, artifact_id, token, archive)
-            taken = _unpack(archive, name, staging)
+            _download(root, artifact_id, token, archive, reserve)
+            taken = _unpack(archive, name, staging, reserve)
         results = {"id": int(artifact_id), "name": name, "bytes": taken, "reports": reports(staging)}
         _store(results, staging)
         shutil.rmtree(where, ignore_errors=True)
@@ -418,17 +474,20 @@ def _fetched(root, artifact_id, token, home, where):
 def fetch(root, artifact_id, token, home, seat):
     """Args:
         root: owner/name the artifact must belong to.
-        artifact_id: the artifact's numeric id.
+        artifact_id: the artifact's numeric id; the caller holds its lock.
         token: the server's GitHub token; the zip is refused without one.
         home: where unpacked artifacts are kept, one folder per id.
         seat: what a download and its reading enter first, so only so many run at once.
     Returns: {id, name, reports}, from the cache when it was fetched before.
     """
     where = os.path.join(home, str(int(artifact_id)))
-    with _lock(artifact_id):
-        if os.path.isfile(os.path.join(where, RESULTS)):
-            return _cached(where)
-        with seat():
+    if os.path.isfile(os.path.join(where, RESULTS)):
+        return _cached(where)
+    with seat():
+        try:
             results = _fetched(root, artifact_id, token, home, where)
-        prune(home)
-        return results
+        finally:
+            with GUARD:
+                RESERVED.pop(artifact_id, None)
+    prune(home)
+    return results

@@ -88,7 +88,10 @@ export class MatrixPanels {
     const { matrix } = this;
     const columns = matrix.visible();
     const rows = matrix.model.rows(columns, matrix.find, matrix.sort);
-    const quote = text => (/[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text);
+    const quote = text => {
+      const plain = /^[=+\-@]/.test(text) ? `'${text}` : text;
+      return /[",;\r\n]/.test(plain) ? `"${plain.replace(/"/g, '""')}"` : plain;
+    };
     const lines = [columns.map(quote).join(',')];
     for (const row of rows) {
       lines.push(columns.map(id => quote(matrix.model.display(row, id))).join(','));

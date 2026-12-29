@@ -115,6 +115,13 @@ test('D: a role pins its card, CSV downloads the view, density switches', async 
   await expect.poll(() => page.evaluate(() => window.location.search)).toContain('density=comfort');
 });
 
+test('D: the CSV holds text only, whatever a column is called', async ({ page }) => {
+  const names = ['role', '=1+1', '+a', '-b', '@c"d', 'e=f', 'g;=1+1', 'h\ri'];
+  await openMatrix(page, `&cols=${names.map(encodeURIComponent).join(',')}`);
+  const lines = await page.evaluate(() => window.__mig.matrixView.download());
+  expect(lines[0]).toBe(`role,'=1+1,'+a,'-b,"'@c""d",e=f,"g;=1+1","h\ri"`);
+});
+
 test('columns, order and the chip survive a reload', async ({ page }) => {
   await openMatrix(page);
   await head(page, 'main.galaxy_info.description').click();
